@@ -1,0 +1,284 @@
+{
+  "case": "yue2_q8_cot_full_en",
+  "input": {
+    "source_record": "https://github.com/darksarkar28-boop/new-order/blob/4d4324a9c876bf820fbc84b1795a9bd0a3547b94/reports/music-per-sample.json",
+    "name": "yue2_q8_cot_full_en",
+    "family": "yue2",
+    "precision": "Q8_0 main + F16 VAE",
+    "original_input": {
+      "family_key": "yue2",
+      "language": "English",
+      "language_code": "en",
+      "caption": "English lyrics, Original gentle acoustic pop, warm adult female lead vocal, fingerpicked guitar, mellow piano, soft brushed percussion, uplifting restrained chorus, clear words, natural expressive human singing, clean stereo mix, no other-language ad-libs.",
+      "lyrics": "[Verse]\nRain taps softly on my window\nAmber lights bloom down the lane\nI fold the day into a paper boat\nAnd send my little worries with the rain\n[Chorus]\nTomorrow brings a new blue morning\nI will start with gentle hope",
+      "seed": 28301,
+      "prior_checkpoint": {
+        "repo": "audio-cpp/Yue2-3B-GGUF",
+        "revision": "d4cc8d8747278ddc5fc702d54ceb577c6a36e0cb",
+        "files": [
+          {
+            "path": "yue2-3b-q4_0.gguf",
+            "bytes": 2665641504,
+            "sha256": "b80215b59a7fe41a4c76b6163c0ae1031672f892b5951d66fefaa2053a815029"
+          },
+          {
+            "path": "yue2-vae-f16.gguf",
+            "bytes": 265218656,
+            "sha256": "d4f4a05d8f291ae820cd1e43609da3fa91b56465810091a2b08c3350b751719d"
+          },
+          {
+            "path": "sidecars/yue2-model-config.json",
+            "bytes": 959,
+            "sha256": null
+          },
+          {
+            "path": "sidecars/yue2-generation-config.json",
+            "bytes": 466,
+            "sha256": null
+          },
+          {
+            "path": "sidecars/yue2-qwen.tiktoken",
+            "bytes": 2561218,
+            "sha256": null
+          },
+          {
+            "path": "sidecars/yue2-vae-config.json",
+            "bytes": 1378,
+            "sha256": null
+          }
+        ]
+      },
+      "prior_model": "YuE2-3B Q4_0 main + F16 VAE GGUF",
+      "prior_wav_sha256": "20e1e0c60ce316e242e915dd2183e981bc2a8770e574fb441c8662652054fa1a",
+      "prior_native_seconds": 118.59866666666667,
+      "prior_wall_seconds": 148.893484758,
+      "prior_mp3": "https://github.com/darksarkar28-boop/new-order/blob/main/audio/music/yue2_en.mp3"
+    },
+    "actual_request": {
+      "seed": 28301,
+      "text": "[Verse]\nRain taps softly on my window\nAmber lights bloom down the lane\nI fold the day into a paper boat\nAnd send my little worries with the rain\n[Chorus]\nTomorrow brings a new blue morning\nI will start with gentle hope",
+      "lyrics": "[Verse]\nRain taps softly on my window\nAmber lights bloom down the lane\nI fold the day into a paper boat\nAnd send my little worries with the rain\n[Chorus]\nTomorrow brings a new blue morning\nI will start with gentle hope",
+      "options": {
+        "style": "English lyrics, Original gentle acoustic pop, warm adult female lead vocal, fingerpicked guitar, mellow piano, soft brushed percussion, uplifting restrained chorus, clear words, natural expressive human singing, clean stereo mix, no other-language ad-libs.",
+        "cot": "full",
+        "num_inference_steps": 8
+      }
+    },
+    "actual_request_sha256": "c9ce20229dd04c6aeab6f69739a0268c0d61060e7a8fa8797c15660204b47576",
+    "checkpoint_manifest": {
+      "repo": "audio-cpp/Yue2-3B-GGUF",
+      "revision": "d4cc8d8747278ddc5fc702d54ceb577c6a36e0cb",
+      "family": "yue2",
+      "precision": "Q8_0 main + F16 VAE",
+      "files": [
+        {
+          "path": "yue2-3b-q8_0.gguf",
+          "bytes": 4264195616,
+          "sha256": "52be345b5155bf9ef0b2411e7df8d1d2b8e13b6d977a2f70c35612ec69b1f591",
+          "git_blob": "5478a97fed2ce17b1b3e95613ab18581c931187e"
+        },
+        {
+          "path": "yue2-vae-f16.gguf",
+          "bytes": 265218656,
+          "sha256": "d4f4a05d8f291ae820cd1e43609da3fa91b56465810091a2b08c3350b751719d",
+          "git_blob": "f249489ddcff7b3885218713ccbe7246a9b66d23"
+        },
+        {
+          "path": "sidecars/yue2-generation-config.json",
+          "bytes": 466,
+          "sha256": "203830cebde6e3644eb291925362990d198e66c3b6006cd11f1aaa21904bcc61",
+          "git_blob": "f8214009f5bb5425319e4519b12e4853ad72acf3"
+        },
+        {
+          "path": "sidecars/yue2-model-config.json",
+          "bytes": 959,
+          "sha256": "ad3477bbef890bf98ae196c1e4b44779494a6231c4ab66f32708eabadf265329",
+          "git_blob": "9584e50ba9d6e487690544e14dd7555edbe27973"
+        },
+        {
+          "path": "sidecars/yue2-qwen.tiktoken",
+          "bytes": 2561218,
+          "sha256": "b2b1b8dfb5cc5f024bafc373121c6aba3f66f9a5a0269e243470a1de16a33186",
+          "git_blob": "9b9b0e0416d84d7c88333eb261c77e5fe2d7f7be"
+        },
+        {
+          "path": "sidecars/yue2-vae-config.json",
+          "bytes": 1378,
+          "sha256": "f0191bb9694009956de44e0c361a6f1334760be4c8f848e599bde242a54a0970",
+          "git_blob": "f68832bef1b99f53dd70460f6b0d336971a664b8"
+        }
+      ]
+    },
+    "runtime_version": "audio.cpp v0.9.9",
+    "runtime_assets": {
+      "audio-v0.9.9-bin-ubuntu-x64-cuda12.8-colab.tar.gz": {
+        "url": "https://github.com/0xShug0/audio.cpp/releases/download/v0.9.9/audio-v0.9.9-bin-ubuntu-x64-cuda12.8-colab.tar.gz",
+        "bytes": 238870287,
+        "sha256": "75d16b23bbfa6deca87ce5c9ca3933cf97831f0bbd7b6ea8738feb8b5e078312"
+      },
+      "audio-v0.9.9-cudart-ubuntu-x64-cuda12.8.tar.gz": {
+        "url": "https://github.com/0xShug0/audio.cpp/releases/download/v0.9.9/audio-v0.9.9-cudart-ubuntu-x64-cuda12.8.tar.gz",
+        "bytes": 787024834,
+        "sha256": "b46bc4a875e74e773a216946a80b57f81c669a7181ec65975aae1d5671cbef41"
+      }
+    },
+    "runtime_docs": {
+      "flash": "https://github.com/0xShug0/audio.cpp/blob/v0.9.9/docs/models/ace_music.md",
+      "yue2": "https://github.com/0xShug0/audio.cpp/blob/v0.9.9/docs/models/yue2.md",
+      "api": "https://github.com/0xShug0/audio.cpp/blob/v0.9.9/app/server/api.md#schema-taskrequest",
+      "release": "https://github.com/0xShug0/audio.cpp/releases/tag/v0.9.9"
+    }
+  },
+  "native_metrics": {
+    "native_seconds": 59.87866666666667,
+    "sample_rate": 48000,
+    "channels": 2,
+    "frames": 2874176,
+    "sample_format": "PCM16LE",
+    "sample_peak": 0.999969482421875,
+    "rms": 0.1477393488192542,
+    "near_fullscale_samples_abs_ge_0_9999": 27,
+    "original_sha256": "7545b5408c5313db09ff1011e5020d020915d1bec373dd68077f629dc98b84b8",
+    "raw_wav_bytes": 11496748,
+    "case": "yue2_q8_cot_full_en",
+    "status": "native_audio_validated",
+    "family": "yue2",
+    "precision": "Q8_0 main + F16 VAE",
+    "language": "English",
+    "language_code": "en",
+    "actual_request_sha256": "c9ce20229dd04c6aeab6f69739a0268c0d61060e7a8fa8797c15660204b47576",
+    "seed": 28301,
+    "target_duration_sec": null,
+    "server_ready_seconds": 2.0064497569997,
+    "generation_wall_s": 54.169092340000134,
+    "wall_per_native_audio_s": 0.9046476041550714,
+    "server_timing": {
+      "wall_ms": 53962.2,
+      "audio_duration_ms": 59878.7,
+      "rtf": 0.901192
+    },
+    "native_artifact_score_present": true,
+    "generated_artifacts": [
+      {
+        "id": "score",
+        "kind": "custom",
+        "meta": {
+          "source": "generated",
+          "extension": "abc",
+          "truncated": "false",
+          "format": "abc",
+          "mime": "text/vnd.abc"
+        },
+        "file": "artifact-00-score.abc",
+        "sha256": "d4e050ac92e0d4756b77d70127d6af4c73ef1a4a424ca0788a0bb1caba9b7d7b",
+        "bytes": 783
+      }
+    ],
+    "prior_native_seconds": 118.59866666666667,
+    "prior_wall_seconds": 148.893484758,
+    "prior_wav_sha256": "20e1e0c60ce316e242e915dd2183e981bc2a8770e574fb441c8662652054fa1a",
+    "model_checkpoint": {
+      "repo": "audio-cpp/Yue2-3B-GGUF",
+      "revision": "d4cc8d8747278ddc5fc702d54ceb577c6a36e0cb",
+      "family": "yue2",
+      "precision": "Q8_0 main + F16 VAE",
+      "files": [
+        {
+          "path": "yue2-3b-q8_0.gguf",
+          "bytes": 4264195616,
+          "sha256": "52be345b5155bf9ef0b2411e7df8d1d2b8e13b6d977a2f70c35612ec69b1f591",
+          "git_blob": "5478a97fed2ce17b1b3e95613ab18581c931187e"
+        },
+        {
+          "path": "yue2-vae-f16.gguf",
+          "bytes": 265218656,
+          "sha256": "d4f4a05d8f291ae820cd1e43609da3fa91b56465810091a2b08c3350b751719d",
+          "git_blob": "f249489ddcff7b3885218713ccbe7246a9b66d23"
+        },
+        {
+          "path": "sidecars/yue2-generation-config.json",
+          "bytes": 466,
+          "sha256": "203830cebde6e3644eb291925362990d198e66c3b6006cd11f1aaa21904bcc61",
+          "git_blob": "f8214009f5bb5425319e4519b12e4853ad72acf3"
+        },
+        {
+          "path": "sidecars/yue2-model-config.json",
+          "bytes": 959,
+          "sha256": "ad3477bbef890bf98ae196c1e4b44779494a6231c4ab66f32708eabadf265329",
+          "git_blob": "9584e50ba9d6e487690544e14dd7555edbe27973"
+        },
+        {
+          "path": "sidecars/yue2-qwen.tiktoken",
+          "bytes": 2561218,
+          "sha256": "b2b1b8dfb5cc5f024bafc373121c6aba3f66f9a5a0269e243470a1de16a33186",
+          "git_blob": "9b9b0e0416d84d7c88333eb261c77e5fe2d7f7be"
+        },
+        {
+          "path": "sidecars/yue2-vae-config.json",
+          "bytes": 1378,
+          "sha256": "f0191bb9694009956de44e0c361a6f1334760be4c8f848e599bde242a54a0970",
+          "git_blob": "f68832bef1b99f53dd70460f6b0d336971a664b8"
+        }
+      ]
+    },
+    "metrics_limitations": "Waveform/duration/speed only. No singing ASR or listening claim; new settings changed precision and explicit language or COT, not single-variable isolation.",
+    "whole_GPU_used_MiB_baseline_sample": 13,
+    "whole_GPU_used_MiB_peak_sample": 5147,
+    "memory_samples": 102,
+    "method": "nvidia-smi GPU0 at approximately 0.5s, includes all other allocations"
+  },
+  "response_metadata": {
+    "sample_rate": 48000,
+    "channels": 2,
+    "timing": {
+      "wall_ms": 53962.2,
+      "audio_duration_ms": 59878.7,
+      "rtf": 0.901192
+    },
+    "artifacts": [
+      {
+        "id": "score",
+        "kind": "custom",
+        "meta": {
+          "source": "generated",
+          "extension": "abc",
+          "truncated": "false",
+          "format": "abc",
+          "mime": "text/vnd.abc"
+        },
+        "file": "artifact-00-score.abc",
+        "sha256": "d4e050ac92e0d4756b77d70127d6af4c73ef1a4a424ca0788a0bb1caba9b7d7b",
+        "bytes": 783
+      }
+    ]
+  },
+  "independent_waveform_audit": {
+    "original_wav_sha256": "7545b5408c5313db09ff1011e5020d020915d1bec373dd68077f629dc98b84b8",
+    "byte_count": 11496748,
+    "frames": 2874176,
+    "sample_rate": 48000,
+    "channels": 2,
+    "encoding": "PCM16LE",
+    "native_seconds": 59.87866666666667,
+    "nonfinite_samples": 0,
+    "non_silent": true,
+    "peak_linear": 0.999969482421875,
+    "rms_linear": 0.1477393488192542,
+    "samples_abs_ge_0_9999": 27,
+    "samples_at_pcm16_rails": 27,
+    "ffmpeg_ebur128_estimated_true_peak_dbTP": 0.0,
+    "original_request_sha256_verified": true,
+    "old_caption_lyrics_match_exactly": true,
+    "prior_wav_hash_matched_original_inventory": true,
+    "mp3_listening_copy": "audio/music/corrective-q8/yue2_q8_cot_full_en.mp3",
+    "mp3_sha256": "ae252d97acff39992203d1195711d2db9db56e7a4cbb1f33c147876cd36ad07f",
+    "mp3_bytes": 1438316,
+    "mp3_sample_rate": 48000,
+    "mp3_channels": 2,
+    "mp3_container_duration_s": 59.904,
+    "process": "FFmpeg libmp3lame 192kb/s; no gain, normalization, pitch, tempo or synthetic replacement",
+    "human_listening_quality": "not evaluated",
+    "singing_asr": "not evaluated",
+    "interpretation": "Waveform validity and integrity only, not pronunciation, lyric coverage, human voice quality, music preference or proof of audible clipping."
+  }
+}

@@ -1,0 +1,169 @@
+{
+  "case": "flash_q8_explicit_ja",
+  "input": {
+    "source_record": "https://github.com/darksarkar28-boop/new-order/blob/4d4324a9c876bf820fbc84b1795a9bd0a3547b94/reports/music-per-sample.json",
+    "name": "flash_q8_explicit_ja",
+    "family": "ace_music",
+    "precision": "Q8_0",
+    "original_input": {
+      "family_key": "flash",
+      "language": "Japanese",
+      "language_code": "ja",
+      "caption": "Japanese lyrics, Original gentle acoustic pop, warm adult female lead vocal, fingerpicked guitar, mellow piano, soft brushed percussion, uplifting restrained chorus, clear words, natural expressive human singing, clean stereo mix, no other-language ad-libs.",
+      "lyrics": "[Verse]\n窓をたたく雨の音\n路地にともる琥珀色\n紙の舟に願いをのせ\n小さな悩みを流して\n[Chorus]\n明日は新しい朝が来る\n心に希望を咲かせよう",
+      "seed": 28301,
+      "prior_checkpoint": {
+        "repo": "audio-cpp/ACE-Music-V1-Flash-GGUF",
+        "revision": "61ee69f3f79198fad2618a53cb94059f6c5697f7",
+        "files": [
+          {
+            "path": "ace-music-v1-flash-q4_0.gguf",
+            "bytes": 4889680864,
+            "sha256": "f29daa96bcb624b4961ce24b92797cf33638bbb04cc28f921211d90a0b63a942"
+          }
+        ]
+      },
+      "prior_model": "ACE Music V1 Flash Q4_0 GGUF",
+      "prior_wav_sha256": "a597704140eadb22841b509c49b0a7cc17fa3f3a4215dfdf42ce3703d8fb017a",
+      "prior_native_seconds": 30,
+      "prior_wall_seconds": 31.708656303999987,
+      "prior_mp3": "https://github.com/darksarkar28-boop/new-order/blob/main/audio/music/flash_ja.mp3"
+    },
+    "actual_request": {
+      "seed": 28301,
+      "text": "Japanese lyrics, Original gentle acoustic pop, warm adult female lead vocal, fingerpicked guitar, mellow piano, soft brushed percussion, uplifting restrained chorus, clear words, natural expressive human singing, clean stereo mix, no other-language ad-libs.",
+      "lyrics": "[Verse]\n窓をたたく雨の音\n路地にともる琥珀色\n紙の舟に願いをのせ\n小さな悩みを流して\n[Chorus]\n明日は新しい朝が来る\n心に希望を咲かせよう",
+      "options": {
+        "duration_sec": 30,
+        "num_inference_steps": 15,
+        "language": "ja"
+      }
+    },
+    "actual_request_sha256": "233ee37db0202bf6ec8514fed0c8c7bb1ac392024211134345354b9e0f48479a",
+    "checkpoint_manifest": {
+      "repo": "audio-cpp/ACE-Music-V1-Flash-GGUF",
+      "revision": "61ee69f3f79198fad2618a53cb94059f6c5697f7",
+      "family": "ace_music",
+      "precision": "Q8_0",
+      "files": [
+        {
+          "path": "ace-music-v1-flash-q8_0.gguf",
+          "bytes": 6772988896,
+          "sha256": "3b4269826d5229b4a7dfa0dabc31fed0a88217a99372372e7e0062f343fba2c6",
+          "git_blob": "6854c65e2b201e5c0aea4056bde6c7ff3212d64f"
+        }
+      ]
+    },
+    "runtime_version": "audio.cpp v0.9.9",
+    "runtime_assets": {
+      "audio-v0.9.9-bin-ubuntu-x64-cuda12.8-colab.tar.gz": {
+        "url": "https://github.com/0xShug0/audio.cpp/releases/download/v0.9.9/audio-v0.9.9-bin-ubuntu-x64-cuda12.8-colab.tar.gz",
+        "bytes": 238870287,
+        "sha256": "75d16b23bbfa6deca87ce5c9ca3933cf97831f0bbd7b6ea8738feb8b5e078312"
+      },
+      "audio-v0.9.9-cudart-ubuntu-x64-cuda12.8.tar.gz": {
+        "url": "https://github.com/0xShug0/audio.cpp/releases/download/v0.9.9/audio-v0.9.9-cudart-ubuntu-x64-cuda12.8.tar.gz",
+        "bytes": 787024834,
+        "sha256": "b46bc4a875e74e773a216946a80b57f81c669a7181ec65975aae1d5671cbef41"
+      }
+    },
+    "runtime_docs": {
+      "flash": "https://github.com/0xShug0/audio.cpp/blob/v0.9.9/docs/models/ace_music.md",
+      "yue2": "https://github.com/0xShug0/audio.cpp/blob/v0.9.9/docs/models/yue2.md",
+      "api": "https://github.com/0xShug0/audio.cpp/blob/v0.9.9/app/server/api.md#schema-taskrequest",
+      "release": "https://github.com/0xShug0/audio.cpp/releases/tag/v0.9.9"
+    }
+  },
+  "native_metrics": {
+    "native_seconds": 30.0,
+    "sample_rate": 48000,
+    "channels": 2,
+    "frames": 1440000,
+    "sample_format": "PCM16LE",
+    "sample_peak": 0.9384765625,
+    "rms": 0.1259252534897776,
+    "near_fullscale_samples_abs_ge_0_9999": 0,
+    "original_sha256": "87bdbf42bb1a476c818e5636498ad67378c4e21647d77dca12c61b15add6645b",
+    "raw_wav_bytes": 5760044,
+    "case": "flash_q8_explicit_ja",
+    "status": "native_audio_validated",
+    "family": "ace_music",
+    "precision": "Q8_0",
+    "language": "Japanese",
+    "language_code": "ja",
+    "actual_request_sha256": "233ee37db0202bf6ec8514fed0c8c7bb1ac392024211134345354b9e0f48479a",
+    "seed": 28301,
+    "target_duration_sec": 30,
+    "server_ready_seconds": 6.074000478000016,
+    "generation_wall_s": 36.17092538099996,
+    "wall_per_native_audio_s": 1.2056975126999987,
+    "server_timing": {
+      "wall_ms": 36104.9,
+      "audio_duration_ms": 30000,
+      "rtf": 1.2035
+    },
+    "native_artifact_score_present": false,
+    "generated_artifacts": [],
+    "prior_native_seconds": 30,
+    "prior_wall_seconds": 31.708656303999987,
+    "prior_wav_sha256": "a597704140eadb22841b509c49b0a7cc17fa3f3a4215dfdf42ce3703d8fb017a",
+    "model_checkpoint": {
+      "repo": "audio-cpp/ACE-Music-V1-Flash-GGUF",
+      "revision": "61ee69f3f79198fad2618a53cb94059f6c5697f7",
+      "family": "ace_music",
+      "precision": "Q8_0",
+      "files": [
+        {
+          "path": "ace-music-v1-flash-q8_0.gguf",
+          "bytes": 6772988896,
+          "sha256": "3b4269826d5229b4a7dfa0dabc31fed0a88217a99372372e7e0062f343fba2c6",
+          "git_blob": "6854c65e2b201e5c0aea4056bde6c7ff3212d64f"
+        }
+      ]
+    },
+    "metrics_limitations": "Waveform/duration/speed only. No singing ASR or listening claim; new settings changed precision and explicit language or COT, not single-variable isolation.",
+    "whole_GPU_used_MiB_baseline_sample": 5751,
+    "whole_GPU_used_MiB_peak_sample": 5767,
+    "memory_samples": 68,
+    "method": "nvidia-smi GPU0 at approximately 0.5s, includes all other allocations"
+  },
+  "response_metadata": {
+    "sample_rate": 48000,
+    "channels": 2,
+    "timing": {
+      "wall_ms": 36104.9,
+      "audio_duration_ms": 30000,
+      "rtf": 1.2035
+    },
+    "artifacts": []
+  },
+  "independent_waveform_audit": {
+    "original_wav_sha256": "87bdbf42bb1a476c818e5636498ad67378c4e21647d77dca12c61b15add6645b",
+    "byte_count": 5760044,
+    "frames": 1440000,
+    "sample_rate": 48000,
+    "channels": 2,
+    "encoding": "PCM16LE",
+    "native_seconds": 30.0,
+    "nonfinite_samples": 0,
+    "non_silent": true,
+    "peak_linear": 0.9384765625,
+    "rms_linear": 0.1259252534897776,
+    "samples_abs_ge_0_9999": 0,
+    "samples_at_pcm16_rails": 0,
+    "ffmpeg_ebur128_estimated_true_peak_dbTP": -0.5,
+    "original_request_sha256_verified": true,
+    "old_caption_lyrics_match_exactly": true,
+    "prior_wav_hash_matched_original_inventory": true,
+    "mp3_listening_copy": "audio/music/corrective-q8/flash_q8_explicit_ja.mp3",
+    "mp3_sha256": "a7b8c9e8cc0ceb417767962a8652ff80cafb96384ddb92adc22b4219476193c0",
+    "mp3_bytes": 721196,
+    "mp3_sample_rate": 48000,
+    "mp3_channels": 2,
+    "mp3_container_duration_s": 30.024,
+    "process": "FFmpeg libmp3lame 192kb/s; no gain, normalization, pitch, tempo or synthetic replacement",
+    "human_listening_quality": "not evaluated",
+    "singing_asr": "not evaluated",
+    "interpretation": "Waveform validity and integrity only, not pronunciation, lyric coverage, human voice quality, music preference or proof of audible clipping."
+  }
+}
