@@ -1,6 +1,6 @@
-# SeFi 1B dual-T4 compatibility retest — Turbo complete, Base 6/12
+# SeFi 1B dual-T4 compatibility retest — Both complete
 
-11/11 Turbo native PNGs independently SHA-256 verified; Base 6/12 verified after persistence recovery. The original 58 MOSS results are unchanged. Interactive GPU T4 ×2; FP16 text encoder on GPU 0, FP32 DiT on GPU 1, FP32 VAE on GPU 0. Original checkpoint, source revision (explicit compatibility patch), 4 steps, CFG 1, seed 42, 1024×1024. Not native BF16. All 11 outputs visually reviewed as thumbnails; many have disruptive unexpected pseudo-text, grid, overlays, or objects. S04 comparatively clean; S06/S08 poor adherence. Recognizable subjects do not establish quality. [Run metadata](Turbo/run_metadata.json), [results](turbo_results.json), [source patch](Turbo/compatibility.patch).
+11/11 Turbo native PNGs independently SHA-256 verified; Base 12/12 independently verified after persistence recovery. The original 58 MOSS results are unchanged. Interactive GPU T4 ×2; FP16 text encoder on GPU 0, FP32 DiT on GPU 1, FP32 VAE on GPU 0. Original checkpoint, source revision (explicit compatibility patch), 4 steps, CFG 1, seed 42, 1024×1024. Not native BF16. All 11 outputs visually reviewed as thumbnails; many have disruptive unexpected pseudo-text, grid, overlays, or objects. S04 comparatively clean; S06/S08 poor adherence. Recognizable subjects do not establish quality. [Run metadata](Turbo/run_metadata.json), [results](turbo_results.json), [source patch](Turbo/compatibility.patch).
 
 | Case | Exact prompt | Native output | Seconds | SHA-256 |
 |---|---|---|---:|---|
@@ -50,3 +50,19 @@ Files-only persistence successfully restored six generated cases from the previo
 | S06 | mountain | [PNG](Base/outputs/S06.png) | 396.771 | `c57bbdb7903777ac5fd5930fdb7e41fcda1dccd21cbf2c05b2f5bc0583443bda` |
 
 Thumbnail review: all six Base images show clearly recognizable requested subjects, much fewer distracting pseudo-text/grid artifacts than Turbo. S04 shows lion and tiger confronting each other, S05 lion on a train platform, S06 mountain. This is a subjective partial comparison, not a final quality ranking. Base uses 50 steps with CFG 4; recovered 396.771–397.827 seconds per image versus Turbo ~18–22 seconds for four steps. Different numerical schedules, same experimental device route. All six Base images come from persisted prior results, not from the new telemetry run. [Base results](base_results.json), [Base metadata](Base/run_metadata.json), [exact cases](Base/canonical_cases.json), [monitored recovery notebook](../../../../reproducibility/image-world-benchmark/SeFi_Base_Monitored_Recovery.ipynb).
+
+
+## Complete Base recovery — 30 Dec 2026, 01:51 IST
+
+The interactive GPU run continued after the editor disconnected. A CPU-only recovery session (no GPU allocation or inference) restored the complete persisted ZIP. All 12 native 1024×1024 PNGs were independently decoded and matched their exact SHA-256, prompt, seed, checkpoint and source revision. The previous six files retain identical checksums. **81/101 original cases verified**, comprising 58 MOSS, 11 Turbo, and 12 Base. Only the 10 FlashWorld and 10 Seoul cases remain unverified.
+
+| Case | Exact prompt | Native output | Seconds | SHA-256 |
+|---|---|---|---:|---|
+| S07 | coffee shop | [PNG](Base/outputs/S07.png) | 383.712 | `5d5a99cebbf22c34c0264b742f90e343d89a3900b888898be696e4010cd229bd` |
+| S08 | city street | [PNG](Base/outputs/S08.png) | 384.763 | `74b3614945af08b0a35f57f3bc4557854609c04c2c5113c20dd1f04c836e6c44` |
+| S09 | robot | [PNG](Base/outputs/S09.png) | 384.586 | `b9f26a74e60f3ab2965a9b06d45c3ebe86ce6b2e5a95d289d07b32713fbef72d` |
+| S10 | red sports car | [PNG](Base/outputs/S10.png) | 384.550 | `a89902d9cff9255bb07f64379d51abb57f785685e6761f01d5c044d565bf5ce6` |
+| S11 | two elephants | [PNG](Base/outputs/S11.png) | 384.776 | `ab477bda6b2b532bca4656ce4fce4bbdc1e424ab0c6edcb69c9e46c6659363b9` |
+| S12 | dragon | [PNG](Base/outputs/S12.png) | 385.124 | `62d91756cd97ab1c29720c745185cc87cc935dde377aee800859cf25d774f17b` |
+
+All six new cases show their requested subjects: recognizable coffee bar, city street, robot, red sports car, two elephants, and a dragon. Combined visual review across the twelve Base outputs strongly favors Base over Turbo for these specific prompts (especially freedom from pseudo-text/grid overlays). Not a blind MOS or universal model ranking. On 11 matched cases, Turbo's median inference time was 18.903s and median Base/Turbo per-case ratio was 20.39×. Base's complete time range was 383.712–397.827s. Turbo uses 4 steps CFG 1, Base 50 steps CFG 4; this is a speed-versus-quality comparison, not equal-step performance. Hardware, original model parameters, prompts and seed are retained; explicit compatibility code uses FP16 encoder and FP32 DiT/VAE, not native BF16. [Full Base result ledger](base_results.json), [completion](Base/completion.json), [source patch](Base/compatibility.patch). [FlashWorld experimental notebook](../../../../reproducibility/image-world-benchmark/FlashWorld_DualT4_Monitored_Compatibility.ipynb) is prepared, static validation only until actual kernel and generation tests.
