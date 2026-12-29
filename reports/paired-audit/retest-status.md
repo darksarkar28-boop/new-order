@@ -21,11 +21,15 @@ Official pinned Haru checkpoint revision `8d6e83bcd3701a76fc27a764965665da1df7da
 
 **Interpretation:** We fixed and retested the earlier window/ref workflow. The model now demonstrates audible native audio in five turns but poor question answering and an absent response. This is not simply an incorrect voice knob. The publisher positions Haru as a natural duplex companion, not a strong factual instruction assistant. Further controlled alternate-reference tests may improve naturalness but must not be represented as a solved factual quiz. Do not rank Haru as winner for this matched quiz.
 
+## Corrective official LiquidAI runs (completed)
+
+[Full 18 actual input/output pairs and side-by-side measurements](lfm-corrective-input-output.md). LFM3 has highest measured speech duration / time ratio (0.962×) and lowest independent ASR disagreement vs emitted text (3.22%); LFM2.5 lowest measured peak VRAM (7.06 GiB) and 1.15s mean first native code (not first audible waveform). All used documented native default dialogue voice, not a fabricated gender selector. No human naturalness assessment yet. A tokenizer regex warning was observed; native audio and output text completed anyway, no claim that warning was conclusively harmless. The source input hashes and output WAV hashes were independently verified.
+
 ## Other corrective runs
 
 | Model / variation | Reason | Status |
 |---|---|---|
-| LFM2 / LFM2.5 / LFM3 | Earlier quantized or partly independent-turn tests did not fully cover official stateful interleaved APIs. Retest same six WAVs with pinned official checkpoints, FP32 on T4 (original BF16 values promoted, not native BF16 emulation), preserve actual token history. | Started in Kaggle interactive session; all six source hashes verified, official model environments executing; new native output not yet verified at this checkpoint. |
+| LFM2 / LFM2.5 / LFM3 | Same six original WAVs, pinned official native stateful interleaved APIs, FP32 on T4 (original BF16 values promoted), exact token history. | **Completed 18/18 native replies.** LFM2 109.28s/150.39s; LFM2.5 103.84s/131.90s; LFM3 120.08s/124.83s. [Exact pairs, native file evidence and independent ASR](lfm-corrective-input-output.md). |
 | SeamlessM4T-v2 | Earlier native mode valid, but only speaker 0/default text limits and no emitted translation trace saved. Retest speaker 0 vs 2, exact 6 Mandarin inputs, capture tokens/audio. | Runner published and queued in the same interactive Kaggle notebook; results not yet verified. |
 | Chatterbox multilingual V3 | Historical V3 label not independently proven; explicit V3 selector, correct language, native watermark and controlled options required. | Runner published and queued in the same interactive Kaggle notebook; results not yet verified. |
 | ACE Music Flash Q8 | Q4 mode valid but lower lyric coverage recommended by official port docs; matched Q8 quality experiment. | Runner published and queued in the same interactive Kaggle notebook; results not yet verified. |

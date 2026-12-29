@@ -1,0 +1,9 @@
+{
+  "model_key": "lfm2",
+  "precision_requested": "fp32",
+  "source_fixture_revision": "4d4324a9c876bf820fbc84b1795a9bd0a3547b94",
+  "selected_gpu_index": 0,
+  "status": "complete",
+  "started": 1798521702.088366,
+  "ended": 1798521929.7808142
+}

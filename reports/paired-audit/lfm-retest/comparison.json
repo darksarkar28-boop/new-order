@@ -1,0 +1,32 @@
+{
+  "lfm2": {
+    "model": "LFM2-Audio-1.5B",
+    "native_s": 109.28,
+    "compute_s": 150.39338541499978,
+    "rate": 0.7266277017333552,
+    "mean_first_code_s": 1.2028074623333016,
+    "mean_available_s": 25.044973964166616,
+    "peak_gpu_gib": 7.157133102416992,
+    "WER_vs_model_text": 0.05460750853242321
+  },
+  "lfm25": {
+    "model": "LFM2.5-Audio-1.5B",
+    "native_s": 103.84,
+    "compute_s": 131.90378743099973,
+    "rate": 0.7872404729418389,
+    "mean_first_code_s": 1.1526004359999054,
+    "mean_available_s": 21.96412097366658,
+    "peak_gpu_gib": 7.063468933105469,
+    "WER_vs_model_text": 0.07241379310344828
+  },
+  "lfm3": {
+    "model": "LFM3-Audio-2B",
+    "native_s": 120.08,
+    "compute_s": 124.82605046899948,
+    "rate": 0.9619786859300001,
+    "mean_first_code_s": 2.159714119666584,
+    "mean_available_s": 20.781558667999963,
+    "peak_gpu_gib": 8.61582326889038,
+    "WER_vs_model_text": 0.032171581769437
+  }
+}
