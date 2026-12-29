@@ -1,0 +1,305 @@
+{
+  "model": "Rush M1 v0.3.0 experimental compatible audio-LoRA/thinker/hidden-bridge Ryan talker; NOT v1.9",
+  "language": "English",
+  "status": "over_target",
+  "sections": 6,
+  "native_speech": {
+    "duration_sec": 249.52,
+    "samples": 5988480,
+    "sample_rate": 24000,
+    "peak_pcm16": 23791,
+    "clipping_samples": 0,
+    "sha256": "599c524b22f28ea938772929d9af89628a8463e43f3937b77d111f3eea3871b5"
+  },
+  "sections_metrics": [
+    {
+      "speaker": "Ryan",
+      "turn": 1,
+      "response": "Artificial Intelligence is a branch of computer science designed to mimic human cognitive functions like learning, reasoning, and problem-solving. It enables machines to process vast amounts of data and make decisions without explicit programming. A simple everyday example is your smartphone's voice assistant, which understands your commands instantly by analyzing audio patterns. This technology powers everything from navigation apps to recommendation systems, transforming daily life through automation and efficiency.",
+      "audio": "Ryan_reply_01.wav",
+      "duration": 38.4,
+      "seconds": 81.79638452800009,
+      "bridge": {
+        "injected": true,
+        "tokens": 80,
+        "delta_max": 0.09999804943799973,
+        "delta_mean": 0.09843283891677856
+      },
+      "peak_mib": 3418.60546875,
+      "peak_cuda_allocated_bytes": 5377556992,
+      "clipped_samples": 0,
+      "duration_sec": 38.4,
+      "samples": 921600,
+      "sample_rate": 24000,
+      "peak_pcm16": 18633,
+      "clipping_samples": 0,
+      "sha256": "4b9a75a3b7a3dda8b0b9ff93db7065558c22d7427b74cc85a871dfc42ce508a5",
+      "input_sha256": "bfd6c2b084b76b7143110a815bd233ed160f641de5d261ae23e4dd00b156e06e",
+      "input_filename": "prompt_01.wav",
+      "input_text_for_audit_only": "Begin a clear spoken presentation about artificial intelligence for a general audience. Explain what AI is and give a simple everyday example. Speak naturally, in English, for about thirty seconds. Do not ask me a question.",
+      "encoder": {
+        "turn": 1,
+        "audio_features": [
+          196,
+          896
+        ],
+        "projected": [
+          196,
+          2048
+        ],
+        "seconds": 5.040584876999674,
+        "peak_cuda_allocated_bytes": 989329408
+      },
+      "thinker": {
+        "turn": 1,
+        "caller": "Begin a clear spoken presentation about artificial intelligence for a general audience. Explain what AI is and give a simple everyday example. Speak naturally, in English, for about thirty seconds. Do not ask me a question.",
+        "response": "Artificial Intelligence is a branch of computer science designed to mimic human cognitive functions like learning, reasoning, and problem-solving. It enables machines to process vast amounts of data and make decisions without explicit programming. A simple everyday example is your smartphone's voice assistant, which understands your commands instantly by analyzing audio patterns. This technology powers everything from navigation apps to recommendation systems, transforming daily life through automation and efficiency.",
+        "num_tokens": 81,
+        "seconds": 6.896110732000125,
+        "peak_mib": 5317.4453125,
+        "peak_cuda_allocated_bytes": 4538620928
+      }
+    },
+    {
+      "speaker": "Ryan",
+      "turn": 2,
+      "response": "Machine learning is a subset of AI where systems improve over time by analyzing data without being explicitly programmed for every task. Imagine teaching a child to recognize faces; the more photos you show them, the better they get at identifying people. Similarly, generative AI takes this further by creating entirely new content based on patterns it has learned from existing data. For instance, tools like DALL-E or Midjourney can generate unique images of landscapes or characters that never existed before, effectively turning static information into dynamic art and stories in seconds.",
+      "audio": "Ryan_reply_02.wav",
+      "duration": 45.92,
+      "seconds": 97.75940951599932,
+      "bridge": {
+        "injected": true,
+        "tokens": 106,
+        "delta_max": 0.0999981239438057,
+        "delta_mean": 0.0988006666302681
+      },
+      "peak_mib": 3418.60546875,
+      "peak_cuda_allocated_bytes": 5378057728,
+      "clipped_samples": 0,
+      "duration_sec": 45.92,
+      "samples": 1102080,
+      "sample_rate": 24000,
+      "peak_pcm16": 17312,
+      "clipping_samples": 0,
+      "sha256": "0b0c475b46624033e4cf44bf6e4ecced6c54274a3cdc72d929c3b8b73294d285",
+      "input_sha256": "5803db211e417b84453c0c4068864b7529b43109732b02582fd1d1bf0ec15a22",
+      "input_filename": "prompt_02.wav",
+      "input_text_for_audit_only": "Continue the same presentation. Explain how machine learning learns patterns from examples and how generative AI can create new content. Give a relatable example. Speak naturally for about thirty seconds.",
+      "encoder": {
+        "turn": 2,
+        "audio_features": [
+          175,
+          896
+        ],
+        "projected": [
+          175,
+          2048
+        ],
+        "seconds": 0.09842604999994364,
+        "peak_cuda_allocated_bytes": 975316992
+      },
+      "thinker": {
+        "turn": 2,
+        "caller": "Continue the same presentation. Explain how machine learning learns patterns from examples and how generative AI can create new content. Give a relatable example. Speak naturally for about thirty seconds.",
+        "response": "Machine learning is a subset of AI where systems improve over time by analyzing data without being explicitly programmed for every task. Imagine teaching a child to recognize faces; the more photos you show them, the better they get at identifying people. Similarly, generative AI takes this further by creating entirely new content based on patterns it has learned from existing data. For instance, tools like DALL-E or Midjourney can generate unique images of landscapes or characters that never existed before, effectively turning static information into dynamic art and stories in seconds.",
+        "num_tokens": 107,
+        "seconds": 6.697053595000398,
+        "peak_mib": 5317.4453125,
+        "peak_cuda_allocated_bytes": 4592820224
+      }
+    },
+    {
+      "speaker": "Ryan",
+      "turn": 3,
+      "response": "Artificial intelligence transforms education by providing personalized learning paths that adapt to each student's pace and style. In healthcare, AI analyzes medical data to detect diseases earlier than traditional methods ever could. For daily work, it automates repetitive tasks like data entry, freeing humans for creative problem-solving. A concrete example is the use of predictive analytics in retail, which helps store managers optimize inventory levels by forecasting demand with remarkable accuracy, reducing waste and saving money for everyone involved.",
+      "audio": "Ryan_reply_03.wav",
+      "duration": 41.28,
+      "seconds": 87.4425514479999,
+      "bridge": {
+        "injected": true,
+        "tokens": 92,
+        "delta_max": 0.09999653697013855,
+        "delta_mean": 0.09856419265270233
+      },
+      "peak_mib": 3418.60546875,
+      "peak_cuda_allocated_bytes": 5377993728,
+      "clipped_samples": 0,
+      "duration_sec": 41.28,
+      "samples": 990720,
+      "sample_rate": 24000,
+      "peak_pcm16": 14077,
+      "clipping_samples": 0,
+      "sha256": "6938a460954d5e467e4c22a5bbb8a6b562c5b532ca2f27e0f352f7181b40c5f3",
+      "input_sha256": "927f2e3e8a8f8f8742ec321a60af235e89710b202b8fd1e27c2948ffa7dc7faf",
+      "input_filename": "prompt_03.wav",
+      "input_text_for_audit_only": "For the next section, explain how artificial intelligence helps people in education, healthcare, and daily work. Include practical benefits and one concrete example. Speak naturally for around thirty seconds.",
+      "encoder": {
+        "turn": 3,
+        "audio_features": [
+          175,
+          896
+        ],
+        "projected": [
+          175,
+          2048
+        ],
+        "seconds": 0.07342311899992637,
+        "peak_cuda_allocated_bytes": 975316992
+      },
+      "thinker": {
+        "turn": 3,
+        "caller": "For the next section, explain how artificial intelligence helps people in education, healthcare, and daily work. Include practical benefits and one concrete example. Speak naturally for around thirty seconds.",
+        "response": "Artificial intelligence transforms education by providing personalized learning paths that adapt to each student's pace and style. In healthcare, AI analyzes medical data to detect diseases earlier than traditional methods ever could. For daily work, it automates repetitive tasks like data entry, freeing humans for creative problem-solving. A concrete example is the use of predictive analytics in retail, which helps store managers optimize inventory levels by forecasting demand with remarkable accuracy, reducing waste and saving money for everyone involved.",
+        "num_tokens": 93,
+        "seconds": 5.966781054999956,
+        "peak_mib": 5317.4453125,
+        "peak_cuda_allocated_bytes": 4668536320
+      }
+    },
+    {
+      "speaker": "Ryan",
+      "turn": 4,
+      "response": "While powerful, AI is not infallible. It can make mistakes because it relies on patterns in its training data, which may contain errors or biases. For instance, if a model was trained on historical data reflecting past prejudices, it might perpetuate those unfair stereotypes. Furthermore, AI cannot understand context or nuance beyond what is explicitly coded into its algorithms. Therefore, humans must always act as critical reviewers to verify important information and ensure that the technology serves ethical standards and societal well-being.",
+      "audio": "Ryan_reply_04.wav",
+      "duration": 42,
+      "seconds": 89.58050052900035,
+      "bridge": {
+        "injected": true,
+        "tokens": 98,
+        "delta_max": 0.09999889135360718,
+        "delta_mean": 0.09858366847038269
+      },
+      "peak_mib": 3418.60546875,
+      "peak_cuda_allocated_bytes": 5378211328,
+      "clipped_samples": 0,
+      "duration_sec": 42,
+      "samples": 1008000,
+      "sample_rate": 24000,
+      "peak_pcm16": 23791,
+      "clipping_samples": 0,
+      "sha256": "4499db81bc49bcc0f2c2a43b46ba2e8d3657b8d1a9a02354ad9b6c1abc53c4a9",
+      "input_sha256": "16353d34a44639f1bbe0183d1ce86f8a50176eaf832cc14609f41d797628b2e3",
+      "input_filename": "prompt_04.wav",
+      "input_text_for_audit_only": "Continue with the limitations of artificial intelligence. Explain why AI can make mistakes, why biased training data matters, and why people should check important information. Speak naturally for about thirty seconds.",
+      "encoder": {
+        "turn": 4,
+        "audio_features": [
+          181,
+          896
+        ],
+        "projected": [
+          181,
+          2048
+        ],
+        "seconds": 0.07505146199946466,
+        "peak_cuda_allocated_bytes": 975341568
+      },
+      "thinker": {
+        "turn": 4,
+        "caller": "Continue with the limitations of artificial intelligence. Explain why AI can make mistakes, why biased training data matters, and why people should check important information. Speak naturally for about thirty seconds.",
+        "response": "While powerful, AI is not infallible. It can make mistakes because it relies on patterns in its training data, which may contain errors or biases. For instance, if a model was trained on historical data reflecting past prejudices, it might perpetuate those unfair stereotypes. Furthermore, AI cannot understand context or nuance beyond what is explicitly coded into its algorithms. Therefore, humans must always act as critical reviewers to verify important information and ensure that the technology serves ethical standards and societal well-being.",
+        "num_tokens": 99,
+        "seconds": 6.367676570000185,
+        "peak_mib": 5317.4453125,
+        "peak_cuda_allocated_bytes": 4757860864
+      }
+    },
+    {
+      "speaker": "Ryan",
+      "turn": 5,
+      "response": "Responsible AI use means ensuring systems protect privacy by never storing unnecessary personal data. It also demands fairness, meaning algorithms must be tested to avoid discriminating against specific groups based on race or gender. Finally, humans must remain the final decision-makers, not letting machines override human judgment in critical areas like law and policy. A practical tip is always to ask: \"Who benefits from this?\" before deploying any new AI tool into your organization or daily life.",
+      "audio": "Ryan_reply_05.wav",
+      "duration": 41.44,
+      "seconds": 87.75305603699962,
+      "bridge": {
+        "injected": true,
+        "tokens": 90,
+        "delta_max": 0.09999710321426392,
+        "delta_mean": 0.0985591933131218
+      },
+      "peak_mib": 3418.60546875,
+      "peak_cuda_allocated_bytes": 5377978880,
+      "clipped_samples": 0,
+      "duration_sec": 41.44,
+      "samples": 994560,
+      "sample_rate": 24000,
+      "peak_pcm16": 15986,
+      "clipping_samples": 0,
+      "sha256": "517bc8e27be27bcf1dbfe2b688073d00a568eee8c75f667147db359a933dd914",
+      "input_sha256": "91897ea04187cd10d4fd0c06083cc82a5aa4eb3ccd2a1784a5fdf68d6a7c0234",
+      "input_filename": "prompt_05.wav",
+      "input_text_for_audit_only": "Explain responsible AI use, including protecting personal information, treating people fairly, and keeping humans involved in important decisions. Give one practical tip. Speak clearly for about thirty seconds.",
+      "encoder": {
+        "turn": 5,
+        "audio_features": [
+          185,
+          896
+        ],
+        "projected": [
+          185,
+          2048
+        ],
+        "seconds": 0.08849554399967019,
+        "peak_cuda_allocated_bytes": 987811840
+      },
+      "thinker": {
+        "turn": 5,
+        "caller": "Explain responsible AI use, including protecting personal information, treating people fairly, and keeping humans involved in important decisions. Give one practical tip. Speak clearly for about thirty seconds.",
+        "response": "Responsible AI use means ensuring systems protect privacy by never storing unnecessary personal data. It also demands fairness, meaning algorithms must be tested to avoid discriminating against specific groups based on race or gender. Finally, humans must remain the final decision-makers, not letting machines override human judgment in critical areas like law and policy. A practical tip is always to ask: \"Who benefits from this?\" before deploying any new AI tool into your organization or daily life.",
+        "num_tokens": 91,
+        "seconds": 6.031095831999664,
+        "peak_mib": 5317.4453125,
+        "peak_cuda_allocated_bytes": 4868174848
+      }
+    },
+    {
+      "speaker": "Ryan",
+      "turn": 6,
+      "response": "Artificial intelligence will reshape the future by automating routine tasks, allowing humans to focus on creativity and complex problem-solving. It also democratizes education by providing personalized learning tools that adapt to individual needs. While challenges like job displacement exist, AI offers unprecedented opportunities for innovation and collaboration. By using AI thoughtfully—treating it as a powerful assistant rather than a replacement—we can harness its potential to build a more efficient, equitable, and prosperous world for everyone.",
+      "audio": "Ryan_reply_06.wav",
+      "duration": 40.48,
+      "seconds": 85.02839785200013,
+      "bridge": {
+        "injected": true,
+        "tokens": 92,
+        "delta_max": 0.09999746084213257,
+        "delta_mean": 0.09846681356430054
+      },
+      "peak_mib": 3418.60546875,
+      "peak_cuda_allocated_bytes": 5377662976,
+      "clipped_samples": 0,
+      "duration_sec": 40.48,
+      "samples": 971520,
+      "sample_rate": 24000,
+      "peak_pcm16": 22326,
+      "clipping_samples": 0,
+      "sha256": "028ac2f4cce1ed2efce07334d6182bc4368115da90f82b94b5df048f31f4f566",
+      "input_sha256": "c987b38784baea3255936d048f2bd2333cbfddf944071940b30beedc97142173",
+      "input_filename": "prompt_06.wav",
+      "input_text_for_audit_only": "Now discuss how artificial intelligence might change the future of work and learning. End this section with an optimistic but realistic message about how people can use AI thoughtfully. Speak naturally for about thirty seconds.",
+      "encoder": {
+        "turn": 6,
+        "audio_features": [
+          187,
+          896
+        ],
+        "projected": [
+          187,
+          2048
+        ],
+        "seconds": 0.06180091300029744,
+        "peak_cuda_allocated_bytes": 987820032
+      },
+      "thinker": {
+        "turn": 6,
+        "caller": "Now discuss how artificial intelligence might change the future of work and learning. End this section with an optimistic but realistic message about how people can use AI thoughtfully. Speak naturally for about thirty seconds.",
+        "response": "Artificial intelligence will reshape the future by automating routine tasks, allowing humans to focus on creativity and complex problem-solving. It also democratizes education by providing personalized learning tools that adapt to individual needs. While challenges like job displacement exist, AI offers unprecedented opportunities for innovation and collaboration. By using AI thoughtfully—treating it as a powerful assistant rather than a replacement—we can harness its potential to build a more efficient, equitable, and prosperous world for everyone.",
+        "num_tokens": 93,
+        "seconds": 6.323491563999596,
+        "peak_mib": 5317.4453125,
+        "peak_cuda_allocated_bytes": 4979006464
+      }
+    }
+  ],
+  "method": "Exact native WAV concatenation only. No padding, repeat, retime or external TTS. Input transcript only audit metadata; model receives audio. No independent ASR claimed."
+}

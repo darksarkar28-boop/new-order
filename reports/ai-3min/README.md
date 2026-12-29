@@ -19,9 +19,9 @@ The identical original spoken prompts ask each model to explain AI, learning fro
 
 | Model | Language | Exact spoken inputs | Native speech output |
 |---|---|---|---|
-| EdgeIn-Omni-2B | English | [Exact shared spoken inputs](inputs/README.md) | Pending verified output |
-| Rush M1 (compatibility, Ryan) | English | [Exact shared spoken inputs](inputs/README.md) | Pending verified output |
-| LFM2.5-Audio-1.5B Q4_0 | English | [Exact shared spoken inputs](inputs/README.md) | [Listen to verified 109.18s partial (3 sections)](lfm25-q4_0.md); remaining sections pending |
-| Haru-4B | English | [Exact shared spoken inputs](inputs/README.md) + [male reference](inputs/male_reference.wav) | Pending verified output |
+| EdgeIn-Omni-2B | English | [Exact shared spoken inputs](inputs/README.md) | Namespace import fix; exact checkpoint retry launched |
+| Rush M1 (compatibility, Ryan) | English | [Exact six inputs](rush-m1.md) | [~3 min excerpt (167.60s)](../../audio/speech/ai-3min/rush-m1/Rush_M1_first_four_167.60s.mp3) · [Full native (249.52s)](../../audio/speech/ai-3min/rush-m1/Rush_M1_full_249.52s.mp3) |
+| LFM2.5-Audio-1.5B Q4_0 | English | [Exact shared spoken inputs](inputs/README.md) | [Listen to verified 164.36s partial (4 sections)](lfm25-q4_0.md); remaining sections pending |
+| Haru-4B | English | [Exact shared spoken inputs](inputs/README.md) + [male reference](inputs/male_reference.wav) | GPU dependency resolver failed; pinned setup retry pending |
 
 Unsupported target languages omitted. Speech output is the model's own native audio, not the Kokoro input voice; no padding or retiming to claim three minutes.
