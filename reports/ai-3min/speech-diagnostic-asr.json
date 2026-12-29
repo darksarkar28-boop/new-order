@@ -1,0 +1,634 @@
+{
+  "recognizer": "faster-whisper tiny.en, CPU int8, beam 5, English, no VAD, no previous text conditioning; exact original WAV bytes verified before lossless-to-float32 16kHz mono ASR preprocessing. Diagnostic only, not human speech quality or accuracy evaluation.",
+  "rows": [
+    {
+      "model": "Rush M1 Ryan",
+      "section": "01",
+      "wav_sha256": "4b9a75a3b7a3dda8b0b9ff93db7065558c22d7427b74cc85a871dfc42ce508a5",
+      "emitted_text": "Artificial Intelligence is a branch of computer science designed to mimic human cognitive functions like learning, reasoning, and problem-solving. It enables machines to process vast amounts of data and make decisions without explicit programming. A simple everyday example is your smartphone's voice assistant, which understands your commands instantly by analyzing audio patterns. This technology powers everything from navigation apps to recommendation systems, transforming daily life through automation and efficiency.",
+      "independent_asr": "Artificial intelligence is a branch of computer science designed to mimic human cognitive functions, like learning, reasoning, and problem-solving. It enables machines to process vast amounts of data and make decisions without explicit programming. A simple everyday example is your smartphone's voice assistant, which understands your commands instantly by analyzing audio patterns. This technology powers everything from navigation apps, to recommendation systems, transforming daily life through automation and efficiency.",
+      "segments": [
+        {
+          "start": 0,
+          "end": 5.46,
+          "text": " Artificial intelligence is a branch of computer science designed to mimic human cognitive"
+        },
+        {
+          "start": 5.46,
+          "end": 11.26,
+          "text": " functions, like learning, reasoning, and problem-solving."
+        },
+        {
+          "start": 11.26,
+          "end": 18.18,
+          "text": " It enables machines to process vast amounts of data and make decisions without explicit programming."
+        },
+        {
+          "start": 18.18,
+          "end": 24.3,
+          "text": " A simple everyday example is your smartphone's voice assistant, which understands your"
+        },
+        {
+          "start": 24.3,
+          "end": 28.62,
+          "text": " commands instantly by analyzing audio patterns."
+        },
+        {
+          "start": 28.62,
+          "end": 35.1,
+          "text": " This technology powers everything from navigation apps, to recommendation systems, transforming"
+        },
+        {
+          "start": 35.1,
+          "end": 37.86,
+          "text": " daily life through automation and efficiency."
+        }
+      ],
+      "word_edits_vs_emitted_text": 0,
+      "emitted_words": 70,
+      "word_edit_ratio": 0
+    },
+    {
+      "model": "Rush M1 Ryan",
+      "section": "02",
+      "wav_sha256": "0b0c475b46624033e4cf44bf6e4ecced6c54274a3cdc72d929c3b8b73294d285",
+      "emitted_text": "Machine learning is a subset of AI where systems improve over time by analyzing data without being explicitly programmed for every task. Imagine teaching a child to recognize faces; the more photos you show them, the better they get at identifying people. Similarly, generative AI takes this further by creating entirely new content based on patterns it has learned from existing data. For instance, tools like DALL-E or Midjourney can generate unique images of landscapes or characters that never existed before, effectively turning static information into dynamic art and stories in seconds.",
+      "independent_asr": "Machine learning is a subset of AI where systems improve over time by analyzing data without being explicitly programmed for every task. Imagine teaching a child to recognize faces, the more photos you show them, the better they get at identifying people. Similarly, generative AI takes this further by creating entirely new content based on patterns it is learned from existing data. From instance, tools like dull E or mid-journey can generate unique images of landscapes or characters that never existed before, effectively turning static information into the dynamic art in stories and seconds.",
+      "segments": [
+        {
+          "start": 0,
+          "end": 7.5200000000000005,
+          "text": " Machine learning is a subset of AI where systems improve over time by analyzing data without"
+        },
+        {
+          "start": 7.5200000000000005,
+          "end": 11.48,
+          "text": " being explicitly programmed for every task."
+        },
+        {
+          "start": 11.48,
+          "end": 16.56,
+          "text": " Imagine teaching a child to recognize faces, the more photos you show them, the better"
+        },
+        {
+          "start": 16.56,
+          "end": 19.36,
+          "text": " they get at identifying people."
+        },
+        {
+          "start": 19.36,
+          "end": 26.04,
+          "text": " Similarly, generative AI takes this further by creating entirely new content based on patterns"
+        },
+        {
+          "start": 26.04,
+          "end": 28.72,
+          "text": " it is learned from existing data."
+        },
+        {
+          "start": 28.72,
+          "end": 36.16,
+          "text": " From instance, tools like dull E or mid-journey can generate unique images of landscapes"
+        },
+        {
+          "start": 36.16,
+          "end": 42.56,
+          "text": " or characters that never existed before, effectively turning static information into"
+        },
+        {
+          "start": 42.56,
+          "end": 45.56,
+          "text": " the dynamic art in stories and seconds."
+        }
+      ],
+      "word_edits_vs_emitted_text": 8,
+      "emitted_words": 93,
+      "word_edit_ratio": 0.08602150537634409
+    },
+    {
+      "model": "Rush M1 Ryan",
+      "section": "03",
+      "wav_sha256": "6938a460954d5e467e4c22a5bbb8a6b562c5b532ca2f27e0f352f7181b40c5f3",
+      "emitted_text": "Artificial intelligence transforms education by providing personalized learning paths that adapt to each student's pace and style. In healthcare, AI analyzes medical data to detect diseases earlier than traditional methods ever could. For daily work, it automates repetitive tasks like data entry, freeing humans for creative problem-solving. A concrete example is the use of predictive analytics in retail, which helps store managers optimize inventory levels by forecasting demand with remarkable accuracy, reducing waste and saving money for everyone involved.",
+      "independent_asr": "Artificial intelligence transforms education by providing personalized learning paths that adapt to each student's pace and style. In healthcare, AI analyzes medical data to detect diseases earlier than traditional methods ever could. For daily work, it automates repetitive tasks like data entry, freeing humans for creative problem solving. A concrete example is the use of predictive analytics in retail, which help store managers optimize inventory levels by farce-foresting demand with remarkable accuracy, reducing waste and saving money for everyone involved.",
+      "segments": [
+        {
+          "start": 0,
+          "end": 9,
+          "text": " Artificial intelligence transforms education by providing personalized learning paths that adapt to each student's pace and style."
+        },
+        {
+          "start": 9,
+          "end": 17,
+          "text": " In healthcare, AI analyzes medical data to detect diseases earlier than traditional methods ever could."
+        },
+        {
+          "start": 17,
+          "end": 25,
+          "text": " For daily work, it automates repetitive tasks like data entry, freeing humans for creative problem solving."
+        },
+        {
+          "start": 25,
+          "end": 31.48,
+          "text": " A concrete example is the use of predictive analytics in retail, which help store managers"
+        },
+        {
+          "start": 31.48,
+          "end": 38.32,
+          "text": " optimize inventory levels by farce-foresting demand with remarkable accuracy, reducing waste"
+        },
+        {
+          "start": 38.32,
+          "end": 40.76,
+          "text": " and saving money for everyone involved."
+        }
+      ],
+      "word_edits_vs_emitted_text": 3,
+      "emitted_words": 80,
+      "word_edit_ratio": 0.0375
+    },
+    {
+      "model": "Rush M1 Ryan",
+      "section": "04",
+      "wav_sha256": "4499db81bc49bcc0f2c2a43b46ba2e8d3657b8d1a9a02354ad9b6c1abc53c4a9",
+      "emitted_text": "While powerful, AI is not infallible. It can make mistakes because it relies on patterns in its training data, which may contain errors or biases. For instance, if a model was trained on historical data reflecting past prejudices, it might perpetuate those unfair stereotypes. Furthermore, AI cannot understand context or nuance beyond what is explicitly coded into its algorithms. Therefore, humans must always act as critical reviewers to verify important information and ensure that the technology serves ethical standards and societal well-being.",
+      "independent_asr": "While powerful AI is not infallible, it can make mistakes because it relies on patterns in its training data, which may contain errors or biases. For instance, if a model was trained on historical data reflecting past prejudices, it might perpetuate those unfair stereotypes. Furthermore, AI cannot understand context or nuance beyond what is explicitly coded into its algorithms. Therefore, humans must always act as critical reviewers to verify important information and ensure that the technology serves ethical standards and societal well-being.",
+      "segments": [
+        {
+          "start": 0,
+          "end": 7.36,
+          "text": " While powerful AI is not infallible, it can make mistakes because it relies on patterns"
+        },
+        {
+          "start": 7.36,
+          "end": 11.72,
+          "text": " in its training data, which may contain errors or biases."
+        },
+        {
+          "start": 11.72,
+          "end": 18.16,
+          "text": " For instance, if a model was trained on historical data reflecting past prejudices, it might"
+        },
+        {
+          "start": 18.16,
+          "end": 21.56,
+          "text": " perpetuate those unfair stereotypes."
+        },
+        {
+          "start": 21.56,
+          "end": 27.6,
+          "text": " Furthermore, AI cannot understand context or nuance beyond what is explicitly coded"
+        },
+        {
+          "start": 27.6,
+          "end": 29.76,
+          "text": " into its algorithms."
+        },
+        {
+          "start": 29.76,
+          "end": 36.160000000000004,
+          "text": " Therefore, humans must always act as critical reviewers to verify important information"
+        },
+        {
+          "start": 36.160000000000004,
+          "end": 41.44,
+          "text": " and ensure that the technology serves ethical standards and societal well-being."
+        }
+      ],
+      "word_edits_vs_emitted_text": 0,
+      "emitted_words": 83,
+      "word_edit_ratio": 0
+    },
+    {
+      "model": "Rush M1 Ryan",
+      "section": "05",
+      "wav_sha256": "517bc8e27be27bcf1dbfe2b688073d00a568eee8c75f667147db359a933dd914",
+      "emitted_text": "Responsible AI use means ensuring systems protect privacy by never storing unnecessary personal data. It also demands fairness, meaning algorithms must be tested to avoid discriminating against specific groups based on race or gender. Finally, humans must remain the final decision-makers, not letting machines override human judgment in critical areas like law and policy. A practical tip is always to ask: \"Who benefits from this?\" before deploying any new AI tool into your organization or daily life.",
+      "independent_asr": "Responsible AI use means ensuring systems protect privacy by never storing unnecessary personal data. It also demands fairness, meaning algorithms must be tested to avoid discriminating against specific groups based on race or gender. Finally, humans must remain the final decision motors, not letting machines override human judgment in critical areas like law and policy. A practical tip is always to ask who benefits from this before deploying any new AI tool into your organization or daily life.",
+      "segments": [
+        {
+          "start": 0,
+          "end": 7.62,
+          "text": " Responsible AI use means ensuring systems protect privacy by never storing unnecessary"
+        },
+        {
+          "start": 7.62,
+          "end": 9.3,
+          "text": " personal data."
+        },
+        {
+          "start": 9.3,
+          "end": 16.14,
+          "text": " It also demands fairness, meaning algorithms must be tested to avoid discriminating against"
+        },
+        {
+          "start": 16.14,
+          "end": 19.78,
+          "text": " specific groups based on race or gender."
+        },
+        {
+          "start": 19.78,
+          "end": 26.3,
+          "text": " Finally, humans must remain the final decision motors, not letting machines override human"
+        },
+        {
+          "start": 26.3,
+          "end": 33.5,
+          "text": " judgment in critical areas like law and policy. A practical tip is always to ask who"
+        },
+        {
+          "start": 33.5,
+          "end": 41.58,
+          "text": " benefits from this before deploying any new AI tool into your organization or daily life."
+        }
+      ],
+      "word_edits_vs_emitted_text": 1,
+      "emitted_words": 78,
+      "word_edit_ratio": 0.01282051282051282
+    },
+    {
+      "model": "Rush M1 Ryan",
+      "section": "06",
+      "wav_sha256": "028ac2f4cce1ed2efce07334d6182bc4368115da90f82b94b5df048f31f4f566",
+      "emitted_text": "Artificial intelligence will reshape the future by automating routine tasks, allowing humans to focus on creativity and complex problem-solving. It also democratizes education by providing personalized learning tools that adapt to individual needs. While challenges like job displacement exist, AI offers unprecedented opportunities for innovation and collaboration. By using AI thoughtfully—treating it as a powerful assistant rather than a replacement—we can harness its potential to build a more efficient, equitable, and prosperous world for everyone.",
+      "independent_asr": "Artificial intelligence will reshape the future by automating routine tasks, allowing humans to focus on creativity and complex problem-solving. It also democratizes education by providing personalized learning tools that adapt to individual needs while challenges like job displacement exist. AI offers unprecedented opportunities for innovation and collaboration by using AI thoughtfully, it as a powerful assistant rather than a replacement. We can harness its potential to build the more efficient, equitable and prosperous world for everyone.",
+      "segments": [
+        {
+          "start": 0,
+          "end": 5.72,
+          "text": " Artificial intelligence will reshape the future by automating routine tasks, allowing"
+        },
+        {
+          "start": 5.72,
+          "end": 10.72,
+          "text": " humans to focus on creativity and complex problem-solving."
+        },
+        {
+          "start": 10.72,
+          "end": 17.56,
+          "text": " It also democratizes education by providing personalized learning tools that adapt to individual"
+        },
+        {
+          "start": 17.56,
+          "end": 21.56,
+          "text": " needs while challenges like job displacement exist."
+        },
+        {
+          "start": 21.56,
+          "end": 29.400000000000002,
+          "text": " AI offers unprecedented opportunities for innovation and collaboration by using AI thoughtfully,"
+        },
+        {
+          "start": 29.400000000000002,
+          "end": 35.24,
+          "text": " it as a powerful assistant rather than a replacement. We can harness its potential to build"
+        },
+        {
+          "start": 35.24,
+          "end": 39.96,
+          "text": " the more efficient, equitable and prosperous world for everyone."
+        }
+      ],
+      "word_edits_vs_emitted_text": 2,
+      "emitted_words": 78,
+      "word_edit_ratio": 0.02564102564102564
+    },
+    {
+      "model": "LFM2.5 Q4_0",
+      "section": "01",
+      "wav_sha256": "972b537a55d67c55b99463e93dc97351dbe8aa5fc7ab35fef4e87043968adbab",
+      "emitted_text": "Sure, here’s a quick rundown. Artificial intelligence, or AI, is a branch of computer science that tries to make machines think and learn like we do. A simple everyday example is a voice assistant like Siri or Alexa that can understand your spoken words and respond. In short, AI helps computers do tasks that normally require human intelligence, making things like voice commands, image recognition, and even self‑driving cars possible.",
+      "independent_asr": "Sure. Here's a quick rundown. Artificial intelligence or AI is a branch of computer science that tries to make machines think and learn what we do. Simple everyday example as a voice assistant like Siri or Alexa that can understand your spoken words and respond. And sure, AI helps computers do tasks that normally require human intelligence, making things like voice commands, image recognition, and even self-driving cars possible.",
+      "segments": [
+        {
+          "start": 0,
+          "end": 1,
+          "text": " Sure."
+        },
+        {
+          "start": 1,
+          "end": 4.72,
+          "text": " Here's a quick rundown."
+        },
+        {
+          "start": 4.72,
+          "end": 9.24,
+          "text": " Artificial intelligence or AI is a branch of computer science that tries to make machines"
+        },
+        {
+          "start": 9.24,
+          "end": 11.88,
+          "text": " think and learn what we do."
+        },
+        {
+          "start": 11.88,
+          "end": 16,
+          "text": " Simple everyday example as a voice assistant like Siri or Alexa that can understand your"
+        },
+        {
+          "start": 16,
+          "end": 19.32,
+          "text": " spoken words and respond."
+        },
+        {
+          "start": 19.32,
+          "end": 25.240000000000002,
+          "text": " And sure, AI helps computers do tasks that normally require human intelligence, making"
+        },
+        {
+          "start": 25.240000000000002,
+          "end": 30.680000000000003,
+          "text": " things like voice commands, image recognition, and even self-driving cars possible."
+        }
+      ],
+      "word_edits_vs_emitted_text": 5,
+      "emitted_words": 71,
+      "word_edit_ratio": 0.07042253521126761
+    },
+    {
+      "model": "LFM2.5 Q4_0",
+      "section": "02",
+      "wav_sha256": "a1c5f47ec74c0ad55cd9381ba289b0ca1d80c9b7183479756d837c796a006f47",
+      "emitted_text": "Machine learning works by feeding a model lots of examples, so it can spot patterns and make predictions, like a student who studies many math problems and eventually solves new ones on their own. Generative AI takes that same idea and learns how to create new content, such as a model that can write stories, compose music, or design images from scratch. For instance, a generative model might take a few examples of a novel’s style and then produce a whole new story that feels like it could have been written by a human writer.",
+      "independent_asr": "The machine learning works by feeding a model loss of examples, so it can spot patterns and make predictions, like a student who studies many math problems and eventually solves new ones on their own. Generative AI takes that same idea and learns how to create new content, such as a model that can write stories, compose music, or design images from scratch. For instance, a generative model might take a few examples of a novel style, and then produce a whole new story that feels like it could have been written by a human writer.",
+      "segments": [
+        {
+          "start": 0,
+          "end": 6.72,
+          "text": " The machine learning works by feeding a model loss of examples, so it can spot patterns"
+        },
+        {
+          "start": 6.72,
+          "end": 10.96,
+          "text": " and make predictions, like a student who studies many math problems and"
+        },
+        {
+          "start": 10.96,
+          "end": 16,
+          "text": " eventually solves new ones on their own. Generative AI takes that same idea and"
+        },
+        {
+          "start": 16,
+          "end": 20.240000000000002,
+          "text": " learns how to create new content, such as a model that can write stories,"
+        },
+        {
+          "start": 20.240000000000002,
+          "end": 28.92,
+          "text": " compose music, or design images from scratch. For instance, a generative model"
+        },
+        {
+          "start": 28.92,
+          "end": 34.02,
+          "text": " might take a few examples of a novel style, and then produce a whole new story that"
+        },
+        {
+          "start": 34.02,
+          "end": 36.52,
+          "text": " feels like it could have been written by a human writer."
+        }
+      ],
+      "word_edits_vs_emitted_text": 3,
+      "emitted_words": 95,
+      "word_edit_ratio": 0.031578947368421054
+    },
+    {
+      "model": "LFM2.5 Q4_0",
+      "section": "03",
+      "wav_sha256": "250d2e801337ed67412305e546e62f1e5a9666ca41e1cd1dbfa166235042064f",
+      "emitted_text": "Sure, here’s a quick rundown. In education, AI can personalize lessons, giving students who need extra help tailored content and letting teachers focus on the parts that matter, which can boost engagement and learning outcomes. In healthcare, AI tools can analyze medical images faster and more accurately, helping doctors spot diseases early and plan treatments that are more effective. And in daily work, AI can automate routine tasks like scheduling or data entry, freeing people up to focus on creative problem‑solving and strategic decisions.",
+      "independent_asr": "Sure. Here's a quick rundown. In education, AI can personalize lessons, giving students who need extra held tailored content and letting teachers focus on the parts that matter, which can boost engagement and meringue outcomes. In healthcare, AI tools can analyze medical images faster and more accurately, helping doctors thought diseases early in plan treatments that are more effective. And in daily work, AI can automate routine tasks like scheduling or data entry, freeing people up to focus on creative problem-solving. And...",
+      "segments": [
+        {
+          "start": 0,
+          "end": 1,
+          "text": " Sure."
+        },
+        {
+          "start": 2,
+          "end": 4,
+          "text": " Here's a quick rundown."
+        },
+        {
+          "start": 4,
+          "end": 7,
+          "text": " In education, AI can personalize lessons,"
+        },
+        {
+          "start": 7,
+          "end": 10,
+          "text": " giving students who need extra held tailored content"
+        },
+        {
+          "start": 10,
+          "end": 13,
+          "text": " and letting teachers focus on the parts that matter,"
+        },
+        {
+          "start": 13,
+          "end": 16,
+          "text": " which can boost engagement and meringue outcomes."
+        },
+        {
+          "start": 16,
+          "end": 19,
+          "text": " In healthcare, AI tools can analyze"
+        },
+        {
+          "start": 19,
+          "end": 21,
+          "text": " medical images faster and more accurately,"
+        },
+        {
+          "start": 21,
+          "end": 24,
+          "text": " helping doctors thought diseases early in plan treatments"
+        },
+        {
+          "start": 24,
+          "end": 26,
+          "text": " that are more effective."
+        },
+        {
+          "start": 26,
+          "end": 28,
+          "text": " And in daily work,"
+        },
+        {
+          "start": 28,
+          "end": 32.08,
+          "text": " AI can automate routine tasks like scheduling or data entry,"
+        },
+        {
+          "start": 32.08,
+          "end": 35.36,
+          "text": " freeing people up to focus on creative problem-solving."
+        },
+        {
+          "start": 38.24,
+          "end": 39.28,
+          "text": " And..."
+        }
+      ],
+      "word_edits_vs_emitted_text": 6,
+      "emitted_words": 85,
+      "word_edit_ratio": 0.07058823529411765
+    },
+    {
+      "model": "LFM2.5 Q4_0",
+      "section": "04",
+      "wav_sha256": "1ca5125a7667f9ca1f1ef2f26309c52d156278fa0afe7580c9865f6c1f465fb3",
+      "emitted_text": "Sure, AI can stumble because it learns from patterns in the data it’s trained on, so if the data is skewed or incomplete it can produce wrong answers. That’s why bias in training data matters—it can reinforce stereotypes or give unfair results. And since AI doesn’t have human intuition, it can miss subtle cues or overlook important details, so checking the information is essential.",
+      "independent_asr": "Sure, AI can stumble because it learns from patterns in the data it's trained on. So, if the data is skewed or incomplete, it can produce wrong answers. That's why bias in training data matters. It can reinforce stereotypes or give unfair results. So. So...",
+      "segments": [
+        {
+          "start": 0,
+          "end": 5,
+          "text": " Sure, AI can stumble because it learns from patterns in the data it's trained on."
+        },
+        {
+          "start": 5,
+          "end": 10,
+          "text": " So, if the data is skewed or incomplete, it can produce wrong answers."
+        },
+        {
+          "start": 16,
+          "end": 19,
+          "text": " That's why bias in training data matters."
+        },
+        {
+          "start": 19,
+          "end": 24,
+          "text": " It can reinforce stereotypes or give unfair results."
+        },
+        {
+          "start": 30,
+          "end": 43.76,
+          "text": " So."
+        },
+        {
+          "start": 43.76,
+          "end": 44.76,
+          "text": " So..."
+        }
+      ],
+      "word_edits_vs_emitted_text": 21,
+      "emitted_words": 65,
+      "word_edit_ratio": 0.3230769230769231
+    },
+    {
+      "model": "LFM2.5 Q4_0",
+      "section": "05",
+      "wav_sha256": "344b8cc3fbade3bc39501c11ef708bb1ab13b982a79c02a19fba43b1aba52c5f",
+      "emitted_text": "Sure, here’s a quick rundown. First, protect personal information by using strong encryption, limiting data collection, and regularly reviewing privacy policies. Second, treat people fairly by applying bias checks, auditing models, and making sure outcomes are transparent and accountable. Finally, keep humans in the loop by involving them in critical decisions, especially in high‑stakes areas like healthcare or law enforcement. A practical tip is to set up a simple audit routine where you review model decisions and data sources before deployment.",
+      "independent_asr": "Sure. Here's a quick rundown. First, protect personal information by using strong encryption, limiting data collection, and regularly reviewing privacy policies. Second, treat people fairly by applying bias checks, auditing models, and making sure outcomes are transparent and accountable. Finally, keep humans in the loop by involving them in critical decisions, especially in high stakes areas like healthcare or law enforcement. A practical tip is to set up a simple audit routine where you review model decisions and data sources before deployment.",
+      "segments": [
+        {
+          "start": 0,
+          "end": 2,
+          "text": " Sure."
+        },
+        {
+          "start": 2,
+          "end": 4,
+          "text": " Here's a quick rundown."
+        },
+        {
+          "start": 4,
+          "end": 8,
+          "text": " First, protect personal information by using strong encryption,"
+        },
+        {
+          "start": 8,
+          "end": 12,
+          "text": " limiting data collection, and regularly reviewing privacy policies."
+        },
+        {
+          "start": 12,
+          "end": 17,
+          "text": " Second, treat people fairly by applying bias checks, auditing models,"
+        },
+        {
+          "start": 17,
+          "end": 20,
+          "text": " and making sure outcomes are transparent and accountable."
+        },
+        {
+          "start": 20,
+          "end": 25,
+          "text": " Finally, keep humans in the loop by involving them in critical decisions,"
+        },
+        {
+          "start": 25,
+          "end": 29,
+          "text": " especially in high stakes areas like healthcare or law enforcement."
+        },
+        {
+          "start": 29,
+          "end": 33,
+          "text": " A practical tip is to set up a simple audit routine where you review model"
+        },
+        {
+          "start": 33,
+          "end": 36,
+          "text": " decisions and data sources before deployment."
+        }
+      ],
+      "word_edits_vs_emitted_text": 0,
+      "emitted_words": 82,
+      "word_edit_ratio": 0
+    },
+    {
+      "model": "LFM2.5 Q4_0",
+      "section": "06",
+      "wav_sha256": "9ad66fffcea23c62951ad46cac564c6d1524017c87330edf9c01e0d9a18711c6",
+      "emitted_text": "AI is set to reshape work and learning by automating routine tasks, giving people smarter tools to focus on creative and strategic work, and creating new roles that blend human insight with machine precision. At the same time, it can personalize education, making learning more adaptive and accessible, while also raising new ethical questions about privacy and bias. The key is to use AI thoughtfully, keeping humans in the loop and ensuring that its benefits are shared widely. In short, AI can free us to think bigger, learn faster, and build a more inclusive future.",
+      "independent_asr": "A.I. is set to reshape work in learning by automating routine tasks, giving people smarter tools to focus on creative and strategic work, and creating new roles that blend human insight with regime precision. At the same time, it can personalize education, making learning more adaptive and accessible, while also raising new ethical questions about privacy and bias. The key is to use A.I. thoughtfully, keeping humans in the loop and ensuring that its benefits are shared widely. In short, AI can free us to think bigger, learn faster, and build a more inclusive future.",
+      "segments": [
+        {
+          "start": 0,
+          "end": 5.64,
+          "text": " A.I. is set to reshape work in learning by automating routine tasks, giving people smarter"
+        },
+        {
+          "start": 5.64,
+          "end": 10.64,
+          "text": " tools to focus on creative and strategic work, and creating new roles that blend human"
+        },
+        {
+          "start": 10.64,
+          "end": 13.72,
+          "text": " insight with regime precision."
+        },
+        {
+          "start": 13.72,
+          "end": 20.28,
+          "text": " At the same time, it can personalize education, making learning more adaptive and accessible,"
+        },
+        {
+          "start": 20.28,
+          "end": 24.04,
+          "text": " while also raising new ethical questions about privacy and bias."
+        },
+        {
+          "start": 24.04,
+          "end": 28.6,
+          "text": " The key is to use A.I. thoughtfully, keeping humans in the loop and ensuring that its"
+        },
+        {
+          "start": 28.6,
+          "end": 35.4,
+          "text": " benefits are shared widely. In short, AI can free us to think bigger, learn faster,"
+        },
+        {
+          "start": 37.480000000000004,
+          "end": 43.800000000000004,
+          "text": " and build a more inclusive future."
+        }
+      ],
+      "word_edits_vs_emitted_text": 6,
+      "emitted_words": 95,
+      "word_edit_ratio": 0.06315789473684211
+    }
+  ]
+}
