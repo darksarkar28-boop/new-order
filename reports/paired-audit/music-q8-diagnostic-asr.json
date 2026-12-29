@@ -1,0 +1,365 @@
+[
+  {
+    "case": "flash_q8_explicit_en",
+    "input_wav_sha256": "930dac42c39ecddf25a1dcab735e65bc01d0331c81ac48f4ca12f1089259341e",
+    "backend": "faster-whisper tiny multilingual, CPU INT8",
+    "forced_language": "en",
+    "beam_size": 5,
+    "condition_on_previous_text": false,
+    "vad_filter": false,
+    "asr_text": "Rain taps off the on my window and a light splint down the lane I fall the day into a paper boat and send my little worries with the rain",
+    "segments": [
+      {
+        "start_seconds": 0.0,
+        "end_seconds": 29.96,
+        "text": "Rain taps off the on my window and a light splint down the lane I fall the day into a paper boat and send my little worries with the rain"
+      }
+    ],
+    "reference_lyrics_without_verse_tags": "\nRain taps softly on my window\nAmber lights bloom down the lane\nI fold the day into a paper boat\nAnd send my little worries with the rain\n\nTomorrow brings a new blue morning\nI will start with gentle hope",
+    "reference_chars": 162,
+    "hypothesis_chars": 108,
+    "unicode_normalized_char_edits": 67,
+    "full_reference_character_edit_ratio": 0.41358024691358025,
+    "interpretation": "Diagnostic only, not independently validated singing ASR. Whole-lyric edit ratio is sensitive to valid repeats/omissions, forced language, recognizer mistakes, song length and vocal/instrumental mix. Not comparable to previous large-v3/stem scores or human pronunciation/MOS."
+  },
+  {
+    "case": "flash_q8_explicit_es",
+    "input_wav_sha256": "493fc4d817af457c0527a4f8faaad1cc6dccde460e22f575929a3173d169c5a5",
+    "backend": "faster-whisper tiny multilingual, CPU INT8",
+    "forced_language": "es",
+    "beam_size": 5,
+    "condition_on_previous_text": false,
+    "vad_filter": false,
+    "asr_text": "La lluvia colpe a mi ventana La caja vija de color miel Dolombarco con papel Y dejo mi estouras coles A mi anabrá o fiel un nuevo comisperan favor del",
+    "segments": [
+      {
+        "start_seconds": 0.0,
+        "end_seconds": 6.0,
+        "text": "La lluvia colpe a mi ventana"
+      },
+      {
+        "start_seconds": 6.0,
+        "end_seconds": 12.0,
+        "text": "La caja vija de color miel"
+      },
+      {
+        "start_seconds": 12.0,
+        "end_seconds": 15.0,
+        "text": "Dolombarco con papel"
+      },
+      {
+        "start_seconds": 15.0,
+        "end_seconds": 19.0,
+        "text": "Y dejo mi estouras coles"
+      },
+      {
+        "start_seconds": 19.0,
+        "end_seconds": 26.0,
+        "text": "A mi anabrá o fiel un nuevo comisperan favor del"
+      }
+    ],
+    "reference_lyrics_without_verse_tags": "\nLa lluvia golpea mi ventana\nLa calle brilla de color miel\nDoblo un barco con papel\nY dejo mis dudas correr\n\nMañana habrá un cielo nuevo\nCon esperanza volveré",
+    "reference_chars": 128,
+    "hypothesis_chars": 121,
+    "unicode_normalized_char_edits": 35,
+    "full_reference_character_edit_ratio": 0.2734375,
+    "interpretation": "Diagnostic only, not independently validated singing ASR. Whole-lyric edit ratio is sensitive to valid repeats/omissions, forced language, recognizer mistakes, song length and vocal/instrumental mix. Not comparable to previous large-v3/stem scores or human pronunciation/MOS."
+  },
+  {
+    "case": "flash_q8_explicit_hi",
+    "input_wav_sha256": "8ddb2ae654d75d2e714d37a7fe3595f0fb6e972bf9692ca777a4b970214da8c3",
+    "backend": "faster-whisper tiny multilingual, CPU INT8",
+    "forced_language": "hi",
+    "beam_size": 5,
+    "condition_on_previous_text": false,
+    "vad_filter": false,
+    "asr_text": "Hmm.. Kirt kar par paru zika bandi Vailet di jolti repar se par paru rasti are penad Jolti repar se zahiree be bandi Thay roki ti bani kale mufkarar",
+    "segments": [
+      {
+        "start_seconds": 0.0,
+        "end_seconds": 4.0,
+        "text": "Hmm.."
+      },
+      {
+        "start_seconds": 13.0,
+        "end_seconds": 16.0,
+        "text": "Kirt kar par paru zika bandi"
+      },
+      {
+        "start_seconds": 16.0,
+        "end_seconds": 21.0,
+        "text": "Vailet di jolti repar se par paru rasti are penad"
+      },
+      {
+        "start_seconds": 21.0,
+        "end_seconds": 25.0,
+        "text": "Jolti repar se zahiree be bandi"
+      },
+      {
+        "start_seconds": 25.0,
+        "end_seconds": 29.0,
+        "text": "Thay roki ti bani kale mufkarar"
+      }
+    ],
+    "reference_lyrics_without_verse_tags": "\nखिड़की पर बारिश की बूंदें\nगली में जलते पीले दीप\nकागज़ की नाव बनाकर मैंने\nचिंता भेजी पानी के बीच\n\nकल फिर नई सुबह आएगी\nमन में उम्मीद जगाएगी",
+    "reference_chars": 108,
+    "hypothesis_chars": 118,
+    "unicode_normalized_char_edits": 118,
+    "full_reference_character_edit_ratio": 1.0925925925925926,
+    "interpretation": "Diagnostic only, not independently validated singing ASR. Whole-lyric edit ratio is sensitive to valid repeats/omissions, forced language, recognizer mistakes, song length and vocal/instrumental mix. Not comparable to previous large-v3/stem scores or human pronunciation/MOS."
+  },
+  {
+    "case": "flash_q8_explicit_ja",
+    "input_wav_sha256": "87bdbf42bb1a476c818e5636498ad67378c4e21647d77dca12c61b15add6645b",
+    "backend": "faster-whisper tiny multilingual, CPU INT8",
+    "forced_language": "ja",
+    "beam_size": 5,
+    "condition_on_previous_text": false,
+    "vad_filter": false,
+    "asr_text": "まとったたく雨の音 同じに止まる後はくいろう 髪の風なに 願いを乗せ 小さな涯を流して 明日は新しい朝がくる",
+    "segments": [
+      {
+        "start_seconds": 0.0,
+        "end_seconds": 6.0,
+        "text": "まとったたく雨の音"
+      },
+      {
+        "start_seconds": 6.0,
+        "end_seconds": 12.0,
+        "text": "同じに止まる後はくいろう"
+      },
+      {
+        "start_seconds": 12.0,
+        "end_seconds": 15.0,
+        "text": "髪の風なに"
+      },
+      {
+        "start_seconds": 15.0,
+        "end_seconds": 18.0,
+        "text": "願いを乗せ"
+      },
+      {
+        "start_seconds": 18.0,
+        "end_seconds": 23.0,
+        "text": "小さな涯を流して"
+      },
+      {
+        "start_seconds": 23.0,
+        "end_seconds": 30.0,
+        "text": "明日は新しい朝がくる"
+      }
+    ],
+    "reference_lyrics_without_verse_tags": "\n窓をたたく雨の音\n路地にともる琥珀色\n紙の舟に願いをのせ\n小さな悩みを流して\n\n明日は新しい朝が来る\n心に希望を咲かせよう",
+    "reference_chars": 55,
+    "hypothesis_chars": 49,
+    "unicode_normalized_char_edits": 30,
+    "full_reference_character_edit_ratio": 0.5454545454545454,
+    "interpretation": "Diagnostic only, not independently validated singing ASR. Whole-lyric edit ratio is sensitive to valid repeats/omissions, forced language, recognizer mistakes, song length and vocal/instrumental mix. Not comparable to previous large-v3/stem scores or human pronunciation/MOS."
+  },
+  {
+    "case": "yue2_q8_cot_full_en",
+    "input_wav_sha256": "7545b5408c5313db09ff1011e5020d020915d1bec373dd68077f629dc98b84b8",
+    "backend": "faster-whisper tiny multilingual, CPU INT8",
+    "forced_language": "en",
+    "beam_size": 5,
+    "condition_on_previous_text": false,
+    "vad_filter": false,
+    "asr_text": "Rain taps off the unknown and the lights bloom down the lane. I fall the day into a paper boat And send my little words with the rain Tomorrow brings a new blue morning I will start with gentle home",
+    "segments": [
+      {
+        "start_seconds": 0.0,
+        "end_seconds": 22.0,
+        "text": "Rain taps off the unknown and the lights bloom down the lane."
+      },
+      {
+        "start_seconds": 22.0,
+        "end_seconds": 27.0,
+        "text": "I fall the day into a paper boat"
+      },
+      {
+        "start_seconds": 27.0,
+        "end_seconds": 33.0,
+        "text": "And send my little words with the rain"
+      },
+      {
+        "start_seconds": 33.0,
+        "end_seconds": 39.0,
+        "text": "Tomorrow brings a new blue morning"
+      },
+      {
+        "start_seconds": 39.0,
+        "end_seconds": 48.0,
+        "text": "I will start with gentle home"
+      }
+    ],
+    "reference_lyrics_without_verse_tags": "\nRain taps softly on my window\nAmber lights bloom down the lane\nI fold the day into a paper boat\nAnd send my little worries with the rain\n\nTomorrow brings a new blue morning\nI will start with gentle hope",
+    "reference_chars": 162,
+    "hypothesis_chars": 158,
+    "unicode_normalized_char_edits": 22,
+    "full_reference_character_edit_ratio": 0.13580246913580246,
+    "interpretation": "Diagnostic only, not independently validated singing ASR. Whole-lyric edit ratio is sensitive to valid repeats/omissions, forced language, recognizer mistakes, song length and vocal/instrumental mix. Not comparable to previous large-v3/stem scores or human pronunciation/MOS."
+  },
+  {
+    "case": "yue2_q8_cot_full_zh",
+    "input_wav_sha256": "8d9e7d453282658e3179ce99226199a2db122ad64376b40b5a9bd56dadb4ca54",
+    "backend": "faster-whisper tiny multilingual, CPU INT8",
+    "forced_language": "zh",
+    "beam_size": 5,
+    "condition_on_previous_text": false,
+    "vad_filter": false,
+    "asr_text": "阿公花 엽 哦 哎 哦 哦 哦 哦 哦 哦 哦 哦 哦 雨以敌心情 挑着床 哦 哦 小像灯火烦记火 哦 哦 哦 哦 哦 哦 哦 哦 让泛浪 随留水缘好 明天有些心的成功 把微笑中才行放",
+    "segments": [
+      {
+        "start_seconds": 0.0,
+        "end_seconds": 2.5,
+        "text": "阿公花"
+      },
+      {
+        "start_seconds": 2.5,
+        "end_seconds": 3.02,
+        "text": "엽"
+      },
+      {
+        "start_seconds": 3.02,
+        "end_seconds": 4.2,
+        "text": "哦"
+      },
+      {
+        "start_seconds": 4.2,
+        "end_seconds": 6.140000000000001,
+        "text": "哎"
+      },
+      {
+        "start_seconds": 6.140000000000001,
+        "end_seconds": 7.84,
+        "text": "哦"
+      },
+      {
+        "start_seconds": 7.84,
+        "end_seconds": 9.56,
+        "text": "哦"
+      },
+      {
+        "start_seconds": 9.56,
+        "end_seconds": 10.18,
+        "text": "哦"
+      },
+      {
+        "start_seconds": 10.18,
+        "end_seconds": 11.84,
+        "text": "哦"
+      },
+      {
+        "start_seconds": 11.84,
+        "end_seconds": 12.94,
+        "text": "哦"
+      },
+      {
+        "start_seconds": 12.94,
+        "end_seconds": 13.34,
+        "text": "哦"
+      },
+      {
+        "start_seconds": 13.34,
+        "end_seconds": 13.66,
+        "text": "哦"
+      },
+      {
+        "start_seconds": 13.66,
+        "end_seconds": 14.3,
+        "text": "哦"
+      },
+      {
+        "start_seconds": 14.38,
+        "end_seconds": 15.14,
+        "text": "哦"
+      },
+      {
+        "start_seconds": 15.14,
+        "end_seconds": 16.62,
+        "text": "雨以敌心情"
+      },
+      {
+        "start_seconds": 16.62,
+        "end_seconds": 19.080000000000002,
+        "text": "挑着床"
+      },
+      {
+        "start_seconds": 19.080000000000002,
+        "end_seconds": 20.16,
+        "text": "哦"
+      },
+      {
+        "start_seconds": 20.16,
+        "end_seconds": 20.66,
+        "text": "哦"
+      },
+      {
+        "start_seconds": 20.66,
+        "end_seconds": 23.92,
+        "text": "小像灯火烦记火"
+      },
+      {
+        "start_seconds": 23.92,
+        "end_seconds": 24.66,
+        "text": "哦"
+      },
+      {
+        "start_seconds": 24.66,
+        "end_seconds": 24.98,
+        "text": "哦"
+      },
+      {
+        "start_seconds": 24.98,
+        "end_seconds": 25.98,
+        "text": "哦"
+      },
+      {
+        "start_seconds": 25.98,
+        "end_seconds": 26.44,
+        "text": "哦"
+      },
+      {
+        "start_seconds": 26.44,
+        "end_seconds": 27.44,
+        "text": "哦"
+      },
+      {
+        "start_seconds": 27.44,
+        "end_seconds": 28.18,
+        "text": "哦"
+      },
+      {
+        "start_seconds": 28.18,
+        "end_seconds": 28.7,
+        "text": "哦"
+      },
+      {
+        "start_seconds": 28.7,
+        "end_seconds": 29.580000000000002,
+        "text": "哦"
+      },
+      {
+        "start_seconds": 29.580000000000002,
+        "end_seconds": 35.58,
+        "text": "让泛浪 随留水缘好"
+      },
+      {
+        "start_seconds": 35.58,
+        "end_seconds": 41.58,
+        "text": "明天有些心的成功"
+      },
+      {
+        "start_seconds": 41.58,
+        "end_seconds": 47.58,
+        "text": "把微笑中才行放"
+      }
+    ],
+    "reference_lyrics_without_verse_tags": "\n雨滴轻轻敲着窗\n小巷灯火泛金黄\n折只纸船放水上\n让烦恼随流水远航\n\n明天又是新的晨光\n把微笑种在心房",
+    "reference_chars": 44,
+    "hypothesis_chars": 63,
+    "unicode_normalized_char_edits": 49,
+    "full_reference_character_edit_ratio": 1.1136363636363635,
+    "interpretation": "Diagnostic only, not independently validated singing ASR. Whole-lyric edit ratio is sensitive to valid repeats/omissions, forced language, recognizer mistakes, song length and vocal/instrumental mix. Not comparable to previous large-v3/stem scores or human pronunciation/MOS."
+  }
+]

@@ -163,7 +163,14 @@
     "mp3_container_duration_s": 30.024,
     "process": "FFmpeg libmp3lame 192kb/s; no gain, normalization, pitch, tempo or synthetic replacement",
     "human_listening_quality": "not evaluated",
-    "singing_asr": "not evaluated",
-    "interpretation": "Waveform validity and integrity only, not pronunciation, lyric coverage, human voice quality, music preference or proof of audible clipping."
+    "singing_asr": "Not evaluated with a validated singing-ASR system; separate ordinary-speech forced-language diagnostic completed.",
+    "interpretation": "Waveform validity and integrity only, not pronunciation, lyric coverage, human voice quality, music preference or proof of audible clipping.",
+    "speech_asr_diagnostic": {
+      "source": "reports/paired-audit/music-q8-diagnostic-asr.json",
+      "backend": "faster-whisper tiny multilingual, CPU INT8",
+      "forced_language": "es",
+      "full_reference_character_edit_ratio": 0.2734375,
+      "not_human_quality": true
+    }
   }
 }

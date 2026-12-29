@@ -1,13 +1,13 @@
 # Music corrective retest — Flash Q8 and YuE2 Q8, December 29
 
-These six native model-generated original songs were recovered and checked from the completed corrective GPU runs. **No generation, protected song retrieval, or synthetic music substitution occurred in this audit.** The songs use the same original lyrics, descriptive caption, and documented seed as the earlier Q4 cases. Exact request SHA-256 and original WAV SHA-256 were recomputed and match the saved records. Earlier Q4 input captions/lyrics and stored WAV identity were checked against the published original inventory. Native outputs are unedited; GitHub offers directly playable 48 kHz stereo MP3 listening copies, encoded from each native WAV without gain/tempo/pitch adjustment. MP3 may introduce codec padding. Original WAV identity is retained in each case JSON.
+These six native model-generated original songs were recovered and checked from the completed corrective GPU runs. **No generation, protected song retrieval, or synthetic music substitution occurred in this audit.** The songs use the same original lyrics and descriptive caption as the earlier Q4 cases; the corrective records additionally state the seed used. Exact request SHA-256 and original WAV SHA-256 were recomputed and match the saved records. Earlier Q4 input captions/lyrics and stored WAV identity were checked against the published original inventory. Native outputs are unedited; GitHub offers directly playable 48 kHz stereo MP3 listening copies, encoded from each native WAV without gain/tempo/pitch adjustment. MP3 may introduce codec padding. Original WAV identity is retained in each case JSON.
 
 ## Actual settings and scope
 
 - **ACE Music V1 Flash Q8_0:** exact same original language caption and lyrics, 30-second target, 15 inference steps, explicit language code. Four supported languages tested: en, es, hi, ja.
 - **YuE2-3B Q8_0 main + F16 VAE:** same original lyrics and caption supplied in native lyrics/style roles, full chain-of-thought score workflow (runtime option `cot: full`), 8 inference steps. No forced duration: English and Mandarin native lengths retained. Original runtime metadata confirms both produced a score artifact; the ABC score contents are not distributed.
 - Both were run using pinned audio.cpp v0.9.9 CUDA runtime; checkpoint sizes/revisions, inference config and memory readings are in each case JSON.
-- Different precision and changed request options are confounded. Do **not** treat these as a precision-only controlled comparison or a new music-quality winner. There is no completed independent singing ASR, blind listening, or human pronunciation assessment for these six corrective outputs.
+- Different precision and changed request options are confounded. Do **not** treat these as a precision-only controlled comparison or a new music-quality winner. A supplemental ordinary-speech ASR diagnostic now covers all six outputs (below). It is not a validated singing recognizer, blind listening, or human pronunciation assessment.
 
 ## Verified output summary
 
@@ -43,7 +43,7 @@ I will start with gentle hope
 
 **Actual native request**: seed `28301`; options `{"duration_sec": 30, "num_inference_steps": 15, "language": "en"}`; request SHA-256 `34f7f8945c0e5b279090a860931dacc5e4d5e56d4f18013abbd05d2620c1ecce`. Full exact request and original model provenance: [JSON](music-q8-cases/flash_q8_explicit_en.json).
 
-**Output:** [Listen to actual Q8 native waveform copy](../../audio/music/corrective-q8/flash_q8_explicit_en.mp3) (30.000 seconds), [original Q4 listening output](https://github.com/darksarkar28-boop/new-order/blob/main/audio/music/flash_en.mp3). Original recovered Q8 WAV SHA-256 `930dac42c39ecddf25a1dcab735e65bc01d0331c81ac48f4ca12f1089259341e`. No ASR transcription or verified sung-lyric comparison yet.
+**Output:** [Listen to actual Q8 native waveform copy](../../audio/music/corrective-q8/flash_q8_explicit_en.mp3) (30.000 seconds), [original Q4 listening output](https://github.com/darksarkar28-boop/new-order/blob/main/audio/music/flash_en.mp3). Original recovered Q8 WAV SHA-256 `930dac42c39ecddf25a1dcab735e65bc01d0331c81ac48f4ca12f1089259341e`. See the supplemental forced-language speech-ASR diagnostic below; it is not verified sung-lyric transcription.
 
 ### flash_q8_explicit_es — Spanish
 
@@ -64,7 +64,7 @@ Con esperanza volveré
 
 **Actual native request**: seed `28301`; options `{"duration_sec": 30, "num_inference_steps": 15, "language": "es"}`; request SHA-256 `338819a4e53091d9235aaad8ffebffe543fff06e797a6799a33c887d6ee0861f`. Full exact request and original model provenance: [JSON](music-q8-cases/flash_q8_explicit_es.json).
 
-**Output:** [Listen to actual Q8 native waveform copy](../../audio/music/corrective-q8/flash_q8_explicit_es.mp3) (30.000 seconds), [original Q4 listening output](https://github.com/darksarkar28-boop/new-order/blob/main/audio/music/flash_es.mp3). Original recovered Q8 WAV SHA-256 `493fc4d817af457c0527a4f8faaad1cc6dccde460e22f575929a3173d169c5a5`. No ASR transcription or verified sung-lyric comparison yet.
+**Output:** [Listen to actual Q8 native waveform copy](../../audio/music/corrective-q8/flash_q8_explicit_es.mp3) (30.000 seconds), [original Q4 listening output](https://github.com/darksarkar28-boop/new-order/blob/main/audio/music/flash_es.mp3). Original recovered Q8 WAV SHA-256 `493fc4d817af457c0527a4f8faaad1cc6dccde460e22f575929a3173d169c5a5`. See the supplemental forced-language speech-ASR diagnostic below; it is not verified sung-lyric transcription.
 
 ### flash_q8_explicit_hi — Hindi
 
@@ -85,7 +85,7 @@ Con esperanza volveré
 
 **Actual native request**: seed `28301`; options `{"duration_sec": 30, "num_inference_steps": 15, "language": "hi"}`; request SHA-256 `26b7c285cd6d554fefeac49f6eabbc3271381994bafb1e367f205f04ff7b3193`. Full exact request and original model provenance: [JSON](music-q8-cases/flash_q8_explicit_hi.json).
 
-**Output:** [Listen to actual Q8 native waveform copy](../../audio/music/corrective-q8/flash_q8_explicit_hi.mp3) (29.880 seconds), [original Q4 listening output](https://github.com/darksarkar28-boop/new-order/blob/main/audio/music/flash_hi.mp3). Original recovered Q8 WAV SHA-256 `8ddb2ae654d75d2e714d37a7fe3595f0fb6e972bf9692ca777a4b970214da8c3`. No ASR transcription or verified sung-lyric comparison yet.
+**Output:** [Listen to actual Q8 native waveform copy](../../audio/music/corrective-q8/flash_q8_explicit_hi.mp3) (29.880 seconds), [original Q4 listening output](https://github.com/darksarkar28-boop/new-order/blob/main/audio/music/flash_hi.mp3). Original recovered Q8 WAV SHA-256 `8ddb2ae654d75d2e714d37a7fe3595f0fb6e972bf9692ca777a4b970214da8c3`. See the supplemental forced-language speech-ASR diagnostic below; it is not verified sung-lyric transcription.
 
 ### flash_q8_explicit_ja — Japanese
 
@@ -106,7 +106,7 @@ Con esperanza volveré
 
 **Actual native request**: seed `28301`; options `{"duration_sec": 30, "num_inference_steps": 15, "language": "ja"}`; request SHA-256 `233ee37db0202bf6ec8514fed0c8c7bb1ac392024211134345354b9e0f48479a`. Full exact request and original model provenance: [JSON](music-q8-cases/flash_q8_explicit_ja.json).
 
-**Output:** [Listen to actual Q8 native waveform copy](../../audio/music/corrective-q8/flash_q8_explicit_ja.mp3) (30.000 seconds), [original Q4 listening output](https://github.com/darksarkar28-boop/new-order/blob/main/audio/music/flash_ja.mp3). Original recovered Q8 WAV SHA-256 `87bdbf42bb1a476c818e5636498ad67378c4e21647d77dca12c61b15add6645b`. No ASR transcription or verified sung-lyric comparison yet.
+**Output:** [Listen to actual Q8 native waveform copy](../../audio/music/corrective-q8/flash_q8_explicit_ja.mp3) (30.000 seconds), [original Q4 listening output](https://github.com/darksarkar28-boop/new-order/blob/main/audio/music/flash_ja.mp3). Original recovered Q8 WAV SHA-256 `87bdbf42bb1a476c818e5636498ad67378c4e21647d77dca12c61b15add6645b`. See the supplemental forced-language speech-ASR diagnostic below; it is not verified sung-lyric transcription.
 
 ### yue2_q8_cot_full_en — English
 
@@ -127,7 +127,7 @@ I will start with gentle hope
 
 **Actual native request**: seed `28301`; options `{"style": "English lyrics, Original gentle acoustic pop, warm adult female lead vocal, fingerpicked guitar, mellow piano, soft brushed percussion, uplifting restrained chorus, clear words, natural expressive human singing, clean stereo mix, no other-language ad-libs.", "cot": "full", "num_inference_steps": 8}`; request SHA-256 `c9ce20229dd04c6aeab6f69739a0268c0d61060e7a8fa8797c15660204b47576`. Full exact request and original model provenance: [JSON](music-q8-cases/yue2_q8_cot_full_en.json).
 
-**Output:** [Listen to actual Q8 native waveform copy](../../audio/music/corrective-q8/yue2_q8_cot_full_en.mp3) (59.879 seconds), [original Q4 listening output](https://github.com/darksarkar28-boop/new-order/blob/main/audio/music/yue2_en.mp3). Original recovered Q8 WAV SHA-256 `7545b5408c5313db09ff1011e5020d020915d1bec373dd68077f629dc98b84b8`. No ASR transcription or verified sung-lyric comparison yet.
+**Output:** [Listen to actual Q8 native waveform copy](../../audio/music/corrective-q8/yue2_q8_cot_full_en.mp3) (59.879 seconds), [original Q4 listening output](https://github.com/darksarkar28-boop/new-order/blob/main/audio/music/yue2_en.mp3). Original recovered Q8 WAV SHA-256 `7545b5408c5313db09ff1011e5020d020915d1bec373dd68077f629dc98b84b8`. See the supplemental forced-language speech-ASR diagnostic below; it is not verified sung-lyric transcription.
 
 ### yue2_q8_cot_full_zh — Mandarin Chinese
 
@@ -148,7 +148,22 @@ I will start with gentle hope
 
 **Actual native request**: seed `28301`; options `{"style": "Mandarin Chinese lyrics, Original gentle acoustic pop, warm adult female lead vocal, fingerpicked guitar, mellow piano, soft brushed percussion, uplifting restrained chorus, clear words, natural expressive human singing, clean stereo mix, no other-language ad-libs.", "cot": "full", "num_inference_steps": 8}`; request SHA-256 `1eb158121473d6e983702e21e82a7c6041f2fecedd829e2f5e4fe2447853b2b3`. Full exact request and original model provenance: [JSON](music-q8-cases/yue2_q8_cot_full_zh.json).
 
-**Output:** [Listen to actual Q8 native waveform copy](../../audio/music/corrective-q8/yue2_q8_cot_full_zh.mp3) (49.959 seconds), [original Q4 listening output](https://github.com/darksarkar28-boop/new-order/blob/main/audio/music/yue2_zh.mp3). Original recovered Q8 WAV SHA-256 `8d9e7d453282658e3179ce99226199a2db122ad64376b40b5a9bd56dadb4ca54`. No ASR transcription or verified sung-lyric comparison yet.
+**Output:** [Listen to actual Q8 native waveform copy](../../audio/music/corrective-q8/yue2_q8_cot_full_zh.mp3) (49.959 seconds), [original Q4 listening output](https://github.com/darksarkar28-boop/new-order/blob/main/audio/music/yue2_zh.mp3). Original recovered Q8 WAV SHA-256 `8d9e7d453282658e3179ce99226199a2db122ad64376b40b5a9bd56dadb4ca54`. See the supplemental forced-language speech-ASR diagnostic below; it is not verified sung-lyric transcription.
+
+## Supplemental independent ordinary-speech ASR (diagnostic only)
+
+[Complete raw ASR text, segments, references and input WAV SHA-256](music-q8-diagnostic-asr.json). The exact native lossless WAVs were decoded to mono 16 kHz only for the recognizer, then processed using multilingual faster-whisper tiny, CPU INT8, with explicit language matching the request, beam 5, no prior-text conditioning and no VAD. This did not modify the output recordings. The edit ratio is Unicode-normalized, casefolded full-reference character distance after removing verse tags, punctuation and spaces; it may exceed 100% for repetitions or mismatched scripts, and valid lyric repeats/omissions also change it.
+
+| Case | Ordinary-speech ASR character edit ratio vs entire original lyric | Observed text caveat |
+|---|---:|---|
+| Flash English | 41.4% | Recognized verse fragments; chorus not confidently transcribed. |
+| Flash Spanish | 27.3% | Recognizer approximates several Spanish lyric words and includes garbled fragments. |
+| Flash Hindi | 109.3% | Romanized/incorrect recognition; no faithful Hindi singing established. |
+| Flash Japanese | 54.5% | Mixed accurate and garbled Japanese fragments. |
+| YuE2 English | 13.6% | Recognizer recovered full verse and chorus with several changed words. |
+| YuE2 Mandarin | 111.4% | Repeated/interspersed vocal sounds and garbled fragments; no faithful Mandarin singing established. |
+
+These ratios measure the tiny speech recognizer's disagreement, not human pronunciation or musical quality. Do not compare against earlier larger Whisper/stem audits as a controlled improvement. No human listening votes have been collected. YuE2 English merits further listening; Mandarin and Hindi in particular require fluent human evaluation.
 
 ## What remains
 
