@@ -1,0 +1,112 @@
+[
+  {
+    "variant": "Turbo",
+    "id": "S02",
+    "prompt": "tiger",
+    "seed": 42,
+    "width": 1024,
+    "height": 1024,
+    "steps": 4,
+    "guidance_scale": 1.0
+  },
+  {
+    "variant": "Turbo",
+    "id": "S03",
+    "prompt": "lion and tiger",
+    "seed": 42,
+    "width": 1024,
+    "height": 1024,
+    "steps": 4,
+    "guidance_scale": 1.0
+  },
+  {
+    "variant": "Turbo",
+    "id": "S04",
+    "prompt": "lion fighting tiger",
+    "seed": 42,
+    "width": 1024,
+    "height": 1024,
+    "steps": 4,
+    "guidance_scale": 1.0
+  },
+  {
+    "variant": "Turbo",
+    "id": "S05",
+    "prompt": "lion at train station",
+    "seed": 42,
+    "width": 1024,
+    "height": 1024,
+    "steps": 4,
+    "guidance_scale": 1.0
+  },
+  {
+    "variant": "Turbo",
+    "id": "S06",
+    "prompt": "mountain",
+    "seed": 42,
+    "width": 1024,
+    "height": 1024,
+    "steps": 4,
+    "guidance_scale": 1.0
+  },
+  {
+    "variant": "Turbo",
+    "id": "S07",
+    "prompt": "coffee shop",
+    "seed": 42,
+    "width": 1024,
+    "height": 1024,
+    "steps": 4,
+    "guidance_scale": 1.0
+  },
+  {
+    "variant": "Turbo",
+    "id": "S08",
+    "prompt": "city street",
+    "seed": 42,
+    "width": 1024,
+    "height": 1024,
+    "steps": 4,
+    "guidance_scale": 1.0
+  },
+  {
+    "variant": "Turbo",
+    "id": "S09",
+    "prompt": "robot",
+    "seed": 42,
+    "width": 1024,
+    "height": 1024,
+    "steps": 4,
+    "guidance_scale": 1.0
+  },
+  {
+    "variant": "Turbo",
+    "id": "S10",
+    "prompt": "red sports car",
+    "seed": 42,
+    "width": 1024,
+    "height": 1024,
+    "steps": 4,
+    "guidance_scale": 1.0
+  },
+  {
+    "variant": "Turbo",
+    "id": "S11",
+    "prompt": "two elephants",
+    "seed": 42,
+    "width": 1024,
+    "height": 1024,
+    "steps": 4,
+    "guidance_scale": 1.0
+  },
+  {
+    "variant": "Turbo",
+    "id": "S12",
+    "prompt": "dragon",
+    "seed": 42,
+    "width": 1024,
+    "height": 1024,
+    "steps": 4,
+    "guidance_scale": 1.0
+  }
+]
