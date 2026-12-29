@@ -1,0 +1,127 @@
+{
+  "schema": "ai-speech-benchmark-inputs/v1",
+  "language": "en",
+  "topic": "Artificial intelligence for a general audience",
+  "target_native_speech_seconds": 180,
+  "target_range_seconds": [
+    165,
+    205
+  ],
+  "input_voice": "Kokoro af_heart",
+  "instructions": "Audio-only spoken prompts, coherent mini-talk about AI. Primary sections 1-6, additional sections 7-12 only if needed for native duration, never repeat the same output or pad. Record actual native duration and sections used.",
+  "prompts": [
+    {
+      "id": "01",
+      "file": "prompt_01.wav",
+      "text": "Begin a clear spoken presentation about artificial intelligence for a general audience. Explain what AI is and give a simple everyday example. Speak naturally, in English, for about thirty seconds. Do not ask me a question.",
+      "sha256": "bfd6c2b084b76b7143110a815bd233ed160f641de5d261ae23e4dd00b156e06e",
+      "duration_sec": 14.980666666666666,
+      "sample_rate": 24000
+    },
+    {
+      "id": "02",
+      "file": "prompt_02.wav",
+      "text": "Continue the same presentation. Explain how machine learning learns patterns from examples and how generative AI can create new content. Give a relatable example. Speak naturally for about thirty seconds.",
+      "sha256": "5803db211e417b84453c0c4068864b7529b43109732b02582fd1d1bf0ec15a22",
+      "duration_sec": 13.397333333333334,
+      "sample_rate": 24000
+    },
+    {
+      "id": "03",
+      "file": "prompt_03.wav",
+      "text": "For the next section, explain how artificial intelligence helps people in education, healthcare, and daily work. Include practical benefits and one concrete example. Speak naturally for around thirty seconds.",
+      "sha256": "927f2e3e8a8f8f8742ec321a60af235e89710b202b8fd1e27c2948ffa7dc7faf",
+      "duration_sec": 13.286666666666667,
+      "sample_rate": 24000
+    },
+    {
+      "id": "04",
+      "file": "prompt_04.wav",
+      "text": "Continue with the limitations of artificial intelligence. Explain why AI can make mistakes, why biased training data matters, and why people should check important information. Speak naturally for about thirty seconds.",
+      "sha256": "16353d34a44639f1bbe0183d1ce86f8a50176eaf832cc14609f41d797628b2e3",
+      "duration_sec": 13.888,
+      "sample_rate": 24000
+    },
+    {
+      "id": "05",
+      "file": "prompt_05.wav",
+      "text": "Explain responsible AI use, including protecting personal information, treating people fairly, and keeping humans involved in important decisions. Give one practical tip. Speak clearly for about thirty seconds.",
+      "sha256": "91897ea04187cd10d4fd0c06083cc82a5aa4eb3ccd2a1784a5fdf68d6a7c0234",
+      "duration_sec": 14.113333333333333,
+      "sample_rate": 24000
+    },
+    {
+      "id": "06",
+      "file": "prompt_06.wav",
+      "text": "Now discuss how artificial intelligence might change the future of work and learning. End this section with an optimistic but realistic message about how people can use AI thoughtfully. Speak naturally for about thirty seconds.",
+      "sha256": "c987b38784baea3255936d048f2bd2333cbfddf944071940b30beedc97142173",
+      "duration_sec": 14.378666666666666,
+      "sample_rate": 24000
+    },
+    {
+      "id": "07",
+      "file": "prompt_07.wav",
+      "text": "Add a short section about how AI and human creativity can work together. Describe what each does best, with a specific example of collaboration. Speak for about twenty-five seconds.",
+      "sha256": "6cbc701a3673b34e2f0698f55b697b3dc447f1b2a2989c3424a440cb83ef47c0",
+      "duration_sec": 11.541333333333334,
+      "sample_rate": 24000
+    },
+    {
+      "id": "08",
+      "file": "prompt_08.wav",
+      "text": "Add a new section about artificial intelligence in environmental science. Explain one way AI can help conserve resources or understand climate patterns. Speak naturally for about twenty-five seconds.",
+      "sha256": "26164a80d98fc8dbf3afab1f5e813d4ba7b6025a8f5bb2fa96c39a9ca56d4606",
+      "duration_sec": 13.525333333333334,
+      "sample_rate": 24000
+    },
+    {
+      "id": "09",
+      "file": "prompt_09.wav",
+      "text": "Explain one difference between an AI chatbot and a search engine, and how a person can verify an answer before trusting it. Speak in English for about twenty-five seconds.",
+      "sha256": "1bd2f1f5958d9d9cdd520b1a6378c4f07654e47150f0dfb5d951728f977da497",
+      "duration_sec": 10.490666666666666,
+      "sample_rate": 24000
+    },
+    {
+      "id": "10",
+      "file": "prompt_10.wav",
+      "text": "Discuss how students can learn about artificial intelligence without needing expensive tools. Suggest a simple project and describe what it teaches. Speak for about twenty-five seconds.",
+      "sha256": "e257c546545d65551993857e2feb071a501b62d0c7955f85044cf5e42f1b864c",
+      "duration_sec": 11.712,
+      "sample_rate": 24000
+    },
+    {
+      "id": "11",
+      "file": "prompt_11.wav",
+      "text": "Discuss why AI-generated images, voices, and videos should be labeled when they could mislead people. Describe one responsible example, in English, for around twenty-five seconds.",
+      "sha256": "72b8c91c2e7fe3c326f10d8aefb4da867affc176fb97c7dd26e3195dbc6401fe",
+      "duration_sec": 11.797333333333333,
+      "sample_rate": 24000
+    },
+    {
+      "id": "12",
+      "file": "prompt_12.wav",
+      "text": "Finish the presentation with three useful habits for working with artificial intelligence: stay curious, verify important claims, and use it responsibly. Give an encouraging final message, in English, for around twenty seconds.",
+      "sha256": "cc51fe1abef1ce2aefa02c99ae24401cc3254e5a7b2c20bb213cc25091f15fe1",
+      "duration_sec": 14.272,
+      "sample_rate": 24000
+    }
+  ],
+  "input_model": {
+    "release": "https://github.com/thewh1teagle/kokoro-onnx/releases/tag/model-files-v1.1",
+    "onnx_sha256": "beb0d1848dee9a49da392cc3df26958d46cfa35d321edf434f52949153f0df3a",
+    "voice_file_sha256": "bca610b8308e8d99f32e6fe4197e7ec01679264efed0cac9140fe9c29f1fbf7d",
+    "version": "0.7.0",
+    "lang": "en-us",
+    "speed": 1.0,
+    "sample_format": "PCM_16"
+  },
+  "haru_male_reference": {
+    "file": "male_reference.wav",
+    "voice": "am_michael",
+    "text": "Hello, my name is Michael. I enjoy explaining new ideas clearly and naturally. Let's explore a fascinating subject together.",
+    "sha256": "1703b459d47631bdc1aef819d4b1eaf2c016f386e51cea15d28180e7f313854e",
+    "duration_sec": 9.024,
+    "sample_rate": 24000
+  }
+}

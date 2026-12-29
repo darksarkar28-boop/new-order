@@ -19,9 +19,9 @@ The identical original spoken prompts ask each model to explain AI, learning fro
 
 | Model | Language | Exact spoken inputs | Native speech output |
 |---|---|---|---|
-| EdgeIn-Omni-2B | English | Shared spoken prompts (preparing) | Pending verified output |
-| Rush M1 (compatibility, Ryan) | English | Shared spoken prompts (preparing) | Pending verified output |
-| LFM2.5-Audio-1.5B Q4_0 | English | Shared spoken prompts (preparing) | Pending verified output |
-| Haru-4B | English | Shared spoken prompts (preparing) | Pending verified output |
+| EdgeIn-Omni-2B | English | [Exact shared spoken inputs](inputs/README.md) | Pending verified output |
+| Rush M1 (compatibility, Ryan) | English | [Exact shared spoken inputs](inputs/README.md) | Pending verified output |
+| LFM2.5-Audio-1.5B Q4_0 | English | [Exact shared spoken inputs](inputs/README.md) | Native inference running; pending full verified output |
+| Haru-4B | English | [Exact shared spoken inputs](inputs/README.md) + [male reference](inputs/male_reference.wav) | Pending verified output |
 
 Unsupported target languages omitted. Speech output is the model's own native audio, not the Kokoro input voice; no padding or retiming to claim three minutes.
