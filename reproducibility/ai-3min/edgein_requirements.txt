@@ -1,0 +1,6 @@
+# Exact official EdgeIn source and its documented Transformers release.
+# Keep Kaggle's existing CUDA-enabled PyTorch >=2.6 / torchvision pair; do not replace with CPU wheels.
+transformers==5.12.1
+edgeinstant @ git+https://github.com/EdgeInstant/EdgeIn-Omni-2B.git@ce60d86f8f25127a1659fc9dfb05f5825c7750f4
+# Official source pyproject declares the other dependency bounds; resolve those in the same environment.
+huggingface-hub[safetensors]>=0.33
