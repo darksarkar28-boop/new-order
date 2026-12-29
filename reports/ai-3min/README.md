@@ -6,9 +6,9 @@ Only exact inputs and actual output recordings. Pending means no new recording h
 
 | Model | Language | Exact lyrics and generation input | Native output |
 |---|---|---|---|
-| ACE-Step 1.5 XL Q8 DiT | English | [Exact input](music-inputs/ace_xl_en.json) | Checkpoint retry verified; generation underway, audio pending |
-| ACE-Step 1.5 XL Q8 DiT | Hindi | [Exact input](music-inputs/ace_xl_hi.json) | Checkpoint retry verified; generation underway, audio pending |
-| ACE-Step 1.5 XL Q8 DiT | Bengali | [Exact input](music-inputs/ace_xl_bn.json) | Checkpoint retry verified; generation underway, audio pending |
+| ACE-Step 1.5 XL Q8 DiT | English | [Exact actual input](music-results/ace_xl_180s_en.json) | [Listen (180.00s)](../../audio/music/ai-3min/ace_xl_180s_en.mp3) |
+| ACE-Step 1.5 XL Q8 DiT | Hindi | [Exact actual input](music-results/ace_xl_180s_hi.json) | [Listen (180.00s)](../../audio/music/ai-3min/ace_xl_180s_hi.mp3) |
+| ACE-Step 1.5 XL Q8 DiT | Bengali | [Exact actual input](music-results/ace_xl_180s_bn.json) | [Listen (180.00s)](../../audio/music/ai-3min/ace_xl_180s_bn.mp3) |
 | ACE Music V1 Flash Q8 | English | [Exact actual input](music-results/flash_q8_180s_explicit_en.json) | [Listen (179.80s)](../../audio/music/ai-3min/flash_q8_180s_explicit_en.mp3) |
 | ACE Music V1 Flash Q8 | Hindi | [Exact actual input](music-results/flash_q8_180s_explicit_hi.json) | [Listen (179.36s)](../../audio/music/ai-3min/flash_q8_180s_explicit_hi.mp3) |
 | MITYuE2 / YuE2-3B Q8 | English | [Exact actual input](music-results/yue2_q8_180s_cot_full_en.json) | [Listen (184.00s)](../../audio/music/ai-3min/yue2_q8_180s_cot_full_en.mp3) |
