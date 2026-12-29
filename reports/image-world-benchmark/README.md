@@ -1,6 +1,6 @@
 # Consolidated Kaggle image/world benchmark
 
-**Run started 29 Dec 2026. This is a live status page, not a final output report.** MOSS community 4-step completed **35/35**. All original PNGs and five exact input fixtures are SHA-256 verified and published. The 23 remaining MOSS Base cases are running on the same T4 session; first native Base image verified.
+**Run started 29 Dec 2026. This is a live status page, not a final output report.** MOSS community 4-step completed **35/35**. All original PNGs and five exact input fixtures are SHA-256 verified and published. One of the 23 requested MOSS Base PNGs is independently verified and published; 22 are still unpublished.
 
 - [Single interactive Kaggle notebook](https://www.kaggle.com/code/mojamsardar/consolidated-image-and-world-model-benchmark/edit)
 - [Exact reproducible 16-cell notebook](../../reproducibility/image-world-benchmark/Consolidated_101_Kaggle.ipynb)
@@ -16,7 +16,9 @@
 | Seoul World Model v1 | 10 official sample trajectories | guarded native video | H100 80GB; authorized Cosmos Guardrail1 | 0 |
 | Total | 101 | | | 36 |
 
-The available Kaggle accelerator menu shows T4 ×2, TPU v5e-8, and None. T4 ×2 is selected and **interactive Run All has been started**. It is compatible with the MOSS route subject to real RAM/disk and runtime checks. It cannot satisfy the exact SeFi, FlashWorld or Seoul native hardware gates; the other 43 cases are expected to block. No precision substitution, gate bypass, paid GPU, or fictional result is permitted.
+The available Kaggle accelerator menu shows T4 ×2, TPU v5e-8, and None. T4 ×2 was used for both MOSS runs. It is compatible with the MOSS route subject to real RAM/disk and runtime checks. It cannot satisfy the exact SeFi, FlashWorld or Seoul native hardware gates; the other 43 cases are expected to block. No precision substitution, gate bypass, paid GPU, or fictional result is permitted.
+
+**Latest checkpoint (29 Dec, 16:49 IST):** the replacement interactive GPU session restored all 36 verified images and logged another Base T14 completion with the same SHA-256 as the prior attempt. T14/T15 have appeared in notebook logs but their PNG files have not been independently recovered. The working directory remains inaccessible during reconnects. The verified count stays at 36/101 (36/58 T4-compatible cases). No additional completed image is claimed.
 
 Final evidence will list actual prompt/source input, output file, measured wall time, SHA-256 and error per case. Original guarded Seoul outputs require visual review before any publication; raw street samples are not shared.
 
@@ -63,10 +65,21 @@ Exact model checkpoint SHA-256: `f23faecd6fe0ddb3e6fedb7dd31f760c5c67f917b5078e8
 | I14 | A silver metallic sphere and a red cube in studio lighting, same composition | [shapes.png](inputs/shapes.png) | [distilled_I14.png](outputs/moss_4step/distilled_I14.png) | 9.046 | `ad4a30d045edf275c2951a5cc813febc0048fd709a56c9d6da97718895cc1c55` |
 | I15 | A claymation sphere and cube on the same table with soft shadows | [shapes.png](inputs/shapes.png) | [distilled_I15.png](outputs/moss_4step/distilled_I15.png) | 8.908 | `86d6b0792f641699878fe4ee878bbc5346a2570e48a7b5fe44ca5f88ee6efd24` |
 
-## MOSS Base — running (1/23 verified)
+## MOSS Base — 1/23 verified
 
 Checkpoint SHA-256 `0274efa9945413c456c9c3ec2ed9989e13c57a3241c513889e1a03f591004354`; 50 Euler steps, CFG 3.0, seed 42, 512×512. [Full metrics](moss_base_checkpoint.json).
 
 | Case | Exact input | Actual native PNG | Wall seconds | SHA-256 |
 |---|---|---|---:|---|
 | T13 | Portrait photograph of a woman with curly hair wearing a green jacket in soft window light | [base_T13.png](outputs/moss_base/base_T13.png) | 124.459 | `4d88e2b47b75473f648063482de6944aca8f226d9085205e30c69e12d177627d` |
+
+## Matched verified example: T13
+
+**Exact input (both):** Portrait photograph of a woman with curly hair wearing a green jacket in soft window light. Text only, seed 42, 512×512, Euler. Both native PNG files are independently SHA-256 verified.
+
+| Community 4-step Q4_0 (CFG 1.0) | Base UD-Q4_K_XL (50 steps, CFG 3.0) |
+|---|---|
+| [![4-step T13](outputs/moss_4step/distilled_T13.png)](outputs/moss_4step/distilled_T13.png) | [![Base T13](outputs/moss_base/base_T13.png)](outputs/moss_base/base_T13.png) |
+| 9.503 s wall time | 124.459 s wall time |
+
+The 4-step sample was approximately 13.1× faster on this single matched prompt, including model load. Different checkpoint, quantization, sampling configuration, and session conditions mean this is not an isolated step-count performance test. No quality winner is established; compare the native PNGs directly.
