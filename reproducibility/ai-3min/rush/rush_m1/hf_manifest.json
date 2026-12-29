@@ -1,0 +1,593 @@
+{
+  "_id": "6b1d1684868ee4e8dd2b741d",
+  "id": "swmt/Rush-2B",
+  "private": false,
+  "library_name": "mlx",
+  "tags": [
+    "mlx",
+    "safetensors",
+    "omni",
+    "multimodal",
+    "speech-language-model",
+    "full-duplex",
+    "vision-language-model",
+    "function-calling",
+    "audio",
+    "edge",
+    "en",
+    "zh",
+    "base_model:Qwen/Qwen3.5-2B",
+    "base_model:finetune:Qwen/Qwen3.5-2B",
+    "license:apache-2.0",
+    "region:us"
+  ],
+  "downloads": 239,
+  "likes": 1,
+  "modelId": "swmt/Rush-2B",
+  "author": "swmt",
+  "sha": "0249e0d0dfcbecf0e8c1ccd2c0e64bc2c80bb5a7",
+  "lastModified": "2026-12-18T20:19:37.000Z",
+  "gated": false,
+  "disabled": false,
+  "model-index": null,
+  "config": {},
+  "cardData": {
+    "license": "apache-2.0",
+    "language": [
+      "en",
+      "zh"
+    ],
+    "base_model": "Qwen/Qwen3.5-2B",
+    "tags": [
+      "omni",
+      "multimodal",
+      "speech-language-model",
+      "full-duplex",
+      "vision-language-model",
+      "function-calling",
+      "audio",
+      "edge",
+      "mlx"
+    ],
+    "pretty_name": "Rush-Omni-2B (Rush-2B)"
+  },
+  "siblings": [
+    {
+      "rfilename": ".gitattributes",
+      "blobId": "de61d9c71cc4d380b5851f9e858222c202bbffe3",
+      "size": 1848
+    },
+    {
+      "rfilename": "LICENSE",
+      "blobId": "d645695673349e3947e8e5ae42332d0ac3164cd7",
+      "size": 11358
+    },
+    {
+      "rfilename": "README.md",
+      "blobId": "0101caef3b52b3dd1fa289821cf6e888e943c519",
+      "size": 5881
+    },
+    {
+      "rfilename": "SHA256SUMS.txt",
+      "blobId": "30934cd6da0aa209057ae3b1db6cb302c6744d64",
+      "size": 13410
+    },
+    {
+      "rfilename": "TRAINING_PLAYBOOK.md",
+      "blobId": "0fbf26e3bd5f06e78ab03aa604bdfd4bc6d28bfd",
+      "size": 11763
+    },
+    {
+      "rfilename": "VERSION",
+      "blobId": "0ea3a944b399d25f7e1b8fe684d754eb8da9fe7f",
+      "size": 6
+    },
+    {
+      "rfilename": "adapter/audio_lora/README.md",
+      "blobId": "8123baa6f35a4858eb96d9971f1bfd7ebed4e61c",
+      "size": 5128
+    },
+    {
+      "rfilename": "adapter/audio_lora/adapter_config.json",
+      "blobId": "5ce1c310f96e37a0d646f1603f47bc1582a292e7",
+      "size": 1224
+    },
+    {
+      "rfilename": "adapter/audio_lora/adapter_model.safetensors",
+      "blobId": "c733deb11686deae2a5a35bfe2519b24747e9e8a",
+      "size": 8275672,
+      "lfs": {
+        "sha256": "30ec6b2a7970e156b8da9c0ed5110c197151302e1d3357309f116e4990e6f55a",
+        "size": 8275672,
+        "pointerSize": 132
+      }
+    },
+    {
+      "rfilename": "adapter/connector.safetensors",
+      "blobId": "d14167e65f063c83b3a5535e34311a75632295cc",
+      "size": 31465808,
+      "lfs": {
+        "sha256": "e382082577c6d01171ec29183793edbe12c6c43d6593bd05d2170962d114e001",
+        "size": 31465808,
+        "pointerSize": 133
+      }
+    },
+    {
+      "rfilename": "adapter/llm_lora/README.md",
+      "blobId": "ae34c1882d90807a07fc865fb4ee5a868c1c05a8",
+      "size": 5154
+    },
+    {
+      "rfilename": "adapter/llm_lora/adapter_config.json",
+      "blobId": "d40045f567d1f6c780a251f2ee5a40a069a143b8",
+      "size": 1308
+    },
+    {
+      "rfilename": "adapter/llm_lora/adapter_model.safetensors",
+      "blobId": "e116c7bf9a13185c74ac31483d97499798ce985d",
+      "size": 12407752,
+      "lfs": {
+        "sha256": "e36ca3ecf7c60a0dcc2f3108ab6dca82152b348390692cded8bbf31706785fdd",
+        "size": 12407752,
+        "pointerSize": 133
+      }
+    },
+    {
+      "rfilename": "adapter/llm_lora_mlx/adapter_config.json",
+      "blobId": "abead1408bd44cfc5d2219f24a2d9d6d1b18a53a",
+      "size": 349
+    },
+    {
+      "rfilename": "adapter/llm_lora_mlx/adapters.safetensors",
+      "blobId": "6ed022bf93b41d57c5fd4422c35314c5c69d1cf0",
+      "size": 24792654,
+      "lfs": {
+        "sha256": "4b466d3f3abfcb66c36e901a20fc98e72e5b414596b8cd54e17b8da457ec54fa",
+        "size": 24792654,
+        "pointerSize": 133
+      }
+    },
+    {
+      "rfilename": "assets/fig3_fdb_evolution.svg",
+      "blobId": "609380b12f974cadd22dab1250c13b7d1b39e76c",
+      "size": 9972
+    },
+    {
+      "rfilename": "assets/fig_rush_audio_frontend_7arm_ablation.svg",
+      "blobId": "8406ebcd53096022febd758d75099732aae5e1eb",
+      "size": 5925
+    },
+    {
+      "rfilename": "assets/fig_rush_projector_width_depth_law.svg",
+      "blobId": "49769d64dcb97751cda71ed846fcb9a62ed98a4b",
+      "size": 8555
+    },
+    {
+      "rfilename": "assets/fig_rush_v04_evolution_curve.svg",
+      "blobId": "43b4425a751bb322e95fdefccc1263d84bb7b843",
+      "size": 12448
+    },
+    {
+      "rfilename": "assets/fig_rush_vs_edgein_vab765.svg",
+      "blobId": "2901f154292323797304eb9d93f5b12b00de8a6c",
+      "size": 7798
+    },
+    {
+      "rfilename": "assets/pareto_core3.png",
+      "blobId": "b9e86db3f2d830734c634e0a1ef26f8c5f30c88e",
+      "size": 288602,
+      "lfs": {
+        "sha256": "0ece1e72e9c6bebb7e95fa17eba7b72d14bf8623f44446fa1ad389a293ba597e",
+        "size": 288602,
+        "pointerSize": 131
+      }
+    },
+    {
+      "rfilename": "assets/pareto_core3.svg",
+      "blobId": "018175eda3b4b4ef6a9e883ed05642828d87e1e5",
+      "size": 117589
+    },
+    {
+      "rfilename": "assets/pareto_mmsu_all22.png",
+      "blobId": "a774dce3058e6a2f4227f3fda6a26fefe5844f11",
+      "size": 326782,
+      "lfs": {
+        "sha256": "a6b3113b051eddfdac9c36b03043804d249c3b91797dc1f96b78ffd58ad90205",
+        "size": 326782,
+        "pointerSize": 131
+      }
+    },
+    {
+      "rfilename": "assets/pareto_mmsu_all22.svg",
+      "blobId": "52090e766b49c155709e1f0155469306e0fae51e",
+      "size": 126136
+    },
+    {
+      "rfilename": "assets/pareto_multiturn.png",
+      "blobId": "cf5efcf44b88fcfd97bd31da10ce4a68af85652b",
+      "size": 193960,
+      "lfs": {
+        "sha256": "552860e80f1c61d2f69b53500fee0e56de809419297b89e5b7e60507c443c9e5",
+        "size": 193960,
+        "pointerSize": 131
+      }
+    },
+    {
+      "rfilename": "assets/pareto_multiturn.svg",
+      "blobId": "07a1b946e4c5d66ca685ed3e48bdf5cbab71ed7a",
+      "size": 82132
+    },
+    {
+      "rfilename": "assets/rush_2b_evolution_scatter.svg",
+      "blobId": "6b157226a7df1f3b762137625a07502f5b60502e",
+      "size": 8745
+    },
+    {
+      "rfilename": "assets/rush_2b_v03_model_card.svg",
+      "blobId": "1acaf2f3a4ffd3334718712666c276ceb1744bbe",
+      "size": 16259
+    },
+    {
+      "rfilename": "assets/rush_2b_v19_vs_edgein_vab765.svg",
+      "blobId": "404c304f6831a468eed3cc3d3e2c6986504c6e11",
+      "size": 11089
+    },
+    {
+      "rfilename": "assets/rush_tier1_overview.svg",
+      "blobId": "2435173115cce6d2d79a04129f698a62cbb1171d",
+      "size": 12546
+    },
+    {
+      "rfilename": "bridge_v2/bridge_5m_v2.safetensors",
+      "blobId": "9d303099afc3cd06d71e3b0e133fb371fa023b6b",
+      "size": 20996524,
+      "lfs": {
+        "sha256": "c45c8b293780a949bbde343e882c72493742e3a642b134c72e26ff7a6929c1ec",
+        "size": 20996524,
+        "pointerSize": 133
+      }
+    },
+    {
+      "rfilename": "bridge_v2/rush_e2e_hidden_bridge.py",
+      "blobId": "2991dfabb44177688a6d3d24afa975c5ae70493e",
+      "size": 19446
+    },
+    {
+      "rfilename": "config.json",
+      "blobId": "bf69e57271c91729487aaa248a3f948da6926701",
+      "size": 5308
+    },
+    {
+      "rfilename": "decode_contract.json",
+      "blobId": "5aad589e11af9253a4e77ce53c183002fa3bc071",
+      "size": 457
+    },
+    {
+      "rfilename": "evals/bridge_v2_cap10_abc_whisper_report.json",
+      "blobId": "263d82ebd76cce6d490c702980544f7c2a12f212",
+      "size": 32892
+    },
+    {
+      "rfilename": "evals/fc_pt_gate_v03_ties_m1.json",
+      "blobId": "30f57772eb818aff412fdc33e8b4378d38f1bf56",
+      "size": 5141
+    },
+    {
+      "rfilename": "evals/fdb_gate_v9_l1l2_official.json",
+      "blobId": "89686360a9c8269c534ce43d9c539bc425f7bb17",
+      "size": 7808
+    },
+    {
+      "rfilename": "evals/free16_common_v10_stage10a_fkl.json",
+      "blobId": "f8f9bc3fd37f389bb1677e5735f154a838ee757d",
+      "size": 11437
+    },
+    {
+      "rfilename": "evals/free16_common_v82_fkl_unified.json",
+      "blobId": "4b6d1a7c5d9d0132094d6eb5abbf3c15be79b9e1",
+      "size": 10730
+    },
+    {
+      "rfilename": "evals/free16_male_v10_stage10a_fkl.json",
+      "blobId": "945bea85fbce09f9ee43429043bcd27cf6429229",
+      "size": 21713
+    },
+    {
+      "rfilename": "evals/free16_male_v82_fkl_unified.json",
+      "blobId": "9e4f237a5220743ee7e6c27bbea62a438f2348f5",
+      "size": 18932
+    },
+    {
+      "rfilename": "evals/gate_v8_duplex_noise_bench.json",
+      "blobId": "f495f9ac63a275ede5c9f2b314ccb81594535afb",
+      "size": 10397
+    },
+    {
+      "rfilename": "evals/gate_v8_ihbench_eval.json",
+      "blobId": "434bebbf68bc4552d0bfd0736cb7688e835f32f6",
+      "size": 11235
+    },
+    {
+      "rfilename": "evals/gate_v8_train_val_summary.json",
+      "blobId": "2df30ceb53bb7d8ef1f619bb4d636f7a193a4fa0",
+      "size": 1561
+    },
+    {
+      "rfilename": "evals/long_horizon_24_v10_stage10a_fkl.json",
+      "blobId": "41dc4fecb74157cd0795f8d6738ef2b9c987847d",
+      "size": 197350
+    },
+    {
+      "rfilename": "evals/long_horizon_24_v82_fkl.json",
+      "blobId": "49e2198332d819e447f608347aed1d48627a313f",
+      "size": 197840
+    },
+    {
+      "rfilename": "evals/mtp4_v2_serve_live_m6_evidence.json",
+      "blobId": "0fac55567bffa3f89e6e1f5abcdc54038dfaa123",
+      "size": 35930
+    },
+    {
+      "rfilename": "evals/mtp4_v2_train_eval_summary.json",
+      "blobId": "418211eac22dad941eaea834668a9fa4f613ed80",
+      "size": 1594
+    },
+    {
+      "rfilename": "evals/pure_text_zero_forgetting_evidence.json",
+      "blobId": "95e35f4a438101404707e0255e8aaeee57ab98ac",
+      "size": 1618
+    },
+    {
+      "rfilename": "evals/vb_full_core3_v03_ties_m1.json",
+      "blobId": "48eea55466eb7bd8d1f7e6f32779c19c9d655168",
+      "size": 1970
+    },
+    {
+      "rfilename": "evals/voicebench_full_core3_v10_stage10a.json",
+      "blobId": "fa6445bc7c2253d304223b5575131a63eba61632",
+      "size": 1947
+    },
+    {
+      "rfilename": "evals/voicebench_full_core3_v82_fkl.json",
+      "blobId": "5b9af6b38966f075d31763c3755f594b9974635e",
+      "size": 1943
+    },
+    {
+      "rfilename": "evals/voicebench_v10_stage10a_fkl_subset200.json",
+      "blobId": "f9c34894c880709ab1041ff666168f353501936f",
+      "size": 774
+    },
+    {
+      "rfilename": "evals/voicebench_v82_fkl_subset200.json",
+      "blobId": "c11db995e27a2e9d1911a0c844afea1844ae42fc",
+      "size": 764
+    },
+    {
+      "rfilename": "evals/volc20_edge_v10_stage10a_fkl.json",
+      "blobId": "6c33ffc05f8662c22ce59f4446f41f20e28677eb",
+      "size": 18612
+    },
+    {
+      "rfilename": "evals/volc20_edge_v82_fkl_unified.json",
+      "blobId": "be500e79dcc6b3f72d56f0608086c0a844376ef9",
+      "size": 18578
+    },
+    {
+      "rfilename": "evals/volc22_common_v10_stage10a_fkl.json",
+      "blobId": "45d3b825a2f358b4d76530b684dd95356c946dde",
+      "size": 12863
+    },
+    {
+      "rfilename": "evals/volc22_common_v82_fkl_unified.json",
+      "blobId": "50744f8e69e4b953f8ed113546ccb5859e8d72bf",
+      "size": 13203
+    },
+    {
+      "rfilename": "evals/volc42_free32_v03_ties_m1.json",
+      "blobId": "bd5129c09a49922ddc70ebc0fefcb483018af6ae",
+      "size": 47220
+    },
+    {
+      "rfilename": "gate_v8/audio_causal_gate_v8.pt",
+      "blobId": "cf2229cdf63576b8aa7a38c86a2a6cc12ebeaeed",
+      "size": 1368457,
+      "lfs": {
+        "sha256": "a52c78aa99835492166094cc91932ce7d6bc50ee413db1b230176fffc94fd583",
+        "size": 1368457,
+        "pointerSize": 132
+      }
+    },
+    {
+      "rfilename": "gate_v9/audio_causal_gate_v9.pt",
+      "blobId": "632195bf55a32220cd6b5a95b80cc49f6086dd9d",
+      "size": 1368457,
+      "lfs": {
+        "sha256": "f080bc0e969e5d6713970ed0b9554614b6d53f3efd1f2b4d18f7724df886bb4c",
+        "size": 1368457,
+        "pointerSize": 132
+      }
+    },
+    {
+      "rfilename": "gate_v9/gate_v9_arbiter.py",
+      "blobId": "e5ce3251809afa909dcee47b1a896e2df40a094d",
+      "size": 18335
+    },
+    {
+      "rfilename": "mtp4_v2/mtp4_head_core.safetensors",
+      "blobId": "0ef8a26e47bfeac8cdb42100b8bcd205e2053d73",
+      "size": 7483976,
+      "lfs": {
+        "sha256": "457a895b0226379f484e57c5c2982a9e1e4679302a8a82dbd73e04241580cedf",
+        "size": 7483976,
+        "pointerSize": 132
+      }
+    },
+    {
+      "rfilename": "mtp4_v2/shortlist_head_fp16.safetensors",
+      "blobId": "0a5cd885826a263c56284e5ca06598f3d0687c07",
+      "size": 67108968,
+      "lfs": {
+        "sha256": "cb6b93f596cd3aef3ec9c4e371b6f9755aaacd71215b997ba45d3039c5cdc95f",
+        "size": 67108968,
+        "pointerSize": 133
+      }
+    },
+    {
+      "rfilename": "mtp4_v2/shortlist_ids.npy",
+      "blobId": "65292ddfe7bd713157673da889404401b814d9c7",
+      "size": 65664,
+      "lfs": {
+        "sha256": "ec340529f7ecd38623239b74a9b74fa0b9c0d50e4517cd0d82730c1c0b8e7106",
+        "size": 65664,
+        "pointerSize": 130
+      }
+    },
+    {
+      "rfilename": "multiturn_contract.py",
+      "blobId": "16e046ad64e735e37aabc9a521bd7c533ad7805e",
+      "size": 6119
+    },
+    {
+      "rfilename": "serve_rush_omni_2b.py",
+      "blobId": "9e4b62cae6b7ff8ce23628cd51e9494145cc2ff2",
+      "size": 22186
+    },
+    {
+      "rfilename": "variants/v0.2.0-v82-fkl/audio_lora/README.md",
+      "blobId": "8123baa6f35a4858eb96d9971f1bfd7ebed4e61c",
+      "size": 5128
+    },
+    {
+      "rfilename": "variants/v0.2.0-v82-fkl/audio_lora/adapter_config.json",
+      "blobId": "ae3bdad95d11dafe65789f34ac996b993f9eb3bb",
+      "size": 1223
+    },
+    {
+      "rfilename": "variants/v0.2.0-v82-fkl/audio_lora/adapter_model.safetensors",
+      "blobId": "c733deb11686deae2a5a35bfe2519b24747e9e8a",
+      "size": 8275672,
+      "lfs": {
+        "sha256": "30ec6b2a7970e156b8da9c0ed5110c197151302e1d3357309f116e4990e6f55a",
+        "size": 8275672,
+        "pointerSize": 132
+      }
+    },
+    {
+      "rfilename": "variants/v0.2.0-v82-fkl/connector.safetensors",
+      "blobId": "34677795156037b050a8bf64de7aac1745824d03",
+      "size": 31465808,
+      "lfs": {
+        "sha256": "ba5d30e7212eae13b84e7d33b0530d6c12b32de8646510f43d643f60d058797b",
+        "size": 31465808,
+        "pointerSize": 133
+      }
+    },
+    {
+      "rfilename": "variants/v0.2.0-v82-fkl/llm_lora/README.md",
+      "blobId": "ae34c1882d90807a07fc865fb4ee5a868c1c05a8",
+      "size": 5154
+    },
+    {
+      "rfilename": "variants/v0.2.0-v82-fkl/llm_lora/adapter_config.json",
+      "blobId": "d40045f567d1f6c780a251f2ee5a40a069a143b8",
+      "size": 1308
+    },
+    {
+      "rfilename": "variants/v0.2.0-v82-fkl/llm_lora/adapter_model.safetensors",
+      "blobId": "352e448bca20bb2c362b1e860fb259caef4d8df2",
+      "size": 24794072,
+      "lfs": {
+        "sha256": "84aca7f2b81329a79a6c10596ff5fc42a68450ea3bb6e479ca22d993839995f0",
+        "size": 24794072,
+        "pointerSize": 133
+      }
+    },
+    {
+      "rfilename": "variants/v0.2.0-v82-fkl/llm_lora_mlx/adapter_config.json",
+      "blobId": "abead1408bd44cfc5d2219f24a2d9d6d1b18a53a",
+      "size": 349
+    },
+    {
+      "rfilename": "variants/v0.2.0-v82-fkl/llm_lora_mlx/adapters.safetensors",
+      "blobId": "7928fcd3d91be367e634710c1a1ad8eba3302ced",
+      "size": 24792654,
+      "lfs": {
+        "sha256": "4eae9969e8359c7d693db90cc983d1a37cef075e928714a7f2a36caf0ccbcdeb",
+        "size": 24792654,
+        "pointerSize": 133
+      }
+    },
+    {
+      "rfilename": "variants/v10-long-horizon/audio_lora/README.md",
+      "blobId": "8123baa6f35a4858eb96d9971f1bfd7ebed4e61c",
+      "size": 5128
+    },
+    {
+      "rfilename": "variants/v10-long-horizon/audio_lora/adapter_config.json",
+      "blobId": "b4315d941ea5e221819a5f7affd0cfe35500a4b2",
+      "size": 1223
+    },
+    {
+      "rfilename": "variants/v10-long-horizon/audio_lora/adapter_model.safetensors",
+      "blobId": "601c695eee4382ae7c10688dfbf2cbeb20fcb4b0",
+      "size": 8275672,
+      "lfs": {
+        "sha256": "158e70e5757d2053d3aa2ff9627a5d9818f3aedba158ed92711e240aa6029a12",
+        "size": 8275672,
+        "pointerSize": 132
+      }
+    },
+    {
+      "rfilename": "variants/v10-long-horizon/connector.safetensors",
+      "blobId": "0a293aa2352a6ef78066d06863b1cab86f95596a",
+      "size": 31465808,
+      "lfs": {
+        "sha256": "81f1d20d0c930ea74ee3b5130bfff236380e1d55d839fe928ec2c830a280df55",
+        "size": 31465808,
+        "pointerSize": 133
+      }
+    },
+    {
+      "rfilename": "variants/v10-long-horizon/llm_lora/README.md",
+      "blobId": "ae34c1882d90807a07fc865fb4ee5a868c1c05a8",
+      "size": 5154
+    },
+    {
+      "rfilename": "variants/v10-long-horizon/llm_lora/adapter_config.json",
+      "blobId": "e5c0207d3892b5c2344a8d7e5e041bc8ebeab3a8",
+      "size": 1308
+    },
+    {
+      "rfilename": "variants/v10-long-horizon/llm_lora/adapter_model.safetensors",
+      "blobId": "1076df3985fba7099fb575c9ca0c0bcd9219e4e9",
+      "size": 24794072,
+      "lfs": {
+        "sha256": "1aaa75f01cbb0ab2303bb29d7d0ce39e0aeb9f1fe789cda41a218771176ae708",
+        "size": 24794072,
+        "pointerSize": 133
+      }
+    },
+    {
+      "rfilename": "variants/v10-long-horizon/llm_lora_mlx/adapter_config.json",
+      "blobId": "abead1408bd44cfc5d2219f24a2d9d6d1b18a53a",
+      "size": 349
+    },
+    {
+      "rfilename": "variants/v10-long-horizon/llm_lora_mlx/adapters.safetensors",
+      "blobId": "8cbd33de1e1accce902f57d3dd9fee26db285751",
+      "size": 24792654,
+      "lfs": {
+        "sha256": "849ff10d847415b9b53ec0ba1bd5ce4aefa2e3142c90807f3d089f0b4b097be2",
+        "size": 24792654,
+        "pointerSize": 133
+      }
+    }
+  ],
+  "spaces": [
+    "swmt/rush"
+  ],
+  "createdAt": "2026-12-12T09:40:20.000Z",
+  "usedStorage": 348230872,
+  "hashAlgorithm": "sha1",
+  "storageVersion": 1
+}
