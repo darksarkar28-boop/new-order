@@ -1,0 +1,319 @@
+{
+  "recognizer": "faster-whisper tiny.en, CPU int8, beam 5 English, no VAD or previous-text conditioning; verified exact native speech-span WAV bytes. Diagnostic only, not human MOS.",
+  "rows": [
+    {
+      "model": "Haru-4B BF16",
+      "section": "01",
+      "wav_sha256": "c8eeb48c55336df94c69f211cb47ca6d86f7fb2ae42da659df44067ea1c13090",
+      "emitted_text": "Hi, my name is Daniel. I'm here to explain artificial intelligence in a clear and concise way. ",
+      "independent_asr": "Hi, my name is Spunil. I'm here to explain artificial intelligence again a clear and concise way.",
+      "segments": [
+        {
+          "start": 0,
+          "end": 5.4,
+          "text": " Hi, my name is Spunil. I'm here to explain artificial intelligence again a clear and concise way."
+        }
+      ],
+      "word_edits_vs_emitted_text": 2,
+      "emitted_words": 17,
+      "word_edit_ratio": 0.11764705882352941
+    },
+    {
+      "model": "Haru-4B BF16",
+      "section": "02",
+      "wav_sha256": "6ce500b1f970a503004632d34ce39add995c131cdfda2c6c7dd2c8b8b160b715",
+      "emitted_text": " Hello, my name is Michael.  I enjoy explaining new ideas clearly and naturally.  Let's explore a fascinating subject together. ",
+      "independent_asr": "Hello, my name is Michael. I enjoy explaining new ideas clearly and naturally. Let's explore a fascinating subject together.",
+      "segments": [
+        {
+          "start": 0,
+          "end": 4.8,
+          "text": " Hello, my name is Michael. I enjoy explaining new ideas clearly and naturally."
+        },
+        {
+          "start": 4.8,
+          "end": 7.4,
+          "text": " Let's explore a fascinating subject together."
+        }
+      ],
+      "word_edits_vs_emitted_text": 0,
+      "emitted_words": 19,
+      "word_edit_ratio": 0
+    },
+    {
+      "model": "Haru-4B BF16",
+      "section": "03",
+      "wav_sha256": "a7e7e4ec82799a1a0954fde3aa3829e493efbbd6c3b38a80dd82e5e67a4689e0",
+      "emitted_text": " Let me give you a practical example. ",
+      "independent_asr": "Let me give you a pretty simple example.",
+      "segments": [
+        {
+          "start": 0,
+          "end": 2,
+          "text": " Let me give you a pretty simple example."
+        }
+      ],
+      "word_edits_vs_emitted_text": 2,
+      "emitted_words": 7,
+      "word_edit_ratio": 0.2857142857142857
+    },
+    {
+      "model": "Haru-4B BF16",
+      "section": "04",
+      "wav_sha256": "b90b2211e3ff766693643bf9086c34e7548417ad8171bcbe51587311d931be7f",
+      "emitted_text": " Artificial intelligence can make mistakes because it is trained on data, not on human experiences.  Bias training data can be biased because the data comes from biased sources. ",
+      "independent_asr": "Artificial intelligence can make mistakes because it is trained on data, not on human experiences. bias training data can be biased because the data comes from bias sources.",
+      "segments": [
+        {
+          "start": 0,
+          "end": 5.76,
+          "text": " Artificial intelligence can make mistakes because it is trained on data, not on human experiences."
+        },
+        {
+          "start": 5.76,
+          "end": 9.76,
+          "text": " bias training data can be biased because the data comes from bias sources."
+        }
+      ],
+      "word_edits_vs_emitted_text": 1,
+      "emitted_words": 28,
+      "word_edit_ratio": 0.03571428571428571
+    },
+    {
+      "model": "Haru-4B BF16",
+      "section": "05",
+      "wav_sha256": "f6eeace5855ca4732469cafb09c37f68d383daf347383985d48d5d35915492f7",
+      "emitted_text": " Protecting personal information means protecting your data from misuse,  treating people fairly means treating everyone equally,  and keeping humans involved in important decisions means involving humans in decisions about important topics. ",
+      "independent_asr": "Protecting personal information means protecting your data from misuse, trading people fairly means treating everyone equally, and keeping humans involved in important decisions means involving humans and decisions about important topics.",
+      "segments": [
+        {
+          "start": 0,
+          "end": 3.84,
+          "text": " Protecting personal information means protecting your data from misuse,"
+        },
+        {
+          "start": 3.84,
+          "end": 6.96,
+          "text": " trading people fairly means treating everyone equally,"
+        },
+        {
+          "start": 6.96,
+          "end": 9.52,
+          "text": " and keeping humans involved in important decisions"
+        },
+        {
+          "start": 9.52,
+          "end": 12.96,
+          "text": " means involving humans and decisions about important topics."
+        }
+      ],
+      "word_edits_vs_emitted_text": 2,
+      "emitted_words": 31,
+      "word_edit_ratio": 0.06451612903225806
+    },
+    {
+      "model": "Haru-4B BF16",
+      "section": "06",
+      "wav_sha256": "2ba2be9f51e09e54db2c019f209a56da8bb6a92537d0d2064ce5b034eb16c426",
+      "emitted_text": " Artificial intelligence is going to change the future of work and learning, but it can also help us learn faster, create more,  and work smarter.  The important thing is how we use it responsibly.  I am excited for all the possibilities. ",
+      "independent_asr": "Artificial intelligence is going to change the future of work and learning, but it can also help us learn faster, create more, and work smarter. The important thing is how we use it responsibly. I'm excited for all the possibilities.",
+      "segments": [
+        {
+          "start": 0,
+          "end": 10.88,
+          "text": " Artificial intelligence is going to change the future of work and learning, but it can also"
+        },
+        {
+          "start": 10.88,
+          "end": 14.8,
+          "text": " help us learn faster, create more, and work smarter."
+        },
+        {
+          "start": 14.8,
+          "end": 17.48,
+          "text": " The important thing is how we use it responsibly."
+        },
+        {
+          "start": 17.48,
+          "end": 19.48,
+          "text": " I'm excited for all the possibilities."
+        }
+      ],
+      "word_edits_vs_emitted_text": 2,
+      "emitted_words": 41,
+      "word_edit_ratio": 0.04878048780487805
+    },
+    {
+      "model": "Haru-4B BF16",
+      "section": "07",
+      "wav_sha256": "e51488feff6c4f5770cc7c6007a63af0080e1eddb7dbf9fb93219aa21a3446a6",
+      "emitted_text": " AI can help us with creativity by creating new content, suggesting ideas, organizing information, or even generating visuals.  Humans can use AI to improve their creativity by brainstorming ideas or refining existing content.  The important thing is that both humans and AI work together to create something new and exciting.  Speak naturally for about 30 seconds. ",
+      "independent_asr": "AI can help us with creativity by creating new content, suggesting ideas, organizing information, or even generating visuals. Humans can use AI to improve their creativity by brainstorming ideas or refining existing content. The more things that both humans and AI work together to create something new and exciting. Speak naturally for about 30 seconds.",
+      "segments": [
+        {
+          "start": 0,
+          "end": 5.36,
+          "text": " AI can help us with creativity by creating new content, suggesting ideas, organizing information,"
+        },
+        {
+          "start": 5.36,
+          "end": 10.32,
+          "text": " or even generating visuals. Humans can use AI to improve their creativity by brainstorming"
+        },
+        {
+          "start": 10.32,
+          "end": 15.44,
+          "text": " ideas or refining existing content. The more things that both humans and AI work together"
+        },
+        {
+          "start": 15.44,
+          "end": 19.84,
+          "text": " to create something new and exciting. Speak naturally for about 30 seconds."
+        }
+      ],
+      "word_edits_vs_emitted_text": 3,
+      "emitted_words": 56,
+      "word_edit_ratio": 0.05357142857142857
+    },
+    {
+      "model": "Haru-4B BF16",
+      "section": "08",
+      "wav_sha256": "5c6e47a3298f2829dee58370c99a5471fd12d4d4e2a215f4409dc7dae2636591",
+      "emitted_text": " AI can use data from satellites, weather stations, and sensors to monitor climate change, predict climate disasters, and conserve resources.  It can analyze patterns to help scientists understand climate change more accurately. ",
+      "independent_asr": "AI can use data from satellites, weather stations, and sensors to monitor climate change, predict climate disasters, and conserve resources. It can analyze patterns to help scientists understand climate change more accurately.",
+      "segments": [
+        {
+          "start": 0,
+          "end": 16.240000000000002,
+          "text": " AI can use data from satellites, weather stations, and sensors to monitor climate change,"
+        },
+        {
+          "start": 16.240000000000002,
+          "end": 19.32,
+          "text": " predict climate disasters, and conserve resources."
+        },
+        {
+          "start": 19.32,
+          "end": 23.080000000000002,
+          "text": " It can analyze patterns to help scientists understand climate change more accurately."
+        }
+      ],
+      "word_edits_vs_emitted_text": 0,
+      "emitted_words": 32,
+      "word_edit_ratio": 0
+    },
+    {
+      "model": "Haru-4B BF16",
+      "section": "09",
+      "wav_sha256": "a6a61a9c5a3efa7dd57984d71a75fc92f09cf9a2950fd8cfb6ba2a7eba59204f",
+      "emitted_text": " A chatbot responds to questions instantly, but a search engine does not always give reliable answers.  When searching for information, it's important to check multiple resources, read reviews, and ask for context before trusting any answer.  Speak naturally for 25 seconds. ",
+      "independent_asr": "A chatbot responds to questions instantly, but a search engine does not always give reliable answers. When searching for information, it's important to check multiple resources, read reviews, and ask for context before trusting any answer. Speak naturally for 25 seconds.",
+      "segments": [
+        {
+          "start": 0,
+          "end": 5.2,
+          "text": " A chatbot responds to questions instantly, but a search engine does not always give reliable answers."
+        },
+        {
+          "start": 5.2,
+          "end": 8.72,
+          "text": " When searching for information, it's important to check multiple resources,"
+        },
+        {
+          "start": 8.72,
+          "end": 12.56,
+          "text": " read reviews, and ask for context before trusting any answer."
+        },
+        {
+          "start": 12.56,
+          "end": 14.8,
+          "text": " Speak naturally for 25 seconds."
+        }
+      ],
+      "word_edits_vs_emitted_text": 0,
+      "emitted_words": 41,
+      "word_edit_ratio": 0
+    },
+    {
+      "model": "Haru-4B BF16",
+      "section": "10",
+      "wav_sha256": "04d0d8937409a63f4f0bda5c7b1a0a0fe78d4385d43ba3f93f5f4a926332bfaf",
+      "emitted_text": " Students can learn about artificial intelligence by using free or cheap tools like YouTube videos, textbooks, or simple apps.  For example, they can create a simple app to test if a sentence is grammatically correct,  or they can design a small game to train their AI skills.  Speak naturally for about  five seconds. ",
+      "independent_asr": "Students can learn about artificial intelligence by using free or cheap tools like YouTube videos, textbooks, or simple apps. For example, they can create a simple app to test if a sentence is dramatically correct, or they can design a small game to train their AI skills. Speak naturally for about 5 seconds.",
+      "segments": [
+        {
+          "start": 0,
+          "end": 6.5,
+          "text": " Students can learn about artificial intelligence by using free or cheap tools like YouTube videos, textbooks, or simple apps."
+        },
+        {
+          "start": 6.5,
+          "end": 14.200000000000001,
+          "text": " For example, they can create a simple app to test if a sentence is dramatically correct, or they can design a small game to train their AI skills."
+        },
+        {
+          "start": 14.200000000000001,
+          "end": 17.1,
+          "text": " Speak naturally for about 5 seconds."
+        }
+      ],
+      "word_edits_vs_emitted_text": 2,
+      "emitted_words": 53,
+      "word_edit_ratio": 0.03773584905660377
+    },
+    {
+      "model": "Haru-4B BF16",
+      "section": "11",
+      "wav_sha256": "1c6f3d855a80993e0d919e7fecdbcbb2f20b78531caa33de9b4fb9ab0e204af4",
+      "emitted_text": " If AI-generated image or video appears perfectly realistic,  it should be clearly labeled as AI generated.  This is important because AI can sometimes create content that is so convincing it looks real.  Speak naturally for five seconds. ",
+      "independent_asr": "If AI-generated image or video appears perfectly realistic, it should be clearly labeled as AI-generated. This is important because AI can sometimes create content that is so convincing it looks real. Speed naturally for 5 seconds.",
+      "segments": [
+        {
+          "start": 0,
+          "end": 6.640000000000001,
+          "text": " If AI-generated image or video appears perfectly realistic, it should be clearly labeled as AI-generated."
+        },
+        {
+          "start": 6.640000000000001,
+          "end": 11.68,
+          "text": " This is important because AI can sometimes create content that is so convincing it looks real."
+        },
+        {
+          "start": 11.68,
+          "end": 13.68,
+          "text": " Speed naturally for 5 seconds."
+        }
+      ],
+      "word_edits_vs_emitted_text": 2,
+      "emitted_words": 38,
+      "word_edit_ratio": 0.05263157894736842
+    },
+    {
+      "model": "Haru-4B BF16",
+      "section": "12",
+      "wav_sha256": "179e080b7205a3fae614743c8444db7603c948c886ba7bb2eb0dd75770c29256",
+      "emitted_text": " The most important habit is to stay curious, verify important claims, and use AI responsibly.  The future of AI is exciting and we are all part of making it a better place.  Speak naturally for about  twenty five seconds. ",
+      "independent_asr": "The most important habit is to stay curious, verify important claims, and use AI responsibly. The future of AI is exciting and we are all part of making it a better place. Speak naturally for about 25 seconds.",
+      "segments": [
+        {
+          "start": 0,
+          "end": 5.5200000000000005,
+          "text": " The most important habit is to stay curious, verify important claims, and use AI responsibly."
+        },
+        {
+          "start": 5.5200000000000005,
+          "end": 9.76,
+          "text": " The future of AI is exciting and we are all part of making it a better place."
+        },
+        {
+          "start": 10.48,
+          "end": 13.44,
+          "text": " Speak naturally for about 25 seconds."
+        }
+      ],
+      "word_edits_vs_emitted_text": 2,
+      "emitted_words": 39,
+      "word_edit_ratio": 0.05128205128205128
+    }
+  ]
+}

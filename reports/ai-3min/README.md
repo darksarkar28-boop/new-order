@@ -19,9 +19,9 @@ The identical original spoken prompts ask each model to explain AI, learning fro
 
 | Model | Language | Exact spoken inputs | Native speech output |
 |---|---|---|---|
-| EdgeIn-Omni-2B | English | [Exact shared spoken inputs](inputs/README.md) | Exact checkpoint verified; retry stopped at duplicate namespace guard; no audio yet |
+| EdgeIn-Omni-2B | English | [Exact shared spoken inputs](inputs/README.md) | Final isolated exact-checkpoint retry running; namespace verified |
 | Rush M1 (compatibility, Ryan) | English | [Exact six inputs](rush-m1.md) | [~3 min excerpt (167.60s)](../../audio/speech/ai-3min/rush-m1/Rush_M1_first_four_167.60s.mp3) · [Full native (249.52s)](../../audio/speech/ai-3min/rush-m1/Rush_M1_full_249.52s.mp3) |
 | LFM2.5-Audio-1.5B Q4_0 | English | [Exact shared spoken inputs](inputs/README.md) | [~3 min excerpt (199.80s)](../../audio/speech/ai-3min/lfm25-q4_0/lfm25_first5_199.80s.mp3) · [Full native (239.24s)](../../audio/speech/ai-3min/lfm25-q4_0/LFM25_Q4_English_AI_239.24s.mp3) · [Exact input/output](lfm25-q4_0.md) |
-| Haru-4B | English | [Exact shared spoken inputs](inputs/README.md) + [male reference](inputs/male_reference.wav) | GPU setup retry stopped at verified Tokenizers version mismatch; no audio yet |
+| Haru-4B | English | [Exact 12 spoken inputs](haru-4b.md) + [male reference](inputs/male_reference.wav) | [Listen (159.87s; short of target)](../../audio/speech/ai-3min/haru/Haru_AI_English_native_speech_159.87s.mp3) · [Per-section exact output](haru-4b.md) |
 
 Unsupported target languages omitted. Speech output is the model's own native audio, not the Kokoro input voice; no padding or retiming to claim three minutes.
