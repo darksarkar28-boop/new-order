@@ -1,10 +1,9 @@
 #!/usr/bin/env bash
-# Keep Kaggle's existing CUDA torch; never install a second CUDA wheel stack.
+# Reuse the verified Kaggle system CUDA stack; no resolver ever sees torch.
 set -euo pipefail
-BASE="${1:-/kaggle/temp/paired_haru}"
+BASE="${1:-/kaggle/temp/ai_3min_gpu/haru-env-retry}"
 SYSTEM_PYTHON="${HARU_SYSTEM_PYTHON:-$(command -v python)}"
 mkdir -p "$BASE"
-# The earlier strict native Haru Kaggle load used this exact system ABI/runtime.
 "$SYSTEM_PYTHON" - <<'PY'
 import sys, torch
 assert sys.version_info[:2] == (3,13), sys.version
@@ -16,41 +15,52 @@ PY
 if [ ! -d "$BASE/src/.git" ]; then git clone https://github.com/higurashi-ai/Haru.git "$BASE/src"; fi
 git -C "$BASE/src" checkout --detach 91b2450779f1afdf1a877d7e3ff08c519ab50995
 test "$(git -C "$BASE/src" rev-parse HEAD)" = 91b2450779f1afdf1a877d7e3ff08c519ab50995
-command -v uv >/dev/null || { echo 'uv is required (Kaggle system tool)'; exit 1; }
-if [ ! -e "$BASE/venv/bin/python" ]; then uv venv --python "$SYSTEM_PYTHON" --system-site-packages "$BASE/venv"; fi
+if [ ! -e "$BASE/venv/bin/python" ]; then
+  "$SYSTEM_PYTHON" -m venv --system-site-packages "$BASE/venv"
+fi
 PY="$BASE/venv/bin/python"
 "$PY" - <<'PY'
-import torch,sys
-assert sys.version_info[:2] == (3,13)
+import sys, torch
+from importlib.metadata import version
+assert sys.version_info[:2] == (3,13), sys.version
 assert torch.__version__ == '2.11.0+cu130'
-assert not torch.__file__.startswith(sys.prefix+'/'), 'Torch is already shadowed locally'
+assert not torch.__file__.startswith(sys.prefix+'/'), 'Torch is shadowed locally'
+expected={'transformers':'5.20.2','tokenizers':'0.25.3','safetensors':'0.8.0',
+          'huggingface-hub':'1.33.0','numpy':'2.1.3','scipy':'1.17.1','soundfile':'0.14.0'}
+for name,v in expected.items():
+    actual=version(name)
+    assert actual==v, f'{name}: {actual} != {v}; refusing dependency upgrades'
+    print(name,actual)
 PY
-# Allow Haru dependency resolution without upgrades; explicitly constrain CUDA torch.
-cat > "$BASE/constraints.txt" <<'CONSTRAINTS'
-torch==2.11.0+cu130
-transformers==5.20.2
-tokenizers==0.25.3
-safetensors==0.8.0
-huggingface-hub==1.33.0
-numpy==2.1.3
-scipy==1.17.1
-soundfile==0.14.0
-sphn==0.2.2
-haru-speech==0.2.1
-CONSTRAINTS
-# Abort before installing if uv intends to add/remove/replace a system CUDA stack.
-uv pip install --python "$PY" --constraint "$BASE/constraints.txt" --dry-run "$BASE/src/haru" 2>&1 | tee "$BASE/install-plan.txt"
-if grep -E '^[[:space:]]*[+~-][[:space:]]*(torch([=[:space:]]|vision|audio)|triton([=[:space:]]|$)|nvidia-)' "$BASE/install-plan.txt"; then
-  echo 'Refusing to duplicate or alter system CUDA packages'; exit 1
+"$PY" -m pip --version
+if "$PY" -c 'from importlib.metadata import version; assert version("sphn") == "0.2.2"' 2>/dev/null; then
+  echo 'sphn 0.2.2 already available'
+else
+  # Fail if an incompatible sphn already exists. Do not rewrite the verified base.
+  if "$PY" -c 'from importlib.metadata import version; print(version("sphn"))' 2>/dev/null; then
+    echo 'Incompatible inherited sphn version'; exit 1
+  fi
+  "$PY" -m pip install --no-deps 'sphn==0.2.2'
 fi
-uv pip install --python "$PY" --constraint "$BASE/constraints.txt" "$BASE/src/haru"
+# Install the pinned official package, but resolve NONE of its runtime dependencies.
+"$PY" -m pip install --no-deps "$BASE/src/haru"
 "$PY" - <<'PY'
-import sys,torch,transformers,haru,soundfile,safetensors,tokenizers
+import sys, torch, transformers, haru, soundfile, safetensors, tokenizers
+from importlib.metadata import version, requires
+from packaging.requirements import Requirement
 from transformers.initialization import no_init_weights
-from haru import DuplexConfig,DuplexSession,HaruModel
+from haru import DuplexConfig, DuplexSession, HaruModel
 from haru.audio import prepare_reference
+from haru.models.loaders import resolve_checkpoint, weight_files
 assert torch.__version__ == '2.11.0+cu130'
 assert not torch.__file__.startswith(sys.prefix+'/'), 'Torch shadowed locally'
-print('Haru dependencies importable; system CUDA torch:',torch.__version__,torch.__file__,'Transformers:',transformers.__version__)
+assert version('haru-speech') == '0.2.1'
+assert version('sphn') == '0.2.2'
+for raw in requires('haru-speech') or []:
+    req=Requirement(raw)
+    if req.marker and not req.marker.evaluate({'extra':''}): continue
+    got=version(req.name)
+    assert req.specifier.contains(got, prereleases=True), f'{req}: installed {got}'
+print('Haru runtime imports and declared dependencies verified:',version('haru-speech'),torch.__version__,torch.__file__,transformers.__version__)
 PY
-uv pip freeze --python "$PY" > "$BASE/installed-requirements.txt"
+"$PY" -m pip freeze > "$BASE/installed-requirements.txt"
