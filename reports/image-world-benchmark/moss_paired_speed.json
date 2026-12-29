@@ -1,0 +1,232 @@
+[
+  {
+    "id": "T13",
+    "prompt": "Portrait photograph of a woman with curly hair wearing a green jacket in soft window light",
+    "source": null,
+    "community": "distilled_T13.png",
+    "base": "base_T13.png",
+    "community_seconds": 9.503138687000046,
+    "base_seconds": 124.45905846400001,
+    "ratio": 13.096626552894103
+  },
+  {
+    "id": "T14",
+    "prompt": "A brass compass beside an antique map on a walnut desk",
+    "source": null,
+    "community": "distilled_T14.png",
+    "base": "base_T14.png",
+    "community_seconds": 9.547612448999985,
+    "base_seconds": 125.461540875,
+    "ratio": 13.140619348048718
+  },
+  {
+    "id": "T15",
+    "prompt": "An empty modern library with sweeping wooden staircases and natural light",
+    "source": null,
+    "community": "distilled_T15.png",
+    "base": "base_T15.png",
+    "community_seconds": 9.50144631400002,
+    "base_seconds": 129.04158974299997,
+    "ratio": 13.581257576845127
+  },
+  {
+    "id": "T16",
+    "prompt": "A cinematic shot of two astronauts walking on a rocky moon beneath a pale planet",
+    "source": null,
+    "community": "distilled_T16.png",
+    "base": "base_T16.png",
+    "community_seconds": 9.505624118000014,
+    "base_seconds": 131.47780006,
+    "ratio": 13.831579960229162
+  },
+  {
+    "id": "T17",
+    "prompt": "A white porcelain teapot and two cups on a blue linen cloth",
+    "source": null,
+    "community": "distilled_T17.png",
+    "base": "base_T17.png",
+    "community_seconds": 9.406801083000005,
+    "base_seconds": 133.11926526999991,
+    "ratio": 14.151385162228358
+  },
+  {
+    "id": "T18",
+    "prompt": "A watercolor painting of a rainy old city alley with umbrellas",
+    "source": null,
+    "community": "distilled_T18.png",
+    "base": "base_T18.png",
+    "community_seconds": 9.502346638999995,
+    "base_seconds": 132.33957974399993,
+    "ratio": 13.927041895193064
+  },
+  {
+    "id": "T19",
+    "prompt": "A poster with the exact title \"NIGHT GARDEN\" and subtitle \"OPEN SATURDAY\"",
+    "source": null,
+    "community": "distilled_T19.png",
+    "base": "base_T19.png",
+    "community_seconds": 9.315743117000011,
+    "base_seconds": 132.02425993000008,
+    "ratio": 14.172166221401394
+  },
+  {
+    "id": "T20",
+    "prompt": "A colorful tropical fruit market with pineapples, mangoes and baskets of oranges",
+    "source": null,
+    "community": "distilled_T20.png",
+    "base": "base_T20.png",
+    "community_seconds": 9.435931246000052,
+    "base_seconds": 132.443844839,
+    "ratio": 14.036118045597645
+  },
+  {
+    "id": "I01",
+    "prompt": "A realistic blue ceramic mug on a wooden table, preserve the mug and table positions",
+    "source": "mug.png",
+    "community": "distilled_I01.png",
+    "base": "base_I01.png",
+    "community_seconds": 9.44888939499998,
+    "base_seconds": 98.77974671200013,
+    "ratio": 10.454111862529674
+  },
+  {
+    "id": "I02",
+    "prompt": "A red ceramic mug in a watercolor illustration, preserve the original composition",
+    "source": "mug.png",
+    "community": "distilled_I02.png",
+    "base": "base_I02.png",
+    "community_seconds": 9.048231909000037,
+    "base_seconds": 98.22467931000006,
+    "ratio": 10.855676589400694
+  },
+  {
+    "id": "I03",
+    "prompt": "A matte white mug beside a small plant, bright morning window light",
+    "source": "mug.png",
+    "community": "distilled_I03.png",
+    "base": "base_I03.png",
+    "community_seconds": 8.908430028999987,
+    "base_seconds": 97.124617511,
+    "ratio": 10.90255153768129
+  },
+  {
+    "id": "I04",
+    "prompt": "A sleek bright yellow sports car on a grey road, preserve side profile and road layout",
+    "source": "car.png",
+    "community": "distilled_I04.png",
+    "base": "base_I04.png",
+    "community_seconds": 8.8536335,
+    "base_seconds": 96.39390647899995,
+    "ratio": 10.887496808965487
+  },
+  {
+    "id": "I05",
+    "prompt": "A vintage dark green sports car on the same road, preserve composition",
+    "source": "car.png",
+    "community": "distilled_I05.png",
+    "base": "base_I05.png",
+    "community_seconds": 8.851301819000014,
+    "base_seconds": 95.94971750599984,
+    "ratio": 10.840181418289934
+  },
+  {
+    "id": "I06",
+    "prompt": "A detailed pencil sketch of a red sports car on the same road",
+    "source": "car.png",
+    "community": "distilled_I06.png",
+    "base": "base_I06.png",
+    "community_seconds": 8.913818718000016,
+    "base_seconds": 95.63620590599999,
+    "ratio": 10.728982597871115
+  },
+  {
+    "id": "I07",
+    "prompt": "A snow-covered mountain landscape at sunset, preserve mountain silhouette and trees",
+    "source": "mountain.png",
+    "community": "distilled_I07.png",
+    "base": "base_I07.png",
+    "community_seconds": 9.099277443000005,
+    "base_seconds": 95.0939954779999,
+    "ratio": 10.450719419612255
+  },
+  {
+    "id": "I08",
+    "prompt": "A misty green mountain landscape in spring, preserve the scene geometry",
+    "source": "mountain.png",
+    "community": "distilled_I08.png",
+    "base": "base_I08.png",
+    "community_seconds": 8.868599546999974,
+    "base_seconds": 96.09335210500012,
+    "ratio": 10.83523408580401
+  },
+  {
+    "id": "I09",
+    "prompt": "A vivid watercolor rendering of the mountain and forest scene",
+    "source": "mountain.png",
+    "community": "distilled_I09.png",
+    "base": "base_I09.png",
+    "community_seconds": 8.95133943799999,
+    "base_seconds": 95.70072678099996,
+    "ratio": 10.691218609667928
+  },
+  {
+    "id": "I10",
+    "prompt": "A photorealistic white cottage with a red roof, preserve building geometry and path",
+    "source": "house.png",
+    "community": "distilled_I10.png",
+    "base": "base_I10.png",
+    "community_seconds": 8.843183103000001,
+    "base_seconds": 95.44994814300026,
+    "ratio": 10.793618884880873
+  },
+  {
+    "id": "I11",
+    "prompt": "A cozy cottage at nighttime with warm lit windows and a starry sky",
+    "source": "house.png",
+    "community": "distilled_I11.png",
+    "base": "base_I11.png",
+    "community_seconds": 9.049300553999956,
+    "base_seconds": 95.59304071799988,
+    "ratio": 10.563583356256856
+  },
+  {
+    "id": "I12",
+    "prompt": "An architectural watercolor cottage, same roof, door, windows and path",
+    "source": "house.png",
+    "community": "distilled_I12.png",
+    "base": "base_I12.png",
+    "community_seconds": 8.90224199499994,
+    "base_seconds": 95.31438467099997,
+    "ratio": 10.70678428249137
+  },
+  {
+    "id": "I13",
+    "prompt": "A blue sphere beside a golden cube on a wooden desk, preserve object placement",
+    "source": "shapes.png",
+    "community": "distilled_I13.png",
+    "base": "base_I13.png",
+    "community_seconds": 9.289337986999954,
+    "base_seconds": 96.12667805199999,
+    "ratio": 10.348065511936946
+  },
+  {
+    "id": "I14",
+    "prompt": "A silver metallic sphere and a red cube in studio lighting, same composition",
+    "source": "shapes.png",
+    "community": "distilled_I14.png",
+    "base": "base_I14.png",
+    "community_seconds": 9.045623248000084,
+    "base_seconds": 95.35769897599994,
+    "ratio": 10.541860561911284
+  },
+  {
+    "id": "I15",
+    "prompt": "A claymation sphere and cube on the same table with soft shadows",
+    "source": "shapes.png",
+    "community": "distilled_I15.png",
+    "base": "base_I15.png",
+    "community_seconds": 8.907820689000005,
+    "base_seconds": 95.27011036799968,
+    "ratio": 10.695108679684788
+  }
+]

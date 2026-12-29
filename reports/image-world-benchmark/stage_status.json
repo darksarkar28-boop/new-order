@@ -1,0 +1,42 @@
+{
+  "moss_4step": {
+    "expected": 35,
+    "exit_code": 0,
+    "note": "35 prior native outputs restored and hash verified; no repeat inference."
+  },
+  "moss_base": {
+    "expected": 23,
+    "exit_code": 0,
+    "wall_seconds": 2415.035,
+    "log": "moss_base.log",
+    "note": "Exit code alone is not evidence of generation; see validated per-case results."
+  },
+  "sefi_turbo": {
+    "expected": 11,
+    "exit_code": 1,
+    "wall_seconds": 9.415,
+    "log": "sefi_turbo.log",
+    "note": "Exit code alone is not evidence of generation; see validated per-case results."
+  },
+  "sefi_base": {
+    "expected": 12,
+    "exit_code": 1,
+    "wall_seconds": 1.991,
+    "log": "sefi_base.log",
+    "note": "Exit code alone is not evidence of generation; see validated per-case results."
+  },
+  "flashworld": {
+    "expected": 10,
+    "exit_code": 1,
+    "wall_seconds": 2.507,
+    "log": "flashworld.log",
+    "note": "Exit code alone is not evidence of generation; see validated per-case results."
+  },
+  "seoul_world": {
+    "expected": 10,
+    "exit_code": 1,
+    "wall_seconds": 2.289,
+    "log": "seoul_world.log",
+    "note": "Exit code alone is not evidence of generation; see validated per-case results."
+  }
+}

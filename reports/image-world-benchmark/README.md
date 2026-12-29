@@ -1,31 +1,25 @@
-# Consolidated Kaggle image/world benchmark
+# Consolidated Kaggle image/world benchmark — final free-T4 run
 
-**Run started 29 Dec 2026. This is a live status page, not a final output report.** MOSS community 4-step completed **35/35**. All original PNGs and five exact input fixtures are SHA-256 verified and published. One of the 23 requested MOSS Base PNGs is independently verified and published; 22 are still unpublished.
+**29 December 2026: 58/101 actual native PNGs published and independently SHA-256 verified (100% of the 58 T4-compatible cases).** The remaining 43 cases did not generate anything because their original required hardware preflight failed. No precision substitutes or fabricated outputs.
 
-- [Single interactive Kaggle notebook](https://www.kaggle.com/code/mojamsardar/consolidated-image-and-world-model-benchmark/edit)
-- [Exact reproducible 16-cell notebook](../../reproducibility/image-world-benchmark/Consolidated_101_Kaggle.ipynb)
-- All supplied code and six pinned runners compile. MOSS and SeFi dry-run manifests verified 81 exact cases without inference.
+- [Saved Kaggle version #1, output](https://www.kaggle.com/code/mojamsardar/consolidated-image-and-world-model-benchmark/output?scriptVersionId=389993512): completed successfully as a notebook in 2451.8 seconds, with four model-specific preflight failures recorded.
+- [Original reproducible notebook](../../reproducibility/image-world-benchmark/Consolidated_101_Kaggle.ipynb)
+- [Exact 43 blocked case inputs/IDs](blocked_cases.json) (Seoul exact trajectory specification remains in the notebook; no raw street images shared).
+- [Native model stage status](stage_status.json) and [paired speed data](moss_paired_speed.json).
 
-| Model | Exact pending input cases | Selected output format | Expected GPU | Verified outputs at checkpoint |
-|---|---:|---|---|---:|
-| MOSS community merged 4-step Q4_0 | 35 (20 text + 15 image-to-image) | PNG 512×512 | T4 16GB or compatible | 35 |
-| MOSS Base UD-Q4_K_XL | 23 (8 text + 15 image-to-image) | PNG 512×512 | T4 16GB or compatible | 1 |
-| SeFi-Image 1B Turbo | 11 text-to-image | native BF16 PNG 1024×1024 | L4/A100/H100 gate | 0 |
-| SeFi-Image 1B Base | 12 text-to-image | native BF16 PNG 1024×1024 | L4/A100/H100 gate | 0 |
-| FlashWorld | 10 (5 text + 5 image) | 24 native camera views, video, Gaussian assets | native BF16 ≥24GB; ≥75GiB free RAM and ≥85GiB disk | 0 |
-| Seoul World Model v1 | 10 official sample trajectories | guarded native video | H100 80GB; authorized Cosmos Guardrail1 | 0 |
-| Total | 101 | | | 36 |
+| Model | Requested | Verified | Remaining | Result / required hardware |
+|---|---:|---:|---:|---|
+| MOSS community merged 4-step Q4_0 | 35 | 35 | 0 | T4 completed earlier; restored SHA-verified |
+| MOSS Base UD-Q4_K_XL | 23 | 23 | 0 | T4 completed; T13 preserved and 22 new PNGs |
+| SeFi-Image 1B Turbo | 11 | 0 | 11 | 9.31 GiB available normal RAM; needs >=10 GiB plus native BF16 GPU and authorized checkpoint |
+| SeFi-Image 1B Base | 12 | 0 | 12 | 9.16 GiB available normal RAM; needs >=10 GiB plus native BF16 GPU and authorized checkpoint |
+| FlashWorld | 10 | 0 | 10 | T4 cc7.5 native BF16 false; requires >=24GB native BF16 GPU, >=75GiB RAM and >=85GiB disk |
+| Seoul World Model v1 | 10 | 0 | 10 | H100 80GB native BF16 and authorized mandatory Cosmos Guardrail1 required |
+| **Total** | **101** | **58** | **43** | **All free-T4-compatible work complete** |
 
-The available Kaggle accelerator menu shows T4 ×2, TPU v5e-8, and None. T4 ×2 was used for both MOSS runs. It is compatible with the MOSS route subject to real RAM/disk and runtime checks. It cannot satisfy the exact SeFi, FlashWorld or Seoul native hardware gates; the other 43 cases are expected to block. No precision substitution, gate bypass, paid GPU, or fictional result is permitted.
+The notebook ran with two Tesla T4s (15,360 MiB per device). The Base runner took 2415.035s including 52.125s setup; it restored T13 and generated every remaining case, without substituting a model or modifying the original generation settings. Downloaded saved-output ZIP passed CRC verification; every Base PNG was decoded as 512×512 RGB and checked against its recorded SHA-256, exact prompt, checkpoint hash, canonical source image hash when present, and original T13 record. T14/T15 differed in hash from earlier unsaved interactive runs despite the pinned configuration; the saved-run files and hashes are authoritative, not the lost files. Deterministic byte-for-byte reproduction across separate sessions is not established.
 
-**Latest checkpoint (29 Dec, 16:49 IST):** the replacement interactive GPU session restored all 36 verified images and logged another Base T14 completion with the same SHA-256 as the prior attempt. T14/T15 have appeared in notebook logs but their PNG files have not been independently recovered. The working directory remains inaccessible during reconnects. The verified count stays at 36/101 (36/58 T4-compatible cases). No additional completed image is claimed.
-
-**17:18 IST:** Kaggle shows the replacement interactive runtime is off, with no recoverable files shown in the working directory. The 36 verified GitHub PNGs remain intact. At that checkpoint, the 22 remaining Base cases were paused.
-
-**18:19 IST:** after the user requested resumption, the same notebook was submitted as Kaggle version #1 (`Resume MOSS Base 22 - exact checkpoints`) using free T4 ×2 in Save & Run All mode. The status is Queued, not yet confirmed running. The recovery cell restores the 36 published PNGs by SHA-256, skips all previously completed community cases, uses the exact Base runner with disposable model cache under `/kaggle/temp`, and retains all original hardware checks. Existing evidence is preserved; no new PNG is claimed until downloaded and verified.
-
-Final evidence will list actual prompt/source input, output file, measured wall time, SHA-256 and error per case. Original guarded Seoul outputs require visual review before any publication; raw street samples are not shared.
-
+**Speed winner: MOSS community 4-step** across every one of the 23 matched cases, median community 9.049s vs Base 96.394s (median per-case 10.84×). Timings include model load. No absolute visual quality winner has been established: the checkpoints, quantization, and sampling settings differ; paired human review is the next test.
 
 ## MOSS community merged 4-step — final 35/35 native PNGs
 
@@ -69,13 +63,63 @@ Exact model checkpoint SHA-256: `f23faecd6fe0ddb3e6fedb7dd31f760c5c67f917b5078e8
 | I14 | A silver metallic sphere and a red cube in studio lighting, same composition | [shapes.png](inputs/shapes.png) | [distilled_I14.png](outputs/moss_4step/distilled_I14.png) | 9.046 | `ad4a30d045edf275c2951a5cc813febc0048fd709a56c9d6da97718895cc1c55` |
 | I15 | A claymation sphere and cube on the same table with soft shadows | [shapes.png](inputs/shapes.png) | [distilled_I15.png](outputs/moss_4step/distilled_I15.png) | 8.908 | `86d6b0792f641699878fe4ee878bbc5346a2570e48a7b5fe44ca5f88ee6efd24` |
 
-## MOSS Base — 1/23 verified
+## MOSS Base — final 23/23 verified
 
-Checkpoint SHA-256 `0274efa9945413c456c9c3ec2ed9989e13c57a3241c513889e1a03f591004354`; 50 Euler steps, CFG 3.0, seed 42, 512×512. [Full metrics](moss_base_checkpoint.json).
+Checkpoint SHA-256 `0274efa9945413c456c9c3ec2ed9989e13c57a3241c513889e1a03f591004354`; 50 Euler steps, CFG 3.0, seed 42, 512×512, img2img strength 0.55. [Full measured metrics](moss_base_checkpoint.json). Each wall time includes model load.
 
-| Case | Exact input | Actual native PNG | Wall seconds | SHA-256 |
-|---|---|---|---:|---|
-| T13 | Portrait photograph of a woman with curly hair wearing a green jacket in soft window light | [base_T13.png](outputs/moss_base/base_T13.png) | 124.459 | `4d88e2b47b75473f648063482de6944aca8f226d9085205e30c69e12d177627d` |
+| Case | Exact prompt | Source image | Actual native output | Wall seconds | SHA-256 |
+|---|---|---|---|---:|---|
+| T13 | Portrait photograph of a woman with curly hair wearing a green jacket in soft window light | Text only | [base_T13.png](outputs/moss_base/base_T13.png) | 124.459 | `4d88e2b47b75473f648063482de6944aca8f226d9085205e30c69e12d177627d` |
+| T14 | A brass compass beside an antique map on a walnut desk | Text only | [base_T14.png](outputs/moss_base/base_T14.png) | 125.462 | `ad27e614adbdbf4379d2137f5ef20167e904f1dfde491280e2c5f84f1aeadf30` |
+| T15 | An empty modern library with sweeping wooden staircases and natural light | Text only | [base_T15.png](outputs/moss_base/base_T15.png) | 129.042 | `d6fd816144f7a462e1ab9babbe78ce84b7717296e5fcefe24e16e8b77be9a7d2` |
+| T16 | A cinematic shot of two astronauts walking on a rocky moon beneath a pale planet | Text only | [base_T16.png](outputs/moss_base/base_T16.png) | 131.478 | `c0c52383fe9fbcd3a21457396fa14b6d078d4da8a7159e5c38629180f6fe81eb` |
+| T17 | A white porcelain teapot and two cups on a blue linen cloth | Text only | [base_T17.png](outputs/moss_base/base_T17.png) | 133.119 | `d4146ce5259e2186b5876c3dcc1473a9a97fbfbe6eef94e32fd24645fbed17aa` |
+| T18 | A watercolor painting of a rainy old city alley with umbrellas | Text only | [base_T18.png](outputs/moss_base/base_T18.png) | 132.340 | `7cc794bd2fc7ad196068645fb19027ead4f024a1f94e48c838e62030cdb19b14` |
+| T19 | A poster with the exact title "NIGHT GARDEN" and subtitle "OPEN SATURDAY" | Text only | [base_T19.png](outputs/moss_base/base_T19.png) | 132.024 | `26e534dd607ea066e80d66d3b0c622796ae8f24ecd90c9b6a19986496672fc30` |
+| T20 | A colorful tropical fruit market with pineapples, mangoes and baskets of oranges | Text only | [base_T20.png](outputs/moss_base/base_T20.png) | 132.444 | `f92b9e846f9c8f2e1266dc6af67386298ffa220b3d29fdf2b50ec309115811e5` |
+| I01 | A realistic blue ceramic mug on a wooden table, preserve the mug and table positions | [mug.png](inputs/mug.png) | [base_I01.png](outputs/moss_base/base_I01.png) | 98.780 | `0566e9eee23122648bed925a4292b71f5f7d616d894087af764054653ca5bb43` |
+| I02 | A red ceramic mug in a watercolor illustration, preserve the original composition | [mug.png](inputs/mug.png) | [base_I02.png](outputs/moss_base/base_I02.png) | 98.225 | `1ca7ed814edc51f3191d2619a9ddaa5e10a0877e76a3db6c49bb32e2a8c34aeb` |
+| I03 | A matte white mug beside a small plant, bright morning window light | [mug.png](inputs/mug.png) | [base_I03.png](outputs/moss_base/base_I03.png) | 97.125 | `2103587428c3beb0b237ee7a55907253589a5ae92c07f0c0e82032ccf63bd48a` |
+| I04 | A sleek bright yellow sports car on a grey road, preserve side profile and road layout | [car.png](inputs/car.png) | [base_I04.png](outputs/moss_base/base_I04.png) | 96.394 | `eb3a49a932f53a6b0ece52a7e6247b78cea085930b92dccb459c02085d3e21e5` |
+| I05 | A vintage dark green sports car on the same road, preserve composition | [car.png](inputs/car.png) | [base_I05.png](outputs/moss_base/base_I05.png) | 95.950 | `74ce6b61f7f9225e6c3fac0e7995a54d2204f043c15827ee313e6ff9441dbf9b` |
+| I06 | A detailed pencil sketch of a red sports car on the same road | [car.png](inputs/car.png) | [base_I06.png](outputs/moss_base/base_I06.png) | 95.636 | `eb63160e07e72ab9b768d1825fc69cde9e9675ba58f2ecfff48fae73b2230507` |
+| I07 | A snow-covered mountain landscape at sunset, preserve mountain silhouette and trees | [mountain.png](inputs/mountain.png) | [base_I07.png](outputs/moss_base/base_I07.png) | 95.094 | `32b113dc20dfc1205f68a8b695f8bfffcf65fb335fd73891cc6596810cb96732` |
+| I08 | A misty green mountain landscape in spring, preserve the scene geometry | [mountain.png](inputs/mountain.png) | [base_I08.png](outputs/moss_base/base_I08.png) | 96.093 | `8472e3fd1eb6560cc58493c3b8f4224a54f278ab695e0726143c5e1bd382dfe5` |
+| I09 | A vivid watercolor rendering of the mountain and forest scene | [mountain.png](inputs/mountain.png) | [base_I09.png](outputs/moss_base/base_I09.png) | 95.701 | `6091e83941d56cfc69f4e05c6f6d63f994f02a6e13be66e19ca3277b5b6d92b2` |
+| I10 | A photorealistic white cottage with a red roof, preserve building geometry and path | [house.png](inputs/house.png) | [base_I10.png](outputs/moss_base/base_I10.png) | 95.450 | `646d5f49640b275e8f747082e74b0ee71d6dcd6beebdc37a73718f1cbe6c196d` |
+| I11 | A cozy cottage at nighttime with warm lit windows and a starry sky | [house.png](inputs/house.png) | [base_I11.png](outputs/moss_base/base_I11.png) | 95.593 | `b56a7e41e28b66fe3b356757267dc9c360ee785411247b360eaec22d9358b660` |
+| I12 | An architectural watercolor cottage, same roof, door, windows and path | [house.png](inputs/house.png) | [base_I12.png](outputs/moss_base/base_I12.png) | 95.314 | `298bd238b2aebc98ae852815d78ac1dc4fe1f5349e0c548707df6e986c53e4c9` |
+| I13 | A blue sphere beside a golden cube on a wooden desk, preserve object placement | [shapes.png](inputs/shapes.png) | [base_I13.png](outputs/moss_base/base_I13.png) | 96.127 | `a37a9ac1a891abb758eabbe410225dc295d293a3554ffaec7d152e8b9f18ae49` |
+| I14 | A silver metallic sphere and a red cube in studio lighting, same composition | [shapes.png](inputs/shapes.png) | [base_I14.png](outputs/moss_base/base_I14.png) | 95.358 | `5daa3d0ef7481b877772ad7f5fa161abd2e0f71fd2c01b19c24de6ee9e44154a` |
+| I15 | A claymation sphere and cube on the same table with soft shadows | [shapes.png](inputs/shapes.png) | [base_I15.png](outputs/moss_base/base_I15.png) | 95.270 | `00863a51ec70dc430c5bfb598171c8a1a2efdaf9c6400287d1e7b331ad1870fc` |
+
+## All 23 matched inputs — compare the exact outputs
+
+| Case | Community native PNG | Base native PNG | Speed ratio |
+|---|---|---|---:|
+| T13 | [distilled_T13.png](outputs/moss_4step/distilled_T13.png) | [base_T13.png](outputs/moss_base/base_T13.png) | 13.10× |
+| T14 | [distilled_T14.png](outputs/moss_4step/distilled_T14.png) | [base_T14.png](outputs/moss_base/base_T14.png) | 13.14× |
+| T15 | [distilled_T15.png](outputs/moss_4step/distilled_T15.png) | [base_T15.png](outputs/moss_base/base_T15.png) | 13.58× |
+| T16 | [distilled_T16.png](outputs/moss_4step/distilled_T16.png) | [base_T16.png](outputs/moss_base/base_T16.png) | 13.83× |
+| T17 | [distilled_T17.png](outputs/moss_4step/distilled_T17.png) | [base_T17.png](outputs/moss_base/base_T17.png) | 14.15× |
+| T18 | [distilled_T18.png](outputs/moss_4step/distilled_T18.png) | [base_T18.png](outputs/moss_base/base_T18.png) | 13.93× |
+| T19 | [distilled_T19.png](outputs/moss_4step/distilled_T19.png) | [base_T19.png](outputs/moss_base/base_T19.png) | 14.17× |
+| T20 | [distilled_T20.png](outputs/moss_4step/distilled_T20.png) | [base_T20.png](outputs/moss_base/base_T20.png) | 14.04× |
+| I01 | [distilled_I01.png](outputs/moss_4step/distilled_I01.png) | [base_I01.png](outputs/moss_base/base_I01.png) | 10.45× |
+| I02 | [distilled_I02.png](outputs/moss_4step/distilled_I02.png) | [base_I02.png](outputs/moss_base/base_I02.png) | 10.86× |
+| I03 | [distilled_I03.png](outputs/moss_4step/distilled_I03.png) | [base_I03.png](outputs/moss_base/base_I03.png) | 10.90× |
+| I04 | [distilled_I04.png](outputs/moss_4step/distilled_I04.png) | [base_I04.png](outputs/moss_base/base_I04.png) | 10.89× |
+| I05 | [distilled_I05.png](outputs/moss_4step/distilled_I05.png) | [base_I05.png](outputs/moss_base/base_I05.png) | 10.84× |
+| I06 | [distilled_I06.png](outputs/moss_4step/distilled_I06.png) | [base_I06.png](outputs/moss_base/base_I06.png) | 10.73× |
+| I07 | [distilled_I07.png](outputs/moss_4step/distilled_I07.png) | [base_I07.png](outputs/moss_base/base_I07.png) | 10.45× |
+| I08 | [distilled_I08.png](outputs/moss_4step/distilled_I08.png) | [base_I08.png](outputs/moss_base/base_I08.png) | 10.84× |
+| I09 | [distilled_I09.png](outputs/moss_4step/distilled_I09.png) | [base_I09.png](outputs/moss_base/base_I09.png) | 10.69× |
+| I10 | [distilled_I10.png](outputs/moss_4step/distilled_I10.png) | [base_I10.png](outputs/moss_base/base_I10.png) | 10.79× |
+| I11 | [distilled_I11.png](outputs/moss_4step/distilled_I11.png) | [base_I11.png](outputs/moss_base/base_I11.png) | 10.56× |
+| I12 | [distilled_I12.png](outputs/moss_4step/distilled_I12.png) | [base_I12.png](outputs/moss_base/base_I12.png) | 10.71× |
+| I13 | [distilled_I13.png](outputs/moss_4step/distilled_I13.png) | [base_I13.png](outputs/moss_base/base_I13.png) | 10.35× |
+| I14 | [distilled_I14.png](outputs/moss_4step/distilled_I14.png) | [base_I14.png](outputs/moss_base/base_I14.png) | 10.54× |
+| I15 | [distilled_I15.png](outputs/moss_4step/distilled_I15.png) | [base_I15.png](outputs/moss_base/base_I15.png) | 10.70× |
 
 ## Matched verified example: T13
 
