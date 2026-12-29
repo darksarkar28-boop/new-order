@@ -20,7 +20,9 @@ The available Kaggle accelerator menu shows T4 ×2, TPU v5e-8, and None. T4 ×2 
 
 **Latest checkpoint (29 Dec, 16:49 IST):** the replacement interactive GPU session restored all 36 verified images and logged another Base T14 completion with the same SHA-256 as the prior attempt. T14/T15 have appeared in notebook logs but their PNG files have not been independently recovered. The working directory remains inaccessible during reconnects. The verified count stays at 36/101 (36/58 T4-compatible cases). No additional completed image is claimed.
 
-**17:18 IST:** Kaggle shows the replacement interactive runtime is off, with no recoverable files shown in the working directory. The 36 verified GitHub PNGs remain intact. The remaining 22 Base cases are paused pending a decision on restarting interactively or using the same notebook's free background execution. No GPU is currently running.
+**17:18 IST:** Kaggle shows the replacement interactive runtime is off, with no recoverable files shown in the working directory. The 36 verified GitHub PNGs remain intact. At that checkpoint, the 22 remaining Base cases were paused.
+
+**18:19 IST:** after the user requested resumption, the same notebook was submitted as Kaggle version #1 (`Resume MOSS Base 22 - exact checkpoints`) using free T4 ×2 in Save & Run All mode. The status is Queued, not yet confirmed running. The recovery cell restores the 36 published PNGs by SHA-256, skips all previously completed community cases, uses the exact Base runner with disposable model cache under `/kaggle/temp`, and retains all original hardware checks. Existing evidence is preserved; no new PNG is claimed until downloaded and verified.
 
 Final evidence will list actual prompt/source input, output file, measured wall time, SHA-256 and error per case. Original guarded Seoul outputs require visual review before any publication; raw street samples are not shared.
 
