@@ -1,6 +1,6 @@
 # Consolidated Kaggle image/world benchmark
 
-**Run started 29 Dec 2026. This is a live status page, not a final output report.** MOSS community 4-step completed **35/35**. All original PNGs and five exact input fixtures are SHA-256 verified and published. The 23 remaining MOSS Base cases have been launched on the same T4 session.
+**Run started 29 Dec 2026. This is a live status page, not a final output report.** MOSS community 4-step completed **35/35**. All original PNGs and five exact input fixtures are SHA-256 verified and published. The 23 remaining MOSS Base cases are running on the same T4 session; first native Base image verified.
 
 - [Single interactive Kaggle notebook](https://www.kaggle.com/code/mojamsardar/consolidated-image-and-world-model-benchmark/edit)
 - [Exact reproducible 16-cell notebook](../../reproducibility/image-world-benchmark/Consolidated_101_Kaggle.ipynb)
@@ -9,12 +9,12 @@
 | Model | Exact pending input cases | Selected output format | Expected GPU | Verified outputs at checkpoint |
 |---|---:|---|---|---:|
 | MOSS community merged 4-step Q4_0 | 35 (20 text + 15 image-to-image) | PNG 512×512 | T4 16GB or compatible | 35 |
-| MOSS Base UD-Q4_K_XL | 23 (8 text + 15 image-to-image) | PNG 512×512 | T4 16GB or compatible | 0 |
+| MOSS Base UD-Q4_K_XL | 23 (8 text + 15 image-to-image) | PNG 512×512 | T4 16GB or compatible | 1 |
 | SeFi-Image 1B Turbo | 11 text-to-image | native BF16 PNG 1024×1024 | L4/A100/H100 gate | 0 |
 | SeFi-Image 1B Base | 12 text-to-image | native BF16 PNG 1024×1024 | L4/A100/H100 gate | 0 |
 | FlashWorld | 10 (5 text + 5 image) | 24 native camera views, video, Gaussian assets | native BF16 ≥24GB; ≥75GiB free RAM and ≥85GiB disk | 0 |
 | Seoul World Model v1 | 10 official sample trajectories | guarded native video | H100 80GB; authorized Cosmos Guardrail1 | 0 |
-| Total | 101 | | | 35 |
+| Total | 101 | | | 36 |
 
 The available Kaggle accelerator menu shows T4 ×2, TPU v5e-8, and None. T4 ×2 is selected and **interactive Run All has been started**. It is compatible with the MOSS route subject to real RAM/disk and runtime checks. It cannot satisfy the exact SeFi, FlashWorld or Seoul native hardware gates; the other 43 cases are expected to block. No precision substitution, gate bypass, paid GPU, or fictional result is permitted.
 
@@ -62,3 +62,11 @@ Exact model checkpoint SHA-256: `f23faecd6fe0ddb3e6fedb7dd31f760c5c67f917b5078e8
 | I13 | A blue sphere beside a golden cube on a wooden desk, preserve object placement | [shapes.png](inputs/shapes.png) | [distilled_I13.png](outputs/moss_4step/distilled_I13.png) | 9.289 | `c00832a1c1e1dc26f7cd75b868e9b960f0ab16792a8c2e3251001bf43ea9c94c` |
 | I14 | A silver metallic sphere and a red cube in studio lighting, same composition | [shapes.png](inputs/shapes.png) | [distilled_I14.png](outputs/moss_4step/distilled_I14.png) | 9.046 | `ad4a30d045edf275c2951a5cc813febc0048fd709a56c9d6da97718895cc1c55` |
 | I15 | A claymation sphere and cube on the same table with soft shadows | [shapes.png](inputs/shapes.png) | [distilled_I15.png](outputs/moss_4step/distilled_I15.png) | 8.908 | `86d6b0792f641699878fe4ee878bbc5346a2570e48a7b5fe44ca5f88ee6efd24` |
+
+## MOSS Base — running (1/23 verified)
+
+Checkpoint SHA-256 `0274efa9945413c456c9c3ec2ed9989e13c57a3241c513889e1a03f591004354`; 50 Euler steps, CFG 3.0, seed 42, 512×512. [Full metrics](moss_base_checkpoint.json).
+
+| Case | Exact input | Actual native PNG | Wall seconds | SHA-256 |
+|---|---|---|---:|---|
+| T13 | Portrait photograph of a woman with curly hair wearing a green jacket in soft window light | [base_T13.png](outputs/moss_base/base_T13.png) | 124.459 | `4d88e2b47b75473f648063482de6944aca8f226d9085205e30c69e12d177627d` |

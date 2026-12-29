@@ -1,0 +1,24 @@
+[
+  {
+    "variant": "base",
+    "id": "T13",
+    "task": "txt2img",
+    "prompt": "Portrait photograph of a woman with curly hair wearing a green jacket in soft window light",
+    "sft_baseline_sha256": "a9eb3eec2df015238a6aef66468fd52951524792e62a173cfdc8c4e4abfad78f",
+    "input_sha256": null,
+    "width": 512,
+    "height": 512,
+    "seed": 42,
+    "steps": 50,
+    "cfg": 3,
+    "sampler": "euler",
+    "gpu": "Tesla T4, 15360 MiB, 7.5\nTesla T4, 15360 MiB, 7.5",
+    "checkpoint_sha": "0274efa9945413c456c9c3ec2ed9989e13c57a3241c513889e1a03f591004354",
+    "status": "complete",
+    "png": "base_T13.png",
+    "returncode": 0,
+    "output_mode": "RGB",
+    "sha256": "4d88e2b47b75473f648063482de6944aca8f226d9085205e30c69e12d177627d",
+    "wall_seconds_including_model_load": 124.45905846400001
+  }
+]
