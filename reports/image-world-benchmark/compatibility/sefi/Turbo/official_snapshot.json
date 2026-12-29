@@ -1,0 +1,181 @@
+{
+  "repo": "SeFi-Image/SeFi-Image-1B-turbo",
+  "revision": "88acf40938448963a43765d6f3533a8b289d79c4",
+  "files": [
+    {
+      "path": ".gitattributes",
+      "size_bytes": 346,
+      "sha256": "6d204532ea26a540ef5b650c43276dae7d91d1d51a643b671ae3382d859f6ac4",
+      "verified_author_lfs": false
+    },
+    {
+      "path": "Qwen3-VL-2B-Instruct/.gitattributes",
+      "size_bytes": 1519,
+      "sha256": "11ad7efa24975ee4b0c3c3a38ed18737f0658a5f75a0a96787b576a78a023361",
+      "verified_author_lfs": false
+    },
+    {
+      "path": "Qwen3-VL-2B-Instruct/README.md",
+      "size_bytes": 7136,
+      "sha256": "5fc5be1ca9a3910399bd6239ee5086ab5d82a2a59c5d2b00e887a8835cc110e4",
+      "verified_author_lfs": false
+    },
+    {
+      "path": "Qwen3-VL-2B-Instruct/chat_template.json",
+      "size_bytes": 5502,
+      "sha256": "6f8a6a55027e3da5160105556cda5dd69f6423f1c32645f6730d32de7773d0c4",
+      "verified_author_lfs": false
+    },
+    {
+      "path": "Qwen3-VL-2B-Instruct/config.json",
+      "size_bytes": 1505,
+      "sha256": "bec4b3d446efa05807365c9e1cec03ac590836879d02f3a6da879971154bdd3b",
+      "verified_author_lfs": false
+    },
+    {
+      "path": "Qwen3-VL-2B-Instruct/generation_config.json",
+      "size_bytes": 269,
+      "sha256": "1e241830b48b397cb0900101421df5450baddc7adf01e5fc86b5615865f3bae4",
+      "verified_author_lfs": false
+    },
+    {
+      "path": "Qwen3-VL-2B-Instruct/merges.txt",
+      "size_bytes": 1671839,
+      "sha256": "599bab54075088774b1733fde865d5bd747cbcc7a547c5bc12610e874e26f5e3",
+      "verified_author_lfs": false
+    },
+    {
+      "path": "Qwen3-VL-2B-Instruct/model.safetensors",
+      "size_bytes": 4255140312,
+      "sha256": "7de1838c87a5349b016c26a1c3f7d2bc400a3d485f95ef39a7059ffd734977a0",
+      "verified_author_lfs": true
+    },
+    {
+      "path": "Qwen3-VL-2B-Instruct/preprocessor_config.json",
+      "size_bytes": 390,
+      "sha256": "27225450ac9c6529872ee1924fcb0962ff5634834f817040f444118116f4e516",
+      "verified_author_lfs": false
+    },
+    {
+      "path": "Qwen3-VL-2B-Instruct/tokenizer.json",
+      "size_bytes": 7032403,
+      "sha256": "a5d85b6dcc535e6b93115a9ef287e6132fdbf30270da6218194ba742261173c7",
+      "verified_author_lfs": false
+    },
+    {
+      "path": "Qwen3-VL-2B-Instruct/tokenizer_config.json",
+      "size_bytes": 10868,
+      "sha256": "c2da771801886ad9ae98181793ffd3dfb7f1af30f6f7c6a4e15d7dbba52e2399",
+      "verified_author_lfs": false
+    },
+    {
+      "path": "Qwen3-VL-2B-Instruct/video_preprocessor_config.json",
+      "size_bytes": 385,
+      "sha256": "7768af27c1fafa9cc9011c1dc20067e03f8915e03b63504550e11d5066986d13",
+      "verified_author_lfs": false
+    },
+    {
+      "path": "Qwen3-VL-2B-Instruct/vocab.json",
+      "size_bytes": 2776833,
+      "sha256": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910",
+      "verified_author_lfs": false
+    },
+    {
+      "path": "README.md",
+      "size_bytes": 6413,
+      "sha256": "37744d1e5b4b5adf51c86d30dff4c47f3df62af40ae04d9c021f2ce8ed740aed",
+      "verified_author_lfs": false
+    },
+    {
+      "path": "assets/icon_semantic.png",
+      "size_bytes": 4419,
+      "sha256": "6f17801940d50a6dd075afc77254562db31c65a71db4b6bf250a794ec710e15e",
+      "verified_author_lfs": false
+    },
+    {
+      "path": "assets/icon_speed.png",
+      "size_bytes": 4590,
+      "sha256": "4742039dd355cba73a591f35abda0b105dd416c8edb2434617fd9b461d9202b8",
+      "verified_author_lfs": false
+    },
+    {
+      "path": "assets/icon_tradeoff.png",
+      "size_bytes": 4848,
+      "sha256": "af8ba23f16851c9ead13e064a742368d528c72e78b77d6dfa493c81cd9039eda",
+      "verified_author_lfs": false
+    },
+    {
+      "path": "assets/performance_overview.png",
+      "size_bytes": 388449,
+      "sha256": "d325e0f07d5d681f6ac72f3fbac7ad2dfa27884e5c326831589df36160dda11b",
+      "verified_author_lfs": true
+    },
+    {
+      "path": "assets/teaser_canvas.jpg",
+      "size_bytes": 849753,
+      "sha256": "e790e6cc0348438891dd215a8f37d30f75847e229fb633a0f32ba680ef132d68",
+      "verified_author_lfs": true
+    },
+    {
+      "path": "assets/teaser_canvas_2.png",
+      "size_bytes": 11957264,
+      "sha256": "369e3473be475f3314af99f6e0900998ee388b08257cead98e106ff59585de60",
+      "verified_author_lfs": true
+    },
+    {
+      "path": "model_index.json",
+      "size_bytes": 382,
+      "sha256": "72edb8d8ca057fb42e3c38e5eb90661b95690968a210030fbe2b34a305cfa69a",
+      "verified_author_lfs": false
+    },
+    {
+      "path": "scheduler/scheduler_config.json",
+      "size_bytes": 486,
+      "sha256": "067afb012cef64553a763447d1efd93daeffcc0123ca7e25b09f8de20b90762e",
+      "verified_author_lfs": false
+    },
+    {
+      "path": "sefi_config.yaml",
+      "size_bytes": 516,
+      "sha256": "b3f8fa9fa41c2e35668f3342edc067deadb891f5b174e0bb99b5db690faf78e6",
+      "verified_author_lfs": false
+    },
+    {
+      "path": "transformer/config.json",
+      "size_bytes": 531,
+      "sha256": "c8a88c1433f24e52c01f46766c9f519e76d91d1c00bfb43fe0db2e4ed3c84d70",
+      "verified_author_lfs": false
+    },
+    {
+      "path": "transformer/diffusion_pytorch_model-00001-of-00002.safetensors",
+      "size_bytes": 1980323248,
+      "sha256": "6a6d7ad2c56db5bd2cb584a9b69eda647d0033d641254b7b7c008026b34a5d8d",
+      "verified_author_lfs": true
+    },
+    {
+      "path": "transformer/diffusion_pytorch_model-00002-of-00002.safetensors",
+      "size_bytes": 374935664,
+      "sha256": "cd6e320e32b77620d94b948cff66b800c1788e7bd143e31884cb8b12361b3622",
+      "verified_author_lfs": true
+    },
+    {
+      "path": "transformer/diffusion_pytorch_model.safetensors.index.json",
+      "size_bytes": 14306,
+      "sha256": "07aa8dd0a294673ffa820fa199de671a477f2b95a37500b7ee2cede12e03b42d",
+      "verified_author_lfs": false
+    },
+    {
+      "path": "vae/config.json",
+      "size_bytes": 823,
+      "sha256": "95a2592fc54e9a2201dd25b757dd901ea12fc122ab0476e2de86d3e73f44740c",
+      "verified_author_lfs": false
+    },
+    {
+      "path": "vae/diffusion_pytorch_model.safetensors",
+      "size_bytes": 168120878,
+      "sha256": "16c5b4578ddf1e788b6f5407b023f01deb021d49e4515a73e6cc07d67b9d5e1a",
+      "verified_author_lfs": true
+    }
+  ],
+  "download_verify_seconds": 45.84903373200004
+}
