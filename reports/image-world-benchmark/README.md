@@ -1,4 +1,20 @@
-# Consolidated Kaggle image/world benchmark — final free-T4 run
+# Consolidated Kaggle image/world benchmark — 91/101 verified
+
+**30 December 2026 update:** 91 of 101 requested cases have independently verified native outputs. The original 58 MOSS images are unchanged; 23 SeFi images and 10 FlashWorld scenes were subsequently recovered from interactive dual-T4 compatibility tests. Only Seoul's 10 cases are blocked. Results below distinguish original compute from experimental compatibility, not model substitutions.
+
+| Model | Requested | Verified | Remaining | Exact input/output evidence |
+|---|---:|---:|---:|---|
+| MOSS community 4-step Q4_0 | 35 | 35 | 0 | [Original inputs and outputs](#moss-community-merged-4-step--final-3535-native-pngs) |
+| MOSS Base UD-Q4_K_XL | 23 | 23 | 0 | Original case table below |
+| SeFi-Image 1B Turbo | 11 | 11 | 0 | [Native 1024×1024, experimental FP16/FP32](compatibility/sefi/README.md) |
+| SeFi-Image 1B Base | 12 | 12 | 0 | [Native 1024×1024, experimental FP16/FP32](compatibility/sefi/README.md) |
+| FlashWorld | 10 | 10 | 0 | [10 native videos, 50 views, scene manifests](compatibility/flashworld/README.md) |
+| Seoul World Model v1 | 10 | 0 | 10 | [Unresolved hardware and dependency feasibility](compatibility/seoul/FEASIBILITY.md) |
+| **Total** | **101** | **91** | **10** | **90.1% verified** |
+
+The 10 FlashWorld native compressed SPZ scenes are separately backed up, with SHA-256 in the per-case manifests; GitHub contains the exact rendered views and videos, not the large raw PLY/SPZ binaries. Seoul is not a quality or model failure: the verified available Kaggle interactive accelerators are T4×2 and TPU v5e-8, not the tested native BF16 H100 hardware. No mandatory guardrail bypass was used. No absolute quality winner across different model categories is justified.
+
+## Historical original free-T4 run (29 December)
 
 **29 December 2026: 58/101 actual native PNGs published and independently SHA-256 verified (100% of the 58 T4-compatible cases).** The remaining 43 cases did not generate anything because their original required hardware preflight failed. No precision substitutes or fabricated outputs.
 
