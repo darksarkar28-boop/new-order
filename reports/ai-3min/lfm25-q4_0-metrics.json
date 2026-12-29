@@ -1,0 +1,115 @@
+{
+  "model": "LiquidAI/LFM2.5-Audio-1.5B-GGUF",
+  "revision": "7d525f883a077e20afb782f2ff618edcae0e39e4",
+  "files": {
+    "LFM2.5-Audio-1.5B-Q4_0.gguf": {
+      "bytes": 695750880,
+      "sha256": "3583bee853be20331ca342b0593fefd8acc43fb61a41ec6f1a1dc7465823e0d8"
+    },
+    "mmproj-LFM2.5-Audio-1.5B-Q4_0.gguf": {
+      "bytes": 219511136,
+      "sha256": "6b483682c263b100f8cc8022d61507e446b1d320b9febc328e7960f72d03f7ea"
+    },
+    "tokenizer-LFM2.5-Audio-1.5B-Q4_0.gguf": {
+      "bytes": 50546112,
+      "sha256": "01ec6afe4578bb1e02a4d43d87e7e5827d6b3d94d2d36912ee931b9c3050f1c1"
+    },
+    "vocoder-LFM2.5-Audio-1.5B-Q4_0.gguf": {
+      "bytes": 108986560,
+      "sha256": "423cfcb054f41b69a5706226c243abc96d2531c3aff1121f7a2ed17149b79c95"
+    },
+    "runners/llama-liquid-audio-ubuntu-x64.zip": {
+      "bytes": 13241089,
+      "sha256": "e587627538182b23b7aa3a37fdeea7a858b4edf38aeaa89637cc87300d209d3e"
+    }
+  },
+  "status": "verified_partial",
+  "requested_seconds": 180,
+  "acceptable_range_seconds": [
+    165,
+    205
+  ],
+  "native_duration": 109.18,
+  "original_verified_waveforms": 3,
+  "session1_completed_turns": 2,
+  "session1_partial_turns": 1,
+  "load_seconds": 3.534204616,
+  "wall_seconds": 309.680205812,
+  "rtf": 2.7765749334127108,
+  "run_context": 8192,
+  "threads": 3,
+  "seed": 1731,
+  "runner": "llama-liquid-audio-server 7641 (68d8edf2), Zen4 CPU backend",
+  "system_prompt": "Respond with interleaved text and audio.",
+  "model_language": "English",
+  "failure": "Publisher server: decode failed to find memory slot for batch of size 6; failed to run audio tokenizer. Section 3 ends without terminal stop. Restarted exact Q4 model at 16384 context for section 4; local executor disconnected before a complete retained WAV. Model files/temporary outputs lost when isolated execution environment reset; section 4 partial not included. Continue only 04–06.",
+  "native_only": true,
+  "edits": "None; unedited float32 native response WAV per section plus MP3 listening copy; no repetition, padding, time stretch or TTS.",
+  "asr_status": "not completed before workspace loss; model-emitted text is not independent ASR",
+  "turns": [
+    {
+      "section": "01",
+      "native_seconds": 30.94,
+      "wall_seconds": 76.95596001799993,
+      "first_native_audio_seconds": 5.376495748000025,
+      "first_text_seconds": 4.936156200000028,
+      "native_samples": 742560,
+      "near_fullscale": 0,
+      "active_rms_seconds": 21.22,
+      "rms": 0.03917251723600915,
+      "peak": 0.328193336725235,
+      "native_wav_sha256": "972b537a55d67c55b99463e93dc97351dbe8aa5fc7ab35fef4e87043968adbab",
+      "server_peak_rss_mib": 1886.1171875,
+      "finish_reason": "stop",
+      "status": "complete",
+      "model_text": "Sure, here’s a quick rundown. Artificial intelligence, or AI, is a branch of computer science that tries to make machines think and learn like we do. A simple everyday example is a voice assistant like Siri or Alexa that can understand your spoken words and respond. In short, AI helps computers do tasks that normally require human intelligence, making things like voice commands, image recognition, and even self‑driving cars possible.",
+      "input_file": "prompt_01.wav",
+      "input_sha256": "bfd6c2b084b76b7143110a815bd233ed160f641de5d261ae23e4dd00b156e06e",
+      "input_seconds": 14.980666666666666,
+      "input_text": "Begin a clear spoken presentation about artificial intelligence for a general audience. Explain what AI is and give a simple everyday example. Speak naturally, in English, for about thirty seconds. Do not ask me a question.",
+      "native_sample_rate": 24000,
+      "native_wav_git_blob": "7fcd2ba3dfd43ee21539b84c1d9e85d1f90fb106",
+      "listening_mp3_git_blob": "bbc030826af63fd637e699884c25e714b65a77b9"
+    },
+    {
+      "section": "02",
+      "native_seconds": 36.64,
+      "wall_seconds": 115.26130556299995,
+      "first_native_audio_seconds": null,
+      "native_samples": 879360,
+      "finish_reason": "stop",
+      "status": "complete",
+      "model_text": "Machine learning works by feeding a model lots of examples, so it can spot patterns and make predictions, like a student who studies many math problems and eventually solves new ones on their own. Generative AI takes that same idea and learns how to create new content, such as a model that can write stories, compose music, or design images from scratch. For instance, a generative model might take a few examples of a novel’s style and then produce a whole new story that feels like it could have been written by a human writer.",
+      "input_file": "prompt_02.wav",
+      "input_sha256": "5803db211e417b84453c0c4068864b7529b43109732b02582fd1d1bf0ec15a22",
+      "input_seconds": 13.397333333333334,
+      "input_text": "Continue the same presentation. Explain how machine learning learns patterns from examples and how generative AI can create new content. Give a relatable example. Speak naturally for about thirty seconds.",
+      "native_sample_rate": 24000,
+      "native_wav_git_blob": "06cbf876a25b1787e156d424fee4e7bb3d4db511",
+      "listening_mp3_git_blob": "da8bb34df96a1b42c0bc1901286b9e33e44da492"
+    },
+    {
+      "section": "03",
+      "native_seconds": 41.6,
+      "wall_seconds": 110.92918564899992,
+      "first_native_audio_seconds": 6.117618552999943,
+      "first_text_seconds": 5.646070009999903,
+      "native_samples": 998400,
+      "near_fullscale": 0,
+      "active_rms_seconds": 25.76,
+      "rms": 0.04106022496621537,
+      "peak": 0.36973172426223755,
+      "native_wav_sha256": "250d2e801337ed67412305e546e62f1e5a9666ca41e1cd1dbfa166235042064f",
+      "finish_reason": null,
+      "status": "partial_no_terminal_stop",
+      "model_text": "Sure, here’s a quick rundown. In education, AI can personalize lessons, giving students who need extra help tailored content and letting teachers focus on the parts that matter, which can boost engagement and learning outcomes. In healthcare, AI tools can analyze medical images faster and more accurately, helping doctors spot diseases early and plan treatments that are more effective. And in daily work, AI can automate routine tasks like scheduling or data entry, freeing people up to focus on creative problem‑solving and strategic decisions.",
+      "input_file": "prompt_03.wav",
+      "input_sha256": "927f2e3e8a8f8f8742ec321a60af235e89710b202b8fd1e27c2948ffa7dc7faf",
+      "input_seconds": 13.286666666666667,
+      "input_text": "For the next section, explain how artificial intelligence helps people in education, healthcare, and daily work. Include practical benefits and one concrete example. Speak naturally for around thirty seconds.",
+      "native_sample_rate": 24000,
+      "native_wav_git_blob": "db6947d4665d7c4c273f462dea7b19bdf0bac56f",
+      "listening_mp3_git_blob": "ccb4f1b3b78fb9609a57478c16cc8acc7f90106c"
+    }
+  ]
+}
