@@ -1,0 +1,533 @@
+{
+  "success": true,
+  "id": "F07",
+  "case": {
+    "text_prompt": "A stylized desert courtyard, terracotta arches, succulents in pots and pale stone floor. Preserve the reference composition while revealing the surroundings.",
+    "image_prompt": "inputs/F07.png",
+    "resolution": [
+      24,
+      480,
+      704
+    ],
+    "image_index": 0,
+    "cameras": [
+      {
+        "position": [
+          0.0,
+          0,
+          -0.0
+        ],
+        "quaternion": [
+          1.0,
+          0,
+          0.0,
+          0
+        ],
+        "fx": 427.5,
+        "fy": 427.5,
+        "cx": 352,
+        "cy": 240
+      },
+      {
+        "position": [
+          0.013043478260869565,
+          0,
+          -0.02826086956521739
+        ],
+        "quaternion": [
+          0.9999896349639243,
+          0,
+          0.004553017100495502,
+          0
+        ],
+        "fx": 427.5,
+        "fy": 427.5,
+        "cx": 352,
+        "cy": 240
+      },
+      {
+        "position": [
+          0.02608695652173913,
+          0,
+          -0.05652173913043478
+        ],
+        "quaternion": [
+          0.9999585400705652,
+          0,
+          0.009105939816618005,
+          0
+        ],
+        "fx": 427.5,
+        "fy": 427.5,
+        "cx": 352,
+        "cy": 240
+      },
+      {
+        "position": [
+          0.03913043478260869,
+          0,
+          -0.08478260869565217
+        ],
+        "quaternion": [
+          0.9999067159645221,
+          0,
+          0.013658673765951103,
+          0
+        ],
+        "fx": 427.5,
+        "fy": 427.5,
+        "cx": 352,
+        "cy": 240
+      },
+      {
+        "position": [
+          0.05217391304347826,
+          0,
+          -0.11304347826086956
+        ],
+        "quaternion": [
+          0.9998341637201122,
+          0,
+          0.01821112456999154,
+          0
+        ],
+        "fx": 427.5,
+        "fy": 427.5,
+        "cx": 352,
+        "cy": 240
+      },
+      {
+        "position": [
+          0.06521739130434782,
+          0,
+          -0.14130434782608695
+        ],
+        "quaternion": [
+          0.9997408848413492,
+          0,
+          0.022763197856105685,
+          0
+        ],
+        "fx": 427.5,
+        "fy": 427.5,
+        "cx": 352,
+        "cy": 240
+      },
+      {
+        "position": [
+          0.07826086956521738,
+          0,
+          -0.16956521739130434
+        ],
+        "quaternion": [
+          0.9996268812619107,
+          0,
+          0.027314799259485874,
+          0
+        ],
+        "fx": 427.5,
+        "fy": 427.5,
+        "cx": 352,
+        "cy": 240
+      },
+      {
+        "position": [
+          0.09130434782608696,
+          0,
+          -0.19782608695652176
+        ],
+        "quaternion": [
+          0.999492155345099,
+          0,
+          0.03186583442510662,
+          0
+        ],
+        "fx": 427.5,
+        "fy": 427.5,
+        "cx": 352,
+        "cy": 240
+      },
+      {
+        "position": [
+          0.10434782608695652,
+          0,
+          -0.22608695652173913
+        ],
+        "quaternion": [
+          0.9993367098837925,
+          0,
+          0.03641620900968056,
+          0
+        ],
+        "fx": 427.5,
+        "fy": 427.5,
+        "cx": 352,
+        "cy": 240
+      },
+      {
+        "position": [
+          0.11739130434782609,
+          0,
+          -0.25434782608695655
+        ],
+        "quaternion": [
+          0.9991605481003865,
+          0,
+          0.04096582868361426,
+          0
+        ],
+        "fx": 427.5,
+        "fy": 427.5,
+        "cx": 352,
+        "cy": 240
+      },
+      {
+        "position": [
+          0.13043478260869565,
+          0,
+          -0.2826086956521739
+        ],
+        "quaternion": [
+          0.9989636736467276,
+          0,
+          0.0455145991329636,
+          0
+        ],
+        "fx": 427.5,
+        "fy": 427.5,
+        "cx": 352,
+        "cy": 240
+      },
+      {
+        "position": [
+          0.14347826086956522,
+          0,
+          -0.31086956521739134
+        ],
+        "quaternion": [
+          0.9987460906040373,
+          0,
+          0.05006242606138898,
+          0
+        ],
+        "fx": 427.5,
+        "fy": 427.5,
+        "cx": 352,
+        "cy": 240
+      },
+      {
+        "position": [
+          0.15652173913043477,
+          0,
+          -0.3391304347826087
+        ],
+        "quaternion": [
+          0.998507803482828,
+          0,
+          0.05460921519211002,
+          0
+        ],
+        "fx": 427.5,
+        "fy": 427.5,
+        "cx": 352,
+        "cy": 240
+      },
+      {
+        "position": [
+          0.16956521739130434,
+          0,
+          -0.3673913043478261
+        ],
+        "quaternion": [
+          0.9982488172228087,
+          0,
+          0.05915487226986001,
+          0
+        ],
+        "fx": 427.5,
+        "fy": 427.5,
+        "cx": 352,
+        "cy": 240
+      },
+      {
+        "position": [
+          0.1826086956521739,
+          0,
+          -0.3956521739130435
+        ],
+        "quaternion": [
+          0.9979691371927834,
+          0,
+          0.06369930306283973,
+          0
+        ],
+        "fx": 427.5,
+        "fy": 427.5,
+        "cx": 352,
+        "cy": 240
+      },
+      {
+        "position": [
+          0.1956521739130435,
+          0,
+          -0.42391304347826086
+        ],
+        "quaternion": [
+          0.9976687691905392,
+          0,
+          0.06824241336467099,
+          0
+        ],
+        "fx": 427.5,
+        "fy": 427.5,
+        "cx": 352,
+        "cy": 240
+      },
+      {
+        "position": [
+          0.20869565217391303,
+          0,
+          -0.45217391304347826
+        ],
+        "quaternion": [
+          0.9973477194427265,
+          0,
+          0.07278410899634939,
+          0
+        ],
+        "fx": 427.5,
+        "fy": 427.5,
+        "cx": 352,
+        "cy": 240
+      },
+      {
+        "position": [
+          0.22173913043478258,
+          0,
+          -0.48043478260869565
+        ],
+        "quaternion": [
+          0.9970059946047298,
+          0,
+          0.07732429580819682,
+          0
+        ],
+        "fx": 427.5,
+        "fy": 427.5,
+        "cx": 352,
+        "cy": 240
+      },
+      {
+        "position": [
+          0.23478260869565218,
+          0,
+          -0.5086956521739131
+        ],
+        "quaternion": [
+          0.9966436017605296,
+          0,
+          0.0818628796818131,
+          0
+        ],
+        "fx": 427.5,
+        "fy": 427.5,
+        "cx": 352,
+        "cy": 240
+      },
+      {
+        "position": [
+          0.24782608695652172,
+          0,
+          -0.5369565217391304
+        ],
+        "quaternion": [
+          0.9962605484225556,
+          0,
+          0.08639976653202706,
+          0
+        ],
+        "fx": 427.5,
+        "fy": 427.5,
+        "cx": 352,
+        "cy": 240
+      },
+      {
+        "position": [
+          0.2608695652173913,
+          0,
+          -0.5652173913043478
+        ],
+        "quaternion": [
+          0.9958568425315313,
+          0,
+          0.09093486230884695,
+          0
+        ],
+        "fx": 427.5,
+        "fy": 427.5,
+        "cx": 352,
+        "cy": 240
+      },
+      {
+        "position": [
+          0.27391304347826084,
+          0,
+          -0.5934782608695652
+        ],
+        "quaternion": [
+          0.9954324924563088,
+          0,
+          0.0954680729994101,
+          0
+        ],
+        "fx": 427.5,
+        "fy": 427.5,
+        "cx": 352,
+        "cy": 240
+      },
+      {
+        "position": [
+          0.28695652173913044,
+          0,
+          -0.6217391304347827
+        ],
+        "quaternion": [
+          0.9949875069936959,
+          0,
+          0.09999930462993183,
+          0
+        ],
+        "fx": 427.5,
+        "fy": 427.5,
+        "cx": 352,
+        "cy": 240
+      },
+      {
+        "position": [
+          0.3,
+          0,
+          -0.65
+        ],
+        "quaternion": [
+          0.9945218953682733,
+          0,
+          0.10452846326765347,
+          0
+        ],
+        "fx": 427.5,
+        "fy": 427.5,
+        "cx": 352,
+        "cy": 240
+      }
+    ]
+  },
+  "case_sha256": "02794ed069c1c7cc59be51935e26e607d432d58d03b0be70c682d7d342421f8a",
+  "input_sha256": "43868eb75af45f44898f651d9bc27a6263cf9527819e5518c8c617bc934d7dd4",
+  "seed": 42,
+  "seconds_generation_render_export": 99.90246397700002,
+  "peak_gpu_bytes": 12412001280,
+  "host_rss_bytes": 5332500480,
+  "video_probe": {
+    "streams": [
+      {
+        "index": 0,
+        "codec_name": "h264",
+        "codec_long_name": "H.264 / AVC / MPEG-4 AVC / MPEG-4 part 10",
+        "profile": "High",
+        "codec_type": "video",
+        "codec_tag_string": "avc1",
+        "codec_tag": "0x31637661",
+        "width": 704,
+        "height": 480,
+        "coded_width": 704,
+        "coded_height": 480,
+        "closed_captions": 0,
+        "film_grain": 0,
+        "has_b_frames": 2,
+        "pix_fmt": "yuv420p",
+        "level": 22,
+        "chroma_location": "left",
+        "field_order": "progressive",
+        "refs": 1,
+        "is_avc": "true",
+        "nal_length_size": "4",
+        "id": "0x1",
+        "r_frame_rate": "15/1",
+        "avg_frame_rate": "15/1",
+        "time_base": "1/15360",
+        "start_pts": 0,
+        "start_time": "0.000000",
+        "duration_ts": 354304,
+        "duration": "23.066667",
+        "bit_rate": "2221411",
+        "bits_per_raw_sample": "8",
+        "nb_frames": "346",
+        "extradata_size": 45,
+        "disposition": {
+          "default": 1,
+          "dub": 0,
+          "original": 0,
+          "comment": 0,
+          "lyrics": 0,
+          "karaoke": 0,
+          "forced": 0,
+          "hearing_impaired": 0,
+          "visual_impaired": 0,
+          "clean_effects": 0,
+          "attached_pic": 0,
+          "timed_thumbnails": 0,
+          "non_diegetic": 0,
+          "captions": 0,
+          "descriptions": 0,
+          "metadata": 0,
+          "dependent": 0,
+          "still_image": 0
+        },
+        "tags": {
+          "language": "und",
+          "handler_name": "VideoHandler",
+          "vendor_id": "[0][0][0][0]",
+          "encoder": "Lavc61.3.100 libx264"
+        }
+      }
+    ],
+    "format": {
+      "filename": "/kaggle/working/compatibility_43/flashworld/native_outputs/F07/video.mp4",
+      "nb_streams": 1,
+      "nb_programs": 0,
+      "format_name": "mov,mp4,m4a,3gp,3g2,mj2",
+      "format_long_name": "QuickTime / MOV",
+      "start_time": "0.000000",
+      "duration": "23.066667",
+      "size": "6410162",
+      "bit_rate": "2223177",
+      "probe_score": 100,
+      "tags": {
+        "major_brand": "isom",
+        "minor_version": "512",
+        "compatible_brands": "isomiso2avc1mp41",
+        "encoder": "Lavf61.1.100"
+      }
+    }
+  },
+  "hashes": {
+    "video.mp4": "a66b04918d5a84e1e77c5fec909e6e8244f1dbeb875b60480167479b896cff3c",
+    "gaussians.ply": "b53233b0a46be50e09cf207bc81f8b1b1a6cd0a40774120d42e33c4ad6fc0474",
+    "gaussians.spz": "78837363fbd9f81edba08c98b6bc302fe66f6cebb16e2b20b1db736ab53909f4",
+    "view1.png": "ffdab1c75e99f1289c6ce7ef041182c98857efa028cbbb350e99625c4a802017",
+    "view2.png": "80e7c33a4415dcb6273796cfda4d4adcdc63cd821ff4f799d0308f86d27bd216",
+    "view3.png": "30c6476c7dcd6a3f80ae59f55d819e1dd30fa1f77e31dca40b7188bd0ec8ed12",
+    "view4.png": "a8d2de0e1082537c90a2285b467d6f08bf73534d4fe40b831cb239746a7a6a01",
+    "view5.png": "845d22804ac7699b373d448205a1bd18b653f93a0aae2f0e09c25d9cbc5c66e8"
+  },
+  "bytes": {
+    "video.mp4": 6410162,
+    "gaussians.ply": 616366988,
+    "gaussians.spz": 62194861,
+    "view1.png": 223555,
+    "view2.png": 307538,
+    "view3.png": 326626,
+    "view4.png": 408785,
+    "view5.png": 384747
+  }
+}

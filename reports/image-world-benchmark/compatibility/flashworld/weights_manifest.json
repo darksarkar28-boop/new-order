@@ -1,0 +1,110 @@
+{
+  "source_revision": "424db4487de308a39e5137afbe85e7568a96193f",
+  "base_repo": "Wan-AI/Wan2.2-TI2V-5B-Diffusers",
+  "base_revision": "b8fff7315c768468a5333511427288870b2e9635",
+  "base_files": [
+    {
+      "name": "scheduler/scheduler_config.json",
+      "bytes": 820,
+      "sha256": null
+    },
+    {
+      "name": "text_encoder/config.json",
+      "bytes": 855,
+      "sha256": null
+    },
+    {
+      "name": "text_encoder/model-00001-of-00003.safetensors",
+      "bytes": 4935812536,
+      "sha256": "a8e861969c7433e707cc5a74065d795d36cca07ec96eb6763eb4083df7248f58"
+    },
+    {
+      "name": "text_encoder/model-00002-of-00003.safetensors",
+      "bytes": 4983103192,
+      "sha256": "d57d948ece4837d850b7a859a4415121d57cacf8b9ee1d4db200c67f592902d7"
+    },
+    {
+      "name": "text_encoder/model-00003-of-00003.safetensors",
+      "bytes": 1442935480,
+      "sha256": "0da9ee284e21d1406df708788db1d502d95d75f69faa25cd26151bf8829b7c5f"
+    },
+    {
+      "name": "text_encoder/model.safetensors.index.json",
+      "bytes": 22476,
+      "sha256": null
+    },
+    {
+      "name": "tokenizer/special_tokens_map.json",
+      "bytes": 7079,
+      "sha256": null
+    },
+    {
+      "name": "tokenizer/spiece.model",
+      "bytes": 4548313,
+      "sha256": "e3909a67b780650b35cf529ac782ad2b6b26e6d1f849d3fbb6a872905f452458"
+    },
+    {
+      "name": "tokenizer/tokenizer.json",
+      "bytes": 16837459,
+      "sha256": "20a46ac256746594ed7e1e3ef733b83fbc5a6f0922aa7480eda961743de080ef"
+    },
+    {
+      "name": "tokenizer/tokenizer_config.json",
+      "bytes": 61758,
+      "sha256": null
+    },
+    {
+      "name": "transformer/config.json",
+      "bytes": 495,
+      "sha256": null
+    },
+    {
+      "name": "transformer/diffusion_pytorch_model-00001-of-00005.safetensors",
+      "bytes": 4978254344,
+      "sha256": "511bec832a201caa410d09c5ce7dbbf8ad2708c345d82038f684fc74cce982be"
+    },
+    {
+      "name": "transformer/diffusion_pytorch_model-00002-of-00005.safetensors",
+      "bytes": 4846784976,
+      "sha256": "7c42724912b1911429125dc50c0e9a49ccbada5a601b657d4ed2e15e7597c193"
+    },
+    {
+      "name": "transformer/diffusion_pytorch_model-00003-of-00005.safetensors",
+      "bytes": 4972658392,
+      "sha256": "e9c3d0c76de786566382f8258101fea973ae37681c6e9fe0e5fe1fb93b806424"
+    },
+    {
+      "name": "transformer/diffusion_pytorch_model-00004-of-00005.safetensors",
+      "bytes": 4846785080,
+      "sha256": "a331121771790939678db6f585553fd5184609f7d02593c699a4d241b0d834c5"
+    },
+    {
+      "name": "transformer/diffusion_pytorch_model-00005-of-00005.safetensors",
+      "bytes": 354751840,
+      "sha256": "78b655685c47efdb2349f36826bb101264e9f212a16325d584aeb5f53c88e719"
+    },
+    {
+      "name": "transformer/diffusion_pytorch_model.safetensors.index.json",
+      "bytes": 73297,
+      "sha256": null
+    },
+    {
+      "name": "vae/config.json",
+      "bytes": 1701,
+      "sha256": null
+    },
+    {
+      "name": "vae/diffusion_pytorch_model.safetensors",
+      "bytes": 2818777808,
+      "sha256": "62cd18f19438e35b32ac63020e2852f566e9b02f46b6cdbd87972a356e3c6f4b"
+    }
+  ],
+  "checkpoint": {
+    "repo": "imlixinyang/FlashWorld",
+    "revision": "6a8e88c6f88678ac098e4c82675f0aee555d6e5d",
+    "name": "model.ckpt",
+    "bytes": 20936494840,
+    "sha256": "610a09a11917ae112ea71f2f42291d5c8f11f54ae501ec14a8740f22da2540bd"
+  },
+  "total_weight_and_config_bytes": 55137912741
+}

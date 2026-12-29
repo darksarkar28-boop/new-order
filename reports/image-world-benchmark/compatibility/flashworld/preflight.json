@@ -1,0 +1,18 @@
+{
+  "python": "3.13.16 (main, Oct  1 2026, 15:40:24) [GCC 13.3.0]",
+  "torch": "2.11.0+cu130",
+  "cuda": "13.0",
+  "cuda_available": true,
+  "name": "Tesla T4",
+  "capability": [
+    7,
+    5
+  ],
+  "vram": 15636037632,
+  "native_bf16": false,
+  "available_host_ram": 31888752640,
+  "total_host_ram": 33658028032,
+  "free_disk": 20908564480,
+  "nvcc": "/usr/local/cuda/bin/nvcc",
+  "ffmpeg": "/usr/bin/ffmpeg"
+}
