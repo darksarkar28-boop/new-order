@@ -15,3 +15,22 @@
 | S10 | red sports car | [PNG](Turbo/outputs/S10.png) | 19.015 | `53ac7b433035c9a0a77a223826d9377e0668bb5aca433a48e39f1b8b3bc1ff11` |
 | S11 | two elephants | [PNG](Turbo/outputs/S11.png) | 19.024 | `9922f74bd2c33179aaa7bb47e63c6a125143a8a59dd9c3df59392f6a3246081b` |
 | S12 | dragon | [PNG](Turbo/outputs/S12.png) | 18.847 | `d457d657787810db73c4e407ea443e5faec1a0a1949d36b8f23c9d1b540cddae` |
+
+
+## Final interactive checkpoint — 30 Dec 2026, 00:24 IST
+
+| Track | Independently verified outputs | Remaining | Status |
+|---|---:|---:|---|
+| Original MOSS community | 35 | 0 | Complete |
+| Original MOSS Base | 23 | 0 | Complete |
+| SeFi Turbo compatibility | 11 | 0 | Generation complete; visual quality concerns above |
+| SeFi Base compatibility | 0 | 12 | Interrupted twice; no retrievable PNG archive |
+| FlashWorld | 0 | 10 | Candidate T4 compatibility adapter prepared, inference not executed |
+| Seoul | 0 | 10 | Original route incompatible with available GPU; safe compatible route unverified |
+| **Total** | **69** | **32** | Partial benchmark |
+
+The original Base session loaded the authorized exact checkpoint and reported S01 (lion) at 371.803 seconds with SHA-256 prefix `3ba7c0590772`. The session disconnected before the image and full checksum could be independently retrieved; this is **not** a verified result. A Base-only recovery with Kaggle **Files only** persistence, T4 ×2, and internet enabled again loaded the authorized checkpoint, but disconnected before a new independently verified output. At the final check the draft session was explicitly off and the working directory offered no retrievable Base archive. No new background/batch job was started. Automated retries were paused to avoid wasting GPU time.
+
+Resume with the [pinned SeFi compatibility notebook](../../../../reproducibility/image-world-benchmark/SeFi_DualT4_Compatibility.ipynb), running only the Base section in a stable authorized interactive GPU session; retain 50 steps, CFG 4, seed 42, and original prompts. Back up each finished case immediately. FlashWorld requires an actual T4 kernel/dependency and strict checkpoint-load smoke test before claiming generation. Seoul needs a genuine compatible runtime preserving the mandatory safety components; no fake kernel support or bypass. Neither world-model candidate is a quality or throughput result yet.
+
+The [original benchmark](../../README.md) remains unchanged. Turbo's verified outputs are linked in the table above; no unverified image is included in the 69 count.
