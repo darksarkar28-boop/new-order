@@ -1,0 +1,11 @@
+{
+  "turn": 1,
+  "sample_rate": 24000,
+  "audio_seconds": 6.88,
+  "wall_seconds": 19.109945845000084,
+  "first_audio_after_send_seconds": 5.306662461000087,
+  "clipped": 0,
+  "transcript": "Good morning Arjun, that\u2019s great. First, can you tell me what you understand about the water cycle?",
+  "output_sha256": "cd99ba8c67d0584aa65b90f18ad5304af071d982e9014d3c9be6ef8028564da8",
+  "input_sha256": "41bc2d365961dcd09edcc973ff5372102c039c568e116402e8f30251282e2e82"
+}

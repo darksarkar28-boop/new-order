@@ -1,0 +1,44 @@
+{
+  "male_reference.wav": {
+    "sha256": "74bd31f567c80c204c105a158d0e4153ef7d097a6b3c4fd0014354e893816dc0",
+    "seconds": 15.16,
+    "rate": 24000,
+    "frames": 363840
+  },
+  "teacher_01.wav": {
+    "sha256": "3debba502c8a82edc9fc4c4339513798a07862756b02d057b3f1a99b1045a20d",
+    "seconds": 7.914666666666666,
+    "rate": 24000,
+    "frames": 189952
+  },
+  "teacher_02.wav": {
+    "sha256": "b093ff9a599d693796f06762a4dddd533719dff03a0d60b2593d64b67372be3e",
+    "seconds": 8.64,
+    "rate": 24000,
+    "frames": 207360
+  },
+  "teacher_03.wav": {
+    "sha256": "af1bd25a5ee8dc58fb59bf34a782a8f20f05790f5d6cbc7b395472f06be398fb",
+    "seconds": 7.125333333333334,
+    "rate": 24000,
+    "frames": 171008
+  },
+  "teacher_04.wav": {
+    "sha256": "afd77e0a9da66202804102b4b49debaef077e96c3b9522d8095432fde05a359c",
+    "seconds": 7.530666666666667,
+    "rate": 24000,
+    "frames": 180736
+  },
+  "teacher_05.wav": {
+    "sha256": "0fe45f3ccb38a8f97028436f3daff5e3cbec54646dfa6d8f193601ad93b8dc6a",
+    "seconds": 5.248,
+    "rate": 24000,
+    "frames": 125952
+  },
+  "teacher_06.wav": {
+    "sha256": "01fc14b301d7fbee516df80c2ce393a65a820ff350918376fafe6c8f6a96f206",
+    "seconds": 7.018666666666666,
+    "rate": 24000,
+    "frames": 168448
+  }
+}

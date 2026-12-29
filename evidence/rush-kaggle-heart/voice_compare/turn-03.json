@@ -1,0 +1,17 @@
+{
+  "speaker": "Ryan",
+  "turn": 3,
+  "response": "Plastic waste breaks down into microplastics that harm marine life by clogging their digestive systems. We can reduce this pollution by using reusable bags and recycling containers to minimize new plastic production.",
+  "audio": "Ryan_reply_03.wav",
+  "duration": 15.36,
+  "seconds": 30.762726594000014,
+  "bridge": {
+    "injected": true,
+    "tokens": 38,
+    "delta_max": 0.09999150782823563,
+    "delta_mean": 0.0978977307677269
+  },
+  "peak_mib": 3424.87109375,
+  "peak_cuda_allocated_bytes": 5000952320,
+  "clipped_samples": 0
+}

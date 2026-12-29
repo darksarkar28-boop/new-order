@@ -1,0 +1,12 @@
+# Rush M1 experimental CPU speech test
+The linked release's actual config identifies M1 v0.3.0; this is NOT a verified v1.9 implementation. The official server expects a differently structured projector and omits its PyTorch frontend helper. The compatibility port uses the public official Qwen3-ASR encoder plus the M1 gated connector matching the published tensor layout, exact audio/LLM LoRA tensors, and the published hidden bridge with the specified Qwen3-TTS CustomVoice Talker. See comparison report.
+
+For a repeat, create adjacent folders edgein_work and rush_work. Extract this ZIP into rush_work; copy call_inputs to edgein_work (these are synthetic Kokoro Michael caller test fixtures); copy pitch_profile.py to edgein_work. Create edgein_work/venv with PyTorch 2.9.1 CPU + torchvision 0.24.1 + torchaudio 2.9.1, Transformers 5.12.1, scipy, soundfile, safetensors, numpy, accelerate, faster-whisper and dependencies. The original setup had 9.7 GiB RAM.
+
+The Rush release bundle must contain the exact current adapter files and model config, bridge_5m_v2.safetensors, and official rush_e2e_hidden_bridge.py from swmt/Rush-2B revision 0249e0d0dfcbecf0e8c1ccd2c0e64bc2c80bb5a7. The bundle download manifest and exact identifiers are included; no learned weights included. Verify checksums. Use download_generic.py with each base repo and revision in the report (destination directories qwen_base, asr_base, tts_base); downloader verifies each source hash. Download the exact qwen-asr==0.0.6 and qwen-tts==0.1.1 wheels, extract into wheel_sources, and create compat via pip install --target compat transformers==4.57.6 and required dependencies, including librosa, einops, sox, requests, scipy, numpy, huggingface-hub<1 and narwhals. Use a clean PYTHONPATH only for encoder and decoder stages; use Transformers 5.12.1 for Qwen3.5 thinker. The original package versions are in runtime-requirements.txt.
+
+    PYTHONPATH="$PWD/compat:$PWD/wheel_sources" HF_HUB_OFFLINE=1 TRANSFORMERS_OFFLINE=1 ../edgein_work/venv/bin/python encode_audio.py
+    HF_HUB_OFFLINE=1 TRANSFORMERS_OFFLINE=1 ../edgein_work/venv/bin/python thinker_brief.py
+    PYTHONPATH="$PWD/compat:$PWD/wheel_sources" HF_HUB_OFFLINE=1 TRANSFORMERS_OFFLINE=1 ../edgein_work/venv/bin/python talker.py
+
+After downloading independent Systran/faster-whisper-tiny to edgein_work/asr_tiny, use verify_mix.py for post-hoc ASR, pitch measurements, balanced mix and pitch-preserving duration adjustment. Run in a fresh output directory; stage results logs append. Do not interpret this as a live full-duplex test.

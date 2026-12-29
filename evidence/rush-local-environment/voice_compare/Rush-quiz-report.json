@@ -1,0 +1,276 @@
+{
+  "model": "Rush M1 v0.3.0 staged CPU compatibility, NOT advertised v1.9",
+  "revision": "0249e0d0dfcbecf0e8c1ccd2c0e64bc2c80bb5a7",
+  "input": "six synthetic Kokoro af_heart female teacher questions, actual audio input",
+  "output": "native published M1 hidden bridge with Qwen3-TTS Ryan male student, no plain TTS fallback",
+  "raw_duration": 137.41733333333335,
+  "final_duration": 120.01220833333333,
+  "tempo": 1.1451444444444445,
+  "clip_count": 0,
+  "sources": [
+    {
+      "file": "teacher_01.wav",
+      "role": "female synthetic Kokoro teacher",
+      "duration": 7.914666666666666,
+      "gain": 1.5844005139643742
+    },
+    {
+      "file": "Ryan_reply_01.wav",
+      "role": "male native Rush M1 Ryan student",
+      "duration": 14.24,
+      "gain": 1.2057980891158968
+    },
+    {
+      "file": "teacher_02.wav",
+      "role": "female synthetic Kokoro teacher",
+      "duration": 8.64,
+      "gain": 1.5671190780672253
+    },
+    {
+      "file": "Ryan_reply_02.wav",
+      "role": "male native Rush M1 Ryan student",
+      "duration": 13.68,
+      "gain": 1.431055900621118
+    },
+    {
+      "file": "teacher_03.wav",
+      "role": "female synthetic Kokoro teacher",
+      "duration": 7.125333333333334,
+      "gain": 1.542820426911201
+    },
+    {
+      "file": "Ryan_reply_03.wav",
+      "role": "male native Rush M1 Ryan student",
+      "duration": 14.56,
+      "gain": 1.4030994134478818
+    },
+    {
+      "file": "teacher_04.wav",
+      "role": "female synthetic Kokoro teacher",
+      "duration": 7.530666666666667,
+      "gain": 1.5787069684596224
+    },
+    {
+      "file": "Ryan_reply_04.wav",
+      "role": "male native Rush M1 Ryan student",
+      "duration": 16.0,
+      "gain": 1.5258278145695365
+    },
+    {
+      "file": "teacher_05.wav",
+      "role": "female synthetic Kokoro teacher",
+      "duration": 5.248,
+      "gain": 1.6135679432257035
+    },
+    {
+      "file": "Ryan_reply_05.wav",
+      "role": "male native Rush M1 Ryan student",
+      "duration": 13.12,
+      "gain": 1.1959738794560535
+    },
+    {
+      "file": "teacher_06.wav",
+      "role": "female synthetic Kokoro teacher",
+      "duration": 7.018666666666666,
+      "gain": 1.5575771678524284
+    },
+    {
+      "file": "Ryan_reply_06.wav",
+      "role": "male native Rush M1 Ryan student",
+      "duration": 19.04,
+      "gain": 1.5681489462327796
+    }
+  ],
+  "rows": [
+    {
+      "speaker": "Ryan",
+      "turn": 1,
+      "response": "The natural environment provides essential resources like clean air, water, and food for all living things. Without it, human survival and the health of ecosystems would be severely compromised.",
+      "audio": "Ryan_reply_01.wav",
+      "duration": 14.24,
+      "seconds": 56.17270018099998,
+      "bridge": {
+        "injected": true,
+        "tokens": 34,
+        "delta_max": 0.09999188780784607,
+        "delta_mean": 0.09841082245111465
+      },
+      "peak_mib": 3226.80859375
+    },
+    {
+      "speaker": "Ryan",
+      "turn": 2,
+      "response": "Human activities like burning fossil fuels and deforestation are the main drivers of global warming. One visible effect is rising sea levels that threaten coastal communities worldwide.",
+      "audio": "Ryan_reply_02.wav",
+      "duration": 13.68,
+      "seconds": 56.07674159599992,
+      "bridge": {
+        "injected": true,
+        "tokens": 30,
+        "delta_max": 0.09999950230121613,
+        "delta_mean": 0.09768811613321304
+      },
+      "peak_mib": 3246.30078125
+    },
+    {
+      "speaker": "Ryan",
+      "turn": 3,
+      "response": "Plastic waste breaks down into microplastics that harm marine life by clogging their digestive systems. We can reduce this pollution by using reusable bags and recycling plastic containers regularly.",
+      "audio": "Ryan_reply_03.wav",
+      "duration": 14.56,
+      "seconds": 62.764578841,
+      "bridge": {
+        "injected": true,
+        "tokens": 35,
+        "delta_max": 0.09999135881662369,
+        "delta_mean": 0.09768560528755188
+      },
+      "peak_mib": 3290.49609375
+    },
+    {
+      "speaker": "Ryan",
+      "turn": 4,
+      "response": "Biodiversity ensures ecosystem stability by providing essential services like pollination and water purification. We can protect it by creating protected areas and reducing habitat destruction through sustainable farming practices.",
+      "audio": "Ryan_reply_04.wav",
+      "duration": 16.0,
+      "seconds": 74.42013301399993,
+      "bridge": {
+        "injected": true,
+        "tokens": 34,
+        "delta_max": 0.09999076277017593,
+        "delta_mean": 0.09782877564430237
+      },
+      "peak_mib": 3380.1875
+    },
+    {
+      "speaker": "Ryan",
+      "turn": 5,
+      "response": "Turning off lights and unplugging electronics when not in use saves significant energy. Using a showerhead cover reduces water waste during daily household chores.",
+      "audio": "Ryan_reply_05.wav",
+      "duration": 13.12,
+      "seconds": 54.55701392799983,
+      "bridge": {
+        "injected": true,
+        "tokens": 28,
+        "delta_max": 0.09999862313270569,
+        "delta_mean": 0.09843205660581589
+      },
+      "peak_mib": 3380.1875
+    },
+    {
+      "speaker": "Ryan",
+      "turn": 6,
+      "response": "I will start by reducing plastic use by bringing my own reusable containers. Next, I will turn off unnecessary lights and air conditioning to lower energy consumption. Finally, I will recycle all paper and cardboard waste immediately after using it.",
+      "audio": "Ryan_reply_06.wav",
+      "duration": 19.04,
+      "seconds": 83.29972793200022,
+      "bridge": {
+        "injected": true,
+        "tokens": 45,
+        "delta_max": 0.09999898076057434,
+        "delta_mean": 0.09858238697052002
+      },
+      "peak_mib": 3491.8671875
+    }
+  ],
+  "native_talker_s": 387.2908954919999,
+  "native_audio_s": 90.64,
+  "thinker_rows": [
+    {
+      "turn": 1,
+      "caller": "Good morning! Let's start our environmental science quiz. Why is the natural environment important to people and other living things?",
+      "response": "The natural environment provides essential resources like clean air, water, and food for all living things. Without it, human survival and the health of ecosystems would be severely compromised.",
+      "num_tokens": 35,
+      "seconds": 15.02665329499996,
+      "peak_mib": 4482.61328125
+    },
+    {
+      "turn": 2,
+      "caller": "Now explain climate change. What human activity is mostly responsible for recent global warming, and what is one effect we can see?",
+      "response": "Human activities like burning fossil fuels and deforestation are the main drivers of global warming. One visible effect is rising sea levels that threaten coastal communities worldwide.",
+      "num_tokens": 31,
+      "seconds": 12.730462346999957,
+      "peak_mib": 4544.5703125
+    },
+    {
+      "turn": 3,
+      "caller": "What happens when plastic waste enters the ocean? Explain one harmful effect and one way to reduce that pollution.",
+      "response": "Plastic waste breaks down into microplastics that harm marine life by clogging their digestive systems. We can reduce this pollution by using reusable bags and recycling plastic containers regularly.",
+      "num_tokens": 36,
+      "seconds": 15.434685620999971,
+      "peak_mib": 4580.78515625
+    },
+    {
+      "turn": 4,
+      "caller": "Why is biodiversity important for a healthy ecosystem? Give me one reason and one example of how we can protect it.",
+      "response": "Biodiversity ensures ecosystem stability by providing essential services like pollination and water purification. We can protect it by creating protected areas and reducing habitat destruction through sustainable farming practices.",
+      "num_tokens": 35,
+      "seconds": 15.844705652000357,
+      "peak_mib": 4629.62109375
+    },
+    {
+      "turn": 5,
+      "caller": "Let's talk about conservation. What are two simple ways to save water and energy at home?",
+      "response": "Turning off lights and unplugging electronics when not in use saves significant energy. Using a showerhead cover reduces water waste during daily household chores.",
+      "num_tokens": 29,
+      "seconds": 14.953396633000011,
+      "peak_mib": 4656.1015625
+    },
+    {
+      "turn": 6,
+      "caller": "Last question. What three practical changes are you going to make in your daily routine to protect the environment?",
+      "response": "I will start by reducing plastic use by bringing my own reusable containers. Next, I will turn off unnecessary lights and air conditioning to lower energy consumption. Finally, I will recycle all paper and cardboard waste immediately after using it.",
+      "num_tokens": 46,
+      "seconds": 22.346912830000292,
+      "peak_mib": 4704.6640625
+    }
+  ],
+  "asr_normalization": "lowercase alphanumeric words, showerhead/shower head normalized; punctuation ignored",
+  "asr_word_edits": 1,
+  "asr_reference_words": 179,
+  "asr_wer": 0.00558659217877095,
+  "asr_rows": [
+    {
+      "turn": 1,
+      "asr_text": "The natural environment provides essential resources like clean air, water, and food for all living things without it. Human survival and the health of ecosystems would be severely compromised.",
+      "reference_words": 29,
+      "word_edits": 0
+    },
+    {
+      "turn": 2,
+      "asr_text": "Human activities like burning fossil fuels and deforestation are the main drivers of global warming. One visible effect is rising sea levels that threaten coastal communities worldwide.",
+      "reference_words": 27,
+      "word_edits": 0
+    },
+    {
+      "turn": 3,
+      "asr_text": "Plastic waste breaks down into microplastics that harm marine life by clogging their digestive systems. We can reduce this pollution by using reusable bags and recycling plastic containers regularly.",
+      "reference_words": 29,
+      "word_edits": 0
+    },
+    {
+      "turn": 4,
+      "asr_text": "Biodiversity ensures ecosystem stability by providing essential services like pollination and water purification. We can protect it by creating protected areas and reducing habitat destruction through sustainable farming practices.",
+      "reference_words": 29,
+      "word_edits": 0
+    },
+    {
+      "turn": 5,
+      "asr_text": "Turning off lights and unplugging electronics when not in use, save significant energy. Using a shower head cover reduces water waste during daily household chores.",
+      "reference_words": 25,
+      "word_edits": 1
+    },
+    {
+      "turn": 6,
+      "asr_text": "I will start by reducing plastic use by bringing my own reusable containers. Next, I will turn off unnecessary lights and air conditioning to lower energy consumption. Finally, I will recycle all paper and cardboard waste immediately after using it.",
+      "reference_words": 40,
+      "word_edits": 0
+    }
+  ],
+  "native_thinker_s": 96.33681637800055,
+  "native_encoder_s": 4.122296687000016,
+  "native_total_compute_s": 487.75000855700046,
+  "rtf_excluding_model_load": 5.381178382138134,
+  "peak_mib": 4704.6640625,
+  "content_note": "Model answer 5 says showerhead cover; vague/imprecise and not a reliable conservation recommendation. Use a low-flow showerhead or a shorter shower instead. Original native model output deliberately retained, not edited or substituted."
+}

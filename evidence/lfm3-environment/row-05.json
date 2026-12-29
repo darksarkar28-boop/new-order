@@ -1,0 +1,11 @@
+{
+  "turn": 5,
+  "sample_rate": 24000,
+  "audio_seconds": 19.2,
+  "wall_seconds": 36.35460257699992,
+  "first_audio_after_send_seconds": 9.199285720000034,
+  "clipped": 0,
+  "transcript": "That\u2019s a solid plan, Arjun. Organizing clean\u2011ups, making posters and volunteering are all great ways to get the word out. You could also involve schools by having students create simple water\u2011saving demos or host small workshops that show how to reduce plastic use. Have you thought about which part of the community you\u2019d like to focus your efforts on?",
+  "output_sha256": "6f2a5e77139c15e7439f2b6dc8395fa62e99ae0690632716b2979a729d3d29fa",
+  "input_sha256": "566cccea937678fb567fc5df5bc5a06a7e28a954bb6032da43008799858ed7c8"
+}

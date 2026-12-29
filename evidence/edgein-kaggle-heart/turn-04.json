@@ -1,0 +1,14 @@
+{
+  "turn": 4,
+  "role": "native EdgeIn student (fixed voice)",
+  "input": "teacher_04.wav",
+  "input_sha256": "afd77e0a9da66202804102b4b49debaef077e96c3b9522d8095432fde05a359c",
+  "audio": "native-04.wav",
+  "model_text": "Biodiversity is crucial because it ensures ecosystems have resilience against diseases and environmental changes. We can protect it by creating wildlife corridors to connect fragmented habitats and reducing habitat destruction through sustainable farming practices.",
+  "duration_s": 16.0,
+  "sample_rate": 24000,
+  "input_compute_s": 0.2810117760000139,
+  "total_compute_s": 14.914486705999934,
+  "peak_cuda_allocated_bytes": 6939543040,
+  "clipped_samples": 0
+}

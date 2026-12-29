@@ -1,0 +1,11 @@
+{
+  "turn": 1,
+  "model": "lfm25",
+  "synthetic_student_input": "Can you ask me an environmental science quiz question? I want to try answering it myself.",
+  "native_teacher_text": "Sure, here\u2019s a quick one: What is the main greenhouse gas that drives global warming? A. Carbon dioxide B. Methane C. Nitrous oxide D. Ozone",
+  "duration_s": 16.3,
+  "wall_seconds": 12.955027765999944,
+  "first_audio_seconds": 1.3098281239999778,
+  "clipped": 0,
+  "stateful": true
+}

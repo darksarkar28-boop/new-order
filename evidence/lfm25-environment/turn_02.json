@@ -1,0 +1,11 @@
+{
+  "turn": 2,
+  "model": "lfm25",
+  "synthetic_student_input": "Carbon dioxide, ma'am. It comes mainly from burning coal, oil and natural gas. Trapping more heat in the atmosphere increases global temperatures. Could you ask me the next question, about plastic pollution?",
+  "native_teacher_text": "Sure, here\u2019s a quick one: What is the main source of plastic pollution in the oceans? A. Plastic bags B. Plastic bottles C. Plastic straws D. Plastic packaging. Let me know if you\u2019d like to try another question.",
+  "duration_s": 20.62,
+  "wall_seconds": 20.139309414999957,
+  "first_audio_seconds": 2.554333530000008,
+  "clipped": 0,
+  "stateful": true
+}

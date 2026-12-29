@@ -1,0 +1,287 @@
+{
+  "repo": "EdgeInstant/EdgeIn-Omni-2B",
+  "revision": "be129bcbf3248bd3144fd6fb69126ea74af5510c",
+  "total": 6859261475,
+  "files": [
+    {
+      "rfilename": ".gitattributes",
+      "blobId": "3f8ba6ed58a1984994e0415d0cfc9e15fe884f61",
+      "size": 1852
+    },
+    {
+      "rfilename": "BUILD.json",
+      "blobId": "b66a1b662a409c5e9efb8b2c1ba715b059064e52",
+      "size": 2880
+    },
+    {
+      "rfilename": "LICENSE",
+      "blobId": "7cdbe0b482f604a06a0988dad8877ae8d9257f7d",
+      "size": 20850
+    },
+    {
+      "rfilename": "LICENSE-CODE",
+      "blobId": "c347eb5ec781d2702623e8e2b5923fa1a766a64d",
+      "size": 11343
+    },
+    {
+      "rfilename": "MD5SUMS",
+      "blobId": "023bdba8c46d37db3345219845710a77fcbbed4e",
+      "size": 2414
+    },
+    {
+      "rfilename": "NOTICE",
+      "blobId": "638b9b5eae5b2c8d298d2ec7bd76892c59318794",
+      "size": 1238
+    },
+    {
+      "rfilename": "README.md",
+      "blobId": "6b1a654e081cb43a144d186d782c1ecb1baac1bd",
+      "size": 6096
+    },
+    {
+      "rfilename": "README.zh-CN.md",
+      "blobId": "3fa28b5b69481ef5feff3b8b58ef37bfb8aa4bf2",
+      "size": 5748
+    },
+    {
+      "rfilename": "assets/architecture-en.png",
+      "blobId": "ed0b3a35c9484a3fa201df65c872f7e0060dc65e",
+      "size": 68913
+    },
+    {
+      "rfilename": "assets/architecture-zh.png",
+      "blobId": "23a68ddb111b8942adca2d7a8a3677ea4840d3c2",
+      "size": 67828
+    },
+    {
+      "rfilename": "assets/best-en.png",
+      "blobId": "856ba2c59cb9f4f1e347843e447caaf515e0a5d6",
+      "size": 212727,
+      "lfs": {
+        "sha256": "e68e8478ca549e876df26da358fb0b741c268a8dd3ae5bd1d1670947274db4b8",
+        "size": 212727,
+        "pointerSize": 131
+      }
+    },
+    {
+      "rfilename": "assets/best-zh.png",
+      "blobId": "af6c47b7e3c82291ea9247cd57096306de498c5c",
+      "size": 207271,
+      "lfs": {
+        "sha256": "5c190287f6bf785bcd8391569bb20633dcca0a3d5b6a3e45f7f16a01b35101fd",
+        "size": 207271,
+        "pointerSize": 131
+      }
+    },
+    {
+      "rfilename": "assets/boards-en.png",
+      "blobId": "50852341ef33a01e3a48fd6432a0df284d98a8ba",
+      "size": 141179,
+      "lfs": {
+        "sha256": "0d8cf11eeb99a8912603cd7af21468b7dd9cbaf87406e8e09a9e156c427aa452",
+        "size": 141179,
+        "pointerSize": 131
+      }
+    },
+    {
+      "rfilename": "assets/boards-zh.png",
+      "blobId": "8555e65c8d5063f88ca2a3849f89fe16060cf126",
+      "size": 141447,
+      "lfs": {
+        "sha256": "f396509b1aaaa19ca08547ef8875398ac7e4c86edb9f6e2897334799fb0c1c18",
+        "size": 141447,
+        "pointerSize": 131
+      }
+    },
+    {
+      "rfilename": "assets/demo-cover.jpg",
+      "blobId": "1c23971d590c82a5b51776797ab56094b723e35d",
+      "size": 159793,
+      "lfs": {
+        "sha256": "6efbfbd4fe52357a2482c976adef853be4420e78478f2fb9ada0c66367f01362",
+        "size": 159793,
+        "pointerSize": 131
+      }
+    },
+    {
+      "rfilename": "assets/duplex-en.png",
+      "blobId": "49e68ea1e29e01b0579f9cb880f2eb57e9b5247f",
+      "size": 61929
+    },
+    {
+      "rfilename": "assets/duplex-zh.png",
+      "blobId": "811313a0de60ec6bb440c3a7cde240949522b4e8",
+      "size": 62542
+    },
+    {
+      "rfilename": "assets/logo.png",
+      "blobId": "e7e053bcf5baadc1f2a0974a9458f52884b5734d",
+      "size": 58384
+    },
+    {
+      "rfilename": "assets/wins-en.png",
+      "blobId": "0118bd696b8d5b947b3efb3222b0c480fc6d58b0",
+      "size": 67993
+    },
+    {
+      "rfilename": "assets/wins-zh.png",
+      "blobId": "0d5f47c922511f24437624f0b04a17f485baea5f",
+      "size": 68788
+    },
+    {
+      "rfilename": "audio_model.py",
+      "blobId": "f0e4c843bf8e792f63763e415e0530cd981d7d4a",
+      "size": 5918
+    },
+    {
+      "rfilename": "chat_template.jinja",
+      "blobId": "dff1b04328fd640fd7b6b291b17d4eaa3b00b87a",
+      "size": 8107
+    },
+    {
+      "rfilename": "codec_edgeinstant.py",
+      "blobId": "e88de52ad3a9b8174d1df7b15b5d5d2c7c6919b5",
+      "size": 7621
+    },
+    {
+      "rfilename": "codec_stream.py",
+      "blobId": "fac1c7385dd20311829d35be6e0d7562a3f0f5fa",
+      "size": 6860
+    },
+    {
+      "rfilename": "config.json",
+      "blobId": "a69ff16ed91c04466785b464d683661990051dc3",
+      "size": 15244
+    },
+    {
+      "rfilename": "configuration_edgeinstant.py",
+      "blobId": "e3cdf2dbc3da04f6c3e5eb612366f76545a72efc",
+      "size": 2466
+    },
+    {
+      "rfilename": "decision.safetensors",
+      "blobId": "daa7652bd1a9b43b2e4fa06740cf87b58dbde6a5",
+      "size": 2392224,
+      "lfs": {
+        "sha256": "29d78f9161d9b743bbc88de7dc35938e30b7b40e88f9697d99dbbe9fe1fc5580",
+        "size": 2392224,
+        "pointerSize": 132
+      }
+    },
+    {
+      "rfilename": "generation_config.json",
+      "blobId": "b2f7ba4d4cd2cb7d5b15c9ccc68cd82609a15dfe",
+      "size": 227
+    },
+    {
+      "rfilename": "image_processor/preprocessor_config.json",
+      "blobId": "8ed39680d90d989c35a3e308338a24875bafbc42",
+      "size": 443
+    },
+    {
+      "rfilename": "image_processor/video_preprocessor_config.json",
+      "blobId": "4d1c404976232b5065bb6ab00896979af446ca8f",
+      "size": 332
+    },
+    {
+      "rfilename": "media_inputs.py",
+      "blobId": "ad108582b7be8c6aad065df09cf0a6e6990b5c95",
+      "size": 7690
+    },
+    {
+      "rfilename": "media_tokens.py",
+      "blobId": "9b9531331cd236671433a9caefc9ca1d05570a91",
+      "size": 586
+    },
+    {
+      "rfilename": "model-duplex.safetensors",
+      "blobId": "44a3733d0090856a6aeb9b33541c4ea6e2fd2026",
+      "size": 870225372,
+      "lfs": {
+        "sha256": "558ee0c1281cdec40f2b892812597e19a342ad55a15dfb554cf16a0b5f71dbae",
+        "size": 870225372,
+        "pointerSize": 134
+      }
+    },
+    {
+      "rfilename": "model-lm-0.safetensors",
+      "blobId": "ad069d75038535492f11b128465d8eeb6302b6f1",
+      "size": 4426568504,
+      "lfs": {
+        "sha256": "23c577aaecb9c9631bd241aeb58b2869a9e2e9813572ccbf55b89efae79e4041",
+        "size": 4426568504,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "model-v2m-audio.safetensors",
+      "blobId": "5a67eeae968585cd2b82f89ad166279f1d05d679",
+      "size": 1538506268,
+      "lfs": {
+        "sha256": "08cff746747fd92b114cb191dbbf00584c4f4c190ef22545e4868085ec3352b7",
+        "size": 1538506268,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "model.safetensors.index.json",
+      "blobId": "148a4e1ddb79f94d53d5830629e20e06536b0f42",
+      "size": 86525
+    },
+    {
+      "rfilename": "modeling_edgeinstant.py",
+      "blobId": "3d73f7d72d6311105ec4d903def764b900376d08",
+      "size": 12412
+    },
+    {
+      "rfilename": "modeling_edgeinstant_duplex.py",
+      "blobId": "f89fd8be0333c07a4a0d20d6c1eb7cb1211a7cbd",
+      "size": 2103
+    },
+    {
+      "rfilename": "preprocessor_config.json",
+      "blobId": "93e645dcf903239d4823128755cea6d828ea4d82",
+      "size": 315
+    },
+    {
+      "rfilename": "processing_edgeinstant.py",
+      "blobId": "a52eabe8274e555b6ede5c90c300c6ba215aabbb",
+      "size": 28650
+    },
+    {
+      "rfilename": "processor_config.json",
+      "blobId": "df2fea939f0742fa8715fb8538d5a07c4b1f721a",
+      "size": 186
+    },
+    {
+      "rfilename": "requirements.txt",
+      "blobId": "9afcd6a3457fafa3e50a1f0cbdf04d7100438ac1",
+      "size": 116
+    },
+    {
+      "rfilename": "talker_edgeinstant.py",
+      "blobId": "684e5e945e2a0e3c916a286b3696403f5f27e632",
+      "size": 7584
+    },
+    {
+      "rfilename": "tokenizer.json",
+      "blobId": "5520bfd2dd834ce386c1312c410fa71af56db5ad",
+      "size": 19989325,
+      "lfs": {
+        "sha256": "06b9509352d2af50381ab2247e083b80d32d5c0aba91c272ca9ff729b6a0e523",
+        "size": 19989325,
+        "pointerSize": 133
+      }
+    },
+    {
+      "rfilename": "tokenizer_config.json",
+      "blobId": "26b4fe2f15ad0a41c149ccddecf8b0880a5d43b7",
+      "size": 1227
+    },
+    {
+      "rfilename": "video_media.py",
+      "blobId": "c6807f3d8462e62600b331c51ea3a8a0b4599e4f",
+      "size": 13955
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "turn": 5,
+  "role": "native EdgeIn student (fixed voice)",
+  "input": "teacher_05.wav",
+  "input_sha256": "0fe45f3ccb38a8f97028436f3daff5e3cbec54646dfa6d8f193601ad93b8dc6a",
+  "audio": "native-05.wav",
+  "model_text": "Turning off the tap while brushing your teeth saves a significant amount of water. Additionally, unplugging electronics when not in use helps reduce energy consumption.",
+  "duration_s": 10.08,
+  "sample_rate": 24000,
+  "input_compute_s": 0.2841229470000144,
+  "total_compute_s": 9.81519192799999,
+  "peak_cuda_allocated_bytes": 6918718464,
+  "clipped_samples": 0
+}

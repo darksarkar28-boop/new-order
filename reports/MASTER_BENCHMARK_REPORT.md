@@ -1,5 +1,7 @@
 # Master benchmark and handoff report
 
+> **New primary report:** [Complete audio model benchmark, category leaderboard, exact input/output evidence and testing roadmap](COMPLETE_AUDIO_MODEL_BENCHMARK.md). This earlier report is retained as a chronological record; its statements about missing independent scoring are superseded by the 29 December quality audit.
+
 **Scope:** Audio-model work completed in this conversation through 29 December 2026 (IST). The original goals were genuine speech-to-speech conversations, comparisons of speech translation models, female teacher/male student voice roles and original music in English, Hindi, Bengali, Tamil and additional supported languages. All results below distinguish actual runs from published capabilities and failed attempts.
 
 ## 1. Music: four checkpoint variants, 16 completed tests

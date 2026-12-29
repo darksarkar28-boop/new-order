@@ -1,0 +1,12 @@
+{
+  "turn": 2,
+  "model": "lfm2",
+  "synthetic_student_input": "Carbon dioxide from burning fossil fuels. Please ask me an open-ended question about plastic waste, so I can answer in my own words. No multiple choice.",
+  "native_teacher_text": "Sure, here's an open-ended question you could ask: How do you think the increasing amount of plastic waste we generate from burning fossil fuels is affecting the environment and what steps can be taken to reduce its impact?",
+  "duration_s": 12.48,
+  "wall_seconds": 25.300417889000073,
+  "first_audio_seconds": null,
+  "clipped": 0,
+  "stateful": false,
+  "context_reset": false
+}

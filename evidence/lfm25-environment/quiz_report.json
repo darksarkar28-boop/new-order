@@ -1,0 +1,70 @@
+{
+  "model": "LFM2.5-Audio-1.5B Q4_0",
+  "native_teacher_turns": 4,
+  "student": "synthetic male Kokoro am_michael, manually adapted to model-generated question",
+  "teacher": "native model default voice, feminine-range pitch in prior tests; no explicit gender selector",
+  "teacher_question_4": "context reset and retest; prior repeated malformed output excluded but backed up",
+  "source": [
+    {
+      "role": "teacher",
+      "file": "teacher_01.wav",
+      "seconds": 16.3,
+      "sha256": "622752b73b9642416d45bc92659b92e3843f48c3fdb03b0a7e0c54510dcee129"
+    },
+    {
+      "role": "student",
+      "file": "input_02.wav",
+      "seconds": 15.107333333333333,
+      "sha256": "878c8d9f23ea0aed956babf024001d2932a3a8a1a28a7275755721af4c2b0aa1"
+    },
+    {
+      "role": "teacher",
+      "file": "teacher_02.wav",
+      "seconds": 20.62,
+      "sha256": "512cb9eb638ef3e807debbfd087a63ab1e1fdff8596267457e85796841dcc861"
+    },
+    {
+      "role": "student",
+      "file": "input_03.wav",
+      "seconds": 14.566666666666666,
+      "sha256": "ef0c9c7bea57fa6b137ff2d689680a167db9152dbc3631e5ece693b199b95929"
+    },
+    {
+      "role": "teacher",
+      "file": "teacher_03.wav",
+      "seconds": 7.26,
+      "sha256": "6b58b2649089cd0dac09d08ad8b626506c40a50ffe86a6a254ee8f424d97ab4f"
+    },
+    {
+      "role": "student",
+      "file": "input_04.wav",
+      "seconds": 12.074666666666667,
+      "sha256": "0d42f7ab6ac37bd3d0c232cab386b9b0d42727be7978fa8079f14e70d690ce02"
+    },
+    {
+      "role": "teacher",
+      "file": "teacher_04.wav",
+      "seconds": 22.94,
+      "sha256": "7f627217b3ff3048970e055e3ecd67e05e102d66a95f17a589782bb7c996d239"
+    },
+    {
+      "role": "student",
+      "file": "input_05.wav",
+      "seconds": 13.391333333333334,
+      "sha256": "34eb1a26184f7d0aa4c8ff94e421ba8a7f89cb23e2c3e00c6a073e3542288d35"
+    }
+  ],
+  "raw": {
+    "duration": 124.02,
+    "clip_count": 0,
+    "peak": 14467,
+    "sha256": "3f8c76510d3c3e22e69c83f8fcb9aff648c94e255514f3abc8d0df8224f5e66c"
+  },
+  "final": {
+    "duration": 120.0,
+    "clip_count": 0,
+    "peak": 14447,
+    "sha256": "0909f1db8f032feb33e7ccf51f37020a20f409240563fd4f37853c1ddafd105b"
+  },
+  "tempo_ratio": 1.0334999999999999
+}

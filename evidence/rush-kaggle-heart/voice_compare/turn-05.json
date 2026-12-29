@@ -1,0 +1,17 @@
+{
+  "speaker": "Ryan",
+  "turn": 5,
+  "response": "Turning off lights and unplugging electronics when not in use saves significant energy. Using a showerhead cover reduces water waste during daily household chores.",
+  "audio": "Ryan_reply_05.wav",
+  "duration": 12.64,
+  "seconds": 24.92467423599919,
+  "bridge": {
+    "injected": true,
+    "tokens": 28,
+    "delta_max": 0.0999985784292221,
+    "delta_mean": 0.09844477474689484
+  },
+  "peak_mib": 3424.87109375,
+  "peak_cuda_allocated_bytes": 4883180032,
+  "clipped_samples": 0
+}

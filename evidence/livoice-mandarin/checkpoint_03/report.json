@@ -1,0 +1,36 @@
+{
+  "model": "tencent/LIVoice-Simul-4B",
+  "revision": "a132ea1882f9787da1471b8dc01e9df801d59fed",
+  "source_commit": "3744e42bc8dee275a18905ac76632b5a3c290d4e",
+  "task": "zh→en native translation",
+  "backend": "EXPLICIT CPU INT4/INT8 strict staged; not GPU; not real-time",
+  "turns": [
+    {
+      "turn": 3,
+      "input": "mandarin_03.wav",
+      "input_sha256": "6506801d5bf6e92cdf53f7b0941b610e5525cecdc7d99315407d01c04822939d",
+      "status": "native_audio_validated",
+      "source_seconds": 16.469333333333335,
+      "thinker_talker": {
+        "stage": "thinker_talker",
+        "wall_sec": 1048.2482777100004,
+        "returncode": 0,
+        "sampled_peak_rss_bytes": 15277133824
+      },
+      "model_text": "Plastic waste, after it enters the ocean, can easily harm sea turtles, seabirds and fish, and it may also turn into increasingly small particles, entering the food chain. Please use repeat-use water bottles and shopping bags as much as possible, and don't throw the trash into the river, and take part in the community's beach cleanup activity.",
+      "decoder": {
+        "stage": "decoder",
+        "wall_sec": 166.06278769999972,
+        "returncode": 0,
+        "sampled_peak_rss_bytes": 3049033728
+      },
+      "audio": "native-03.wav",
+      "sample_rate": 24000,
+      "duration_s": 20.64,
+      "clipped_samples": 0,
+      "audio_sha256": "e5eaf90c8157ba21635e0765b55834eff32b8592d02a1ef8a60e1aade0d330e0"
+    }
+  ],
+  "status": "completed",
+  "native_files": 1
+}

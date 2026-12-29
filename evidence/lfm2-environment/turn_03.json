@@ -1,0 +1,12 @@
+{
+  "turn": 3,
+  "model": "lfm2",
+  "synthetic_student_input": "Plastic is made mainly from petrochemicals, not from burning fuel. Discarded plastic can harm animals. Reusable bottles and bags can help. Please ask me one short open-ended quiz question about biodiversity, not multiple choice.",
+  "native_teacher_text": "Sure, here\u2019s a quick open\u2011ended question for you: How does plastic pollution affect biodiversity in marine ecosystems?",
+  "duration_s": 8.48,
+  "wall_seconds": 17.581580987999814,
+  "first_audio_seconds": null,
+  "clipped": 0,
+  "stateful": false,
+  "context_reset": false
+}

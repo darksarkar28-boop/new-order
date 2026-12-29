@@ -1,0 +1,68 @@
+{
+  "model": "LIVoice-Simul-4B explicit CPU checkpoint",
+  "task": "Mandarin → English speech translation",
+  "backend": "see model/worker metrics",
+  "expected_turns": 6,
+  "native_files": 1,
+  "source_input_seconds": 104.81666666666666,
+  "native_metrics": [
+    {
+      "turn": 4,
+      "file": "native-04.wav",
+      "seconds": 22.24,
+      "peak": 0.57086181640625,
+      "near_fullscale": 0,
+      "rms": 0.07531670480966568
+    }
+  ],
+  "quality": "pending independent ASR and human translation review",
+  "raw_seconds": 22.54,
+  "listening_version": null,
+  "reason": "Incomplete translation: original native speech preserved without padding to two minutes.",
+  "independent_asr": [
+    {
+      "file": "native-04.wav",
+      "seconds": 22.24,
+      "peak": 0.57086181640625,
+      "near_fullscale": 0,
+      "rms": 0.07531670480966568,
+      "asr_text": "Biodiversity means that a region has many different plants, animals, and microorganisms. Bees help flowers pollinate, trees provide a home for birds, and organisms in the soil help break down fallen leaves. We can plant local plants, reduce pesticides use, and protect the habitat of wildlife.",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 7.04,
+          "text": "Biodiversity means that a region has many different plants, animals, and microorganisms.",
+          "confidence_proxy": -0.2658234335043851
+        },
+        {
+          "start": 7.04,
+          "end": 14.24,
+          "text": "Bees help flowers pollinate, trees provide a home for birds, and organisms in the soil help",
+          "confidence_proxy": -0.2658234335043851
+        },
+        {
+          "start": 14.24,
+          "end": 21.28,
+          "text": "break down fallen leaves. We can plant local plants, reduce pesticides use, and protect the habitat",
+          "confidence_proxy": -0.2658234335043851
+        },
+        {
+          "start": 21.28,
+          "end": 22.240000000000002,
+          "text": "of wildlife.",
+          "confidence_proxy": -0.2658234335043851
+        }
+      ]
+    }
+  ],
+  "reference_comparison": [
+    {
+      "turn": 4,
+      "reference_english": "Biodiversity means an area has many different plants, animals and microorganisms. Bees help pollinate flowers, trees provide shelter for birds, and organisms in the soil help break down fallen leaves. We can plant native species, reduce pesticide use and protect wildlife habitats.",
+      "asr_text": "Biodiversity means that a region has many different plants, animals, and microorganisms. Bees help flowers pollinate, trees provide a home for birds, and organisms in the soil help break down fallen leaves. We can plant local plants, reduce pesticides use, and protect the habitat of wildlife.",
+      "lexical_f1": 0.7954545454545454
+    }
+  ],
+  "mean_lexical_F1": 0.7954545454545454,
+  "score_warning": "Lexical F1 penalizes valid paraphrases; listen and review facts/numbers for translation accuracy. Do not rank quality solely on this score."
+}

@@ -1,0 +1,10 @@
+{
+  "path": "native-05.wav",
+  "asr": "That's a solid plan, Arjun. Organizing clean-ups, making posters and volunteering are all great ways to get the word out. You can also involve schools by having students create simple water-saving demos or host small workshops that show how to reduce plastic use. How do you thought about which part of the community like to focus your efforts on?",
+  "pitch_median_hz": 175.8,
+  "pitch_10_90_hz": [
+    164.9,
+    218.6
+  ],
+  "pitch_samples": 513
+}

@@ -1,0 +1,14 @@
+{
+  "turn": 5,
+  "session_reset": false,
+  "role": "native EdgeIn teacher",
+  "input_type": "synthetic male spoken input",
+  "generated_text": "How many years does it take for a single plastic bottle to fully decompose in the ocean?",
+  "duration": 5.12,
+  "input_compute_seconds": 1.9799953679998907,
+  "reply_compute_seconds": 16.183485695999934,
+  "total_seconds": 18.16348131399991,
+  "rate": 24000,
+  "clipping": 0,
+  "peak_mib": 7292.6640625
+}

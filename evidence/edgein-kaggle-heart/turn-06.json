@@ -1,0 +1,14 @@
+{
+  "turn": 6,
+  "role": "native EdgeIn student (fixed voice)",
+  "input": "teacher_06.wav",
+  "input_sha256": "01fc14b301d7fbee516df80c2ce393a65a820ff350918376fafe6c8f6a96f206",
+  "audio": "native-06.wav",
+  "model_text": "I will start by reducing single-use plastics by bringing my own bags and bottles. I also aim to turn off lights and unplug devices when I leave a room. Finally, I will try to walk or bike instead of driving when possible to lower my carbon footprint.",
+  "duration_s": 15.2,
+  "sample_rate": 24000,
+  "input_compute_s": 0.28521598700001505,
+  "total_compute_s": 14.933109832000014,
+  "peak_cuda_allocated_bytes": 6943913472,
+  "clipped_samples": 0
+}

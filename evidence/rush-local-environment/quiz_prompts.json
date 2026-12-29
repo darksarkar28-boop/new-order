@@ -1,0 +1,8 @@
+[
+{"turn":1,"audio":"teacher_01.wav","question":"Good morning! Let's start our environmental science quiz. Why is the natural environment important to people and other living things?"},
+{"turn":2,"audio":"teacher_02.wav","question":"Now explain climate change. What human activity is mostly responsible for recent global warming, and what is one effect we can see?"},
+{"turn":3,"audio":"teacher_03.wav","question":"What happens when plastic waste enters the ocean? Explain one harmful effect and one way to reduce that pollution."},
+{"turn":4,"audio":"teacher_04.wav","question":"Why is biodiversity important for a healthy ecosystem? Give me one reason and one example of how we can protect it."},
+{"turn":5,"audio":"teacher_05.wav","question":"Let's talk about conservation. What are two simple ways to save water and energy at home?"},
+{"turn":6,"audio":"teacher_06.wav","question":"Last question. What three practical changes are you going to make in your daily routine to protect the environment?"}
+]

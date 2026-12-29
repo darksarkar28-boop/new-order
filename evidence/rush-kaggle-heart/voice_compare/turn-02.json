@@ -1,0 +1,17 @@
+{
+  "speaker": "Ryan",
+  "turn": 2,
+  "response": "Human activities like burning fossil fuels release greenhouse gases that trap heat in our atmosphere. One visible effect is the rising global average temperature, which melts ice caps and raises sea levels.",
+  "audio": "Ryan_reply_02.wav",
+  "duration": 15.44,
+  "seconds": 30.472339259000364,
+  "bridge": {
+    "injected": true,
+    "tokens": 35,
+    "delta_max": 0.09999815374612808,
+    "delta_mean": 0.09835704416036606
+  },
+  "peak_mib": 3424.87109375,
+  "peak_cuda_allocated_bytes": 5004390400,
+  "clipped_samples": 0
+}

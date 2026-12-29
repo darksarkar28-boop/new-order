@@ -1,0 +1,12 @@
+{
+  "turn": 4,
+  "model": "lfm2",
+  "synthetic_student_input": "Animals may mistake plastic for food or become entangled. That can reduce populations and disturb marine food webs. Please ask me one open-ended quiz question about conserving water and energy at home.",
+  "native_teacher_text": "Sure, here's a quick quiz question for you: What are some simple ways you can conserve water and energy at home?",
+  "duration_s": 6.64,
+  "wall_seconds": 16.453345220000074,
+  "first_audio_seconds": null,
+  "clipped": 0,
+  "stateful": false,
+  "context_reset": true
+}

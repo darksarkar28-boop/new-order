@@ -1,0 +1,17 @@
+{
+ "name": "BLEU",
+ "score": 36.6,
+ "signature": "nrefs:1|case:lc|eff:no|tok:13a|smooth:exp|whisper_normalize:yes|whisper_asr_beam_size:1|whisper_asr_temperature:0.0|whisper_asr_language:eng|whisper_asr_model:large|version:2.6.0",
+ "verbose_score": "70.5/48.7/34.9/27.9 (BP = 0.856 ratio = 0.865 hyp_len = 244 ref_len = 282)",
+ "nrefs": "1",
+ "case": "lc",
+ "eff": "no",
+ "tok": "13a",
+ "smooth": "exp",
+ "whisper_normalize": "yes",
+ "whisper_asr_beam_size": "1",
+ "whisper_asr_temperature": "0.0",
+ "whisper_asr_language": "eng",
+ "whisper_asr_model": "large",
+ "version": "2.6.0"
+}

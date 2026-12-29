@@ -1,0 +1,216 @@
+{
+  "model": "tencent/LIVoice-Simul-4B",
+  "revision": "a132ea1882f9787da1471b8dc01e9df801d59fed",
+  "source_commit": "3744e42bc8dee275a18905ac76632b5a3c290d4e",
+  "backend": "CPU INT4/INT8 strict staged (T4 native BF16 unsupported)",
+  "turns": [
+    {
+      "turn": 1,
+      "input": "mandarin_01.wav",
+      "input_sha256": "8f4741daeb55e487f5f02ba721dc493f251fbfedb862fc833056e65a9e12d9dd",
+      "status": "native_audio_validated",
+      "source_seconds": 16.85333333333333,
+      "thinker_talker": {
+        "stage": "thinker_talker",
+        "wall_sec": 964.224868779,
+        "returncode": 0,
+        "sampled_peak_rss_bytes": 15203778560
+      },
+      "model_text": "The environment is very important to everyone. Clean air, clean water, and fertile soil enable people to live healthily. Forests and rivers also provide food and shelter for many animals. If we protect these natural resources, the next generation can have a safer, healthier life.",
+      "decoder": {
+        "stage": "decoder",
+        "wall_sec": 166.06376231700006,
+        "returncode": 0,
+        "sampled_peak_rss_bytes": 2707722240
+      },
+      "audio": "native-01.wav",
+      "sample_rate": 24000,
+      "duration_s": 17.48,
+      "clipped_samples": 0,
+      "audio_sha256": "155d4ee697951a27ed402ba046343da87002e2092fd28168e0ceffd0d3ed88c7"
+    },
+    {
+      "turn": 2,
+      "input": "mandarin_02.wav",
+      "input_sha256": "577ce6f8e30e90597fdae38800e5069cfa31fd94dac44b1024c73c6bfe64819a",
+      "status": "native_audio_validated",
+      "source_seconds": 17.408,
+      "thinker_talker": {
+        "stage": "thinker_talker",
+        "wall_sec": 1032.2215612970003,
+        "returncode": 0,
+        "sampled_peak_rss_bytes": 15205920768
+      },
+      "model_text": "In recent decades, humans have burned large amounts of coal, oil, and natural gas, releasing a lot of carbon dioxide. These gases have made the Earth warmer, and climate change may bring more frequent heat waves, severe flooding and rising sea levels. We should conserve energy, and use public transportation as much as possible.",
+      "decoder": {
+        "stage": "decoder",
+        "wall_sec": 180.0636704819999,
+        "returncode": 0,
+        "sampled_peak_rss_bytes": 2862133248
+      },
+      "audio": "native-02.wav",
+      "sample_rate": 24000,
+      "duration_s": 21.6,
+      "clipped_samples": 0,
+      "audio_sha256": "9a5f10cb32db2676a26116067ce13278610b1c30afd2e537482450c209e1526b"
+    },
+    {
+      "turn": 3,
+      "input": "mandarin_03.wav",
+      "input_sha256": "6506801d5bf6e92cdf53f7b0941b610e5525cecdc7d99315407d01c04822939d",
+      "status": "native_audio_validated",
+      "source_seconds": 16.469333333333335,
+      "thinker_talker": {
+        "stage": "thinker_talker",
+        "wall_sec": 1048.2482777100004,
+        "returncode": 0,
+        "sampled_peak_rss_bytes": 15277133824
+      },
+      "model_text": "Plastic waste, after it enters the ocean, can easily harm sea turtles, seabirds and fish, and it may also turn into increasingly small particles, entering the food chain. Please use repeat-use water bottles and shopping bags as much as possible, and don't throw the trash into the river, and take part in the community's beach cleanup activity.",
+      "decoder": {
+        "stage": "decoder",
+        "wall_sec": 166.06278769999972,
+        "returncode": 0,
+        "sampled_peak_rss_bytes": 3049033728
+      },
+      "audio": "native-03.wav",
+      "sample_rate": 24000,
+      "duration_s": 20.64,
+      "clipped_samples": 0,
+      "audio_sha256": "e5eaf90c8157ba21635e0765b55834eff32b8592d02a1ef8a60e1aade0d330e0"
+    },
+    {
+      "turn": 4,
+      "input": "mandarin_04.wav",
+      "input_sha256": "3f13874a33ef79a1d242ab9c9ad3ca4dd2790c1ec280c5d1335098b1ea46ce9d",
+      "status": "native_audio_validated",
+      "source_seconds": 17.237333333333332,
+      "thinker_talker": {
+        "stage": "thinker_talker",
+        "wall_sec": 1026.2157382740006,
+        "returncode": 0,
+        "sampled_peak_rss_bytes": 15251361792
+      },
+      "model_text": "Biodiversity means that a region has many different plants, animals and microorganisms, bees help flowers pollinate, trees provide a home for birds, and organisms in the soil help break down fallen leaves. We can plant local plants, reduce pesticide use, and protect the habitat of wildlife.",
+      "decoder": {
+        "stage": "decoder",
+        "wall_sec": 188.06907346200023,
+        "returncode": 0,
+        "sampled_peak_rss_bytes": 2746490880
+      },
+      "audio": "native-04.wav",
+      "sample_rate": 24000,
+      "duration_s": 22.24,
+      "clipped_samples": 0,
+      "audio_sha256": "f08eb13cb5c8eab274220e056294a79704989743670f9f1d2d4ad0eb9c808110"
+    },
+    {
+      "turn": 5,
+      "input": "mandarin_05.wav",
+      "input_sha256": "3b9f999932a955c16392c030ff193c8cf86bfbd317d7fff5b08e3b44210e70ce",
+      "status": "native_audio_validated",
+      "source_seconds": 17.6,
+      "thinker_talker": {
+        "stage": "thinker_talker",
+        "wall_sec": 1274.3168625530016,
+        "returncode": 0,
+        "sampled_peak_rss_bytes": 15266074624
+      },
+      "model_text": "At school, we can save water and electricity by making small changes. When we leave the classroom, we turn off the lights, after washing our hands, we turn the faucet on, and promptly report the places that are leaking. Suppose a faucet that uses up two liters of water per minute, then in ten minutes, it would use up twenty liters of water. Please remember this simple example.",
+      "decoder": {
+        "stage": "decoder",
+        "wall_sec": 186.0702802579999,
+        "returncode": 0,
+        "sampled_peak_rss_bytes": 3603828736
+      },
+      "audio": "native-05.wav",
+      "sample_rate": 24000,
+      "duration_s": 22.36,
+      "clipped_samples": 0,
+      "audio_sha256": "bf826a24e658272a4d8b4c9f39afe64237ecf7fa0820f0c37b2db1dff62f868a"
+    },
+    {
+      "turn": 6,
+      "input": "mandarin_06.wav",
+      "input_sha256": "3ce5caca7bc3db9831112f3644c3cd40334caec543fff1b5f63c962d10c6c2d2",
+      "status": "native_audio_validated",
+      "source_seconds": 19.248666666666665,
+      "thinker_talker": {
+        "stage": "thinker_talker",
+        "wall_sec": 1190.2795222980003,
+        "returncode": 0,
+        "sampled_peak_rss_bytes": 15200886784
+      },
+      "model_text": "Please start today by choosing three practical actions. First, walk or ride a bike to places nearby. Second, reduce the use of disposable plastic products. Third, don't waste food. Every week, record your progress and share your experience with your classmates. If everyone works together, we can contribute to protecting the Earth.",
+      "decoder": {
+        "stage": "decoder",
+        "wall_sec": 180.0844613699992,
+        "returncode": 0,
+        "sampled_peak_rss_bytes": 3628552192
+      },
+      "audio": "native-06.wav",
+      "sample_rate": 24000,
+      "duration_s": 20.12,
+      "clipped_samples": 0,
+      "audio_sha256": "964e90729ef5eee5f1492d6c2fcddaca844efb930faa853fe4744a3af2f3523d"
+    }
+  ],
+  "source_seconds": 104.81666666666666,
+  "native_seconds": 124.44,
+  "native_files": 6,
+  "clipped_samples": 0,
+  "worker_wall_seconds": 7615.390578558999,
+  "thinker_talker_seconds": 6535.506830911003,
+  "decoder_seconds": 1066.414035588999,
+  "peak_rss_gib": 14.22793960571289,
+  "raw_seconds": 125.94,
+  "listening_pitch_preserving_tempo": 1.0494999999999999,
+  "listening_validation": {
+    "seconds": 120.00204166666667,
+    "clipped_samples": 0,
+    "sample_rate": 24000,
+    "sha256": "06dbce72b6b6bf5b976ef9686abc5c5dd5303d1a74be0dd91de77d11c5ed1ad6"
+  },
+  "mean_lexical_F1": 0.7489371322333618,
+  "reference_comparison": [
+    {
+      "turn": 1,
+      "reference_english": "The environment is important to everyone. Clean air, clean water and fertile soil allow people to live healthy lives. Forests and rivers also provide food and shelter for many animals. If we protect these natural resources, the next generation can have a safer, healthier life.",
+      "asr_text": "the environment. It's very important to everyone. Clean air, clean water and fertile soil enable people to live healthily. Forests and rivers also provide food and shelter for many animals. If we protect these natural resources, the next generation can have a safer, healthier life.",
+      "lexical_f1": 0.9010989010989011
+    },
+    {
+      "turn": 2,
+      "reference_english": "In recent decades, people have burned large amounts of coal, oil and natural gas, releasing much carbon dioxide. These gases warm the Earth. Climate change can bring more frequent heat waves, severe floods and rising sea levels. We should save energy and use public transport whenever possible.",
+      "asr_text": "If in recent decades, humans have burned large amounts of coal, oil, and natural gas releasing a lot of carbon dioxide, these gases have made the earth warmer and climate change may bring more frequent heatways, severe flooding and rising sea levels. We should conserve energy and use public transportation as much as possible.",
+      "lexical_f1": 0.7524752475247525
+    },
+    {
+      "turn": 3,
+      "reference_english": "Plastic waste entering the ocean can easily harm sea turtles, seabirds and fish. It may also break into smaller particles and enter the food chain. Please use reusable water bottles and shopping bags whenever possible, never throw rubbish into rivers, and take part in community beach cleanups.",
+      "asr_text": "Plastic waste, after it enters the ocean, can easily harm sea turtles, seabirds and fish, and it may also turn into increasingly small particles, entering the food chain. Please use repeat-use water bottles and shopping bags as much as possible, and don't throw the trash into the river and take part in the community's beach cleanup activity.",
+      "lexical_f1": 0.7102803738317757
+    },
+    {
+      "turn": 4,
+      "reference_english": "Biodiversity means an area has many different plants, animals and microorganisms. Bees help pollinate flowers, trees provide shelter for birds, and organisms in the soil help break down fallen leaves. We can plant native species, reduce pesticide use and protect wildlife habitats.",
+      "asr_text": "Biodiversity means that a region has many different plants, animals, and microorganisms. Bees help flowers pollinate, trees provide a home for birds, and organisms in the soil help break down fallen leaves. We can plant local plants, reduce pesticides use, and protect the habitat of wildlife.",
+      "lexical_f1": 0.7954545454545454
+    },
+    {
+      "turn": 5,
+      "reference_english": "At school, we can save water and electricity through small changes. Switch off lights when leaving a classroom, close taps tightly after washing your hands, and report leaks promptly. If a tap wastes two litres of water per minute, it will waste twenty litres in ten minutes. Please remember this simple example.",
+      "asr_text": "At school, we can save water and electricity by making small changes. When we leave the classroom, we turn off the lights. After washing our hands, we turn the faucet on and promptly report the places that are leaking. Suppose a faucet that uses up two liters of water per minute. Then in 10 minutes, it would use up 20 liters of water. Please remember the simple example.",
+      "lexical_f1": 0.55
+    },
+    {
+      "turn": 6,
+      "reference_english": "Choose three practical actions starting today. First, walk or cycle to nearby places. Second, reduce the use of single-use plastic products. Third, do not waste food. Record your progress every week and share your experiences with classmates. If everyone works together, we can contribute to protecting the Earth.",
+      "asr_text": "Please start today by choosing three practical actions. First, talk or ride a bike to places nearby. Second, reduce the use of disposable plastic products. Third, don't waste food every week, record your progress and share your experience with your classmates if everyone works together. We can contribute to protecting the earth.",
+      "lexical_f1": 0.7843137254901961
+    }
+  ],
+  "semantic_notes": [
+    "Clip 5 source says turn faucet OFF after washing; model says ON, opposite. It preserves 2L/min and 20L/10min numerical example. Clip 6 model text says walk, ASR heard talk; possible audio pronunciation issue. Other clips retain key facts and recommendations."
+  ]
+}

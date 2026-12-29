@@ -1,0 +1,14 @@
+{
+  "turn": 1,
+  "session_reset": true,
+  "role": "native EdgeIn teacher",
+  "input_type": "synthetic male spoken input",
+  "generated_text": "Good morning, Alex! I'd love to hear your thoughts on that. What's the one thing you think we can do today to make a real difference for our planet?",
+  "duration": 8.8,
+  "input_compute_seconds": 3.7325753420000183,
+  "reply_compute_seconds": 24.92843952599992,
+  "total_seconds": 28.6610158389999,
+  "rate": 24000,
+  "clipping": 0,
+  "peak_mib": 7292.6640625
+}

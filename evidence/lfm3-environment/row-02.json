@@ -1,0 +1,11 @@
+{
+  "turn": 2,
+  "sample_rate": 24000,
+  "audio_seconds": 8.88,
+  "wall_seconds": 23.25808632899998,
+  "first_audio_after_send_seconds": 11.11989659400001,
+  "clipped": 0,
+  "transcript": "That\u2019s a solid explanation, Arjun. Now, can you think of ways we might help slow down or reduce water loss in the water cycle?",
+  "output_sha256": "bce614a662d382fdd9f020a3067744919012352189a672bf6b16b8c781ec9b62",
+  "input_sha256": "404ea4e449e9c10176d47d5f8d3818d9c0469ca857cbb721d5e8b0ad6066cc62"
+}

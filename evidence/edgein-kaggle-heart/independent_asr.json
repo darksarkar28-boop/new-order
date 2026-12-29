@@ -1,0 +1,170 @@
+[
+  {
+    "file": "native-01.wav",
+    "seconds": 14.48,
+    "peak": 0.5263671875,
+    "near_fullscale": 0,
+    "rms": 0.09425018727779388,
+    "asr_text": "The natural environment provides essential resources like clean air, water and food that sustain all living things. It also offers vital services such as climate regulation and soil formation that support human life and biodiversity.",
+    "segments": [
+      {
+        "start": 0.0,
+        "end": 5.2,
+        "text": "The natural environment provides essential resources like clean air, water and food",
+        "confidence_proxy": -0.2037599828508165
+      },
+      {
+        "start": 5.2,
+        "end": 7.2,
+        "text": "that sustain all living things.",
+        "confidence_proxy": -0.2037599828508165
+      },
+      {
+        "start": 7.2,
+        "end": 14.4,
+        "text": "It also offers vital services such as climate regulation and soil formation that support human life and biodiversity.",
+        "confidence_proxy": -0.2037599828508165
+      }
+    ]
+  },
+  {
+    "file": "native-02.wav",
+    "seconds": 13.28,
+    "peak": 0.44921875,
+    "near_fullscale": 0,
+    "rms": 0.09219857305288315,
+    "asr_text": "Human activities like burning fossil fuels release greenhouse gases that trap heat in the atmosphere. One clear effect is the rising global temperatures causing more frequent and intense heat waves across the planet.",
+    "segments": [
+      {
+        "start": 0.0,
+        "end": 5.36,
+        "text": "Human activities like burning fossil fuels release greenhouse gases that trap heat in the",
+        "confidence_proxy": -0.2217084506437892
+      },
+      {
+        "start": 5.36,
+        "end": 11.0,
+        "text": "atmosphere. One clear effect is the rising global temperatures causing more frequent and",
+        "confidence_proxy": -0.2217084506437892
+      },
+      {
+        "start": 11.0,
+        "end": 13.200000000000001,
+        "text": "intense heat waves across the planet.",
+        "confidence_proxy": -0.2217084506437892
+      }
+    ]
+  },
+  {
+    "file": "native-03.wav",
+    "seconds": 13.84,
+    "peak": 0.427490234375,
+    "near_fullscale": 0,
+    "rms": 0.09623238444328308,
+    "asr_text": "Plastic waste enters the ocean and harms marine life by choking fish and birds, which can lead to death. One effective way to reduce this pollution is to use reusable bags and bottles instead of single-use plastics.",
+    "segments": [
+      {
+        "start": 0.0,
+        "end": 5.68,
+        "text": "Plastic waste enters the ocean and harms marine life by choking fish and birds,",
+        "confidence_proxy": -0.13843538455272975
+      },
+      {
+        "start": 5.68,
+        "end": 11.040000000000001,
+        "text": "which can lead to death. One effective way to reduce this pollution is to use reusable",
+        "confidence_proxy": -0.13843538455272975
+      },
+      {
+        "start": 11.040000000000001,
+        "end": 14.040000000000001,
+        "text": "bags and bottles instead of single-use plastics.",
+        "confidence_proxy": -0.5267506379347581
+      }
+    ]
+  },
+  {
+    "file": "native-04.wav",
+    "seconds": 16.0,
+    "peak": 0.435546875,
+    "near_fullscale": 0,
+    "rms": 0.08986099064350128,
+    "asr_text": "Biodiversity is crucial because it ensures ecosystems have resilience against diseases and environmental changes. We can protect it by creating wildlife corridors to connect fragmented habitats and reducing habitat destruction through sustainable farming practices.",
+    "segments": [
+      {
+        "start": 0.0,
+        "end": 7.0,
+        "text": "Biodiversity is crucial because it ensures ecosystems have resilience against diseases and environmental changes.",
+        "confidence_proxy": -0.19483513471692107
+      },
+      {
+        "start": 7.0,
+        "end": 16.0,
+        "text": "We can protect it by creating wildlife corridors to connect fragmented habitats and reducing habitat destruction through sustainable farming practices.",
+        "confidence_proxy": -0.19483513471692107
+      }
+    ]
+  },
+  {
+    "file": "native-05.wav",
+    "seconds": 10.08,
+    "peak": 0.419677734375,
+    "near_fullscale": 0,
+    "rms": 0.08678998798131943,
+    "asr_text": "Turning off the tap while brushing your teeth saves a significant amount of water. Additionally, unplugging electronics when not in use helps reduce energy consumption.",
+    "segments": [
+      {
+        "start": 0.0,
+        "end": 2.2,
+        "text": "Turning off the tap while brushing your teeth",
+        "confidence_proxy": -0.2959374739573552
+      },
+      {
+        "start": 2.2,
+        "end": 4.72,
+        "text": "saves a significant amount of water.",
+        "confidence_proxy": -0.2959374739573552
+      },
+      {
+        "start": 4.72,
+        "end": 8.16,
+        "text": "Additionally, unplugging electronics when not in use",
+        "confidence_proxy": -0.2959374739573552
+      },
+      {
+        "start": 8.16,
+        "end": 10.200000000000001,
+        "text": "helps reduce energy consumption.",
+        "confidence_proxy": -0.2959374739573552
+      }
+    ]
+  },
+  {
+    "file": "native-06.wav",
+    "seconds": 15.2,
+    "peak": 0.64697265625,
+    "near_fullscale": 0,
+    "rms": 0.09544359892606735,
+    "asr_text": "I will start by reducing single-use plastics by bringing my own bags and bottles. I also aim to turn off lights and unplug devices when I leave a room. Finally, I will try to walk or bike instead of driving when possible to lower my carbon footprint.",
+    "segments": [
+      {
+        "start": 0.0,
+        "end": 4.8,
+        "text": "I will start by reducing single-use plastics by bringing my own bags and bottles.",
+        "confidence_proxy": -0.16303186045318355
+      },
+      {
+        "start": 4.8,
+        "end": 9.52,
+        "text": "I also aim to turn off lights and unplug devices when I leave a room.",
+        "confidence_proxy": -0.16303186045318355
+      },
+      {
+        "start": 9.52,
+        "end": 15.280000000000001,
+        "text": "Finally, I will try to walk or bike instead of driving when possible to lower my carbon footprint.",
+        "confidence_proxy": -0.16303186045318355
+      }
+    ]
+  }
+]

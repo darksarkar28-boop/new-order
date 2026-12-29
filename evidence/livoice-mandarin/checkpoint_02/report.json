@@ -1,0 +1,36 @@
+{
+  "model": "tencent/LIVoice-Simul-4B",
+  "revision": "a132ea1882f9787da1471b8dc01e9df801d59fed",
+  "source_commit": "3744e42bc8dee275a18905ac76632b5a3c290d4e",
+  "task": "zh→en native translation",
+  "backend": "EXPLICIT CPU INT4/INT8 strict staged; not GPU; not real-time",
+  "turns": [
+    {
+      "turn": 2,
+      "input": "mandarin_02.wav",
+      "input_sha256": "577ce6f8e30e90597fdae38800e5069cfa31fd94dac44b1024c73c6bfe64819a",
+      "status": "native_audio_validated",
+      "source_seconds": 17.408,
+      "thinker_talker": {
+        "stage": "thinker_talker",
+        "wall_sec": 1032.2215612970003,
+        "returncode": 0,
+        "sampled_peak_rss_bytes": 15205920768
+      },
+      "model_text": "In recent decades, humans have burned large amounts of coal, oil, and natural gas, releasing a lot of carbon dioxide. These gases have made the Earth warmer, and climate change may bring more frequent heat waves, severe flooding and rising sea levels. We should conserve energy, and use public transportation as much as possible.",
+      "decoder": {
+        "stage": "decoder",
+        "wall_sec": 180.0636704819999,
+        "returncode": 0,
+        "sampled_peak_rss_bytes": 2862133248
+      },
+      "audio": "native-02.wav",
+      "sample_rate": 24000,
+      "duration_s": 21.6,
+      "clipped_samples": 0,
+      "audio_sha256": "9a5f10cb32db2676a26116067ce13278610b1c30afd2e537482450c209e1526b"
+    }
+  ],
+  "status": "completed",
+  "native_files": 1
+}

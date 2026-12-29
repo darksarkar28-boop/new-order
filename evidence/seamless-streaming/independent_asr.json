@@ -1,0 +1,188 @@
+[
+  {
+    "file": "translated_01_raw.wav",
+    "seconds": 18.12,
+    "peak": 0.6760151982307434,
+    "near_fullscale": 0,
+    "rms": 0.06858157366514206,
+    "asr_text": "Clean air is important for everyone. Clean water and fertile soil allow people to live. Healthy lives. Forests and rivers also provide food and shelter for many animals. If we protect these natural resources, the next generation will have a safer and healthier life.",
+    "segments": [
+      {
+        "start": 0.0,
+        "end": 4.88,
+        "text": "Clean air is important for everyone. Clean water and fertile soil allow people to live.",
+        "confidence_proxy": -0.20873553357247648
+      },
+      {
+        "start": 7.92,
+        "end": 13.68,
+        "text": "Healthy lives. Forests and rivers also provide food and shelter for many animals. If we protect",
+        "confidence_proxy": -0.20873553357247648
+      },
+      {
+        "start": 13.68,
+        "end": 19.92,
+        "text": "these natural resources, the next generation will have a safer and healthier life.",
+        "confidence_proxy": -0.20873553357247648
+      }
+    ]
+  },
+  {
+    "file": "translated_02_raw.wav",
+    "seconds": 14.9,
+    "peak": 0.8492504954338074,
+    "near_fullscale": 0,
+    "rms": 0.07122718542814255,
+    "asr_text": "In recent decades, humans have burned a lot of coal, oil and natural gas, releasing a lot of carbon dioxide and these cases have warmed the earth and climate change may have led to more frequent heat waves, severe flooding and rising sea levels.",
+    "segments": [
+      {
+        "start": 0.0,
+        "end": 5.36,
+        "text": "In recent decades, humans have burned a lot of coal, oil and natural gas, releasing a lot",
+        "confidence_proxy": -0.19447035821420805
+      },
+      {
+        "start": 5.36,
+        "end": 10.120000000000001,
+        "text": "of carbon dioxide and these cases have warmed the earth and climate change may have led",
+        "confidence_proxy": -0.19447035821420805
+      },
+      {
+        "start": 10.120000000000001,
+        "end": 14.76,
+        "text": "to more frequent heat waves, severe flooding and rising sea levels.",
+        "confidence_proxy": -0.19447035821420805
+      }
+    ]
+  },
+  {
+    "file": "translated_03_raw.wav",
+    "seconds": 17.5,
+    "peak": 0.9485956430435181,
+    "near_fullscale": 0,
+    "rms": 0.07119779288768768,
+    "asr_text": "Plastic waste is easy to harm seabirds and fish after entering the ocean, and it can become smaller and smaller particles entering. The food chain. Please try to use reusable water bottles and shopping bags. Do not throw garbage into the river and participate in community reach cleanup activities.",
+    "segments": [
+      {
+        "start": 0.0,
+        "end": 4.4,
+        "text": "Plastic waste is easy to harm seabirds and fish after entering the ocean,",
+        "confidence_proxy": -0.25773520836463343
+      },
+      {
+        "start": 4.4,
+        "end": 7.2,
+        "text": "and it can become smaller and smaller particles entering.",
+        "confidence_proxy": -0.25773520836463343
+      },
+      {
+        "start": 8.8,
+        "end": 13.040000000000001,
+        "text": "The food chain. Please try to use reusable water bottles and shopping bags.",
+        "confidence_proxy": -0.25773520836463343
+      },
+      {
+        "start": 13.040000000000001,
+        "end": 17.52,
+        "text": "Do not throw garbage into the river and participate in community reach cleanup activities.",
+        "confidence_proxy": -0.25773520836463343
+      }
+    ]
+  },
+  {
+    "file": "translated_04_raw.wav",
+    "seconds": 15.371375,
+    "peak": 0.7949151396751404,
+    "near_fullscale": 0,
+    "rms": 0.06412728875875473,
+    "asr_text": "Biodiversity means that a region has too many different plant, animal and microbial, obese that help pollinate flowers and provide shelter for birds and organisms in the soil that help decompose. Leave.",
+    "segments": [
+      {
+        "start": 0.0,
+        "end": 6.4,
+        "text": "Biodiversity means that a region has too many different plant, animal and microbial,",
+        "confidence_proxy": -0.37402973226878955
+      },
+      {
+        "start": 6.4,
+        "end": 11.76,
+        "text": "obese that help pollinate flowers and provide shelter for birds and organisms in the soil",
+        "confidence_proxy": -0.37402973226878955
+      },
+      {
+        "start": 11.76,
+        "end": 14.040000000000001,
+        "text": "that help decompose.",
+        "confidence_proxy": -0.37402973226878955
+      },
+      {
+        "start": 14.040000000000001,
+        "end": 16.04,
+        "text": "Leave.",
+        "confidence_proxy": -1.0158525466918946
+      }
+    ]
+  },
+  {
+    "file": "translated_05_raw.wav",
+    "seconds": 15.374,
+    "peak": 0.6932910680770874,
+    "near_fullscale": 0,
+    "rms": 0.06553097069263458,
+    "asr_text": "In school, we can save water and electricity by making small changes, turning off the lights when we leave the classroom and turning off the faucets after washing our hands and reporting the leakage in a timely. Thank you, Mother.",
+    "segments": [
+      {
+        "start": 0.0,
+        "end": 6.76,
+        "text": "In school, we can save water and electricity by making small changes, turning off the lights",
+        "confidence_proxy": -0.31061537444591525
+      },
+      {
+        "start": 6.76,
+        "end": 11.28,
+        "text": "when we leave the classroom and turning off the faucets after washing our hands and",
+        "confidence_proxy": -0.31061537444591525
+      },
+      {
+        "start": 11.28,
+        "end": 12.96,
+        "text": "reporting the leakage in a timely.",
+        "confidence_proxy": -0.31061537444591525
+      },
+      {
+        "start": 12.96,
+        "end": 15.4,
+        "text": "Thank you, Mother.",
+        "confidence_proxy": -1.1810369193553925
+      }
+    ]
+  },
+  {
+    "file": "translated_06_raw.wav",
+    "seconds": 19.06,
+    "peak": 0.7807464003562927,
+    "near_fullscale": 0,
+    "rms": 0.05764707177877426,
+    "asr_text": "Choose three practical actions from today. Walk or ride a bicycle to near, by places and reduce the use of disposable plastic. Items. Don't waste food. Record your progress every week and share your experiences with your classmates.",
+    "segments": [
+      {
+        "start": 0.0,
+        "end": 3.2800000000000002,
+        "text": "Choose three practical actions from today.",
+        "confidence_proxy": -0.3936828735929269
+      },
+      {
+        "start": 3.2800000000000002,
+        "end": 13.040000000000001,
+        "text": "Walk or ride a bicycle to near, by places and reduce the use of disposable plastic.",
+        "confidence_proxy": -0.3936828735929269
+      },
+      {
+        "start": 13.040000000000001,
+        "end": 18.96,
+        "text": "Items. Don't waste food. Record your progress every week and share your experiences with your classmates.",
+        "confidence_proxy": -0.3936828735929269
+      }
+    ]
+  }
+]

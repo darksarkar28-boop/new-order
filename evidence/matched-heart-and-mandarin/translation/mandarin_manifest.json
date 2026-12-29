@@ -1,0 +1,62 @@
+[
+  {
+    "turn": 1,
+    "filename": "mandarin_01.wav",
+    "source_mandarin": "环境对每一个人都很重要。干净的空气、清洁的水和肥沃的土壤让人们能够健康地生活。森林和河流也为许多动物提供食物和住所。如果我们保护这些自然资源，下一代就能拥有更安全、更健康的生活。",
+    "reference_english": "The environment is important to everyone. Clean air, clean water and fertile soil allow people to live healthy lives. Forests and rivers also provide food and shelter for many animals. If we protect these natural resources, the next generation can have a safer, healthier life.",
+    "voice": "Kokoro v1.1 zh zf_001",
+    "sample_rate": 24000,
+    "seconds": 16.85333333333333,
+    "sha256": "8f4741daeb55e487f5f02ba721dc493f251fbfedb862fc833056e65a9e12d9dd"
+  },
+  {
+    "turn": 2,
+    "filename": "mandarin_02.wav",
+    "source_mandarin": "近几十年来，人类大量燃烧煤炭、石油和天然气，释放了许多二氧化碳。这些气体使地球变暖。气候变化可能带来更频繁的热浪、严重的洪水和海平面上升。我们应该节约能源，并尽可能使用公共交通。",
+    "reference_english": "In recent decades, people have burned large amounts of coal, oil and natural gas, releasing much carbon dioxide. These gases warm the Earth. Climate change can bring more frequent heat waves, severe floods and rising sea levels. We should save energy and use public transport whenever possible.",
+    "voice": "Kokoro v1.1 zh zf_001",
+    "sample_rate": 24000,
+    "seconds": 17.408,
+    "sha256": "577ce6f8e30e90597fdae38800e5069cfa31fd94dac44b1024c73c6bfe64819a"
+  },
+  {
+    "turn": 3,
+    "filename": "mandarin_03.wav",
+    "source_mandarin": "塑料垃圾进入海洋后，很容易伤害海龟、海鸟和鱼类。它还可能变成越来越小的颗粒，进入食物链。请大家尽量使用可重复使用的水瓶和购物袋，不要把垃圾扔进河里，并参加社区的海滩清洁活动。",
+    "reference_english": "Plastic waste entering the ocean can easily harm sea turtles, seabirds and fish. It may also break into smaller particles and enter the food chain. Please use reusable water bottles and shopping bags whenever possible, never throw rubbish into rivers, and take part in community beach cleanups.",
+    "voice": "Kokoro v1.1 zh zf_001",
+    "sample_rate": 24000,
+    "seconds": 16.469333333333335,
+    "sha256": "6506801d5bf6e92cdf53f7b0941b610e5525cecdc7d99315407d01c04822939d"
+  },
+  {
+    "turn": 4,
+    "filename": "mandarin_04.wav",
+    "source_mandarin": "生物多样性意味着一个地区拥有许多不同的植物、动物和微生物。蜜蜂帮助花朵授粉，树木为鸟儿提供住所，土壤中的生物则帮助分解落叶。我们可以种植本地植物，减少农药使用，并保护野生动物的栖息地。",
+    "reference_english": "Biodiversity means an area has many different plants, animals and microorganisms. Bees help pollinate flowers, trees provide shelter for birds, and organisms in the soil help break down fallen leaves. We can plant native species, reduce pesticide use and protect wildlife habitats.",
+    "voice": "Kokoro v1.1 zh zf_001",
+    "sample_rate": 24000,
+    "seconds": 17.237333333333332,
+    "sha256": "3f13874a33ef79a1d242ab9c9ad3ca4dd2790c1ec280c5d1335098b1ea46ce9d"
+  },
+  {
+    "turn": 5,
+    "filename": "mandarin_05.wav",
+    "source_mandarin": "在学校，我们可以通过小小的改变来节约水和电。离开教室时关灯，洗手后关紧水龙头，并及时报告漏水的地方。假设一个水龙头每分钟浪费两升水，那么十分钟就会浪费二十升水。请大家记住这个简单的例子。",
+    "reference_english": "At school, we can save water and electricity through small changes. Switch off lights when leaving a classroom, close taps tightly after washing your hands, and report leaks promptly. If a tap wastes two litres of water per minute, it will waste twenty litres in ten minutes. Please remember this simple example.",
+    "voice": "Kokoro v1.1 zh zf_001",
+    "sample_rate": 24000,
+    "seconds": 17.6,
+    "sha256": "3b9f999932a955c16392c030ff193c8cf86bfbd317d7fff5b08e3b44210e70ce"
+  },
+  {
+    "turn": 6,
+    "filename": "mandarin_06.wav",
+    "source_mandarin": "请从今天开始选择三个实际行动。第一，走路或者骑自行车去附近的地方。第二，减少一次性塑料用品的使用。第三，不要浪费食物。每周记录自己的进展，并和同学分享经验。如果大家一起努力，就能为保护地球作出贡献。",
+    "reference_english": "Choose three practical actions starting today. First, walk or cycle to nearby places. Second, reduce the use of single-use plastic products. Third, do not waste food. Record your progress every week and share your experiences with classmates. If everyone works together, we can contribute to protecting the Earth.",
+    "voice": "Kokoro v1.1 zh zf_001",
+    "sample_rate": 24000,
+    "seconds": 19.248666666666665,
+    "sha256": "3ce5caca7bc3db9831112f3644c3cd40334caec543fff1b5f63c962d10c6c2d2"
+  }
+]

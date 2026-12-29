@@ -1,37 +1,31 @@
 # Audio model benchmark archive — December 2026
 
-Consolidated reproducible results from the December 26–29 speech, translation and original multilingual music tests. This repository contains listening samples, the measured results, native model transcripts where available, known failures, and the reproducibility code (not model weights).
+**Start here:** [Complete benchmark report and recommendations](reports/COMPLETE_AUDIO_MODEL_BENCHMARK.md). This is the consolidated record of speech-to-speech, speech translation, TTS, original music and independent quality evaluation through 29 December 2026. It includes actual inputs, native output, failed attempts, hardware, timed runs, responsible comparisons and the next experiment roadmap.
 
-## Verdict
-| Category | Winner / recommendation | Evidence and caveat |
-|---|---|---|
-| Music — overall practical starting point | **ACE-Step 1.5 Turbo Q8** | 7/7 original 30 s samples; fastest measured model, covers all four requested languages. This is a speed/coverage recommendation, not a blind listening-quality winner. |
-| Music — expanded quality candidate | **ACE-Step 1.5 XL** | Hindi, Bengali and Tamil all succeeded; slower than Turbo; needs blind listening comparison. |
-| Music — longer native generation | **YuE2-3B** | 118.60 s English and 58.48 s Mandarin; limited language coverage; noncommercial checkpoint license. |
-| English speech, matched GPU conversation speed | **EdgeIn-Omni-2B** | 6/6 responses, 82.88 s native in 79.57 s inference. Fixed voice; user preferred Rush male voice. |
-| Male conversational voice | **Rush M1 Ryan** | User preferred native Ryan; tested compatibility checkpoint, **not** verified newer official Rush v1.9. |
-| Sustained English native dialogue | **Haru-4B (repaired)** | 25/25 accepted replies, 124.8 s native audio; 120.006 s listening file; mean first audible 3.32 s. Different topic from the matched six-question tests; no independent ASR for latest run. |
-| Local CPU speed | **LFM2.5-Audio-1.5B Q4** | 103.72 s speech in 83.22 s compute; LFM2 had cleaner ASR in matched test. |
-| Speech translation speed | **SeamlessM4T-v2-Large** | 6/6 Mandarin→English, 17.51 s generation on T4. |
-| Speech translation completeness | **LIVoice-Simul-4B** | Highest measured lexical F1 (0.749), but material faucet ON/OFF reversal and slow CPU backend. |
+## Current winners by purpose
 
-## Contents
+| Purpose | Best measured option |
+|---|---|
+| Local CPU conversation speed | LFM2.5-Audio-1.5B Q4 (1.25× playback speed in matched tourism test) |
+| Cleaner matched CPU ASR | LFM2-Audio-1.5B Q8 |
+| Matched GPU conversational speed | EdgeIn-Omni-2B FP16 (6/6, 82.88 native sec in 79.57 compute sec) |
+| Preferred male voice | Rush M1 Ryan (experimental v0.3.0 compatibility, not verified v1.9) |
+| Long native-only dialogue | Haru-4B repaired BF16 (25/25; independently measured 2.24% WER vs native text) |
+| Speech translation speed | SeamlessM4T-v2-Large (T4, 17.51 s generation) |
+| Translation lexical overlap | LIVoice-Simul-4B (0.749 F1; serious faucet ON/OFF reversal; CPU very slow) |
+| Music speed and draft coverage | ACE-Step 1.5 Turbo Q8 (9.22 s average per 30 s) |
+| Predicted Indian-language music quality | ACE-Step XL (HI/BN/TA; SongEval mean 3.958 vs Turbo 3.539) |
+| Hindi/Bengali translation / human voice MOS / overall winner | Not established; see recommended next tests |
 
-- [Full master report and unfinished work](reports/MASTER_BENCHMARK_REPORT.md)
-- [Music per-sample metrics (CSV)](reports/music-results.csv) and [JSON](reports/music-per-sample.json)
-- [Native audio samples](audio/): music, speech, translation, pipeline baselines.
-- [Matched translation transcripts](reports/Translation_3_Model_Transcript_Comparison.csv).
-- [Final Haru 25-turn metrics](reports/Haru-4B-25turn.json) and [2-minute speech](audio/speech/Haru-4B-native-120s.mp3).
-- [Reproducibility code](reproducibility/) and [historical task status](reports/PROJECT_HISTORY.md).
-- [Audio integrity and duration inventory](reports/audio-inventory.csv).
+## Explore
 
-Repository audio files are compressed MP3 listening copies of the real generated WAVs, not regenerated content. Source WAV checksums and durations are preserved in the original inventory and native per-sample metrics; the original lossless WAVs were saved in the owner’s chat Library.
+- [Complete consolidated report](reports/COMPLETE_AUDIO_MODEL_BENCHMARK.md)
+- [All 39 published listening outputs](reports/audio-output-catalog.md) and [audio directory](audio/)
+- [Exact recovered input/turn evidence and SHA-256 index](reports/evidence-index.csv); [evidence folders](evidence/)
+- [Original music prompts and lyrics](reports/music-per-sample.json), [timing CSV](reports/music-results.csv), [independent quality audit](reports/quality-audit/README.md)
+- [Six matched translation transcripts](reports/Translation_3_Model_Transcript_Comparison.csv)
+- [Haru independent ASR](reports/quality-audit/haru_2min_audit.json)
+- [Prior detailed master report](reports/MASTER_BENCHMARK_REPORT.md) and [reproducibility code](reproducibility/).
+- [Original WAV identity inventory](reports/original-wav-inventory.csv), [MP3 inventory](reports/audio-inventory.csv) (original 36-file archive).
 
-All music was generated from newly written lyrics and original prompts. No existing songs, artist imitation or recordings were used. Native speech tests use synthetic spoken inputs/references; listening mixes may contain both the synthetic caller and genuine native answers. The latest Haru sample is native model output only. No claim of perfect naturalness, pronunciation or production readiness is made.
-
-Model outputs and benchmarking code are provided for evaluation. Review the upstream checkpoint licenses before any third-party commercial use or redistribution. No model weights, credentials, account secrets or personal recordings are included.
-
-
-## Updated independent quality audit (29 Dec 2026)
-
-[Full quality report and data](reports/quality-audit/README.md): 16/16 original recordings scored with both AudioBox and SongEval, 16/16 full-mix and stem Whisper ASR, 7/7 Indic MMS, and 25/25 Haru native turn independent ASR. **ACE-Step XL wins the matched Hindi/Bengali/Tamil automated enjoyment and musicality comparison**; Turbo remains the speed winner. Haru full-recording ASR disagreement was 2.24% WER against its own emitted text. No human blind listening responses yet; automated scores are not MOS. The earlier unscored-quality caveat is superseded in part by this dated audit.
+Listening copies are compressed MP3 from actual generated audio; recovered per-turn WAVs are archived losslessly in independently extractable ZIP files. Input speech is synthetic, not personal recordings; native audio and synthetic conversation parts are explicitly distinguished. Earlier source files that were not recovered are marked, not recreated and claimed as exact. All music was original. No model weights, credentials, private recordings or blind-test answer key included. No universal winner, human MOS, licensing guarantee or production deployment is claimed.

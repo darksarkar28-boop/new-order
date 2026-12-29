@@ -1,0 +1,1 @@
+Recovered actual saved audio outputs from the user-provided Colab notebook. Native model-generated assistant replies, synthetic Kokoro caller. Phone mixes are assembled, not uninterrupted duplex; 120s variants were tempo-adjusted in Colab. Raw mixes retained. Qwen older run: individual replies limited to 10.24s; latest longer retry failed. No new inference claimed.

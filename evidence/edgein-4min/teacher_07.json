@@ -1,0 +1,14 @@
+{
+  "turn": 7,
+  "session_reset": false,
+  "role": "native EdgeIn teacher",
+  "input_type": "synthetic male spoken input",
+  "generated_text": "That sounds like a wonderful idea for our class! We could ask students to share what native flowers they planted and how they think those plants are helping the local insects.",
+  "duration": 10.56,
+  "input_compute_seconds": 2.896217712999942,
+  "reply_compute_seconds": 28.158130461000155,
+  "total_seconds": 31.054348435000065,
+  "rate": 24000,
+  "clipping": 0,
+  "peak_mib": 7292.6640625
+}

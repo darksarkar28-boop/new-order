@@ -1,0 +1,14 @@
+{
+  "turn": 3,
+  "role": "native EdgeIn student (fixed voice)",
+  "input": "teacher_03.wav",
+  "input_sha256": "af1bd25a5ee8dc58fb59bf34a782a8f20f05790f5d6cbc7b395472f06be398fb",
+  "audio": "native-03.wav",
+  "model_text": "Plastic waste enters the ocean and harms marine life by choking fish and birds, which can lead to death. One effective way to reduce this pollution is to use reusable bags and bottles instead of single-use plastics.",
+  "duration_s": 13.84,
+  "sample_rate": 24000,
+  "input_compute_s": 0.2957459829999607,
+  "total_compute_s": 13.474504961999969,
+  "peak_cuda_allocated_bytes": 6937063424,
+  "clipped_samples": 0
+}

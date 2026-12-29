@@ -1,0 +1,36 @@
+{
+  "model": "tencent/LIVoice-Simul-4B",
+  "revision": "a132ea1882f9787da1471b8dc01e9df801d59fed",
+  "source_commit": "3744e42bc8dee275a18905ac76632b5a3c290d4e",
+  "task": "zh→en native translation",
+  "backend": "EXPLICIT CPU INT4/INT8 strict staged; not GPU; not real-time",
+  "turns": [
+    {
+      "turn": 4,
+      "input": "mandarin_04.wav",
+      "input_sha256": "3f13874a33ef79a1d242ab9c9ad3ca4dd2790c1ec280c5d1335098b1ea46ce9d",
+      "status": "native_audio_validated",
+      "source_seconds": 17.237333333333332,
+      "thinker_talker": {
+        "stage": "thinker_talker",
+        "wall_sec": 1026.2157382740006,
+        "returncode": 0,
+        "sampled_peak_rss_bytes": 15251361792
+      },
+      "model_text": "Biodiversity means that a region has many different plants, animals and microorganisms, bees help flowers pollinate, trees provide a home for birds, and organisms in the soil help break down fallen leaves. We can plant local plants, reduce pesticide use, and protect the habitat of wildlife.",
+      "decoder": {
+        "stage": "decoder",
+        "wall_sec": 188.06907346200023,
+        "returncode": 0,
+        "sampled_peak_rss_bytes": 2746490880
+      },
+      "audio": "native-04.wav",
+      "sample_rate": 24000,
+      "duration_s": 22.24,
+      "clipped_samples": 0,
+      "audio_sha256": "f08eb13cb5c8eab274220e056294a79704989743670f9f1d2d4ad0eb9c808110"
+    }
+  ],
+  "status": "completed",
+  "native_files": 1
+}

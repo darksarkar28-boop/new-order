@@ -1,0 +1,14 @@
+{
+  "turn": 9,
+  "session_reset": false,
+  "role": "native EdgeIn teacher",
+  "input_type": "synthetic male spoken input",
+  "generated_text": "Great question! One simple change you could make is to plant more native flowers in your school garden to support local pollinators.",
+  "duration": 7.12,
+  "input_compute_seconds": 1.71446486800005,
+  "reply_compute_seconds": 24.263188902000138,
+  "total_seconds": 25.977654239999993,
+  "rate": 24000,
+  "clipping": 0,
+  "peak_mib": 7292.6640625
+}

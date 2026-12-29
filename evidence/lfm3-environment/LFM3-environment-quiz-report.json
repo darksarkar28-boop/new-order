@@ -1,0 +1,189 @@
+{
+  "model": "LiquidAI/LFM3-Audio-2B-GGUF Q4_K_M + Q8 audio projector",
+  "revision": "16545e15b5d3a32fb419bc7a35a5874eff7ff830",
+  "runtime": "official llama.cpp b11960 CPU realtime websocket, six stateful spoken-input turns",
+  "teacher": "native LFM3 assistant asked all questions and gave feedback; higher-register voice (median 175–185Hz), no documented realtime male/female selector",
+  "student": "Kokoro male am_michael input, manually adapted to actual previous model-native question, not a native LFM3 student",
+  "turns": [
+    {
+      "turn": 1,
+      "sample_rate": 24000,
+      "audio_seconds": 6.88,
+      "wall_seconds": 19.109945845000084,
+      "first_audio_after_send_seconds": 5.306662461000087,
+      "clipped": 0,
+      "transcript": "Good morning Arjun, that’s great. First, can you tell me what you understand about the water cycle?",
+      "output_sha256": "cd99ba8c67d0584aa65b90f18ad5304af071d982e9014d3c9be6ef8028564da8",
+      "input_sha256": "41bc2d365961dcd09edcc973ff5372102c039c568e116402e8f30251282e2e82",
+      "spoken_student": {
+        "text": "Good morning, ma'am. I'm ready for our oral test about the environment. Could you please ask me the first question?",
+        "speaker": "Kokoro male am_michael student",
+        "seconds": 7.730666666666667
+      },
+      "independent_asr": {
+        "path": "native-01.wav",
+        "asr": "Good morning, Arjun. That's great. First, can you tell me what you understand about the water cycle?",
+        "pitch_median_hz": 183.9,
+        "pitch_10_90_hz": [
+          160.0,
+          238.8
+        ],
+        "pitch_samples": 155
+      }
+    },
+    {
+      "turn": 2,
+      "sample_rate": 24000,
+      "audio_seconds": 8.88,
+      "wall_seconds": 23.25808632899998,
+      "first_audio_after_send_seconds": 11.11989659400001,
+      "clipped": 0,
+      "transcript": "That’s a solid explanation, Arjun. Now, can you think of ways we might help slow down or reduce water loss in the water cycle?",
+      "output_sha256": "bce614a662d382fdd9f020a3067744919012352189a672bf6b16b8c781ec9b62",
+      "input_sha256": "404ea4e449e9c10176d47d5f8d3818d9c0469ca857cbb721d5e8b0ad6066cc62",
+      "spoken_student": {
+        "text": "The water cycle is the continuous movement of water around Earth. Heat from the sun causes water to evaporate, and the vapor cools into clouds. Then water falls as rain or snow and returns to rivers, lakes, and oceans. It helps supply fresh water for living things.",
+        "speaker": "Kokoro male am_michael student",
+        "seconds": 18.924666666666667
+      },
+      "independent_asr": {
+        "path": "native-02.wav",
+        "asr": "That's solid explanation, Arjun. And now, can you think of ways we might help slow down or reduce water loss in the water cycle?",
+        "pitch_median_hz": 179.8,
+        "pitch_10_90_hz": [
+          158.4,
+          243.9
+        ],
+        "pitch_samples": 247
+      }
+    },
+    {
+      "turn": 3,
+      "sample_rate": 24000,
+      "audio_seconds": 14.64,
+      "wall_seconds": 36.02824216199997,
+      "first_audio_after_send_seconds": 13.583333883000023,
+      "clipped": 0,
+      "transcript": "Great points, Arjun. To help slow water loss we can fix leaks, harvest rainwater and protect wetlands. Another important step is to reduce how much water we use and conserve it. What other actions do you think could help conserve water?",
+      "output_sha256": "318f22ded23121c3cdb5d99ce736eb16719ce5c61d1e9d1b38c3f89f13a3f292",
+      "input_sha256": "0546e954b551115453cc6977e68e23e4d8f233a4a0d24128aacf745a3ea20a9b",
+      "spoken_student": {
+        "text": "Water isn't lost from the whole water cycle, but fresh water can become scarce or polluted. We can fix leaking taps, collect rainwater for plants, and protect wetlands so that more clean water stays available to wildlife and people.",
+        "speaker": "Kokoro male am_michael student",
+        "seconds": 15.762666666666666
+      },
+      "independent_asr": {
+        "path": "native-03.wav",
+        "asr": "Great point, Sargent. To help slow water loss, we can fix leaks, harvest rainwater and protect wetlands. Another important step is to reduce how much water we use and can serve it. What other actions do you think could help conserve water?",
+        "pitch_median_hz": 179.8,
+        "pitch_10_90_hz": [
+          166.7,
+          213.3
+        ],
+        "pitch_samples": 378
+      }
+    },
+    {
+      "turn": 4,
+      "sample_rate": 24000,
+      "audio_seconds": 17.92,
+      "wall_seconds": 34.800814544000104,
+      "first_audio_after_send_seconds": 9.108195639000087,
+      "clipped": 0,
+      "transcript": "That's right, Arjun. When pollution enters the water cycle it can harm fish, birds and the whole ecosystem. We can reduce pollution by recycling trash, using fewer chemicals and supporting clean up projects. How do you think we could encourage people to cut down on water pollution in their communities?",
+      "output_sha256": "192170d77b87ea3927a7c91a7fe8945a8d2c6058583947037fff29edac42fee7",
+      "input_sha256": "f0ebcd0ea401e5c6dbde48248d8968ead33ae93302192ef4c16563dedf7d2ca4",
+      "spoken_student": {
+        "text": "We could take shorter showers, turn off the tap while brushing, and reuse water when it's safe. Clean water matters as much as quantity, so I think we should also discuss pollution and how it affects wildlife.",
+        "speaker": "Kokoro male am_michael student",
+        "seconds": 14.191333333333333
+      },
+      "independent_asr": {
+        "path": "native-04.wav",
+        "asr": "That's right, Arjun. When pollution enters the water cycle, it can harm fish, birds, and the whole ecosystem. We can reduce pollution by recycling trash using fewer chemicals and supporting cleanup projects. How do you think we could encourage people to cut down on water pollution in their communities.",
+        "pitch_median_hz": 185.0,
+        "pitch_10_90_hz": [
+          168.4,
+          228.6
+        ],
+        "pitch_samples": 458
+      }
+    },
+    {
+      "turn": 5,
+      "sample_rate": 24000,
+      "audio_seconds": 19.2,
+      "wall_seconds": 36.35460257699992,
+      "first_audio_after_send_seconds": 9.199285720000034,
+      "clipped": 0,
+      "transcript": "That’s a solid plan, Arjun. Organizing clean‑ups, making posters and volunteering are all great ways to get the word out. You could also involve schools by having students create simple water‑saving demos or host small workshops that show how to reduce plastic use. Have you thought about which part of the community you’d like to focus your efforts on?",
+      "output_sha256": "6f2a5e77139c15e7439f2b6dc8395fa62e99ae0690632716b2979a729d3d29fa",
+      "input_sha256": "566cccea937678fb567fc5df5bc5a06a7e28a954bb6032da43008799858ed7c8",
+      "spoken_student": {
+        "text": "We could organize cleanups and show our neighbors how to dispose of waste safely. At school we could make posters about keeping rivers clean, using less plastic, and protecting wildlife. I would volunteer to help.",
+        "speaker": "Kokoro male am_michael student",
+        "seconds": 14.161333333333333
+      },
+      "independent_asr": {
+        "path": "native-05.wav",
+        "asr": "That's a solid plan, Arjun. Organizing clean-ups, making posters and volunteering are all great ways to get the word out. You can also involve schools by having students create simple water-saving demos or host small workshops that show how to reduce plastic use. How do you thought about which part of the community like to focus your efforts on?",
+        "pitch_median_hz": 175.8,
+        "pitch_10_90_hz": [
+          164.9,
+          218.6
+        ],
+        "pitch_samples": 513
+      }
+    },
+    {
+      "turn": 6,
+      "sample_rate": 24000,
+      "audio_seconds": 9.28,
+      "wall_seconds": 21.51503507199982,
+      "first_audio_after_send_seconds": 8.74537806100011,
+      "clipped": 0,
+      "transcript": "Excellent work, Arjun. Great job on covering the water cycle, conservation, and pollution. Good luck with the quiz, you’ve done a fantastic job!",
+      "output_sha256": "541af9d04654c6e552847df4208009cc7e361224190d845120dea0334d04f110",
+      "input_sha256": "7e8c8f8dc7a43835384e0b94ce10973f3688a35c08d2a35328492d6d7d0551d6",
+      "spoken_student": {
+        "text": "I'd begin with our school and the stream nearby. Thank you for the lesson, ma'am. I think I'm ready to finish the quiz now.",
+        "speaker": "Kokoro male am_michael student",
+        "seconds": 7.274666666666667
+      },
+      "independent_asr": {
+        "path": "native-06.wav",
+        "asr": "Excellent work, Arjun. Great job on covering the water cycle, conservation and pollution. Good luck with the quiz. You've done a fantastic job.",
+        "pitch_median_hz": 177.8,
+        "pitch_10_90_hz": [
+          160.0,
+          250.0
+        ],
+        "pitch_samples": 231
+      }
+    }
+  ],
+  "native_speech_seconds": 76.8,
+  "total_inference_wall_seconds": 171.06672652899988,
+  "first_audio_average_seconds": 9.510458726333392,
+  "rtf": 2.2274313350130193,
+  "benchmark_note": "CPU LFM2 ran concurrently during some turns, so speed is not a controlled model comparison; prerecorded audio delivered in chunks as fast as possible, not real-time microphone/duplex",
+  "raw": {
+    "seconds": 158.44533333333334,
+    "clipped": 0,
+    "peak": 17315.0,
+    "sha256": "4e0ea21c338a15380e99a18b8f9f3be2e5036da2f87a806801387be5b5e531da"
+  },
+  "teacher_first": {
+    "seconds": 150.41466666666668,
+    "clipped": 0,
+    "peak": 17315.0,
+    "sha256": "5d9f30ee2b3155da4d4960c2acd6686ff48fa5dcf8de83e2f9be9d27cd0a53a0"
+  },
+  "render_120s": {
+    "seconds": 120.0,
+    "clipped": 0,
+    "peak": 17173.0,
+    "sha256": "4bcf2aeb33bda382c9d82e6493361aa1f1266fb445d4cafd93c32b28aec11e9d"
+  },
+  "render_adjustment": "Omitted only initial synthetic student setup greeting to start with female teacher question. Pitch-preserving atempo 1.25346; no native reply removed, no synthetic teacher substitution. All raw audio retained."
+}

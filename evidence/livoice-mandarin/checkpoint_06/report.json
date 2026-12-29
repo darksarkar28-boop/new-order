@@ -1,0 +1,36 @@
+{
+  "model": "tencent/LIVoice-Simul-4B",
+  "revision": "a132ea1882f9787da1471b8dc01e9df801d59fed",
+  "source_commit": "3744e42bc8dee275a18905ac76632b5a3c290d4e",
+  "task": "zh→en native translation",
+  "backend": "EXPLICIT CPU INT4/INT8 strict staged; not GPU; not real-time",
+  "turns": [
+    {
+      "turn": 6,
+      "input": "mandarin_06.wav",
+      "input_sha256": "3ce5caca7bc3db9831112f3644c3cd40334caec543fff1b5f63c962d10c6c2d2",
+      "status": "native_audio_validated",
+      "source_seconds": 19.248666666666665,
+      "thinker_talker": {
+        "stage": "thinker_talker",
+        "wall_sec": 1190.2795222980003,
+        "returncode": 0,
+        "sampled_peak_rss_bytes": 15200886784
+      },
+      "model_text": "Please start today by choosing three practical actions. First, walk or ride a bike to places nearby. Second, reduce the use of disposable plastic products. Third, don't waste food. Every week, record your progress and share your experience with your classmates. If everyone works together, we can contribute to protecting the Earth.",
+      "decoder": {
+        "stage": "decoder",
+        "wall_sec": 180.0844613699992,
+        "returncode": 0,
+        "sampled_peak_rss_bytes": 3628552192
+      },
+      "audio": "native-06.wav",
+      "sample_rate": 24000,
+      "duration_s": 20.12,
+      "clipped_samples": 0,
+      "audio_sha256": "964e90729ef5eee5f1492d6c2fcddaca844efb930faa853fe4744a3af2f3523d"
+    }
+  ],
+  "status": "completed",
+  "native_files": 1
+}

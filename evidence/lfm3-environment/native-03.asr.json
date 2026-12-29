@@ -1,0 +1,10 @@
+{
+  "path": "native-03.wav",
+  "asr": "Great point, Sargent. To help slow water loss, we can fix leaks, harvest rainwater and protect wetlands. Another important step is to reduce how much water we use and can serve it. What other actions do you think could help conserve water?",
+  "pitch_median_hz": 179.8,
+  "pitch_10_90_hz": [
+    166.7,
+    213.3
+  ],
+  "pitch_samples": 378
+}

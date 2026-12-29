@@ -1,0 +1,14 @@
+{
+  "turn": 2,
+  "role": "native EdgeIn student (fixed voice)",
+  "input": "teacher_02.wav",
+  "input_sha256": "b093ff9a599d693796f06762a4dddd533719dff03a0d60b2593d64b67372be3e",
+  "audio": "native-02.wav",
+  "model_text": "Human activities like burning fossil fuels release greenhouse gases that trap heat in the atmosphere. One clear effect is the rising global temperatures causing more frequent and intense heatwaves across the planet.",
+  "duration_s": 13.28,
+  "sample_rate": 24000,
+  "input_compute_s": 0.2943038940001088,
+  "total_compute_s": 12.575728017000074,
+  "peak_cuda_allocated_bytes": 6946796544,
+  "clipped_samples": 0
+}

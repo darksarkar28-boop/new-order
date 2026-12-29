@@ -1,0 +1,11 @@
+{
+  "turn": 4,
+  "sample_rate": 24000,
+  "audio_seconds": 17.92,
+  "wall_seconds": 34.800814544000104,
+  "first_audio_after_send_seconds": 9.108195639000087,
+  "clipped": 0,
+  "transcript": "That's right, Arjun. When pollution enters the water cycle it can harm fish, birds and the whole ecosystem. We can reduce pollution by recycling trash, using fewer chemicals and supporting clean up projects. How do you think we could encourage people to cut down on water pollution in their communities?",
+  "output_sha256": "192170d77b87ea3927a7c91a7fe8945a8d2c6058583947037fff29edac42fee7",
+  "input_sha256": "f0ebcd0ea401e5c6dbde48248d8968ead33ae93302192ef4c16563dedf7d2ca4"
+}

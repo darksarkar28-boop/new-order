@@ -1,0 +1,36 @@
+{
+  "model": "tencent/LIVoice-Simul-4B",
+  "revision": "a132ea1882f9787da1471b8dc01e9df801d59fed",
+  "source_commit": "3744e42bc8dee275a18905ac76632b5a3c290d4e",
+  "task": "zh→en native translation",
+  "backend": "EXPLICIT CPU INT4/INT8 strict staged; not GPU; not real-time",
+  "turns": [
+    {
+      "turn": 1,
+      "input": "mandarin_01.wav",
+      "input_sha256": "8f4741daeb55e487f5f02ba721dc493f251fbfedb862fc833056e65a9e12d9dd",
+      "status": "native_audio_validated",
+      "source_seconds": 16.85333333333333,
+      "thinker_talker": {
+        "stage": "thinker_talker",
+        "wall_sec": 964.224868779,
+        "returncode": 0,
+        "sampled_peak_rss_bytes": 15203778560
+      },
+      "model_text": "The environment is very important to everyone. Clean air, clean water, and fertile soil enable people to live healthily. Forests and rivers also provide food and shelter for many animals. If we protect these natural resources, the next generation can have a safer, healthier life.",
+      "decoder": {
+        "stage": "decoder",
+        "wall_sec": 166.06376231700006,
+        "returncode": 0,
+        "sampled_peak_rss_bytes": 2707722240
+      },
+      "audio": "native-01.wav",
+      "sample_rate": 24000,
+      "duration_s": 17.48,
+      "clipped_samples": 0,
+      "audio_sha256": "155d4ee697951a27ed402ba046343da87002e2092fd28168e0ceffd0d3ed88c7"
+    }
+  ],
+  "status": "completed",
+  "native_files": 1
+}

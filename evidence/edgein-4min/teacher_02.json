@@ -1,0 +1,14 @@
+{
+  "turn": 2,
+  "session_reset": false,
+  "role": "native EdgeIn teacher",
+  "input_type": "synthetic male spoken input",
+  "generated_text": "That is a fantastic idea, Alex! Yes, your point about reducing cars is directly linked to fighting climate change. If more of us chose walking or cycling, we would lower carbon emissions and help the planet stay cooler.",
+  "duration": 13.04,
+  "input_compute_seconds": 4.216467642999987,
+  "reply_compute_seconds": 74.95024056400007,
+  "total_seconds": 79.16670862699993,
+  "rate": 24000,
+  "clipping": 0,
+  "peak_mib": 7292.6640625
+}

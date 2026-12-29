@@ -1,0 +1,36 @@
+[
+  {
+    "file": "native-03.wav",
+    "seconds": 20.64,
+    "peak": 0.729095458984375,
+    "near_fullscale": 0,
+    "rms": 0.09013000130653381,
+    "asr_text": "Plastic waste, after it enters the ocean, can easily harm sea turtles, seabirds and fish, and it may also turn into increasingly small particles, entering the food chain. Please use repeat-use water bottles and shopping bags as much as possible, and don't throw the trash into the river and take part in the community's beach cleanup activity.",
+    "segments": [
+      {
+        "start": 0.0,
+        "end": 6.8,
+        "text": "Plastic waste, after it enters the ocean, can easily harm sea turtles, seabirds and fish,",
+        "confidence_proxy": -0.21116833202540874
+      },
+      {
+        "start": 6.8,
+        "end": 11.76,
+        "text": "and it may also turn into increasingly small particles, entering the food chain.",
+        "confidence_proxy": -0.21116833202540874
+      },
+      {
+        "start": 11.76,
+        "end": 16.4,
+        "text": "Please use repeat-use water bottles and shopping bags as much as possible, and don't throw",
+        "confidence_proxy": -0.21116833202540874
+      },
+      {
+        "start": 16.4,
+        "end": 20.64,
+        "text": "the trash into the river and take part in the community's beach cleanup activity.",
+        "confidence_proxy": -0.21116833202540874
+      }
+    ]
+  }
+]

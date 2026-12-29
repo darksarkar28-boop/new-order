@@ -1,0 +1,17 @@
+{
+  "speaker": "Ryan",
+  "turn": 1,
+  "response": "The natural environment provides essential resources like clean air, water, and food for all living things. Without it, human survival and ecosystem balance would be impossible to maintain.",
+  "audio": "Ryan_reply_01.wav",
+  "duration": 15.44,
+  "seconds": 31.685674795999148,
+  "bridge": {
+    "injected": true,
+    "tokens": 33,
+    "delta_max": 0.09999170899391174,
+    "delta_mean": 0.09837392717599869
+  },
+  "peak_mib": 3424.87109375,
+  "peak_cuda_allocated_bytes": 5004374016,
+  "clipped_samples": 0
+}

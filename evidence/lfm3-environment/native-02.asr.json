@@ -1,0 +1,10 @@
+{
+  "path": "native-02.wav",
+  "asr": "That's solid explanation, Arjun. And now, can you think of ways we might help slow down or reduce water loss in the water cycle?",
+  "pitch_median_hz": 179.8,
+  "pitch_10_90_hz": [
+    158.4,
+    243.9
+  ],
+  "pitch_samples": 247
+}

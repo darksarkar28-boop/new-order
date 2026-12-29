@@ -1,0 +1,10 @@
+{
+  "path": "input-02.wav",
+  "asr": "The water cycle is the continuous movement of water around earth. Heat from the sun causes water to evaporate and the vapor cools into clouds. Then water falls as rain or snow and returns to rivers, lakes and oceans. It helps supply fresh water for living things.",
+  "pitch_median_hz": 118.5,
+  "pitch_10_90_hz": [
+    96.4,
+    221.6
+  ],
+  "pitch_samples": 483
+}

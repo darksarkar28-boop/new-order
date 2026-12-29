@@ -1,0 +1,12 @@
+{
+  "turn": 1,
+  "model": "lfm2",
+  "synthetic_student_input": "Could you give me one environmental science quiz question about climate change? I'll try to answer it.",
+  "native_teacher_text": "Sure, here\u2019s a quick quiz question: What is the primary greenhouse gas responsible for most of the recent warming? A carbon dioxide B methane C nitrous oxide D ozone. Which one is correct?",
+  "duration_s": 22.24,
+  "wall_seconds": 46.620333399999936,
+  "first_audio_seconds": null,
+  "clipped": 0,
+  "stateful": false,
+  "context_reset": true
+}

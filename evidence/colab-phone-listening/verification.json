@@ -1,0 +1,110 @@
+[
+  {
+    "file": "Qwen-Chelsie-raw-phone.wav",
+    "seconds": 108.023,
+    "sample_rate": 24000,
+    "channels": 1,
+    "peak_fraction": 0.59741,
+    "clipped_samples": 0,
+    "rms": 0.06387,
+    "source_cell": 2,
+    "source_output": 27,
+    "sha256": "9e5026fe9d0359a137818b28872fab8d92a720a6e94735cfdb2f0757d537a749"
+  },
+  {
+    "file": "Qwen-Ethan-native.wav",
+    "seconds": 7.5,
+    "sample_rate": 24000,
+    "channels": 1,
+    "peak_fraction": 0.66046,
+    "clipped_samples": 0,
+    "rms": 0.08066,
+    "source_cell": 2,
+    "source_output": 29,
+    "sha256": "30f945726a656d9cc060bd3800d4b8cd66f00a8491453c7a17f6b5676414f3d4"
+  },
+  {
+    "file": "LFM2.5-raw-phone.wav",
+    "seconds": 179.083,
+    "sample_rate": 24000,
+    "channels": 1,
+    "peak_fraction": 0.46246,
+    "clipped_samples": 0,
+    "rms": 0.04227,
+    "source_cell": 3,
+    "source_output": 7,
+    "sha256": "96c2aa9d12845c913c198257a1df8117b4043899a2503cd68d4f285c66375ddb"
+  },
+  {
+    "file": "Qwen-Chelsie-phone-120s.wav",
+    "seconds": 119.974,
+    "sample_rate": 24000,
+    "channels": 1,
+    "peak_fraction": 0.59738,
+    "clipped_samples": 0,
+    "rms": 0.06479,
+    "source_cell": 5,
+    "source_output": 1,
+    "sha256": "ea6e7bde71090d796e7e03a225bf6e2e34a74fed16f33d9ed7c61036682be9ab"
+  },
+  {
+    "file": "LFM2.5-phone-120s.wav",
+    "seconds": 119.989,
+    "sample_rate": 24000,
+    "channels": 1,
+    "peak_fraction": 0.4184,
+    "clipped_samples": 0,
+    "rms": 0.04194,
+    "source_cell": 5,
+    "source_output": 3,
+    "sha256": "85ea8402ca1ca47e159a83f8936fa93d34d1febd1d61474b764f2154b535607f"
+  },
+  {
+    "file": "LFM3-raw-phone.wav",
+    "seconds": 190.843,
+    "sample_rate": 24000,
+    "channels": 1,
+    "peak_fraction": 0.48434,
+    "clipped_samples": 0,
+    "rms": 0.04603,
+    "source_cell": 7,
+    "source_output": 32,
+    "sha256": "cbcb730aab966c21aced29b6131df1459b0878ca77d1b2c5ce1efb0377edcf1e"
+  },
+  {
+    "file": "LFM3-phone-120s.wav",
+    "seconds": 119.991,
+    "sample_rate": 24000,
+    "channels": 1,
+    "peak_fraction": 0.47665,
+    "clipped_samples": 0,
+    "rms": 0.04573,
+    "source_cell": 7,
+    "source_output": 33,
+    "sha256": "ffb41efe9e7eed8418866f8f3554cd7fea46e20c2c0ebfbefa9e645442175de9"
+  },
+  {
+    "file": "LFM2-raw-phone.wav",
+    "seconds": 169.723,
+    "sample_rate": 24000,
+    "channels": 1,
+    "peak_fraction": 0.46246,
+    "clipped_samples": 0,
+    "rms": 0.03933,
+    "source_cell": 8,
+    "source_output": 5,
+    "sha256": "edc7f232e05da63ce44a969985feb2103b2bb31c24da8c79906a219cfc60d266"
+  },
+  {
+    "file": "LFM2-phone-120s.wav",
+    "seconds": 119.987,
+    "sample_rate": 24000,
+    "channels": 1,
+    "peak_fraction": 0.46243,
+    "clipped_samples": 0,
+    "rms": 0.03903,
+    "source_cell": 13,
+    "source_output": 1,
+    "sha256": "251abf4722cfdf86dd1c89036417baf99599c66b566e3ab3ef7dfac50137070b"
+  }
+]

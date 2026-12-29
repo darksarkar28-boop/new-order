@@ -1,0 +1,90 @@
+{
+  "model": "LFM2-Audio-1.5B Q8_0",
+  "native_teacher_turns": 5,
+  "student": "synthetic male Kokoro am_michael, manually adapted to model-generated question",
+  "teacher": "native model default voice, feminine-range pitch in prior tests; no explicit gender selector",
+  "teacher_question_1": "question retained through 7.65s; repeated multiple-choice tail excluded from listening mix, original preserved",
+  "context": "independent turns; student prompts include explicit quiz continuity",
+  "teacher_question_2": "question has incorrect fossil fuel burning premise explicitly corrected in student response",
+  "source": [
+    {
+      "role": "teacher",
+      "file": "teacher_01.wav",
+      "seconds": 7.65,
+      "sha256": "46d322c7de616033d4c1ed8b9b957c96d672ac8d077454c35b855e0938733e68"
+    },
+    {
+      "role": "student",
+      "file": "input_02.wav",
+      "seconds": 11.791333333333334,
+      "sha256": "d18efed99811a9b94e21e529dc4d607cc9e56561528ad4c09de45c23abc4e42b"
+    },
+    {
+      "role": "teacher",
+      "file": "teacher_02.wav",
+      "seconds": 12.48,
+      "sha256": "15bfa64f8c11ae94b1345559edc9f8e1a02a858caf601bbaeb7dd6a7de0ec81a"
+    },
+    {
+      "role": "student",
+      "file": "input_03.wav",
+      "seconds": 17.801291666666668,
+      "sha256": "602cb97518e6ad7865e1a1c1172d377e965c551cc359dbac5e27a524a722ffeb"
+    },
+    {
+      "role": "teacher",
+      "file": "teacher_03.wav",
+      "seconds": 8.48,
+      "sha256": "b81a880cb609f2e56dc7086fb60cc25389b655f7c65b0d20b83f37c9119688b8"
+    },
+    {
+      "role": "student",
+      "file": "input_04.wav",
+      "seconds": 15.253333333333334,
+      "sha256": "07c513191c1cafe12019dfaf0c4cdb03e478925bcf9a568526d3a15e4ced70eb"
+    },
+    {
+      "role": "teacher",
+      "file": "teacher_04.wav",
+      "seconds": 6.64,
+      "sha256": "abf1f5d1f2eac73707351ae559449b0e14b14b0526fe9c1c66ab8d8cf23786a2"
+    },
+    {
+      "role": "student",
+      "file": "input_05.wav",
+      "seconds": 14.848,
+      "sha256": "918276b9231dcd015eb88487279f591717f3794c01736d2619dd889b7771a04d"
+    },
+    {
+      "role": "teacher",
+      "file": "teacher_05.wav",
+      "seconds": 10.16,
+      "sha256": "9270698c0e3d3e224a86ebde56c006c8ef02c6fdb428b729030af2af72ed040e"
+    },
+    {
+      "role": "student",
+      "file": "input_06.wav",
+      "seconds": 14.908666666666667,
+      "sha256": "df124e8b64fc1165f25cce79f4033401d8cf750013c71d0080ac819dff0994db"
+    }
+  ],
+  "raw": {
+    "duration": 136.802625,
+    "clip_count": 0,
+    "peak": 15725,
+    "sha256": "7df7b4e6d618076a287d187b4871f679ddbd2d98e7d3dfc193b19f71547d0a0f"
+  },
+  "edited": {
+    "duration": 122.212625,
+    "clip_count": 0,
+    "peak": 15725,
+    "sha256": "125710557b6dc98c52587191cb709c5eed853e9f23f1d7087e7dba2a13dc5b28"
+  },
+  "final": {
+    "duration": 120.0,
+    "clip_count": 0,
+    "peak": 15705,
+    "sha256": "d564307157dd9eebb70ccfe6d3950a6c459cde8db9bf93b58d12d68d1a0bcc96"
+  },
+  "tempo_ratio": 1.0184385416666666
+}

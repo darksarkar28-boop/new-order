@@ -1,0 +1,24 @@
+{
+  "returncode": 0,
+  "wall_seconds_including_startup": 1462.6199451579996,
+  "args": [
+    "/kaggle/temp/heart_native_benchmark/venvs/livoice_cpu/bin/python",
+    "/kaggle/temp/heart_native_benchmark/adapters/livoice_cpu/run_cpu_checkpoint.py",
+    "--model-dir",
+    "/kaggle/temp/heart_native_benchmark/work/livoice_weights",
+    "--source-dir",
+    "/kaggle/temp/heart_native_benchmark/work/livoice-src",
+    "--teacher-wavs",
+    "/kaggle/working/heart_native_benchmark/fixtures/translation/mandarin_05.wav",
+    "--start-index",
+    "5",
+    "--source-lang",
+    "zh",
+    "--target-lang",
+    "en",
+    "--output-dir",
+    "/kaggle/working/heart_native_benchmark/results/translation_livoice_turn05-20261228-153232"
+  ],
+  "stdout_log": "translation_livoice_turn05-20261228-153232.worker.log",
+  "status": "completed"
+}

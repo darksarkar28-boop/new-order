@@ -1,0 +1,12 @@
+{
+  "turn": 5,
+  "model": "lfm2",
+  "synthetic_student_input": "I can take shorter showers, fix leaking taps, switch off unused lights and use efficient appliances. Now please ask me one final open question about practical habits to protect our environment this week.",
+  "native_teacher_text": "Sure, here\u2019s a final open question for you: How can you incorporate more sustainable habits into your daily routine this week, and what small changes have you already made?",
+  "duration_s": 10.16,
+  "wall_seconds": 21.38931809199994,
+  "first_audio_seconds": null,
+  "clipped": 0,
+  "stateful": false,
+  "context_reset": false
+}

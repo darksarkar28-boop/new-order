@@ -1,0 +1,30 @@
+[
+  {
+    "file": "native-01.wav",
+    "seconds": 17.48,
+    "peak": 0.55035400390625,
+    "near_fullscale": 0,
+    "rms": 0.07541351765394211,
+    "asr_text": "the environment. It's very important to everyone. Clean air, clean water and fertile soil enable people to live healthily. Forests and rivers also provide food and shelter for many animals. If we protect these natural resources, the next generation can have a safer, healthier life.",
+    "segments": [
+      {
+        "start": 0.0,
+        "end": 5.5200000000000005,
+        "text": "the environment. It's very important to everyone. Clean air, clean water and fertile soil",
+        "confidence_proxy": -0.23445243305630153
+      },
+      {
+        "start": 5.5200000000000005,
+        "end": 11.120000000000001,
+        "text": "enable people to live healthily. Forests and rivers also provide food and shelter for many",
+        "confidence_proxy": -0.23445243305630153
+      },
+      {
+        "start": 11.120000000000001,
+        "end": 17.52,
+        "text": "animals. If we protect these natural resources, the next generation can have a safer, healthier life.",
+        "confidence_proxy": -0.23445243305630153
+      }
+    ]
+  }
+]

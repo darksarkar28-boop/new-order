@@ -1,0 +1,2 @@
+859f9ded9f53be16c24857cdab3254a45da53c3afd5ba6ef134c7de3f822e326  assets/kokoro-v1.1-zh.onnx
+14cb6186c99e4f6016871405f62046c5df863ae27465cbdc4ee08be7dd703acd  assets/voices-v1.1-zh.bin

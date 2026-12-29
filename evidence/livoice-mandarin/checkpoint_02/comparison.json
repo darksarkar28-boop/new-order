@@ -1,0 +1,68 @@
+{
+  "model": "LIVoice-Simul-4B explicit CPU checkpoint",
+  "task": "Mandarin → English speech translation",
+  "backend": "see model/worker metrics",
+  "expected_turns": 6,
+  "native_files": 1,
+  "source_input_seconds": 104.81666666666666,
+  "native_metrics": [
+    {
+      "turn": 2,
+      "file": "native-02.wav",
+      "seconds": 21.6,
+      "peak": 0.535888671875,
+      "near_fullscale": 0,
+      "rms": 0.07738535851240158
+    }
+  ],
+  "quality": "pending independent ASR and human translation review",
+  "raw_seconds": 21.9,
+  "listening_version": null,
+  "reason": "Incomplete translation: original native speech preserved without padding to two minutes.",
+  "independent_asr": [
+    {
+      "file": "native-02.wav",
+      "seconds": 21.6,
+      "peak": 0.535888671875,
+      "near_fullscale": 0,
+      "rms": 0.07738535851240158,
+      "asr_text": "If in recent decades, humans have burned large amounts of coal, oil, and natural gas releasing a lot of carbon dioxide, these gases have made the earth warmer and climate change may bring more frequent heatways, severe flooding and rising sea levels. We should conserve energy and use public transportation as much as possible.",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 6.640000000000001,
+          "text": "If in recent decades, humans have burned large amounts of coal, oil, and natural gas releasing",
+          "confidence_proxy": -0.19535500608699422
+        },
+        {
+          "start": 6.640000000000001,
+          "end": 12.24,
+          "text": "a lot of carbon dioxide, these gases have made the earth warmer and climate change may",
+          "confidence_proxy": -0.19535500608699422
+        },
+        {
+          "start": 12.24,
+          "end": 17.2,
+          "text": "bring more frequent heatways, severe flooding and rising sea levels.",
+          "confidence_proxy": -0.19535500608699422
+        },
+        {
+          "start": 17.2,
+          "end": 21.6,
+          "text": "We should conserve energy and use public transportation as much as possible.",
+          "confidence_proxy": -0.19535500608699422
+        }
+      ]
+    }
+  ],
+  "reference_comparison": [
+    {
+      "turn": 2,
+      "reference_english": "In recent decades, people have burned large amounts of coal, oil and natural gas, releasing much carbon dioxide. These gases warm the Earth. Climate change can bring more frequent heat waves, severe floods and rising sea levels. We should save energy and use public transport whenever possible.",
+      "asr_text": "If in recent decades, humans have burned large amounts of coal, oil, and natural gas releasing a lot of carbon dioxide, these gases have made the earth warmer and climate change may bring more frequent heatways, severe flooding and rising sea levels. We should conserve energy and use public transportation as much as possible.",
+      "lexical_f1": 0.7524752475247525
+    }
+  ],
+  "mean_lexical_F1": 0.7524752475247525,
+  "score_warning": "Lexical F1 penalizes valid paraphrases; listen and review facts/numbers for translation accuracy. Do not rank quality solely on this score."
+}

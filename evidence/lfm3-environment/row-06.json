@@ -1,0 +1,11 @@
+{
+  "turn": 6,
+  "sample_rate": 24000,
+  "audio_seconds": 9.28,
+  "wall_seconds": 21.51503507199982,
+  "first_audio_after_send_seconds": 8.74537806100011,
+  "clipped": 0,
+  "transcript": "Excellent work, Arjun. Great job on covering the water cycle, conservation, and pollution. Good luck with the quiz, you\u2019ve done a fantastic job!",
+  "output_sha256": "541af9d04654c6e552847df4208009cc7e361224190d845120dea0334d04f110",
+  "input_sha256": "7e8c8f8dc7a43835384e0b94ce10973f3688a35c08d2a35328492d6d7d0551d6"
+}

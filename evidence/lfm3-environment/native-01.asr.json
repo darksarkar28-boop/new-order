@@ -1,0 +1,10 @@
+{
+  "path": "native-01.wav",
+  "asr": "Good morning, Arjun. That's great. First, can you tell me what you understand about the water cycle?",
+  "pitch_median_hz": 183.9,
+  "pitch_10_90_hz": [
+    160.0,
+    238.8
+  ],
+  "pitch_samples": 155
+}

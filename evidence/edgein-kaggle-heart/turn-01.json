@@ -1,0 +1,14 @@
+{
+  "turn": 1,
+  "role": "native EdgeIn student (fixed voice)",
+  "input": "teacher_01.wav",
+  "input_sha256": "3debba502c8a82edc9fc4c4339513798a07862756b02d057b3f1a99b1045a20d",
+  "audio": "native-01.wav",
+  "model_text": "The natural environment provides essential resources like clean air, water, and food that sustain all living things. It also offers vital services such as climate regulation and soil formation that support human life and biodiversity.",
+  "duration_s": 14.48,
+  "sample_rate": 24000,
+  "input_compute_s": 0.42820596400008526,
+  "total_compute_s": 13.857097925000062,
+  "peak_cuda_allocated_bytes": 6931833856,
+  "clipped_samples": 0
+}

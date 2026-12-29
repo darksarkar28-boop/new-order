@@ -1,0 +1,48 @@
+[
+  {
+    "file": "native-06.wav",
+    "seconds": 20.12,
+    "peak": 0.6397705078125,
+    "near_fullscale": 0,
+    "rms": 0.08095704019069672,
+    "asr_text": "Please start today by choosing three practical actions. First, talk or ride a bike to places nearby. Second, reduce the use of disposable plastic products. Third, don't waste food every week, record your progress and share your experience with your classmates if everyone works together. We can contribute to protecting the earth.",
+    "segments": [
+      {
+        "start": 0.0,
+        "end": 4.08,
+        "text": "Please start today by choosing three practical actions.",
+        "confidence_proxy": -0.31153782685597736
+      },
+      {
+        "start": 4.08,
+        "end": 7.36,
+        "text": "First, talk or ride a bike to places nearby.",
+        "confidence_proxy": -0.31153782685597736
+      },
+      {
+        "start": 7.36,
+        "end": 10.76,
+        "text": "Second, reduce the use of disposable plastic products.",
+        "confidence_proxy": -0.31153782685597736
+      },
+      {
+        "start": 10.76,
+        "end": 15.72,
+        "text": "Third, don't waste food every week, record your progress and share your experience with",
+        "confidence_proxy": -0.31153782685597736
+      },
+      {
+        "start": 15.72,
+        "end": 18.28,
+        "text": "your classmates if everyone works together.",
+        "confidence_proxy": -0.31153782685597736
+      },
+      {
+        "start": 18.28,
+        "end": 20.12,
+        "text": "We can contribute to protecting the earth.",
+        "confidence_proxy": -0.31153782685597736
+      }
+    ]
+  }
+]

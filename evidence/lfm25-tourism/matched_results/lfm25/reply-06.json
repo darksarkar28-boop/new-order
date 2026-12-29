@@ -1,0 +1,18 @@
+{
+  "model": "lfm25",
+  "runner": "llama-liquid-audio-cli",
+  "threads": 3,
+  "exit_code": 0,
+  "wall_seconds": 24.714,
+  "audio_seconds": 33.02,
+  "rtf_including_load": 0.748,
+  "sample_rate": 24000,
+  "channels": 1,
+  "peak": 11574,
+  "rms": 1125.45,
+  "clipped": 0,
+  "sha256": "69f90b54193edbff0c2ecbc0bbc11ddf506b3d2eec3a7618130af7b61e5b1fb4",
+  "bytes": 1585004,
+  "input_sha256": "1d09276c13aede45556024459e4eea7795a41e6ed48ec65d60b214b4a9ecfde9",
+  "generated_from_audio_input": true
+}

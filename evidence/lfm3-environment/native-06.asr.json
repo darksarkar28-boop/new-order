@@ -1,0 +1,10 @@
+{
+  "path": "native-06.wav",
+  "asr": "Excellent work, Arjun. Great job on covering the water cycle, conservation and pollution. Good luck with the quiz. You've done a fantastic job.",
+  "pitch_median_hz": 177.8,
+  "pitch_10_90_hz": [
+    160.0,
+    250.0
+  ],
+  "pitch_samples": 231
+}

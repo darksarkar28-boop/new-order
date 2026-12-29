@@ -1,0 +1,38 @@
+[
+  {
+    "turn": 1,
+    "text": "Hi, I'm planning a weekend in Edinburgh. My hotel budget is one hundred and fifty pounds per night. Can you suggest two neighborhoods?",
+    "seconds": 9.011333333333333,
+    "sha256": "0128e7d2b2a43d511901eb2ef8e2be1ca764daeff60288d285a2cfb6949c1e69"
+  },
+  {
+    "turn": 2,
+    "text": "Thanks. For a trip to Edinburgh on Saturday, what are two indoor attractions if it's raining?",
+    "seconds": 5.8453333333333335,
+    "sha256": "446f5fbca7d60908e2d3054d3f708cd503db9432b0f6533f1502b733e9aa7a36"
+  },
+  {
+    "turn": 3,
+    "text": "I'm vegetarian, and I'd really prefer food without cheese. What is a good lunch choice?",
+    "seconds": 5.973333333333334,
+    "sha256": "000443ecc70dec9542a82fdbd74a3b84405fb59e4f46b19f398089658d2441e1"
+  },
+  {
+    "turn": 4,
+    "text": "My train leaves at eight thirty in the morning, and it takes forty minutes to reach the station. What time should I leave the hotel?",
+    "seconds": 8.111333333333333,
+    "sha256": "98f5859ca118b5b71545b644ee1d309ad04aa7ef01418d71b67a02fd40072057"
+  },
+  {
+    "turn": 5,
+    "text": "Please repeat this booking reference back to me: K seven, M four, Q nine.",
+    "seconds": 5.3933333333333335,
+    "sha256": "5d77f5b9f233c489ef009d93a46705b5d7b949fbf20ed4cd9cde4a3c860230d2"
+  },
+  {
+    "turn": 6,
+    "text": "Thanks for the help. Could you give me a short reminder of what to pack for a rainy Edinburgh weekend?",
+    "seconds": 6.08,
+    "sha256": "1d09276c13aede45556024459e4eea7795a41e6ed48ec65d60b214b4a9ecfde9"
+  }
+]

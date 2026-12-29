@@ -1,0 +1,14 @@
+{
+  "turn": 4,
+  "session_reset": false,
+  "role": "native EdgeIn teacher",
+  "input_type": "synthetic male spoken input",
+  "generated_text": "That sounds like a solid plan, Alex. We can dive into how plastic waste breaks down and harms our oceans and land.",
+  "duration": 7.12,
+  "input_compute_seconds": 2.3212050380000164,
+  "reply_compute_seconds": 21.66387634900002,
+  "total_seconds": 23.985082148000174,
+  "rate": 24000,
+  "clipping": 0,
+  "peak_mib": 7292.6640625
+}

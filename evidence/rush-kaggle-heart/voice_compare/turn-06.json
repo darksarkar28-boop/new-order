@@ -1,0 +1,17 @@
+{
+  "speaker": "Ryan",
+  "turn": 6,
+  "response": "I will start by reducing plastic use by bringing my own reusable containers. Next, I will turn off unnecessary lights and air conditioning to lower energy consumption. Finally, I will recycle all paper and cardboard waste immediately after using it.",
+  "audio": "Ryan_reply_06.wav",
+  "duration": 19.76,
+  "seconds": 39.45046434800042,
+  "bridge": {
+    "injected": true,
+    "tokens": 45,
+    "delta_max": 0.09999897330999374,
+    "delta_mean": 0.09857845306396484
+  },
+  "peak_mib": 3424.87109375,
+  "peak_cuda_allocated_bytes": 5191392768,
+  "clipped_samples": 0
+}

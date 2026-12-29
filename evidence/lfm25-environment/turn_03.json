@@ -1,0 +1,11 @@
+{
+  "turn": 3,
+  "model": "lfm25",
+  "synthetic_student_input": "Discarded plastic packaging is a major contributor, but all four can pollute the sea. Animals may swallow plastic or get tangled in it. Could you ask me a short open question about biodiversity next?",
+  "native_teacher_text": "Sure, here\u2019s a quick open question: How does the loss of biodiversity affect the health of marine ecosystems?",
+  "duration_s": 7.26,
+  "wall_seconds": 7.611339896000004,
+  "first_audio_seconds": 2.1116509940000014,
+  "clipped": 0,
+  "stateful": true
+}

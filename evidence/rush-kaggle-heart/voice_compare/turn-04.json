@@ -1,0 +1,17 @@
+{
+  "speaker": "Ryan",
+  "turn": 4,
+  "response": "Biodiversity ensures ecosystem stability by providing essential services like pollination and water purification. We can protect it by creating protected areas and reducing habitat destruction through sustainable land use practices.",
+  "audio": "Ryan_reply_04.wav",
+  "duration": 16.88,
+  "seconds": 33.64651505599977,
+  "bridge": {
+    "injected": true,
+    "tokens": 35,
+    "delta_max": 0.09999141097068787,
+    "delta_mean": 0.09809968620538712
+  },
+  "peak_mib": 3424.87109375,
+  "peak_cuda_allocated_bytes": 5066696704,
+  "clipped_samples": 0
+}

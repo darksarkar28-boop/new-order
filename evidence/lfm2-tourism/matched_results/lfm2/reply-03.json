@@ -1,0 +1,18 @@
+{
+  "model": "lfm2",
+  "runner": "llama-lfm2-audio",
+  "threads": 3,
+  "exit_code": 0,
+  "wall_seconds": 9.656,
+  "audio_seconds": 7.52,
+  "rtf_including_load": 1.284,
+  "sample_rate": 24000,
+  "channels": 1,
+  "peak": 5060,
+  "rms": 993.73,
+  "clipped": 0,
+  "sha256": "3984bf77609ef86a14ff092929c7f3e6fd6331c79fb8f60149a0233ac71e9090",
+  "bytes": 361004,
+  "input_sha256": "000443ecc70dec9542a82fdbd74a3b84405fb59e4f46b19f398089658d2441e1",
+  "generated_from_audio_input": true
+}

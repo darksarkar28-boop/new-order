@@ -1,0 +1,14 @@
+{
+  "turn": 10,
+  "session_reset": false,
+  "role": "native EdgeIn teacher",
+  "input_type": "synthetic male spoken input",
+  "generated_text": "Alex, you did great! Your ideas about saving water and reducing food waste show real responsibility. Let's keep that momentum going for the rest of the year.",
+  "duration": 9.92,
+  "input_compute_seconds": 8.555431652999914,
+  "reply_compute_seconds": 26.686909928999967,
+  "total_seconds": 35.242341831999966,
+  "rate": 24000,
+  "clipping": 0,
+  "peak_mib": 7292.6640625
+}

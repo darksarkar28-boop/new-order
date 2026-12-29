@@ -1,0 +1,12 @@
+{
+  "turn": 4,
+  "model": "lfm25",
+  "synthetic_student_input": "Losing marine species disrupts food webs and makes an ecosystem less resilient. Please give me another short environmental quiz question, about conservation.",
+  "native_teacher_text": "- Which of the following is a key reason why protecting marine species is important for ecosystem health? A) It helps maintain biodiversity B) It prevents the loss of genetic diversity C) It reduces the risk of invasive species D) It supports the economy",
+  "duration_s": 22.94,
+  "wall_seconds": 21.071485044000042,
+  "first_audio_seconds": 2.675586640000006,
+  "clipped": 0,
+  "stateful": false,
+  "context_reset": true
+}

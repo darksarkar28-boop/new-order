@@ -1,0 +1,11 @@
+{
+  "turn": 3,
+  "sample_rate": 24000,
+  "audio_seconds": 14.64,
+  "wall_seconds": 36.02824216199997,
+  "first_audio_after_send_seconds": 13.583333883000023,
+  "clipped": 0,
+  "transcript": "Great points, Arjun. To help slow water loss we can fix leaks, harvest rainwater and protect wetlands. Another important step is to reduce how much water we use and conserve it. What other actions do you think could help conserve water?",
+  "output_sha256": "318f22ded23121c3cdb5d99ce736eb16719ce5c61d1e9d1b38c3f89f13a3f292",
+  "input_sha256": "0546e954b551115453cc6977e68e23e4d8f233a4a0d24128aacf745a3ea20a9b"
+}

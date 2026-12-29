@@ -1,0 +1,80 @@
+{
+  "model": "LIVoice-Simul-4B explicit CPU checkpoint",
+  "task": "Mandarin → English speech translation",
+  "backend": "see model/worker metrics",
+  "expected_turns": 6,
+  "native_files": 1,
+  "source_input_seconds": 104.81666666666666,
+  "native_metrics": [
+    {
+      "turn": 6,
+      "file": "native-06.wav",
+      "seconds": 20.12,
+      "peak": 0.6397705078125,
+      "near_fullscale": 0,
+      "rms": 0.08095704019069672
+    }
+  ],
+  "quality": "pending independent ASR and human translation review",
+  "raw_seconds": 20.42,
+  "listening_version": null,
+  "reason": "Incomplete translation: original native speech preserved without padding to two minutes.",
+  "independent_asr": [
+    {
+      "file": "native-06.wav",
+      "seconds": 20.12,
+      "peak": 0.6397705078125,
+      "near_fullscale": 0,
+      "rms": 0.08095704019069672,
+      "asr_text": "Please start today by choosing three practical actions. First, talk or ride a bike to places nearby. Second, reduce the use of disposable plastic products. Third, don't waste food every week, record your progress and share your experience with your classmates if everyone works together. We can contribute to protecting the earth.",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 4.08,
+          "text": "Please start today by choosing three practical actions.",
+          "confidence_proxy": -0.31153782685597736
+        },
+        {
+          "start": 4.08,
+          "end": 7.36,
+          "text": "First, talk or ride a bike to places nearby.",
+          "confidence_proxy": -0.31153782685597736
+        },
+        {
+          "start": 7.36,
+          "end": 10.76,
+          "text": "Second, reduce the use of disposable plastic products.",
+          "confidence_proxy": -0.31153782685597736
+        },
+        {
+          "start": 10.76,
+          "end": 15.72,
+          "text": "Third, don't waste food every week, record your progress and share your experience with",
+          "confidence_proxy": -0.31153782685597736
+        },
+        {
+          "start": 15.72,
+          "end": 18.28,
+          "text": "your classmates if everyone works together.",
+          "confidence_proxy": -0.31153782685597736
+        },
+        {
+          "start": 18.28,
+          "end": 20.12,
+          "text": "We can contribute to protecting the earth.",
+          "confidence_proxy": -0.31153782685597736
+        }
+      ]
+    }
+  ],
+  "reference_comparison": [
+    {
+      "turn": 6,
+      "reference_english": "Choose three practical actions starting today. First, walk or cycle to nearby places. Second, reduce the use of single-use plastic products. Third, do not waste food. Record your progress every week and share your experiences with classmates. If everyone works together, we can contribute to protecting the Earth.",
+      "asr_text": "Please start today by choosing three practical actions. First, talk or ride a bike to places nearby. Second, reduce the use of disposable plastic products. Third, don't waste food every week, record your progress and share your experience with your classmates if everyone works together. We can contribute to protecting the earth.",
+      "lexical_f1": 0.7843137254901961
+    }
+  ],
+  "mean_lexical_F1": 0.7843137254901961,
+  "score_warning": "Lexical F1 penalizes valid paraphrases; listen and review facts/numbers for translation accuracy. Do not rank quality solely on this score."
+}

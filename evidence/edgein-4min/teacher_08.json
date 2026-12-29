@@ -1,0 +1,14 @@
+{
+  "turn": 8,
+  "session_reset": false,
+  "role": "native EdgeIn teacher",
+  "input_type": "synthetic male spoken input",
+  "generated_text": "Yes, you are absolutely on the right track! That connection between pollinators and plants is exactly how biodiversity keeps our ecosystems healthy.",
+  "duration": 10.4,
+  "input_compute_seconds": 3.3514305370001694,
+  "reply_compute_seconds": 21.45833922399993,
+  "total_seconds": 24.80977027100016,
+  "rate": 24000,
+  "clipping": 0,
+  "peak_mib": 7292.6640625
+}

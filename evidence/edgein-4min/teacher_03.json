@@ -1,0 +1,14 @@
+{
+  "turn": 3,
+  "session_reset": false,
+  "role": "native EdgeIn teacher",
+  "input_type": "synthetic male spoken input",
+  "generated_text": "That is a great distinction to make, Alex. While a hot day is just a temporary spike in temperature, climate change is about long-term warming caused by human activities like burning fossil fuels and deforestation.",
+  "duration": 11.52,
+  "input_compute_seconds": 5.642427601999998,
+  "reply_compute_seconds": 30.78470986399998,
+  "total_seconds": 36.42713797700003,
+  "rate": 24000,
+  "clipping": 0,
+  "peak_mib": 7292.6640625
+}

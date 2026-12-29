@@ -1,0 +1,36 @@
+{
+  "model": "tencent/LIVoice-Simul-4B",
+  "revision": "a132ea1882f9787da1471b8dc01e9df801d59fed",
+  "source_commit": "3744e42bc8dee275a18905ac76632b5a3c290d4e",
+  "task": "zh→en native translation",
+  "backend": "EXPLICIT CPU INT4/INT8 strict staged; not GPU; not real-time",
+  "turns": [
+    {
+      "turn": 5,
+      "input": "mandarin_05.wav",
+      "input_sha256": "3b9f999932a955c16392c030ff193c8cf86bfbd317d7fff5b08e3b44210e70ce",
+      "status": "native_audio_validated",
+      "source_seconds": 17.6,
+      "thinker_talker": {
+        "stage": "thinker_talker",
+        "wall_sec": 1274.3168625530016,
+        "returncode": 0,
+        "sampled_peak_rss_bytes": 15266074624
+      },
+      "model_text": "At school, we can save water and electricity by making small changes. When we leave the classroom, we turn off the lights, after washing our hands, we turn the faucet on, and promptly report the places that are leaking. Suppose a faucet that uses up two liters of water per minute, then in ten minutes, it would use up twenty liters of water. Please remember this simple example.",
+      "decoder": {
+        "stage": "decoder",
+        "wall_sec": 186.0702802579999,
+        "returncode": 0,
+        "sampled_peak_rss_bytes": 3603828736
+      },
+      "audio": "native-05.wav",
+      "sample_rate": 24000,
+      "duration_s": 22.36,
+      "clipped_samples": 0,
+      "audio_sha256": "bf826a24e658272a4d8b4c9f39afe64237ecf7fa0820f0c37b2db1dff62f868a"
+    }
+  ],
+  "status": "completed",
+  "native_files": 1
+}
