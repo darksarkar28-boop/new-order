@@ -1,5 +1,7 @@
 # Complete audio model benchmark — 26–29 December 2026 (IST)
 
+> **New complete paired test audit:** [Read every recovered input and actual output, direct listening links, official correct-use audit, and new Kaggle retests](paired-audit/README.md). The older summaries below are preserved for comparison.
+
 This is the single entry point for every audio-model family tried in this project, including unsuccessful checkpoint attempts, native output, synthetic input fixtures, translation comparisons, original music, and independent quality evaluations. Results are **historical measurements, not vendor claims**. No new model inference was run to create this report.
 
 ## 1. Executive leaderboard

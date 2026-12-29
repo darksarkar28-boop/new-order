@@ -1,0 +1,13 @@
+{
+  "turn": 3,
+  "role": "female native EdgeIn teacher",
+  "input_type": "synthetic male spoken input",
+  "generated_text": "Good morning! I am ready to ask you about climate change. What is the main cause of global warming?",
+  "duration": 6.0,
+  "input_compute_seconds": 1.5997237530000348,
+  "reply_compute_seconds": 12.4624911840001,
+  "total_seconds": 14.062215227000024,
+  "rate": 24000,
+  "clipping": 0,
+  "peak_mib": 7843.4140625
+}

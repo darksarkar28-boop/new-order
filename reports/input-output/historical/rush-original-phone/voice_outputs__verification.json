@@ -1,0 +1,147 @@
+{
+  "raw_mix_duration": 106.67991666666667,
+  "delivered_duration": 119.97391666666667,
+  "tempo_factor": 0.8889993055555556,
+  "clipping_ratio": 0.0,
+  "peak": 0.71600341796875,
+  "turns": [
+    {
+      "turn": 1,
+      "response": "Hello Daniel, I'm glad you could chat. How can I help you create a better evening routine?",
+      "audio": "rush_reply_01.wav",
+      "duration": 6.16,
+      "seconds": 24.462067574999764,
+      "bridge": {
+        "injected": true,
+        "tokens": 21,
+        "delta_max": 0.09999862313270569,
+        "delta_mean": 0.09885028749704361
+      },
+      "peak_mib": 2991.86328125,
+      "caller_text": "Hey, it's Daniel. I just got home from a long day at work. I'm trying to build a better evening routine, but I'm honestly pretty tired. Can we talk for a minute?",
+      "caller_asr": "Hey, it's Daniel. I just got home from a long day at work. I'm trying to build a better evening routine, but I'm honestly pretty tired. Can we talk for a minute?",
+      "reply_asr": "Hello, Daniel. I'm glad you could chat. How can I help you create a better evening routine?",
+      "speaker_pitch_hz": [
+        186.0,
+        235.3,
+        307.7
+      ],
+      "clipping": 0.0
+    },
+    {
+      "turn": 2,
+      "response": "That's a great idea! Try making your favorite smoothie or oatmeal for quick energy. Let me know if you need any recipe tips.",
+      "audio": "rush_reply_02.wav",
+      "duration": 8.56,
+      "seconds": 34.09563371199965,
+      "bridge": {
+        "injected": true,
+        "tokens": 29,
+        "delta_max": 0.09999574720859528,
+        "delta_mean": 0.09873846173286438
+      },
+      "peak_mib": 3098.5,
+      "caller_text": "I usually get home around seven, and I hardly have the energy to cook. Can you suggest something simple for dinner that takes about fifteen minutes?",
+      "caller_asr": "I usually get home around 7, and I hardly have the energy to cook. Can you suggest something simple for dinner that takes about 15 minutes?",
+      "reply_asr": "That's a great idea. Try making your favorite smoothie or oatmeal for quick energy. Let me know if you need any recipe tips.",
+      "speaker_pitch_hz": [
+        190.5,
+        266.7,
+        333.3
+      ],
+      "clipping": 0.0
+    },
+    {
+      "turn": 3,
+      "response": "You can make a delicious and filling breakfast with your eggs, spinach, and bread. Just add some cheese if you want to enjoy it!",
+      "audio": "rush_reply_03.wav",
+      "duration": 7.92,
+      "seconds": 36.19535694800015,
+      "bridge": {
+        "injected": true,
+        "tokens": 28,
+        "delta_max": 0.09998710453510284,
+        "delta_mean": 0.0987665057182312
+      },
+      "peak_mib": 3098.5,
+      "caller_text": "That sounds good. I have eggs, spinach, and bread in the fridge, but no cheese. What could I make with just those ingredients?",
+      "caller_asr": "That sounds good. I have eggs, spinach, and bread in the fridge, but no cheese. What could I make with just those ingredients?",
+      "reply_asr": "You can make delicious and filling breakfast with your eggs, spinach and bread. Just add some cheese if you want to enjoy it.",
+      "speaker_pitch_hz": [
+        181.8,
+        235.3,
+        296.3
+      ],
+      "clipping": 0.0
+    },
+    {
+      "turn": 4,
+      "response": "Try reading a book or listening to calming music. It's a great way to unwind without feeling like you've eaten something heavy!",
+      "audio": "rush_reply_04.wav",
+      "duration": 8.88,
+      "seconds": 38.367045571999824,
+      "bridge": {
+        "injected": true,
+        "tokens": 26,
+        "delta_max": 0.09999855607748032,
+        "delta_mean": 0.09921761602163315
+      },
+      "peak_mib": 3111.51171875,
+      "caller_text": "Okay, after dinner I'd really like to stop scrolling on my phone. What's one realistic thing I can do tonight without making it feel like another chore?",
+      "caller_asr": "Okay, after dinner, I'd really like to stop scrolling on my phone. What's one realistic thing I can do tonight, without making it feel like another chore?",
+      "reply_asr": "Try reading a book or listening to calming music. It's a great way to unwind without feeling like you've eaten something heavy.",
+      "speaker_pitch_hz": [
+        186.0,
+        275.9,
+        333.3
+      ],
+      "clipping": 0.0
+    },
+    {
+      "turn": 5,
+      "response": "I'll help you plan a simple morning routine. Just remember to wake up at 6:30 AM tomorrow!",
+      "audio": "rush_reply_05.wav",
+      "duration": 7.2,
+      "seconds": 33.03812206900011,
+      "bridge": {
+        "injected": true,
+        "tokens": 24,
+        "delta_max": 0.09999331086874008,
+        "delta_mean": 0.0991911068558693
+      },
+      "peak_mib": 3111.51171875,
+      "caller_text": "Tomorrow I've got to be up at six thirty. Can you help me keep tonight's plan simple, and remind me what time I said I need to wake up?",
+      "caller_asr": "Tomorrow I've got to be up at 630. Can you help me keep tonight's plan simple and remind me what time I said I need to wake up?",
+      "reply_asr": "I'll help you plan a simple morning routine. Just remember to wake up at 6.30 a.m. tomorrow.",
+      "speaker_pitch_hz": [
+        181.8,
+        235.3,
+        307.7
+      ],
+      "clipping": 0.0
+    },
+    {
+      "turn": 6,
+      "response": "You're very welcome, Daniel! Here's a quick summary: wake up at 6:30 AM, eat your eggs and spinach for dinner, and relax with music or reading before bed. Have a wonderful night! Goodnight!",
+      "audio": "rush_reply_06.wav",
+      "duration": 13.12,
+      "seconds": 58.57938367199995,
+      "bridge": {
+        "injected": true,
+        "tokens": 48,
+        "delta_max": 0.09999813884496689,
+        "delta_mean": 0.09889595955610275
+      },
+      "peak_mib": 3222.1171875,
+      "caller_text": "Thanks, that's helpful. Could you summarize the plan in a couple of sentences? I'll get started now. Have a good night.",
+      "caller_asr": "Thanks, that's helpful. Could you summarize the plan in a couple of sentences? I'll get started now. Have a good night.",
+      "reply_asr": "You are very welcome Daniel, here's a quick summary, wake up at 6.30am, eat your eggs and spinach for dinner and relax with music or reading before bed. Have a wonderful night, good night!",
+      "speaker_pitch_hz": [
+        190.5,
+        258.1,
+        333.3
+      ],
+      "clipping": 0.0
+    }
+  ]
+}

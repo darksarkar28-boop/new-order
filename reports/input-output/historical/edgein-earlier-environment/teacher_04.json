@@ -1,0 +1,13 @@
+{
+  "turn": 4,
+  "role": "female native EdgeIn teacher",
+  "input_type": "synthetic male spoken input",
+  "generated_text": "That is a very clear and accurate explanation, Miss. You have correctly identified the main causes and the impact of greenhouse gases. Excellent work!",
+  "duration": 9.44,
+  "input_compute_seconds": 2.709762601000193,
+  "reply_compute_seconds": 17.270366360999788,
+  "total_seconds": 19.98012926199999,
+  "rate": 24000,
+  "clipping": 0,
+  "peak_mib": 7843.4140625
+}

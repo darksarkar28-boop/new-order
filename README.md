@@ -1,5 +1,7 @@
 # Audio model benchmark archive — December 2026
 
+**Newest evidence-first audit:** [Every recovered input and actual output, direct audio, and corrective Kaggle test results](reports/paired-audit/README.md). Start with this page for paired tests instead of the earlier summary. Includes exact original music prompts/lyrics, full conversation/translation transcripts, independently recognized output, missing or failed cases, and the current retest ledger.
+
 **Start here:** [Complete benchmark report and recommendations](reports/COMPLETE_AUDIO_MODEL_BENCHMARK.md). This is the consolidated record of speech-to-speech, speech translation, TTS, original music and independent quality evaluation through 29 December 2026. It includes actual inputs, native output, failed attempts, hardware, timed runs, responsible comparisons and the next experiment roadmap.
 
 ## Current winners by purpose

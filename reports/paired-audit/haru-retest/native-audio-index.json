@@ -1,0 +1,74 @@
+[
+  {
+    "wav": "Haru_native_speech_actual.wav",
+    "wav_sha256": "e3d4edc121f7f26fb9e3008cb01d21ebc6283cecba514a640f6398d443efdea8",
+    "mp3": "audio/turns/haru-corrective/Haru_native_speech_actual.mp3",
+    "mp3_sha256": "f77865b75efd76379d838d7e61e66cbd7983017d99100b2f88b24478021bd280"
+  },
+  {
+    "wav": "turn_01_raw.wav",
+    "wav_sha256": "502e6da77d1fc8b85db9fbe298c2872a20c50b3c0d6429d51489a133060fa945",
+    "mp3": "audio/turns/haru-corrective/turn_01_raw.mp3",
+    "mp3_sha256": "a2666f7e1d1d360b08677de9a83b9a07a8ccd91b6c71cfa3be051944fc8bc059"
+  },
+  {
+    "wav": "turn_02_native.wav",
+    "wav_sha256": "63d76e5443b3876f3b18c944ab81fbe0bab2878d1b768315dcd5f6b640295a79",
+    "mp3": "audio/turns/haru-corrective/turn_02_native.mp3",
+    "mp3_sha256": "0ee3720c7d932f05d0599e51df9211d0375ca575fecc122edcf9ec79c95e4868"
+  },
+  {
+    "wav": "turn_02_raw.wav",
+    "wav_sha256": "d32ef0944083844e82b64149812be548064925ab2267f2af18ecd2bad1521318",
+    "mp3": "audio/turns/haru-corrective/turn_02_raw.mp3",
+    "mp3_sha256": "dda2551022b87184a1c57ff142f0da18df3a535cd1049d2809862048347e0e2a"
+  },
+  {
+    "wav": "turn_03_native.wav",
+    "wav_sha256": "82b85efd13cce7ecd461adef7ff45bdb08fc849553727081775b34a977bdaed5",
+    "mp3": "audio/turns/haru-corrective/turn_03_native.mp3",
+    "mp3_sha256": "6fba2f21e1c78d323a9679dfd91d0f99b9c21952a1f7973f8e6a93cf385dc1b9"
+  },
+  {
+    "wav": "turn_03_raw.wav",
+    "wav_sha256": "13dbf4988d0cf4c498d2597484465786edb0e7f5b4ba209d179e9e7856123edb",
+    "mp3": "audio/turns/haru-corrective/turn_03_raw.mp3",
+    "mp3_sha256": "b2459f9c1a58b1c719315a45cbed4eda703e25e3ab6b17337e5cb19c26200bba"
+  },
+  {
+    "wav": "turn_04_native.wav",
+    "wav_sha256": "db5bccd1a97c798cc868fe6d92701e5216fa3085a92778b287044567cb78cdac",
+    "mp3": "audio/turns/haru-corrective/turn_04_native.mp3",
+    "mp3_sha256": "11f8c1d0d4e62f9a04e4c353cd4288b92255425112dad2cb6878d6de2b50cb80"
+  },
+  {
+    "wav": "turn_04_raw.wav",
+    "wav_sha256": "5527d5b3a80601acea0d47e734f40b5123f7059ac14256dd09aa5eadf1c8568e",
+    "mp3": "audio/turns/haru-corrective/turn_04_raw.mp3",
+    "mp3_sha256": "35ef5382259d73e8b4327334bf4d85f92e1aafc03ef0a23ec1f1ec775ecd3f46"
+  },
+  {
+    "wav": "turn_05_native.wav",
+    "wav_sha256": "d6b440238d7280a46bb582a9965d05b5488b2c3dec2aa35efdac4d5e87e55bde",
+    "mp3": "audio/turns/haru-corrective/turn_05_native.mp3",
+    "mp3_sha256": "1de8d291e6e077b0c733663a974487e49b3a9c1f7af2e4d04441649864963cc3"
+  },
+  {
+    "wav": "turn_05_raw.wav",
+    "wav_sha256": "363be3b1da2a55fe9f58a88afdd3ffacdc917c04055aa265c7528a37e15b838f",
+    "mp3": "audio/turns/haru-corrective/turn_05_raw.mp3",
+    "mp3_sha256": "47c0edefd0d41853a6986c153287c8661f4a02f0f28e4daef9fd6691f013443e"
+  },
+  {
+    "wav": "turn_06_native.wav",
+    "wav_sha256": "7549eb254dcb20508305f0e2a3265a1dd4b0dbd54e49c8eec98c2192bb3ce773",
+    "mp3": "audio/turns/haru-corrective/turn_06_native.mp3",
+    "mp3_sha256": "19b817988d9d91e39e30bcc27ed224a416f8353196179fa908ef03d782e91489"
+  },
+  {
+    "wav": "turn_06_raw.wav",
+    "wav_sha256": "472d910aa3c05767080d34883e1b7fc314347d9ee25e967ce4ca04ffb5554ba9",
+    "mp3": "audio/turns/haru-corrective/turn_06_raw.mp3",
+    "mp3_sha256": "67fe8490d0fbaa9ca080db43f58fb09aa6f47d096cb5da521e5f77bbe1675df4"
+  }
+]

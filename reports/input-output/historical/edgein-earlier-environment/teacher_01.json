@@ -1,0 +1,13 @@
+{
+  "turn": 1,
+  "role": "female native EdgeIn teacher",
+  "input_type": "synthetic male spoken input",
+  "generated_text": "Good morning! I am ready to begin your quiz on environmental protection. Let's start with the first question: Why is the environment important to us?",
+  "duration": 9.52,
+  "input_compute_seconds": 2.1848016650001227,
+  "reply_compute_seconds": 18.80755000399995,
+  "total_seconds": 20.9923519890001,
+  "rate": 24000,
+  "clipping": 0,
+  "peak_mib": 7843.4140625
+}

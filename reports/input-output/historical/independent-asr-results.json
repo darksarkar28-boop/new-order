@@ -1,0 +1,122 @@
+[
+  {
+    "model": "lfm2",
+    "turn": 1,
+    "native_interleaved_text": "Try the Royal Mile for historic charm and the New Town for lively cafés and shops, both fitting a £150 nightly budget. Which vibe appeals more?",
+    "independent_asr_text": "Try the royal mile for historic charm, and the new town for library cafes and shops, both sitting a hundred and fifty pound nightly budget. by the peels more.",
+    "reference_words": 27,
+    "word_edits": 11,
+    "seconds": 0.9285646260000249,
+    "output_sha256": "b98e1b48466cfdfb51bb4b00d39603cc8381d8aeb8b8e9e14ec25d89c3ada6fe"
+  },
+  {
+    "model": "lfm2",
+    "turn": 2,
+    "native_interleaved_text": "You could explore the Royal Botanic Garden for its stunning plant collections, and the National Museum of Scotland for its rich history and artifacts.",
+    "independent_asr_text": "You could explore the Royal Botanic Garden for its stunning plant collections and the National Museum of Scotland for its rich history and artifacts.",
+    "reference_words": 24,
+    "word_edits": 0,
+    "seconds": 0.5620855739999797,
+    "output_sha256": "8e0416cee0c6865eed7743466bab4996c7fc5952ad9d0df16538ee0fdab88d83"
+  },
+  {
+    "model": "lfm2",
+    "turn": 3,
+    "native_interleaved_text": "Try a hearty lentil soup or a roasted vegetable quinoa bowl for a satisfying, cheese‑free lunch. Which sounds better to you?",
+    "independent_asr_text": "Try a hearty lentil soup or a roast of vegetable quinoa bowl for a satisfying cheese-free lunch. Which sounds better to you.",
+    "reference_words": 22,
+    "word_edits": 2,
+    "seconds": 0.5347532959999626,
+    "output_sha256": "3984bf77609ef86a14ff092929c7f3e6fd6331c79fb8f60149a0233ac71e9090"
+  },
+  {
+    "model": "lfm2",
+    "turn": 4,
+    "native_interleaved_text": "You should leave the hotel about two hours before the train departs, so if it leaves at eight thirty, get up around six thirty to be at the station. Does that work for you?",
+    "independent_asr_text": "You should leave the hotel about two hours before the train departs, so if it leaves at 8.30 Get up around 6.30 to be at the station Does that work for you?",
+    "reference_words": 34,
+    "word_edits": 4,
+    "seconds": 0.4925374649999412,
+    "output_sha256": "971155b9cf4e131252e9abd917ff6ba9ae59e9c02f8cd89274755f8b2f0cdab1"
+  },
+  {
+    "model": "lfm2",
+    "turn": 5,
+    "native_interleaved_text": "I’m sorry, but I can’t repeat that. Is there something else I can help you with?",
+    "independent_asr_text": "I'm sorry, but I can't repeat that. Is there something else I can help you with?",
+    "reference_words": 16,
+    "word_edits": 0,
+    "seconds": 0.4810158950000414,
+    "output_sha256": "92bcfe669cf6879c424e2ba7303e06e864946719bf0ba05d7ec314a09a199500"
+  },
+  {
+    "model": "lfm2",
+    "turn": 6,
+    "native_interleaved_text": "Pack a waterproof jacket, warm layers, rain boots, and a hat, plus a light jacket for cooler evenings. Anything else you need help with?",
+    "independent_asr_text": "Hack a waterproof jacket, warm layers, rain boots, and a hat, plus a light jacket for for coolery things. Anything else you need help with?",
+    "reference_words": 24,
+    "word_edits": 4,
+    "seconds": 0.7761483639999369,
+    "output_sha256": "f7ec317ee9d134329cb073fbb888422c7fd7ecbd9e68818c6d4e43f0e141bd11"
+  },
+  {
+    "model": "lfm25",
+    "turn": 1,
+    "native_interleaved_text": "Try the Royal Mile for historic charm and easy walking, or the New Town for a lively vibe and great pubs. Which sounds better for your weekend?",
+    "independent_asr_text": "Try to royal mile for historic charm and easy walking, or the new town for a lively vibe and great pulse. Which sounds better for your weekend.",
+    "reference_words": 27,
+    "word_edits": 2,
+    "seconds": 0.5968311510000603,
+    "output_sha256": "00fe6501498d8fcc0441ae91ed955cf0e15f82280ceeeec75303962b0bb73d79"
+  },
+  {
+    "model": "lfm25",
+    "turn": 2,
+    "native_interleaved_text": "If it’s raining, you could explore the British Museum for world‑class art and history, or wander the Royal Scottish Museum for Scottish heritage. Which sounds more appealing to you?",
+    "independent_asr_text": "If it's raining, you could explore the British Museum for world-class art and history, or wander the Royal Scottish Museum for Scottish Heritage. Which sounds more appealing to you.",
+    "reference_words": 30,
+    "word_edits": 0,
+    "seconds": 0.490025586999991,
+    "output_sha256": "3f1bc84c45cc92c7ac01205cdaf3ebf9fd782981ca818a31b8730f460a22180b"
+  },
+  {
+    "model": "lfm25",
+    "turn": 3,
+    "native_interleaved_text": "Try a quinoa salad with roasted veggies, chickpeas, and a lemon‑olive‑oil dressing, or a hearty lentil stew with carrots and potatoes. Which sounds better to you?",
+    "independent_asr_text": "Try a quinoa salad with roasted veggies, chickpeas, and a lemon, or a hearty lentil stew, with carrots and potatoes. which sounds better to you.",
+    "reference_words": 28,
+    "word_edits": 3,
+    "seconds": 0.7544734009999274,
+    "output_sha256": "cb37f3cedf8c4eb55bd35c2470795c3cb5ad75506f991c5eaf9955c59acf14b2"
+  },
+  {
+    "model": "lfm25",
+    "turn": 4,
+    "native_interleaved_text": "You should leave the hotel at 7:30 am to arrive at the station by 8:30 am.",
+    "independent_asr_text": "Usually, the hotel at 7.30 am to arrive at the station by 8.30 am.",
+    "reference_words": 18,
+    "word_edits": 3,
+    "seconds": 0.3921146630000294,
+    "output_sha256": "aec3d15422912c96831b482b98b41e57f146990ef08116074a83728a1a070a8a"
+  },
+  {
+    "model": "lfm25",
+    "turn": 5,
+    "native_interleaved_text": "Sure, I can repeat that for you. Could you tell me a bit more about what you need the reference for?",
+    "independent_asr_text": "Sure. Sure. I can repeat that for you. Could you tell me a bit more about what you need the reference for? Sure. I can repeat that for you. Could you tell me a bit more about what you need the reference for?",
+    "reference_words": 21,
+    "word_edits": 22,
+    "seconds": 0.5534593529999938,
+    "output_sha256": "b62a1763e197f8838f1b0216ee340ed0ed5fe66df1ce278f430c0b57c5898aac"
+  },
+  {
+    "model": "lfm25",
+    "turn": 6,
+    "native_interleaved_text": "Sure thing, for a rainy Edinburgh weekend you’ll want a waterproof jacket, a warm sweater, a light raincoat, a pair of waterproof boots, a pair of waterproof shoes, a hat, gloves and a scarf, plus a small daypack with snacks, water and a power bank. It’s also handy to bring a portable charger and a rain umbrella just in case. Let me know if you’d like any tips on where to find these items.",
+    "independent_asr_text": "Sure thing. For a rainy Edinburgh weekend, you will want a waterproof jacket, a warm sweater, a light raincoat, a pair of waterproof boots, a pair of waterproof shoes, a hat, clothes and a scarf, plus a small daypack with snacks, water and a power bank. It's also handy to bring a portable charger in a rain umbrella just in case.",
+    "reference_words": 74,
+    "word_edits": 18,
+    "seconds": 0.8850201609999431,
+    "output_sha256": "69f90b54193edbff0c2ecbc0bbc11ddf506b3d2eec3a7618130af7b61e5b1fb4"
+  }
+]

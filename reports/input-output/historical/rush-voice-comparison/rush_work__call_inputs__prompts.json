@@ -1,0 +1,44 @@
+[
+  {
+    "turn": 1,
+    "audio": "caller_01.wav",
+    "text": "Hey, it's Daniel. I just got home from a long day at work. I'm trying to build a better evening routine, but I'm honestly pretty tired. Can we talk for a minute?",
+    "duration": 11.384666666666666,
+    "voice": "am_michael"
+  },
+  {
+    "turn": 2,
+    "audio": "caller_02.wav",
+    "text": "I usually get home around seven, and I hardly have the energy to cook. Can you suggest something simple for dinner that takes about fifteen minutes?",
+    "duration": 9.967333333333332,
+    "voice": "am_michael"
+  },
+  {
+    "turn": 3,
+    "audio": "caller_03.wav",
+    "text": "That sounds good. I have eggs, spinach, and bread in the fridge, but no cheese. What could I make with just those ingredients?",
+    "duration": 8.164,
+    "voice": "am_michael"
+  },
+  {
+    "turn": 4,
+    "audio": "caller_04.wav",
+    "text": "Okay, after dinner I'd really like to stop scrolling on my phone. What's one realistic thing I can do tonight without making it feel like another chore?",
+    "duration": 10.015333333333333,
+    "voice": "am_michael"
+  },
+  {
+    "turn": 5,
+    "audio": "caller_05.wav",
+    "text": "Tomorrow I've got to be up at six thirty. Can you help me keep tonight's plan simple, and remind me what time I said I need to wake up?",
+    "duration": 8.762666666666666,
+    "voice": "am_michael"
+  },
+  {
+    "turn": 6,
+    "audio": "caller_06.wav",
+    "text": "Thanks, that's helpful. Could you summarize the plan in a couple of sentences? I'll get started now. Have a good night.",
+    "duration": 7.6226666666666665,
+    "voice": "am_michael"
+  }
+]

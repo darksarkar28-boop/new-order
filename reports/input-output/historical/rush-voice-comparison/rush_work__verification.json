@@ -1,0 +1,162 @@
+[
+  {
+    "speaker": "Vivian",
+    "turn": 1,
+    "response": "Hello Daniel, I'm glad you could chat. How can I help you create a better evening routine?",
+    "audio": "Vivian_reply_01.wav",
+    "duration": 6.16,
+    "seconds": 21.06235487699996,
+    "bridge": {
+      "injected": true,
+      "tokens": 21,
+      "delta_max": 0.09999862313270569,
+      "delta_mean": 0.09885028749704361
+    },
+    "peak_mib": 2903.48046875,
+    "asr": "Hello, Daniel. I'm glad you could chat. How can I help you create a better evening routine?",
+    "word_errors": 0,
+    "reference_words": 18,
+    "clip_samples": 0,
+    "rms": 0.07774260333276915
+  },
+  {
+    "speaker": "Vivian",
+    "turn": 2,
+    "response": "That's a great idea! Try making your favorite smoothie or oatmeal for quick energy. Let me know if you need any recipe tips.",
+    "audio": "Vivian_reply_02.wav",
+    "duration": 8.56,
+    "seconds": 28.03398157599986,
+    "bridge": {
+      "injected": true,
+      "tokens": 29,
+      "delta_max": 0.09999574720859528,
+      "delta_mean": 0.09873846173286438
+    },
+    "peak_mib": 2903.48046875,
+    "asr": "That's a great idea. Try making your favorite smoothie or oatmeal for quick energy. Let me know if you need any recipe tips.",
+    "word_errors": 0,
+    "reference_words": 24,
+    "clip_samples": 0,
+    "rms": 0.08836833287410259
+  },
+  {
+    "speaker": "Serena",
+    "turn": 1,
+    "response": "Hello Daniel, I'm glad you could chat. How can I help you create a better evening routine?",
+    "audio": "Serena_reply_01.wav",
+    "duration": 6.48,
+    "seconds": 20.41179502399973,
+    "bridge": {
+      "injected": true,
+      "tokens": 21,
+      "delta_max": 0.09999862313270569,
+      "delta_mean": 0.09885028749704361
+    },
+    "peak_mib": 2903.48046875,
+    "asr": "Hello, Daniel. I'm glad you could chat. How can I help you create a better evening routine?",
+    "word_errors": 0,
+    "reference_words": 18,
+    "clip_samples": 0,
+    "rms": 0.04381411459918047
+  },
+  {
+    "speaker": "Serena",
+    "turn": 2,
+    "response": "That's a great idea! Try making your favorite smoothie or oatmeal for quick energy. Let me know if you need any recipe tips.",
+    "audio": "Serena_reply_02.wav",
+    "duration": 8.96,
+    "seconds": 28.661776929000098,
+    "bridge": {
+      "injected": true,
+      "tokens": 29,
+      "delta_max": 0.09999574720859528,
+      "delta_mean": 0.09873846173286438
+    },
+    "peak_mib": 2903.48046875,
+    "asr": "That's a great idea. Try making your favorite smoothie or oatmeal for quick energy. Let me know if you need any recipe tips.",
+    "word_errors": 0,
+    "reference_words": 24,
+    "clip_samples": 0,
+    "rms": 0.06590797503740915
+  },
+  {
+    "speaker": "Aiden",
+    "turn": 1,
+    "response": "Hello Daniel, I'm glad you could chat. How can I help you create a better evening routine?",
+    "audio": "Aiden_reply_01.wav",
+    "duration": 5.04,
+    "seconds": 16.821652316999916,
+    "bridge": {
+      "injected": true,
+      "tokens": 21,
+      "delta_max": 0.09999862313270569,
+      "delta_mean": 0.09885028749704361
+    },
+    "peak_mib": 2903.48046875,
+    "asr": "Hello, Daniel. I'm glad you could chat. How can I help you create a better evening or team?",
+    "word_errors": 2,
+    "reference_words": 18,
+    "clip_samples": 0,
+    "rms": 0.12296305086589764
+  },
+  {
+    "speaker": "Aiden",
+    "turn": 2,
+    "response": "That's a great idea! Try making your favorite smoothie or oatmeal for quick energy. Let me know if you need any recipe tips.",
+    "audio": "Aiden_reply_02.wav",
+    "duration": 7.44,
+    "seconds": 24.26354493200006,
+    "bridge": {
+      "injected": true,
+      "tokens": 29,
+      "delta_max": 0.09999574720859528,
+      "delta_mean": 0.09873846173286438
+    },
+    "peak_mib": 2903.48046875,
+    "asr": "That's a great idea. Try making your favorite smoothie or oatmeal for quick energy. Let me know if you need any recipe tips.",
+    "word_errors": 0,
+    "reference_words": 24,
+    "clip_samples": 0,
+    "rms": 0.10324491835143276
+  },
+  {
+    "speaker": "Ryan",
+    "turn": 1,
+    "response": "Hello Daniel, I'm glad you could chat. How can I help you create a better evening routine?",
+    "audio": "Ryan_reply_01.wav",
+    "duration": 6.48,
+    "seconds": 20.744246378000298,
+    "bridge": {
+      "injected": true,
+      "tokens": 21,
+      "delta_max": 0.09999862313270569,
+      "delta_mean": 0.09885028749704361
+    },
+    "peak_mib": 2903.48046875,
+    "asr": "Hello, Daniel. I'm glad you could chat. How can I help you create a better evening routine?",
+    "word_errors": 0,
+    "reference_words": 18,
+    "clip_samples": 0,
+    "rms": 0.09021819942822575
+  },
+  {
+    "speaker": "Ryan",
+    "turn": 2,
+    "response": "That's a great idea! Try making your favorite smoothie or oatmeal for quick energy. Let me know if you need any recipe tips.",
+    "audio": "Ryan_reply_02.wav",
+    "duration": 7.68,
+    "seconds": 28.09677601500016,
+    "bridge": {
+      "injected": true,
+      "tokens": 29,
+      "delta_max": 0.09999574720859528,
+      "delta_mean": 0.09873846173286438
+    },
+    "peak_mib": 2903.48046875,
+    "asr": "That's a great idea, try making your favorite smoothie or oatmeal for quick energy. Let me know if you need any recipe tips.",
+    "word_errors": 0,
+    "reference_words": 24,
+    "clip_samples": 0,
+    "rms": 0.09144183674722091
+  }
+]

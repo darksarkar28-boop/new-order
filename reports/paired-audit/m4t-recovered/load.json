@@ -1,0 +1,14 @@
+{
+  "model": "facebook/seamless-m4t-v2-large",
+  "revision": "a9a2b5db56668902d716030f9b6c50ca7ae993b4",
+  "source": "cmn",
+  "target": "eng",
+  "dtype": "float16",
+  "load_seconds": 67.95489368300014,
+  "loading_info": {
+    "missing_keys": [],
+    "unexpected_keys": [],
+    "mismatched_keys": [],
+    "error_msgs": []
+  }
+}

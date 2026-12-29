@@ -1,0 +1,246 @@
+{
+  "Qwen-Chelsie-phone-120s.mp3": {
+    "file": "Qwen-Chelsie-phone-120s.mp3",
+    "sha256": "03bd8b00d7f9cff1a78ffea37e656b24805d006595435fe0ab35436dcc5011a5",
+    "asr_text": "Hey, it's Daniel. I just got home from a long day at work. I'm trying to build a better evening routine, but I'm honestly pretty tired. Can we talk for a minute? Sure, Daniel. I'm all ears. What kind of evening routine are you thinking about? Maybe we can come up with some ideas together. I usually get home around seven, and I hardly have the energy to cook. Can you suggest something simple for dinner that takes about 15 minutes? Well, you could make a simple pasta salad. Just cook some pasta, drain it, and mix it with some chopped veggies like tomatoes, cucumbers, and bell peppers. I have eggs, spinach, and bread, but no cheese. What would you make with those? You could make an omelette. Just beat the eggs, add some spinach, and cook it in a pan. You can also add some bread and a little bit of butter on the side. It's a simple and tasty option. After dinner, I want to relax without feeling like another chore. What would you suggest? After dinner, you could take a warm bath. It's relaxing and can help you unwind. Or you could just sit in a comfortable chair and read a book. If you like. I want to stop scrolling at night and I need to wake up at 6 30 tomorrow. What is a realistic plan? Well, first, you could try to limit your screen time before bed. Maybe set a specific time when you stop using your phone or computer. For example, a- Can you summarize your suggestions for me in a few sentences before we hang up? Sure. For dinner, you could make a pasta salad or a quick stir-fry. After dinner, you could take a warm bath, read a book, play some software.",
+    "segments": [
+      {
+        "start": 0.0,
+        "end": 5.0,
+        "text": "Hey, it's Daniel. I just got home from a long day at work."
+      },
+      {
+        "start": 5.0,
+        "end": 11.0,
+        "text": "I'm trying to build a better evening routine, but I'm honestly pretty tired."
+      },
+      {
+        "start": 11.0,
+        "end": 13.0,
+        "text": "Can we talk for a minute?"
+      },
+      {
+        "start": 13.0,
+        "end": 16.0,
+        "text": "Sure, Daniel. I'm all ears."
+      },
+      {
+        "start": 16.0,
+        "end": 20.0,
+        "text": "What kind of evening routine are you thinking about?"
+      },
+      {
+        "start": 20.0,
+        "end": 23.0,
+        "text": "Maybe we can come up with some ideas together."
+      },
+      {
+        "start": 23.0,
+        "end": 29.0,
+        "text": "I usually get home around seven, and I hardly have the energy to cook."
+      },
+      {
+        "start": 29.0,
+        "end": 34.3,
+        "text": "Can you suggest something simple for dinner that takes about 15 minutes?"
+      },
+      {
+        "start": 34.3,
+        "end": 37.8,
+        "text": "Well, you could make a simple pasta salad."
+      },
+      {
+        "start": 37.8,
+        "end": 45.4,
+        "text": "Just cook some pasta, drain it, and mix it with some chopped veggies like tomatoes, cucumbers, and bell peppers."
+      },
+      {
+        "start": 45.4,
+        "end": 49.8,
+        "text": "I have eggs, spinach, and bread, but no cheese."
+      },
+      {
+        "start": 49.8,
+        "end": 51.900000000000006,
+        "text": "What would you make with those?"
+      },
+      {
+        "start": 51.900000000000006,
+        "end": 53.5,
+        "text": "You could make an omelette."
+      },
+      {
+        "start": 53.5,
+        "end": 57.7,
+        "text": "Just beat the eggs, add some spinach, and cook it in a pan."
+      },
+      {
+        "start": 57.7,
+        "end": 61.540000000000006,
+        "text": "You can also add some bread and a little bit of butter on the side."
+      },
+      {
+        "start": 61.540000000000006,
+        "end": 63.78,
+        "text": "It's a simple and tasty option."
+      },
+      {
+        "start": 63.78,
+        "end": 68.34,
+        "text": "After dinner, I want to relax without feeling like another chore."
+      },
+      {
+        "start": 68.34,
+        "end": 69.46000000000001,
+        "text": "What would you suggest?"
+      },
+      {
+        "start": 70.26,
+        "end": 72.9,
+        "text": "After dinner, you could take a warm bath."
+      },
+      {
+        "start": 73.54,
+        "end": 76.26,
+        "text": "It's relaxing and can help you unwind."
+      },
+      {
+        "start": 76.9,
+        "end": 80.10000000000001,
+        "text": "Or you could just sit in a comfortable chair and read a book."
+      },
+      {
+        "start": 80.9,
+        "end": 81.46000000000001,
+        "text": "If you like."
+      },
+      {
+        "start": 82.10000000000001,
+        "end": 87.30000000000001,
+        "text": "I want to stop scrolling at night and I need to wake up at 6 30 tomorrow."
+      },
+      {
+        "start": 87.7,
+        "end": 90.2,
+        "text": "What is a realistic plan?"
+      },
+      {
+        "start": 90.2,
+        "end": 95.2,
+        "text": "Well, first, you could try to limit your screen time before bed."
+      },
+      {
+        "start": 95.2,
+        "end": 100.7,
+        "text": "Maybe set a specific time when you stop using your phone or computer."
+      },
+      {
+        "start": 100.7,
+        "end": 102.2,
+        "text": "For example, a-"
+      },
+      {
+        "start": 102.2,
+        "end": 108.2,
+        "text": "Can you summarize your suggestions for me in a few sentences before we hang up?"
+      },
+      {
+        "start": 108.2,
+        "end": 109.2,
+        "text": "Sure."
+      },
+      {
+        "start": 109.2,
+        "end": 114.2,
+        "text": "For dinner, you could make a pasta salad or a quick stir-fry."
+      },
+      {
+        "start": 114.2,
+        "end": 120.2,
+        "text": "After dinner, you could take a warm bath, read a book, play some software."
+      }
+    ]
+  },
+  "Qwen-Ethan-native.mp3": {
+    "file": "Qwen-Ethan-native.mp3",
+    "sha256": "3e7381b35d6aba61fcac58df50a8dfd3707f0b9d7e4cf4585580574b234f6ab3",
+    "asr_text": "Sure, Daniel, I'm all ears. What kind of evening routine are you thinking about? Maybe we can come up with some ideas together.",
+    "segments": [
+      {
+        "start": 0.0,
+        "end": 2.16,
+        "text": "Sure, Daniel, I'm all ears."
+      },
+      {
+        "start": 2.16,
+        "end": 4.8,
+        "text": "What kind of evening routine are you thinking about?"
+      },
+      {
+        "start": 4.8,
+        "end": 7.36,
+        "text": "Maybe we can come up with some ideas together."
+      }
+    ]
+  },
+  "turn_21_caller.wav": {
+    "file": "turn_21_caller.wav",
+    "sha256": "4e406de02438d56891d045f99f112cd79a84754b032fbf18b717074472647d05",
+    "asr_text": "Would you recommend reading a chapter together with my sister?",
+    "segments": [
+      {
+        "start": 0.0,
+        "end": 3.2,
+        "text": "Would you recommend reading a chapter together with my sister?"
+      }
+    ]
+  },
+  "turn_22_caller.wav": {
+    "file": "turn_22_caller.wav",
+    "sha256": "bef93e27f043e7e23e1dcc4638b785aae849e07b05384adea7b7cb0ea2d36b3a",
+    "asr_text": "What kinds of questions make a good book club discussion?",
+    "segments": [
+      {
+        "start": 0.0,
+        "end": 3.0,
+        "text": "What kinds of questions make a good book club discussion?"
+      }
+    ]
+  },
+  "turn_23_caller.wav": {
+    "file": "turn_23_caller.wav",
+    "sha256": "776a803b24ecddeea3376080f3f95409c36b0eae172b9da86ff1867b02ea2809",
+    "asr_text": "How can I remember a story without taking too many notes?",
+    "segments": [
+      {
+        "start": 0.0,
+        "end": 3.2,
+        "text": "How can I remember a story without taking too many notes?"
+      }
+    ]
+  },
+  "turn_24_caller.wav": {
+    "file": "turn_24_caller.wav",
+    "sha256": "8990ac3620aaf76eed65c021f0fd205c0665ac35fe7538ce715507abeaa33454",
+    "asr_text": "Should I try a collection of short stories or a longer novel next?",
+    "segments": [
+      {
+        "start": 0.0,
+        "end": 3.72,
+        "text": "Should I try a collection of short stories or a longer novel next?"
+      }
+    ]
+  },
+  "turn_25_caller.wav": {
+    "file": "turn_25_caller.wav",
+    "sha256": "10b2a9bd3eb1964a36a23fbf46b7513a504a91688fd39010e0e04810ed124563",
+    "asr_text": "If I buy a used book, what should I check before choosing it?",
+    "segments": [
+      {
+        "start": 0.0,
+        "end": 3.36,
+        "text": "If I buy a used book, what should I check before choosing it?"
+      }
+    ]
+  }
+}

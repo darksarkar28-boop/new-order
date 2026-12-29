@@ -1,0 +1,13 @@
+{
+  "turn": 6,
+  "role": "female native EdgeIn teacher",
+  "input_type": "synthetic male spoken input",
+  "generated_text": "That is a fantastic answer, Miss. You have clearly explained both the harm to marine life and the simple steps we can take to stop it. Great job!",
+  "duration": 9.2,
+  "input_compute_seconds": 7.238938377000068,
+  "reply_compute_seconds": 20.515539023999736,
+  "total_seconds": 27.754477741999835,
+  "rate": 24000,
+  "clipping": 0,
+  "peak_mib": 7843.4140625
+}

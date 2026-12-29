@@ -1,0 +1,107 @@
+{
+  "model": "LiquidAI/LFM2.5-Audio-1.5B-GGUF",
+  "quantization": "Q4_0",
+  "source_revision": "ec9d1fdd9cc18643c5e161b65b8053f6f6f34a4b",
+  "weights_sha256": {
+    "LFM2.5-Audio-1.5B-Q4_0.gguf": "3583bee853be20331ca342b0593fefd8acc43fb61a41ec6f1a1dc7465823e0d8",
+    "mmproj-LFM2.5-Audio-1.5B-Q4_0.gguf": "6b483682c263b100f8cc8022d61507e446b1d320b9febc328e7960f72d03f7ea",
+    "vocoder-LFM2.5-Audio-1.5B-Q4_0.gguf": "423cfcb054f41b69a5706226c243abc96d2531c3aff1121f7a2ed17149b79c95",
+    "tokenizer-LFM2.5-Audio-1.5B-Q4_0.gguf": "01ec6afe4578bb1e02a4d43d87e7e5827d6b3d94d2d36912ee931b9c3050f1c1"
+  },
+  "load_s": 2.008902240999987,
+  "mode": "stateful_server",
+  "turns": [
+    {
+      "turn": 1,
+      "reply": "reply_01.wav",
+      "text": "Try a warm shower, gentle stretching, and a calming playlist while you unwind. What sounds most appealing to you?",
+      "seconds": 9.797347585000011,
+      "ttfa_approx_s": 2.497563501000002,
+      "input_sha256": "feaab9bace42b4e97537d81ed35fcafdf9102921f0b8f0ffc77139d5518058ed",
+      "samples": 187680,
+      "sample_rate": 24000,
+      "duration_s": 7.82,
+      "clipped_samples": 0
+    },
+    {
+      "turn": 2,
+      "reply": "reply_02.wav",
+      "text": "How about a quick skillet pasta with frozen veggies and a splash of olive oil? Just toss the pasta, saut\u00e9 the veggies, add a bit of olive oil, and finish with a pinch of salt and pepper. It comes together in about fifteen minutes and is satisfying without any heavy cooking. Would you like a simple sauce idea?",
+      "seconds": 22.115365118,
+      "ttfa_approx_s": 2.005742302999977,
+      "input_sha256": "4f815a3667f29c057356d44f8d89baf4fe21ee4e70c3c66c744909726196e496",
+      "samples": 535200,
+      "sample_rate": 24000,
+      "duration_s": 22.3,
+      "clipped_samples": 0
+    },
+    {
+      "turn": 3,
+      "reply": "reply_03.wav",
+      "text": "You could whisk the eggs with a splash of milk, fold in the spinach, and bake them in a pan with the bread on the side for a quick egg spinach toast. Or you could scramble the eggs, add the spinach and toast the bread, then finish with a drizzle of olive oil and a pinch of salt. Which of those sounds good to you?",
+      "seconds": 19.992235647999962,
+      "ttfa_approx_s": 1.428899341000033,
+      "input_sha256": "e355f7e79cf959d4a678f27fb4b0d2787d9e701d4ae79a04f9a354f9b317703c",
+      "samples": 425760,
+      "sample_rate": 24000,
+      "duration_s": 17.74,
+      "clipped_samples": 0
+    },
+    {
+      "turn": 4,
+      "reply": "reply_04.wav",
+      "text": "A warm bath with a few drops of lavender oil can melt away tension, or you could curl up with a favorite book and a soft blanket while you sip a calming tea. A short guided meditation or gentle yoga flow can also help you unwind without any extra effort. Do any of those sound appealing to you?",
+      "seconds": 28.199911429999986,
+      "ttfa_approx_s": 1.5798716970000442,
+      "input_sha256": "77352e520cebcd1e0f0ae27068121b359a1ab16e61238b012ef7c4eb3e6c54a3",
+      "samples": 640800,
+      "sample_rate": 24000,
+      "duration_s": 26.7,
+      "clipped_samples": 0
+    },
+    {
+      "turn": 5,
+      "reply": "reply_05.wav",
+      "text": "Try setting a gentle alarm for 6:30 and use it to dim the lights and put away screens, then do a short 5\u2011minute stretch or walk to wake up, followed by a calming activity like reading or a short meditation; keep the room cool and avoid caffeine after 2\u202fpm to help you fall asleep faster. Does that sound doable for you?",
+      "seconds": 23.343969278999964,
+      "ttfa_approx_s": 1.7746100619999652,
+      "input_sha256": "09b28aef96f442eaf61af19f0341e25369cb3cdf8543fbcdcc04be1727f72e87",
+      "samples": 494880,
+      "sample_rate": 24000,
+      "duration_s": 20.62,
+      "clipped_samples": 0
+    },
+    {
+      "turn": 6,
+      "reply": "reply_06.wav",
+      "text": "Try setting a gentle alarm for 6:30, dim the lights, put away screens, do a short stretch or walk, and keep the room cool; a calming activity like reading or a short meditation can help you fall asleep faster. Does that sound good for you?",
+      "seconds": 22.783914866000032,
+      "ttfa_approx_s": 1.940285445000029,
+      "input_sha256": "de2599f8d4505e9860981b2347b8f16156d0985cee9b87c098845b617f3f597c",
+      "samples": 498720,
+      "sample_rate": 24000,
+      "duration_s": 20.78,
+      "clipped_samples": 0
+    }
+  ],
+  "raw_phone": {
+    "samples": 4000984,
+    "sample_rate": 24000,
+    "duration_s": 166.70766666666665,
+    "clipped_samples": 0
+  },
+  "tempo_adjusted_120s": {
+    "samples": 2879687,
+    "sample_rate": 24000,
+    "duration_s": 119.98695833333333,
+    "clipped_samples": 0
+  },
+  "caller_provenance": "Six identical PCM excerpts recovered from three prior uploaded raw calls, and prompts from original notebook cell 1; a few shared silent gaps may remain.",
+  "summary": {
+    "model_load_seconds": 2.008902240999987,
+    "native_audio_seconds": 115.96000000000001,
+    "generation_seconds": 126.23274392599996,
+    "mean_first_chunk_seconds": 1.871162058166675,
+    "native_clipped_samples": 0
+  }
+}

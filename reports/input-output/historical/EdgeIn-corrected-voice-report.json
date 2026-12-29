@@ -1,0 +1,143 @@
+{
+  "duration": 240.0,
+  "teacher_voice": "native EdgeIn teacher, original median pitch 269.7 Hz; pitch and formants scaled 0.84 for more mature voice",
+  "student_voice": "original synthetic Kokoro am_michael male, unchanged voice",
+  "opening": "teacher first. Original spoken setup input excluded from listening mix, preserved in previous original backup. All ten native responses kept; student #2\u201310 synthesised inputs retained.",
+  "turn_gap_s": 0.9095833333333333,
+  "total_clipping": 0,
+  "segments": [
+    {
+      "role": "teacher",
+      "turn": 1,
+      "seconds": 8.8,
+      "pitch_median_hz": 244.89795918367346,
+      "clipped": 0
+    },
+    {
+      "role": "student",
+      "turn": 2,
+      "seconds": 19.861333333333334,
+      "pitch_median_hz": 118.22660098522168,
+      "clipped": 0
+    },
+    {
+      "role": "teacher",
+      "turn": 2,
+      "seconds": 13.04,
+      "pitch_median_hz": 228.57142857142858,
+      "clipped": 0
+    },
+    {
+      "role": "student",
+      "turn": 3,
+      "seconds": 12.970666666666666,
+      "pitch_median_hz": 120.30150753768845,
+      "clipped": 0
+    },
+    {
+      "role": "teacher",
+      "turn": 3,
+      "seconds": 11.452083333333333,
+      "pitch_median_hz": 226.41509433962264,
+      "clipped": 0
+    },
+    {
+      "role": "student",
+      "turn": 4,
+      "seconds": 7.296,
+      "pitch_median_hz": 122.7629513343799,
+      "clipped": 0
+    },
+    {
+      "role": "teacher",
+      "turn": 4,
+      "seconds": 7.12,
+      "pitch_median_hz": 235.2941176470588,
+      "clipped": 0
+    },
+    {
+      "role": "student",
+      "turn": 5,
+      "seconds": 8.768,
+      "pitch_median_hz": 126.98412698412699,
+      "clipped": 0
+    },
+    {
+      "role": "teacher",
+      "turn": 5,
+      "seconds": 5.055833333333333,
+      "pitch_median_hz": 214.28571428571428,
+      "clipped": 0
+    },
+    {
+      "role": "student",
+      "turn": 6,
+      "seconds": 19.157333333333334,
+      "pitch_median_hz": 113.74407582938389,
+      "clipped": 0
+    },
+    {
+      "role": "teacher",
+      "turn": 6,
+      "seconds": 16.575041666666667,
+      "pitch_median_hz": 207.79610194902548,
+      "clipped": 0
+    },
+    {
+      "role": "student",
+      "turn": 7,
+      "seconds": 9.685333333333332,
+      "pitch_median_hz": 121.21212121212122,
+      "clipped": 0
+    },
+    {
+      "role": "teacher",
+      "turn": 7,
+      "seconds": 10.56,
+      "pitch_median_hz": 244.89795918367346,
+      "clipped": 0
+    },
+    {
+      "role": "student",
+      "turn": 8,
+      "seconds": 21.461333333333332,
+      "pitch_median_hz": 112.41279452415426,
+      "clipped": 0
+    },
+    {
+      "role": "teacher",
+      "turn": 8,
+      "seconds": 10.4,
+      "pitch_median_hz": 242.42424242424244,
+      "clipped": 0
+    },
+    {
+      "role": "student",
+      "turn": 9,
+      "seconds": 7.616,
+      "pitch_median_hz": 116.50485436893204,
+      "clipped": 0
+    },
+    {
+      "role": "teacher",
+      "turn": 9,
+      "seconds": 7.12,
+      "pitch_median_hz": 216.21621621621622,
+      "clipped": 0
+    },
+    {
+      "role": "student",
+      "turn": 10,
+      "seconds": 16.768,
+      "pitch_median_hz": 121.8274111675127,
+      "clipped": 0
+    },
+    {
+      "role": "teacher",
+      "turn": 10,
+      "seconds": 9.92,
+      "pitch_median_hz": 226.41509433962264,
+      "clipped": 0
+    }
+  ]
+}

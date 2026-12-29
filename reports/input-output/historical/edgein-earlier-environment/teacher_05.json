@@ -1,0 +1,13 @@
+{
+  "turn": 5,
+  "role": "female native EdgeIn teacher",
+  "input_type": "synthetic male spoken input",
+  "generated_text": "Good morning! I am ready to ask you about plastic pollution. What is the biggest problem plastic has for the ocean?",
+  "duration": 8.0,
+  "input_compute_seconds": 4.138236409000001,
+  "reply_compute_seconds": 17.40708781399985,
+  "total_seconds": 21.545324472999937,
+  "rate": 24000,
+  "clipping": 0,
+  "peak_mib": 7843.4140625
+}

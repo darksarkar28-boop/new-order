@@ -1,0 +1,7 @@
+# Haru-4B Q4_K local CPU: 120-second conversation attempt
+
+- Pinned checkpoint: sakasegawa/Haru-4B-GGUF revision fc026182f7bbfaa0400b2d44358a5e9e327b957f. Exact 4,522,673,920-byte checkpoint SHA-256 e0e5fdd049b41c0510cac04f30468795565ec7f532aeb4552730d75406be19df verified.
+- speech.cpp 0.20.1, 9 CPU threads. New adult-female teacher metadata, English, no external reference, seed 17, temperature 0.55, guidance scale 1.8, low backchannel, speak-first. Male student input was a fixed 120-second sequence of five actual Kokoro spoken fixtures with gaps.
+- Preliminary 8.133-second native pilot: ran successfully but repetitive, intelligibility failed, ASR unrelated to requested greeting and question.
+- Full run: 599.353 seconds elapsed, peak process RSS 4.541 GiB, exit 1. Native text log shows repeated greeting fragments and self-role confusion rather than coherent environmental questions. The CLI reached its exact 120-second frame cap and reported out_of_range; it removed the unfinished WAV. A 32.533-second original PCM checkpoint was saved mid-run, plus the full input and runtime log. The checkpoint is not a full conversation. Next technical retest must set max_seconds above actual input duration (e.g., 130), but the longer run already established that Q4_K quality is unacceptable for this setup.
+- No other model, voice substitution, or quantization swap was performed. No claim of a clean 2-minute Haru conversation.

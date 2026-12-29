@@ -1,0 +1,253 @@
+{
+  "model": "EdgeInstant/EdgeIn-Omni-2B",
+  "revision": "be129bcbf3248bd3144fd6fb69126ea74af5510c",
+  "source": "ce60d86f8f25127a1659fc9dfb05f5825c7750f4",
+  "mode": "stateful half-duplex native speech, CPU BF16",
+  "female_voice": "native fixed model speech (not selectable)",
+  "male_voice": "synthetic Kokoro Michael input; actual content adapted from native teacher questions",
+  "four_question_topics": [
+    "environment importance",
+    "climate change",
+    "plastic pollution",
+    "biodiversity and conservation"
+  ],
+  "raw_full_s": 151.79391666666666,
+  "listening_raw_s": 101.37266666666666,
+  "tempo_factor": 0.8447722222222221,
+  "listening_final_s": 119.98995833333333,
+  "clipped_samples": 0,
+  "output_peak": 0.834716796875,
+  "native_turns": [
+    {
+      "turn": 1,
+      "role": "female native EdgeIn teacher",
+      "input_type": "synthetic male spoken input",
+      "generated_text": "Good morning! I am ready to begin your quiz on environmental protection. Let's start with the first question: Why is the environment important to us?",
+      "duration": 9.52,
+      "input_compute_seconds": 2.1848016650001227,
+      "reply_compute_seconds": 18.80755000399995,
+      "total_seconds": 20.9923519890001,
+      "rate": 24000,
+      "clipping": 0,
+      "peak_mib": 7843.4140625
+    },
+    {
+      "turn": 2,
+      "role": "female native EdgeIn teacher",
+      "input_type": "synthetic male spoken input",
+      "generated_text": "That is a wonderful answer, Miss. You have clearly understood the connection between nature and our well-being. Great job on that first question!",
+      "duration": 8.88,
+      "input_compute_seconds": 4.008201334000205,
+      "reply_compute_seconds": 15.92559980399983,
+      "total_seconds": 19.933801408000136,
+      "rate": 24000,
+      "clipping": 0,
+      "peak_mib": 7843.4140625
+    },
+    {
+      "turn": 3,
+      "role": "female native EdgeIn teacher",
+      "input_type": "synthetic male spoken input",
+      "generated_text": "Good morning! I am ready to ask you about climate change. What is the main cause of global warming?",
+      "duration": 6.0,
+      "input_compute_seconds": 1.5997237530000348,
+      "reply_compute_seconds": 12.4624911840001,
+      "total_seconds": 14.062215227000024,
+      "rate": 24000,
+      "clipping": 0,
+      "peak_mib": 7843.4140625
+    },
+    {
+      "turn": 4,
+      "role": "female native EdgeIn teacher",
+      "input_type": "synthetic male spoken input",
+      "generated_text": "That is a very clear and accurate explanation, Miss. You have correctly identified the main causes and the impact of greenhouse gases. Excellent work!",
+      "duration": 9.44,
+      "input_compute_seconds": 2.709762601000193,
+      "reply_compute_seconds": 17.270366360999788,
+      "total_seconds": 19.98012926199999,
+      "rate": 24000,
+      "clipping": 0,
+      "peak_mib": 7843.4140625
+    },
+    {
+      "turn": 5,
+      "role": "female native EdgeIn teacher",
+      "input_type": "synthetic male spoken input",
+      "generated_text": "Good morning! I am ready to ask you about plastic pollution. What is the biggest problem plastic has for the ocean?",
+      "duration": 8.0,
+      "input_compute_seconds": 4.138236409000001,
+      "reply_compute_seconds": 17.40708781399985,
+      "total_seconds": 21.545324472999937,
+      "rate": 24000,
+      "clipping": 0,
+      "peak_mib": 7843.4140625
+    },
+    {
+      "turn": 6,
+      "role": "female native EdgeIn teacher",
+      "input_type": "synthetic male spoken input",
+      "generated_text": "That is a fantastic answer, Miss. You have clearly explained both the harm to marine life and the simple steps we can take to stop it. Great job!",
+      "duration": 9.2,
+      "input_compute_seconds": 7.238938377000068,
+      "reply_compute_seconds": 20.515539023999736,
+      "total_seconds": 27.754477741999835,
+      "rate": 24000,
+      "clipping": 0,
+      "peak_mib": 7843.4140625
+    },
+    {
+      "turn": 7,
+      "role": "female native EdgeIn teacher",
+      "input_type": "synthetic male spoken input",
+      "generated_text": "Good morning! I am ready to ask you about biodiversity. What is the most important thing we can do to protect natural habitats?",
+      "duration": 8.0,
+      "input_compute_seconds": 6.014181409999765,
+      "reply_compute_seconds": 17.943385950999982,
+      "total_seconds": 23.95756781199998,
+      "rate": 24000,
+      "clipping": 0,
+      "peak_mib": 7843.4140625
+    }
+  ],
+  "native_total_compute_s": 148.225867913,
+  "native_audio_s": 59.04,
+  "peak_mib": 7843.4140625,
+  "all_parts": [
+    {
+      "source": "teacher_01.wav",
+      "seconds": 9.52,
+      "native_role": true,
+      "gain": 1.0507336331265766
+    },
+    {
+      "source": "student_02.wav",
+      "seconds": 15.4,
+      "native_role": false,
+      "gain": 1.8796039216310607
+    },
+    {
+      "source": "teacher_02.wav",
+      "seconds": 8.88,
+      "native_role": true,
+      "gain": 1.0634006445113122
+    },
+    {
+      "source": "student_03.wav",
+      "seconds": 6.121958333333334,
+      "native_role": false,
+      "gain": 1.8646960193069773
+    },
+    {
+      "source": "teacher_03.wav",
+      "seconds": 6.0,
+      "native_role": true,
+      "gain": 1.0007340802934952
+    },
+    {
+      "source": "student_04.wav",
+      "seconds": 16.188666666666666,
+      "native_role": false,
+      "gain": 1.9352958548111188
+    },
+    {
+      "source": "teacher_04.wav",
+      "seconds": 9.44,
+      "native_role": true,
+      "gain": 1.037986489153094
+    },
+    {
+      "source": "student_05.wav",
+      "seconds": 6.872625,
+      "native_role": false,
+      "gain": 1.9126822872172626
+    },
+    {
+      "source": "teacher_05.wav",
+      "seconds": 8.0,
+      "native_role": true,
+      "gain": 1.0785528509063165
+    },
+    {
+      "source": "student_06.wav",
+      "seconds": 14.578666666666667,
+      "native_role": false,
+      "gain": 1.9317516433968736
+    },
+    {
+      "source": "teacher_06.wav",
+      "seconds": 9.2,
+      "native_role": true,
+      "gain": 1.1068677903911495
+    },
+    {
+      "source": "student_07.wav",
+      "seconds": 8.106666666666667,
+      "native_role": false,
+      "gain": 1.9502871945889853
+    },
+    {
+      "source": "teacher_07.wav",
+      "seconds": 8.0,
+      "native_role": true,
+      "gain": 0.9926784093832115
+    },
+    {
+      "source": "student_08.wav",
+      "seconds": 21.585333333333335,
+      "native_role": false,
+      "gain": 1.8832954395235386
+    }
+  ],
+  "listening_parts": [
+    {
+      "source": "teacher_01.wav",
+      "seconds": 9.52,
+      "native_role": true,
+      "gain": 1.0507336331265766
+    },
+    {
+      "source": "student_02.wav",
+      "seconds": 15.4,
+      "native_role": false,
+      "gain": 1.8796039216310607
+    },
+    {
+      "source": "teacher_03.wav",
+      "seconds": 6.0,
+      "native_role": true,
+      "gain": 1.0007340802934952
+    },
+    {
+      "source": "student_04.wav",
+      "seconds": 16.188666666666666,
+      "native_role": false,
+      "gain": 1.9352958548111188
+    },
+    {
+      "source": "teacher_05.wav",
+      "seconds": 8.0,
+      "native_role": true,
+      "gain": 1.0785528509063165
+    },
+    {
+      "source": "student_06.wav",
+      "seconds": 14.578666666666667,
+      "native_role": false,
+      "gain": 1.9317516433968736
+    },
+    {
+      "source": "teacher_07.wav",
+      "seconds": 8.0,
+      "native_role": true,
+      "gain": 0.9926784093832115
+    },
+    {
+      "source": "student_08.wav",
+      "seconds": 21.585333333333335,
+      "native_role": false,
+      "gain": 1.8832954395235386
+    }
+  ],
+  "editing_notes": "Teacher-first all raw excludes opening student setup prompt only. Listening version omits three feedback-only responses calling male student Miss and their follow-up prompts (student03,05,07), no speech synthesized to replace teacher. Repeated teacher greetings remain genuine model output. Final student08 responds to teacher07 but is not sent through model. Pitch-preserving slowing only, no padding/repetition. Original native WAVs preserved in kit."
+}

@@ -1,0 +1,13 @@
+{
+  "turn": 2,
+  "role": "female native EdgeIn teacher",
+  "input_type": "synthetic male spoken input",
+  "generated_text": "That is a wonderful answer, Miss. You have clearly understood the connection between nature and our well-being. Great job on that first question!",
+  "duration": 8.88,
+  "input_compute_seconds": 4.008201334000205,
+  "reply_compute_seconds": 15.92559980399983,
+  "total_seconds": 19.933801408000136,
+  "rate": 24000,
+  "clipping": 0,
+  "peak_mib": 7843.4140625
+}

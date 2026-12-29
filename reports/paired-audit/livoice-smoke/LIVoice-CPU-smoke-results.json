@@ -1,0 +1,45 @@
+{
+  "model": "tencent/LIVoice-Simul-4B",
+  "model_revision": "a132ea1882f9787da1471b8dc01e9df801d59fed",
+  "code_revision": "3744e42bc8dee275a18905ac76632b5a3c290d4e",
+  "download_verified_files": 27,
+  "download_verified_bytes": 15077805763,
+  "checkpoint_tensors": 1176,
+  "quantized_int4_matrices": 631,
+  "raw_tensors": 545,
+  "tied_aliases": 1,
+  "missing_tensors": 0,
+  "source_synthetic": true,
+  "source_text": "Flight seven thirty to Tokyo is not canceled. It moved to gate number twelve at nine forty-five.",
+  "source_duration_seconds": 6.08,
+  "target_text": "飞往东京的730航班没有取消，它改到了12号登机口，时间是9点45分。",
+  "independent_asr": "飛往東京的730航班沒有取消,他改到了12號登記口,時間是9.45分。",
+  "output_duration_seconds": 7.64,
+  "output_sample_rate": 24000,
+  "speech_tokens": 191,
+  "source_prompt_tokens": 152,
+  "stages": {
+    "thinker_talker": {
+      "stage": "thinker_talker",
+      "exit_code": 0,
+      "wall_sec": 208.19,
+      "peak_sampled_rss_bytes": 7575412736,
+      "child_peak_rss_kib": 7434872
+    },
+    "decoder": {
+      "stage": "decoder",
+      "exit_code": 0,
+      "wall_sec": 32.08,
+      "peak_sampled_rss_bytes": 2456891392,
+      "child_peak_rss_kib": 7434872
+    },
+    "asr": {
+      "stage": "asr",
+      "exit_code": 0,
+      "wall_sec": 4.01,
+      "peak_sampled_rss_bytes": 449875968,
+      "child_peak_rss_kib": 7434872
+    }
+  },
+  "limitations": "One synthetic English–Chinese smoke sample, not a representative benchmark or real-time performance claim. The ASR transcript includes a minor homophone error. No weights or access credentials are distributed."
+}

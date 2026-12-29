@@ -1,0 +1,32 @@
+[
+  {
+    "turn": 1,
+    "wav": "inputs/caller_01.wav",
+    "reference_text": "Hello, this is Alex. I am calling to arrange a weekend trip. Could you recommend a relaxed plan for two days in London?",
+    "input_seconds": 7.04
+  },
+  {
+    "turn": 2,
+    "wav": "inputs/caller_02.wav",
+    "reference_text": "That sounds good. I want to keep the total budget under one hundred and fifty pounds. What would you prioritize?",
+    "input_seconds": 6.875
+  },
+  {
+    "turn": 3,
+    "wav": "inputs/caller_03.wav",
+    "reference_text": "I prefer museums and parks, and I do not eat meat. Please suggest a place for lunch and an afternoon activity.",
+    "input_seconds": 6.885
+  },
+  {
+    "turn": 4,
+    "wav": "inputs/caller_04.wav",
+    "reference_text": "Could you adjust the plan if it rains on Saturday? Also remind me of the budget I mentioned earlier.",
+    "input_seconds": 6.175
+  },
+  {
+    "turn": 5,
+    "wav": "inputs/caller_05.wav",
+    "reference_text": "Thanks. Please summarize the two-day plan briefly, including the budget and vegetarian lunch. Then say goodbye.",
+    "input_seconds": 6.695
+  }
+]
