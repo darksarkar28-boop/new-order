@@ -1,0 +1,11 @@
+{
+  "expected_new": 12,
+  "verified_new": 6,
+  "by_variant": {
+    "Base": 6
+  },
+  "expected_by_variant": {
+    "Base": 12
+  },
+  "historical_cpu_turbo_S01_excluded": false
+}

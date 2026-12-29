@@ -1,6 +1,6 @@
-# SeFi 1B dual-T4 compatibility retest — Turbo completed
+# SeFi 1B dual-T4 compatibility retest — Turbo complete, Base 6/12
 
-11/11 Turbo native PNGs independently SHA-256 verified; Base 0/12 pending validation. The original 58 MOSS results are unchanged. Interactive GPU T4 ×2; FP16 text encoder on GPU 0, FP32 DiT on GPU 1, FP32 VAE on GPU 0. Original checkpoint, source revision (explicit compatibility patch), 4 steps, CFG 1, seed 42, 1024×1024. Not native BF16. All 11 outputs visually reviewed as thumbnails; many have disruptive unexpected pseudo-text, grid, overlays, or objects. S04 comparatively clean; S06/S08 poor adherence. Recognizable subjects do not establish quality. [Run metadata](Turbo/run_metadata.json), [results](turbo_results.json), [source patch](Turbo/compatibility.patch).
+11/11 Turbo native PNGs independently SHA-256 verified; Base 6/12 verified after persistence recovery. The original 58 MOSS results are unchanged. Interactive GPU T4 ×2; FP16 text encoder on GPU 0, FP32 DiT on GPU 1, FP32 VAE on GPU 0. Original checkpoint, source revision (explicit compatibility patch), 4 steps, CFG 1, seed 42, 1024×1024. Not native BF16. All 11 outputs visually reviewed as thumbnails; many have disruptive unexpected pseudo-text, grid, overlays, or objects. S04 comparatively clean; S06/S08 poor adherence. Recognizable subjects do not establish quality. [Run metadata](Turbo/run_metadata.json), [results](turbo_results.json), [source patch](Turbo/compatibility.patch).
 
 | Case | Exact prompt | Native output | Seconds | SHA-256 |
 |---|---|---|---:|---|
@@ -17,7 +17,7 @@
 | S12 | dragon | [PNG](Turbo/outputs/S12.png) | 18.847 | `d457d657787810db73c4e407ea443e5faec1a0a1949d36b8f23c9d1b540cddae` |
 
 
-## Final interactive checkpoint — 30 Dec 2026, 00:24 IST
+## Prior interactive checkpoint — 30 Dec 2026, 00:24 IST
 
 | Track | Independently verified outputs | Remaining | Status |
 |---|---:|---:|---|
@@ -34,3 +34,19 @@ The original Base session loaded the authorized exact checkpoint and reported S0
 Resume with the [pinned SeFi compatibility notebook](../../../../reproducibility/image-world-benchmark/SeFi_DualT4_Compatibility.ipynb), running only the Base section in a stable authorized interactive GPU session; retain 50 steps, CFG 4, seed 42, and original prompts. Back up each finished case immediately. FlashWorld requires an actual T4 kernel/dependency and strict checkpoint-load smoke test before claiming generation. Seoul needs a genuine compatible runtime preserving the mandatory safety components; no fake kernel support or bypass. Neither world-model candidate is a quality or throughput result yet.
 
 The [original benchmark](../../README.md) remains unchanged. Turbo's verified outputs are linked in the table above; no unverified image is included in the 69 count.
+
+
+## Recovered Base outputs — 30 Dec, 00:53 IST
+
+Files-only persistence successfully restored six generated cases from the previous interactive recovery after the new session started. All six PNGs were independently downloaded, ZIP CRC checked, decoded 1024×1024 and SHA-256 matched to original model results, exact prompts/seed 42/50 steps/CFG 4 and pinned checkpoint verified. The retry correctly skipped S01–S06 and began S07. Current total **75/101** verified (58 MOSS + 11 Turbo + 6 Base); **26** remain (6 Base, 10 FlashWorld, 10 Seoul). No batch run was launched.
+
+| Case | Exact prompt | Native output | Seconds | SHA-256 |
+|---|---|---|---:|---|
+| S01 | lion | [PNG](Base/outputs/S01.png) | 397.827 | `3ba7c05907727040ed80a3e8f40ecb74ac00da608ce3dc94c5447bfb58a6fe31` |
+| S02 | tiger | [PNG](Base/outputs/S02.png) | 397.457 | `6286f0790d7fd70581aa22804254ca1a35c83214a28d34deca1781a4d15a8b43` |
+| S03 | lion and tiger | [PNG](Base/outputs/S03.png) | 397.624 | `94754b1b98a17b937adc551ca2311db9d4d65b0d6d48245f9591d86216bc48bb` |
+| S04 | lion fighting tiger | [PNG](Base/outputs/S04.png) | 397.706 | `474e656c5edd6a9d93e1981c95c1b0819279c660a274232bf05fec6ff98fdaa4` |
+| S05 | lion at train station | [PNG](Base/outputs/S05.png) | 397.530 | `1b27de1db41272964a07d7e13ed9e9305fc5ace1d87896b7b23bcb9e36f12fdd` |
+| S06 | mountain | [PNG](Base/outputs/S06.png) | 396.771 | `c57bbdb7903777ac5fd5930fdb7e41fcda1dccd21cbf2c05b2f5bc0583443bda` |
+
+Thumbnail review: all six Base images show clearly recognizable requested subjects, much fewer distracting pseudo-text/grid artifacts than Turbo. S04 shows lion and tiger confronting each other, S05 lion on a train platform, S06 mountain. This is a subjective partial comparison, not a final quality ranking. Base uses 50 steps with CFG 4; recovered 396.771–397.827 seconds per image versus Turbo ~18–22 seconds for four steps. Different numerical schedules, same experimental device route. All six Base images come from persisted prior results, not from the new telemetry run. [Base results](base_results.json), [Base metadata](Base/run_metadata.json), [exact cases](Base/canonical_cases.json), [monitored recovery notebook](../../../../reproducibility/image-world-benchmark/SeFi_Base_Monitored_Recovery.ipynb).

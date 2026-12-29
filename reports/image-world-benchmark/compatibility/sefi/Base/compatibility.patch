@@ -1,0 +1,94 @@
+diff --git a/sefi/builder.py b/sefi/builder.py
+index 4c31b47..91ea317 100644
+--- a/sefi/builder.py
++++ b/sefi/builder.py
+@@ -257,12 +257,13 @@ def build_components(config, *, component_dtype: torch.dtype) -> SEFIComponents:
+ 
+     texture_vae = build_texture_vae(
+         model_cfg.texture_vae,
+-        torch_dtype=component_dtype,
++        torch_dtype=torch.float32,
+     )
++    texture_vae=texture_vae.to("cuda:0")
+     texture_codec = TextureLatentCodec(
+         texture_vae=texture_vae,
+         texture_vae_name=str(model_cfg.texture_vae.name),
+-    )
++    ).to("cuda:0",dtype=torch.float32)
+ 
+     noise_scheduler = FlowMatchEulerDiscreteScheduler.from_pretrained(
+         str(model_cfg.assets.scheduler_path),
+@@ -280,14 +281,15 @@ def build_components(config, *, component_dtype: torch.dtype) -> SEFIComponents:
+         weights_root=str(text_cfg.get("weights_root", "outputs/model_weights")),
+         max_length=int(text_cfg.max_length),
+         hidden_layers=[int(x) for x in text_cfg.hidden_layers],
+-        torch_dtype=component_dtype,
+-    )
+-
+-    transformer = build_lightweight_transformer(
+-        config,
+-        total_channels=total_channels,
+-        text_output_dim=int(text_encoder.output_dim),
+-    )
++        torch_dtype=torch.float16,
++    ).to("cuda:0",dtype=torch.float16)
++
++    with torch.device("cuda:1"):
++        transformer = build_lightweight_transformer(
++            config,
++            total_channels=total_channels,
++            text_output_dim=int(text_encoder.output_dim),
++        )
+ 
+     return SEFIComponents(
+         transformer=transformer,
+diff --git a/sefi/runner.py b/sefi/runner.py
+index a0ec132..b8f8553 100644
+--- a/sefi/runner.py
++++ b/sefi/runner.py
+@@ -325,12 +325,12 @@ class SEFIInferenceRunner:
+             dtype=self.weight_dtype,
+         ).eval()
+         self.text_encoder = components.text_encoder.to(
+-            device=self.device,
+-            dtype=self.component_dtype,
++            device="cuda:0",
++            dtype=torch.float16,
+         ).eval()
+         self.texture_codec = components.texture_codec.to(
+-            device=self.device,
+-            dtype=self.component_dtype,
++            device="cuda:0",
++            dtype=torch.float32,
+         ).eval()
+         self.noise_scheduler = components.noise_scheduler
+         self.pipeline_cls = components.pipeline_cls
+@@ -703,6 +703,9 @@ class SEFIInferenceRunner:
+             return []
+ 
+         prompt_embeds, text_ids = self.text_encoder.encode(prompts, dtype=self.weight_dtype)
++        prompt_embeds, text_ids = prompt_embeds.to(self.device), text_ids.to(self.device)
++        assert bool(torch.isfinite(prompt_embeds).all()), "nonfinite text embeddings"
++        assert not self.autoguidance_enabled, "untested optional autoguidance is not part of original cases"
+         _validate_autoguidance_guidance_scale(
+             self.autoguidance_enabled,
+             guidance_scale,
+@@ -727,6 +730,8 @@ class SEFIInferenceRunner:
+                 neg_prompts,
+                 dtype=self.weight_dtype,
+             )
++            neg_prompt_embeds, neg_text_ids = neg_prompt_embeds.to(self.device), neg_text_ids.to(self.device)
++            assert bool(torch.isfinite(neg_prompt_embeds).all()), "nonfinite negative embeddings"
+             autoguidance_prompt_embeds = None
+             autoguidance_text_ids = None
+         else:
+@@ -875,7 +880,8 @@ class SEFIInferenceRunner:
+ 
+         texture_latents = latents[:, self.semantic_channels :]
+         decoded = self.texture_codec.decode_texture(
+-            texture_latents.to(dtype=self.component_dtype),
++            texture_latents.to(device="cuda:0",dtype=torch.float32),
+             pipeline_cls=self.pipeline_cls,
+         )
++        assert bool(torch.isfinite(decoded).all()), "nonfinite decoded pixels"
+         return self.image_processor.postprocess(decoded, output_type="pil")

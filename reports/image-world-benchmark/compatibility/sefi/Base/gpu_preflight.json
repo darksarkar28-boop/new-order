@@ -1,0 +1,8 @@
+{
+  "gpu": "Tesla T4 x2",
+  "native_bf16": false,
+  "torch": "2.11.0+cu130",
+  "host_available_bytes": 30206111744,
+  "nvidia_smi": "0, Tesla T4, 15360 MiB, 14791 MiB\n1, Tesla T4, 15360 MiB, 14791 MiB",
+  "route": "experimental FP16 encoder GPU0, FP32 transformer GPU1, FP32 VAE GPU0"
+}
