@@ -1,0 +1,5 @@
+{
+  "status": "blocked",
+  "type": "ValidationError",
+  "detail": "Pinned download incomplete or SHA-256 mismatch: ace-step-1.5-xl-turbo-q8dit.gguf"
+}

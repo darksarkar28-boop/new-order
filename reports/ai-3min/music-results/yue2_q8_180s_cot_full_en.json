@@ -1,0 +1,246 @@
+{
+  "exact_actual_input": {
+    "source_record": "Freshly written original matched lyrics embedded in this runner and its published manifest; no external song or reference audio.",
+    "name": "yue2_q8_180s_cot_full_en",
+    "family": "yue2",
+    "precision": "Q8_0 main + F16 VAE",
+    "original_input": {
+      "family_key": "yue2",
+      "language": "English",
+      "language_code": "en",
+      "title": "Lantern in the Courtyard",
+      "caption": "English lyrics, Original three-minute warm acoustic indie pop with a natural expressive adult female lead vocal, clear native-language diction, gentle fingerpicked acoustic guitar, mellow piano, light drums and bass, 88 BPM, 4/4 feel, airy intro, two storytelling verses, building pre-choruses, a memorable warm chorus, a quiet bridge, short instrumental interlude, fuller final chorus and a gentle resolving outro. No other-language ad-libs, no imitation of an existing artist or song.",
+      "lyrics": "[Intro]\nMorning starts beneath a pale green sky\nA lantern waits beside the doorway\n\n[Verse 1]\nRain has rinsed the dust from every stone\nA small blue cup collects the silver drops\nI take the narrow street that leads me home\nWhile shutters open and the chimneys stop\nA sparrow lands beside the broken gate\nThe air is cool, the pavement smells of clay\n\n[Pre-Chorus]\nHear the quiet hurry of the town\nLet the little worries settle down\nWe can build a place for hope to grow\nWith the patient kindness that we sow\n\n[Chorus]\nLight a lantern in the courtyard tonight\nLet its amber glow make room for light\nPlant a seed beneath the morning rain\nGive the tired earth a breath again\nEvery gentle step can change the day\nWe can leave a kinder world along the way\n\n[Verse 2]\nOur neighbors bring a basket full of seeds\nWe clear the weeds and wash the empty pots\nA child is counting all the growing leaves\nAn older friend recalls the summer plots\nWe share the work and pass the water round\nNew little roots are finding warmer ground\n\n[Pre-Chorus]\nHear the quiet hurry of the town\nLet the little worries settle down\nWe can build a place for hope to grow\nWith the patient kindness that we sow\n\n[Chorus]\nLight a lantern in the courtyard tonight\nLet its amber glow make room for light\nPlant a seed beneath the morning rain\nGive the tired earth a breath again\nEvery gentle step can change the day\nWe can leave a kinder world along the way\n\n[Bridge]\nWhen the clouds return and shadows climb\nWe will tend the garden one leaf at a time\nHands may tire but still the rivers flow\nThe things we nurture teach us how to grow\n\n[Instrumental Break]\n\n[Final Chorus]\nLight a lantern in the courtyard tonight\nLet its amber glow make room for light\nPlant a seed beneath the morning rain\nGive the tired earth a breath again\nEvery gentle step can change the day\nWe can leave a kinder world along the way\n\n[Outro]\nWhen the morning finds our open door\nLeave a little more than what was here before",
+      "seed": 28301,
+      "target_duration_sec": 180,
+      "source": "Freshly written original benchmark lyric, not an existing song; semantically close versions across EN/HI/BN.",
+      "native_duration_policy": "Model-native semantic target 176–184s, no padding or forced time stretch",
+      "request_default": {
+        "seed": 28301,
+        "text": "[Intro]\nMorning starts beneath a pale green sky\nA lantern waits beside the doorway\n\n[Verse 1]\nRain has rinsed the dust from every stone\nA small blue cup collects the silver drops\nI take the narrow street that leads me home\nWhile shutters open and the chimneys stop\nA sparrow lands beside the broken gate\nThe air is cool, the pavement smells of clay\n\n[Pre-Chorus]\nHear the quiet hurry of the town\nLet the little worries settle down\nWe can build a place for hope to grow\nWith the patient kindness that we sow\n\n[Chorus]\nLight a lantern in the courtyard tonight\nLet its amber glow make room for light\nPlant a seed beneath the morning rain\nGive the tired earth a breath again\nEvery gentle step can change the day\nWe can leave a kinder world along the way\n\n[Verse 2]\nOur neighbors bring a basket full of seeds\nWe clear the weeds and wash the empty pots\nA child is counting all the growing leaves\nAn older friend recalls the summer plots\nWe share the work and pass the water round\nNew little roots are finding warmer ground\n\n[Pre-Chorus]\nHear the quiet hurry of the town\nLet the little worries settle down\nWe can build a place for hope to grow\nWith the patient kindness that we sow\n\n[Chorus]\nLight a lantern in the courtyard tonight\nLet its amber glow make room for light\nPlant a seed beneath the morning rain\nGive the tired earth a breath again\nEvery gentle step can change the day\nWe can leave a kinder world along the way\n\n[Bridge]\nWhen the clouds return and shadows climb\nWe will tend the garden one leaf at a time\nHands may tire but still the rivers flow\nThe things we nurture teach us how to grow\n\n[Instrumental Break]\n\n[Final Chorus]\nLight a lantern in the courtyard tonight\nLet its amber glow make room for light\nPlant a seed beneath the morning rain\nGive the tired earth a breath again\nEvery gentle step can change the day\nWe can leave a kinder world along the way\n\n[Outro]\nWhen the morning finds our open door\nLeave a little more than what was here before",
+        "lyrics": "[Intro]\nMorning starts beneath a pale green sky\nA lantern waits beside the doorway\n\n[Verse 1]\nRain has rinsed the dust from every stone\nA small blue cup collects the silver drops\nI take the narrow street that leads me home\nWhile shutters open and the chimneys stop\nA sparrow lands beside the broken gate\nThe air is cool, the pavement smells of clay\n\n[Pre-Chorus]\nHear the quiet hurry of the town\nLet the little worries settle down\nWe can build a place for hope to grow\nWith the patient kindness that we sow\n\n[Chorus]\nLight a lantern in the courtyard tonight\nLet its amber glow make room for light\nPlant a seed beneath the morning rain\nGive the tired earth a breath again\nEvery gentle step can change the day\nWe can leave a kinder world along the way\n\n[Verse 2]\nOur neighbors bring a basket full of seeds\nWe clear the weeds and wash the empty pots\nA child is counting all the growing leaves\nAn older friend recalls the summer plots\nWe share the work and pass the water round\nNew little roots are finding warmer ground\n\n[Pre-Chorus]\nHear the quiet hurry of the town\nLet the little worries settle down\nWe can build a place for hope to grow\nWith the patient kindness that we sow\n\n[Chorus]\nLight a lantern in the courtyard tonight\nLet its amber glow make room for light\nPlant a seed beneath the morning rain\nGive the tired earth a breath again\nEvery gentle step can change the day\nWe can leave a kinder world along the way\n\n[Bridge]\nWhen the clouds return and shadows climb\nWe will tend the garden one leaf at a time\nHands may tire but still the rivers flow\nThe things we nurture teach us how to grow\n\n[Instrumental Break]\n\n[Final Chorus]\nLight a lantern in the courtyard tonight\nLet its amber glow make room for light\nPlant a seed beneath the morning rain\nGive the tired earth a breath again\nEvery gentle step can change the day\nWe can leave a kinder world along the way\n\n[Outro]\nWhen the morning finds our open door\nLeave a little more than what was here before",
+        "options": {
+          "style": "English lyrics, Original three-minute warm acoustic indie pop with a natural expressive adult female lead vocal, clear native-language diction, gentle fingerpicked acoustic guitar, mellow piano, light drums and bass, 88 BPM, 4/4 feel, airy intro, two storytelling verses, building pre-choruses, a memorable warm chorus, a quiet bridge, short instrumental interlude, fuller final chorus and a gentle resolving outro. No other-language ad-libs, no imitation of an existing artist or song.",
+          "cot": "full",
+          "num_inference_steps": 8,
+          "semantic_min_tokens": 4400,
+          "semantic_max_tokens": 4600,
+          "export_semantic": true
+        }
+      }
+    },
+    "actual_request": {
+      "seed": 28301,
+      "text": "[Intro]\nMorning starts beneath a pale green sky\nA lantern waits beside the doorway\n\n[Verse 1]\nRain has rinsed the dust from every stone\nA small blue cup collects the silver drops\nI take the narrow street that leads me home\nWhile shutters open and the chimneys stop\nA sparrow lands beside the broken gate\nThe air is cool, the pavement smells of clay\n\n[Pre-Chorus]\nHear the quiet hurry of the town\nLet the little worries settle down\nWe can build a place for hope to grow\nWith the patient kindness that we sow\n\n[Chorus]\nLight a lantern in the courtyard tonight\nLet its amber glow make room for light\nPlant a seed beneath the morning rain\nGive the tired earth a breath again\nEvery gentle step can change the day\nWe can leave a kinder world along the way\n\n[Verse 2]\nOur neighbors bring a basket full of seeds\nWe clear the weeds and wash the empty pots\nA child is counting all the growing leaves\nAn older friend recalls the summer plots\nWe share the work and pass the water round\nNew little roots are finding warmer ground\n\n[Pre-Chorus]\nHear the quiet hurry of the town\nLet the little worries settle down\nWe can build a place for hope to grow\nWith the patient kindness that we sow\n\n[Chorus]\nLight a lantern in the courtyard tonight\nLet its amber glow make room for light\nPlant a seed beneath the morning rain\nGive the tired earth a breath again\nEvery gentle step can change the day\nWe can leave a kinder world along the way\n\n[Bridge]\nWhen the clouds return and shadows climb\nWe will tend the garden one leaf at a time\nHands may tire but still the rivers flow\nThe things we nurture teach us how to grow\n\n[Instrumental Break]\n\n[Final Chorus]\nLight a lantern in the courtyard tonight\nLet its amber glow make room for light\nPlant a seed beneath the morning rain\nGive the tired earth a breath again\nEvery gentle step can change the day\nWe can leave a kinder world along the way\n\n[Outro]\nWhen the morning finds our open door\nLeave a little more than what was here before",
+      "lyrics": "[Intro]\nMorning starts beneath a pale green sky\nA lantern waits beside the doorway\n\n[Verse 1]\nRain has rinsed the dust from every stone\nA small blue cup collects the silver drops\nI take the narrow street that leads me home\nWhile shutters open and the chimneys stop\nA sparrow lands beside the broken gate\nThe air is cool, the pavement smells of clay\n\n[Pre-Chorus]\nHear the quiet hurry of the town\nLet the little worries settle down\nWe can build a place for hope to grow\nWith the patient kindness that we sow\n\n[Chorus]\nLight a lantern in the courtyard tonight\nLet its amber glow make room for light\nPlant a seed beneath the morning rain\nGive the tired earth a breath again\nEvery gentle step can change the day\nWe can leave a kinder world along the way\n\n[Verse 2]\nOur neighbors bring a basket full of seeds\nWe clear the weeds and wash the empty pots\nA child is counting all the growing leaves\nAn older friend recalls the summer plots\nWe share the work and pass the water round\nNew little roots are finding warmer ground\n\n[Pre-Chorus]\nHear the quiet hurry of the town\nLet the little worries settle down\nWe can build a place for hope to grow\nWith the patient kindness that we sow\n\n[Chorus]\nLight a lantern in the courtyard tonight\nLet its amber glow make room for light\nPlant a seed beneath the morning rain\nGive the tired earth a breath again\nEvery gentle step can change the day\nWe can leave a kinder world along the way\n\n[Bridge]\nWhen the clouds return and shadows climb\nWe will tend the garden one leaf at a time\nHands may tire but still the rivers flow\nThe things we nurture teach us how to grow\n\n[Instrumental Break]\n\n[Final Chorus]\nLight a lantern in the courtyard tonight\nLet its amber glow make room for light\nPlant a seed beneath the morning rain\nGive the tired earth a breath again\nEvery gentle step can change the day\nWe can leave a kinder world along the way\n\n[Outro]\nWhen the morning finds our open door\nLeave a little more than what was here before",
+      "options": {
+        "style": "English lyrics, Original three-minute warm acoustic indie pop with a natural expressive adult female lead vocal, clear native-language diction, gentle fingerpicked acoustic guitar, mellow piano, light drums and bass, 88 BPM, 4/4 feel, airy intro, two storytelling verses, building pre-choruses, a memorable warm chorus, a quiet bridge, short instrumental interlude, fuller final chorus and a gentle resolving outro. No other-language ad-libs, no imitation of an existing artist or song.",
+        "cot": "full",
+        "num_inference_steps": 8,
+        "semantic_min_tokens": 4400,
+        "semantic_max_tokens": 4600,
+        "export_semantic": true
+      }
+    },
+    "actual_request_sha256": "785da3e78bba29696ed76d42aad02f51418ea49607a0e860df67e618dd10a019",
+    "checkpoint_manifest": {
+      "repo": "audio-cpp/Yue2-3B-GGUF",
+      "revision": "d4cc8d8747278ddc5fc702d54ceb577c6a36e0cb",
+      "family": "yue2",
+      "precision": "Q8_0 main + F16 VAE",
+      "files": [
+        {
+          "path": "yue2-3b-q8_0.gguf",
+          "bytes": 4264195616,
+          "sha256": "52be345b5155bf9ef0b2411e7df8d1d2b8e13b6d977a2f70c35612ec69b1f591",
+          "git_blob": "5478a97fed2ce17b1b3e95613ab18581c931187e"
+        },
+        {
+          "path": "yue2-vae-f16.gguf",
+          "bytes": 265218656,
+          "sha256": "d4f4a05d8f291ae820cd1e43609da3fa91b56465810091a2b08c3350b751719d",
+          "git_blob": "f249489ddcff7b3885218713ccbe7246a9b66d23"
+        },
+        {
+          "path": "sidecars/yue2-generation-config.json",
+          "bytes": 466,
+          "sha256": "203830cebde6e3644eb291925362990d198e66c3b6006cd11f1aaa21904bcc61",
+          "git_blob": "f8214009f5bb5425319e4519b12e4853ad72acf3"
+        },
+        {
+          "path": "sidecars/yue2-model-config.json",
+          "bytes": 959,
+          "sha256": "ad3477bbef890bf98ae196c1e4b44779494a6231c4ab66f32708eabadf265329",
+          "git_blob": "9584e50ba9d6e487690544e14dd7555edbe27973"
+        },
+        {
+          "path": "sidecars/yue2-qwen.tiktoken",
+          "bytes": 2561218,
+          "sha256": "b2b1b8dfb5cc5f024bafc373121c6aba3f66f9a5a0269e243470a1de16a33186",
+          "git_blob": "9b9b0e0416d84d7c88333eb261c77e5fe2d7f7be"
+        },
+        {
+          "path": "sidecars/yue2-vae-config.json",
+          "bytes": 1378,
+          "sha256": "f0191bb9694009956de44e0c361a6f1334760be4c8f848e599bde242a54a0970",
+          "git_blob": "f68832bef1b99f53dd70460f6b0d336971a664b8"
+        }
+      ],
+      "session_options": {
+        "yue2.model_gguf": "yue2-3b-q8_0.gguf",
+        "yue2.vae_gguf": "yue2-vae-f16.gguf",
+        "yue2.mem_saver": true,
+        "yue2.attention": "auto"
+      }
+    },
+    "runtime_version": "audio.cpp v0.9.9",
+    "runtime_assets": {
+      "audio-v0.9.9-bin-ubuntu-x64-cuda12.8-colab.tar.gz": {
+        "url": "https://github.com/0xShug0/audio.cpp/releases/download/v0.9.9/audio-v0.9.9-bin-ubuntu-x64-cuda12.8-colab.tar.gz",
+        "bytes": 238870287,
+        "sha256": "75d16b23bbfa6deca87ce5c9ca3933cf97831f0bbd7b6ea8738feb8b5e078312"
+      },
+      "audio-v0.9.9-cudart-ubuntu-x64-cuda12.8.tar.gz": {
+        "url": "https://github.com/0xShug0/audio.cpp/releases/download/v0.9.9/audio-v0.9.9-cudart-ubuntu-x64-cuda12.8.tar.gz",
+        "bytes": 787024834,
+        "sha256": "b46bc4a875e74e773a216946a80b57f81c669a7181ec65975aae1d5671cbef41"
+      }
+    },
+    "runtime_docs": {
+      "ace_xl": "https://github.com/0xShug0/audio.cpp/blob/v0.9.9/docs/models/ace_step.md",
+      "flash": "https://github.com/0xShug0/audio.cpp/blob/v0.9.9/docs/models/ace_music.md",
+      "yue2": "https://github.com/0xShug0/audio.cpp/blob/v0.9.9/docs/models/yue2.md",
+      "api": "https://github.com/0xShug0/audio.cpp/blob/v0.9.9/app/server/api.md#schema-taskrequest",
+      "release": "https://github.com/0xShug0/audio.cpp/releases/tag/v0.9.9"
+    }
+  },
+  "verified_metrics": {
+    "native_seconds": 183.99866666666668,
+    "sample_rate": 48000,
+    "channels": 2,
+    "frames": 8831936,
+    "sample_format": "PCM16LE",
+    "sample_peak": 0.999969482421875,
+    "rms": 0.17689088188780344,
+    "near_fullscale_samples_abs_ge_0_9999": 108,
+    "original_sha256": "9ee68e98edb5d052aaf44d8a3a45a334474c3e818158ef6925c20f9ae7a217cc",
+    "raw_wav_bytes": 35327788,
+    "case": "yue2_q8_180s_cot_full_en",
+    "status": "native_audio_validated",
+    "family": "yue2",
+    "precision": "Q8_0 main + F16 VAE",
+    "language": "English",
+    "language_code": "en",
+    "actual_request_sha256": "785da3e78bba29696ed76d42aad02f51418ea49607a0e860df67e618dd10a019",
+    "seed": 28301,
+    "target_duration_sec": 180,
+    "native_duration_delta_s": 3.9986666666666792,
+    "native_duration_status": "near target (within 5s)",
+    "server_ready_seconds": 2.003736769999705,
+    "generation_wall_s": 240.79190305500015,
+    "wall_per_native_audio_s": 1.3086611300897115,
+    "server_timing": {
+      "wall_ms": 239959,
+      "audio_duration_ms": 183999,
+      "rtf": 1.30413
+    },
+    "native_artifact_score_present": true,
+    "generated_artifacts": [
+      {
+        "id": "score",
+        "kind": "custom",
+        "meta": {
+          "source": "generated",
+          "extension": "abc",
+          "truncated": "false",
+          "format": "abc",
+          "mime": "text/vnd.abc"
+        },
+        "file": "artifact-00-score.abc",
+        "sha256": "c24ebb72a0a1fb730cc61c20a4e285f8753506197cb0751eb8a0a79a6c7a4390",
+        "bytes": 2746
+      },
+      {
+        "id": "semantic",
+        "kind": "custom",
+        "meta": {
+          "frames": "4600",
+          "extension": "json",
+          "truncated": "true",
+          "format": "yue2-semantic-codec",
+          "mime": "application/vnd.yue2.semantic+json"
+        },
+        "file": "artifact-01-semantic.bin",
+        "sha256": "7a6b120559ac1963b3700a7fe362007e8721e317159014b96949ed55b145dbc5",
+        "bytes": 25856
+      }
+    ],
+    "artifact_error": null,
+    "listening_copy": {
+      "file": "listening.mp3",
+      "bytes": 4417389,
+      "sha256": "192c2af837b37b32d3abbb8fa443a1e731dbd5c7bfc0607f5032d86646b04d71",
+      "note": "MP3 encoder only; no trim/pad/speed/pitch/gain changes"
+    },
+    "model_checkpoint": {
+      "repo": "audio-cpp/Yue2-3B-GGUF",
+      "revision": "d4cc8d8747278ddc5fc702d54ceb577c6a36e0cb",
+      "family": "yue2",
+      "precision": "Q8_0 main + F16 VAE",
+      "files": [
+        {
+          "path": "yue2-3b-q8_0.gguf",
+          "bytes": 4264195616,
+          "sha256": "52be345b5155bf9ef0b2411e7df8d1d2b8e13b6d977a2f70c35612ec69b1f591",
+          "git_blob": "5478a97fed2ce17b1b3e95613ab18581c931187e"
+        },
+        {
+          "path": "yue2-vae-f16.gguf",
+          "bytes": 265218656,
+          "sha256": "d4f4a05d8f291ae820cd1e43609da3fa91b56465810091a2b08c3350b751719d",
+          "git_blob": "f249489ddcff7b3885218713ccbe7246a9b66d23"
+        },
+        {
+          "path": "sidecars/yue2-generation-config.json",
+          "bytes": 466,
+          "sha256": "203830cebde6e3644eb291925362990d198e66c3b6006cd11f1aaa21904bcc61",
+          "git_blob": "f8214009f5bb5425319e4519b12e4853ad72acf3"
+        },
+        {
+          "path": "sidecars/yue2-model-config.json",
+          "bytes": 959,
+          "sha256": "ad3477bbef890bf98ae196c1e4b44779494a6231c4ab66f32708eabadf265329",
+          "git_blob": "9584e50ba9d6e487690544e14dd7555edbe27973"
+        },
+        {
+          "path": "sidecars/yue2-qwen.tiktoken",
+          "bytes": 2561218,
+          "sha256": "b2b1b8dfb5cc5f024bafc373121c6aba3f66f9a5a0269e243470a1de16a33186",
+          "git_blob": "9b9b0e0416d84d7c88333eb261c77e5fe2d7f7be"
+        },
+        {
+          "path": "sidecars/yue2-vae-config.json",
+          "bytes": 1378,
+          "sha256": "f0191bb9694009956de44e0c361a6f1334760be4c8f848e599bde242a54a0970",
+          "git_blob": "f68832bef1b99f53dd70460f6b0d336971a664b8"
+        }
+      ],
+      "session_options": {
+        "yue2.model_gguf": "yue2-3b-q8_0.gguf",
+        "yue2.vae_gguf": "yue2-vae-f16.gguf",
+        "yue2.mem_saver": true,
+        "yue2.attention": "auto"
+      }
+    },
+    "metrics_limitations": "Waveform/duration/speed only. No singing ASR or listening claim. Raw WAV unaltered; separately encoded MP3, if present.",
+    "whole_GPU_used_MiB_baseline_sample": 13,
+    "whole_GPU_used_MiB_peak_sample": 8237,
+    "memory_samples": 450,
+    "method": "nvidia-smi GPU0 at approximately 0.5s, includes all other allocations"
+  },
+  "independent_checks": "CRC and original WAV/MP3 SHA matched; PCM16 48k stereo, waveform RMS and near-fullscale count recomputed; original caption/lyrics matched manifest.",
+  "native_wav_backup": {
+    "sha256": "9ee68e98edb5d052aaf44d8a3a45a334474c3e818158ef6925c20f9ae7a217cc",
+    "bytes": 35327788
+  }
+}

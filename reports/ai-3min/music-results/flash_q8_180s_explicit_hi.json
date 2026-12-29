@@ -1,0 +1,145 @@
+{
+  "exact_actual_input": {
+    "source_record": "Freshly written original matched lyrics embedded in this runner and its published manifest; no external song or reference audio.",
+    "name": "flash_q8_180s_explicit_hi",
+    "family": "ace_music",
+    "precision": "Q8_0",
+    "original_input": {
+      "family_key": "flash",
+      "language": "Hindi",
+      "language_code": "hi",
+      "title": "Lantern in the Courtyard",
+      "caption": "Hindi lyrics, Original three-minute warm acoustic indie pop with a natural expressive adult female lead vocal, clear native-language diction, gentle fingerpicked acoustic guitar, mellow piano, light drums and bass, 88 BPM, 4/4 feel, airy intro, two storytelling verses, building pre-choruses, a memorable warm chorus, a quiet bridge, short instrumental interlude, fuller final chorus and a gentle resolving outro. No other-language ad-libs, no imitation of an existing artist or song.",
+      "lyrics": "[Intro]\nहल्के हरे गगन में सुबह जागी\nदरवाज़े के पास रखी है एक लालटेन\n\n[Verse 1]\nबारिश ने हर पत्थर की धूल धो डाली\nनीले प्याले में चाँदी सी बूँदें भरी\nसंकरी गली से मैं घर की ओर चला\nखिड़कियाँ खुलीं और धुआँ भी थम गया\nटूटे फाटक पर गौरैया आ बैठी\nठंडी हवा में मिट्टी की खुशबू फैली\n\n[Pre-Chorus]\nशहर की धीमी हलचल को सुन लो\nछोटी छोटी चिंताओं को थोड़ा रुकने दो\nउम्मीद के लिए एक जगह बनाएँ\nधीरज और दया के बीज लगाएँ\n\n[Chorus]\nआज रात आँगन में लालटेन जलाएँ\nउसकी सुनहरी लौ से उजियारा फैलाएँ\nसुबह की बारिश में एक बीज लगाएँ\nथकी हुई धरती को साँस दिलाएँ\nहर छोटा कदम बदल सकता है दिन\nराह में छोड़ें एक बेहतर दुनिया\n\n[Verse 2]\nपड़ोसी बीजों की टोकरी ले आए\nखरपतवार हटाकर खाली गमले धुलवाए\nएक बच्चा गिनता है उगते पत्ते\nबुज़ुर्ग सुनाते हैं गर्मियों के किस्से\nमिलकर काम करें और बाँटें पानी\nनई जड़ों को मिली मिट्टी सुहानी\n\n[Pre-Chorus]\nशहर की धीमी हलचल को सुन लो\nछोटी छोटी चिंताओं को थोड़ा रुकने दो\nउम्मीद के लिए एक जगह बनाएँ\nधीरज और दया के बीज लगाएँ\n\n[Chorus]\nआज रात आँगन में लालटेन जलाएँ\nउसकी सुनहरी लौ से उजियारा फैलाएँ\nसुबह की बारिश में एक बीज लगाएँ\nथकी हुई धरती को साँस दिलाएँ\nहर छोटा कदम बदल सकता है दिन\nराह में छोड़ें एक बेहतर दुनिया\n\n[Bridge]\nबादल लौटें और परछाइयाँ बढ़ जाएँ\nएक एक पत्ते को हम सँभालते जाएँ\nहाथ थकें फिर भी नदियाँ बहती जाएँ\nजो चीज़ें पालें वो हमें बढ़ना सिखाएँ\n\n[Instrumental Break]\n\n[Final Chorus]\nआज रात आँगन में लालटेन जलाएँ\nउसकी सुनहरी लौ से उजियारा फैलाएँ\nसुबह की बारिश में एक बीज लगाएँ\nथकी हुई धरती को साँस दिलाएँ\nहर छोटा कदम बदल सकता है दिन\nराह में छोड़ें एक बेहतर दुनिया\n\n[Outro]\nसुबह हमारे खुले दर पर जब आए\nजितना यहाँ था उससे ज़्यादा सौंप जाएँ",
+      "seed": 28301,
+      "target_duration_sec": 180,
+      "source": "Freshly written original benchmark lyric, not an existing song; semantically close versions across EN/HI/BN.",
+      "native_duration_policy": "Requested 180s, preserve actual native length even if shorter",
+      "request_default": {
+        "seed": 28301,
+        "text": "Hindi lyrics, Original three-minute warm acoustic indie pop with a natural expressive adult female lead vocal, clear native-language diction, gentle fingerpicked acoustic guitar, mellow piano, light drums and bass, 88 BPM, 4/4 feel, airy intro, two storytelling verses, building pre-choruses, a memorable warm chorus, a quiet bridge, short instrumental interlude, fuller final chorus and a gentle resolving outro. No other-language ad-libs, no imitation of an existing artist or song.",
+        "lyrics": "[Intro]\nहल्के हरे गगन में सुबह जागी\nदरवाज़े के पास रखी है एक लालटेन\n\n[Verse 1]\nबारिश ने हर पत्थर की धूल धो डाली\nनीले प्याले में चाँदी सी बूँदें भरी\nसंकरी गली से मैं घर की ओर चला\nखिड़कियाँ खुलीं और धुआँ भी थम गया\nटूटे फाटक पर गौरैया आ बैठी\nठंडी हवा में मिट्टी की खुशबू फैली\n\n[Pre-Chorus]\nशहर की धीमी हलचल को सुन लो\nछोटी छोटी चिंताओं को थोड़ा रुकने दो\nउम्मीद के लिए एक जगह बनाएँ\nधीरज और दया के बीज लगाएँ\n\n[Chorus]\nआज रात आँगन में लालटेन जलाएँ\nउसकी सुनहरी लौ से उजियारा फैलाएँ\nसुबह की बारिश में एक बीज लगाएँ\nथकी हुई धरती को साँस दिलाएँ\nहर छोटा कदम बदल सकता है दिन\nराह में छोड़ें एक बेहतर दुनिया\n\n[Verse 2]\nपड़ोसी बीजों की टोकरी ले आए\nखरपतवार हटाकर खाली गमले धुलवाए\nएक बच्चा गिनता है उगते पत्ते\nबुज़ुर्ग सुनाते हैं गर्मियों के किस्से\nमिलकर काम करें और बाँटें पानी\nनई जड़ों को मिली मिट्टी सुहानी\n\n[Pre-Chorus]\nशहर की धीमी हलचल को सुन लो\nछोटी छोटी चिंताओं को थोड़ा रुकने दो\nउम्मीद के लिए एक जगह बनाएँ\nधीरज और दया के बीज लगाएँ\n\n[Chorus]\nआज रात आँगन में लालटेन जलाएँ\nउसकी सुनहरी लौ से उजियारा फैलाएँ\nसुबह की बारिश में एक बीज लगाएँ\nथकी हुई धरती को साँस दिलाएँ\nहर छोटा कदम बदल सकता है दिन\nराह में छोड़ें एक बेहतर दुनिया\n\n[Bridge]\nबादल लौटें और परछाइयाँ बढ़ जाएँ\nएक एक पत्ते को हम सँभालते जाएँ\nहाथ थकें फिर भी नदियाँ बहती जाएँ\nजो चीज़ें पालें वो हमें बढ़ना सिखाएँ\n\n[Instrumental Break]\n\n[Final Chorus]\nआज रात आँगन में लालटेन जलाएँ\nउसकी सुनहरी लौ से उजियारा फैलाएँ\nसुबह की बारिश में एक बीज लगाएँ\nथकी हुई धरती को साँस दिलाएँ\nहर छोटा कदम बदल सकता है दिन\nराह में छोड़ें एक बेहतर दुनिया\n\n[Outro]\nसुबह हमारे खुले दर पर जब आए\nजितना यहाँ था उससे ज़्यादा सौंप जाएँ",
+        "options": {
+          "duration_sec": 180,
+          "num_inference_steps": 15,
+          "language": "hi"
+        }
+      }
+    },
+    "actual_request": {
+      "seed": 28301,
+      "text": "Hindi lyrics, Original three-minute warm acoustic indie pop with a natural expressive adult female lead vocal, clear native-language diction, gentle fingerpicked acoustic guitar, mellow piano, light drums and bass, 88 BPM, 4/4 feel, airy intro, two storytelling verses, building pre-choruses, a memorable warm chorus, a quiet bridge, short instrumental interlude, fuller final chorus and a gentle resolving outro. No other-language ad-libs, no imitation of an existing artist or song.",
+      "lyrics": "[Intro]\nहल्के हरे गगन में सुबह जागी\nदरवाज़े के पास रखी है एक लालटेन\n\n[Verse 1]\nबारिश ने हर पत्थर की धूल धो डाली\nनीले प्याले में चाँदी सी बूँदें भरी\nसंकरी गली से मैं घर की ओर चला\nखिड़कियाँ खुलीं और धुआँ भी थम गया\nटूटे फाटक पर गौरैया आ बैठी\nठंडी हवा में मिट्टी की खुशबू फैली\n\n[Pre-Chorus]\nशहर की धीमी हलचल को सुन लो\nछोटी छोटी चिंताओं को थोड़ा रुकने दो\nउम्मीद के लिए एक जगह बनाएँ\nधीरज और दया के बीज लगाएँ\n\n[Chorus]\nआज रात आँगन में लालटेन जलाएँ\nउसकी सुनहरी लौ से उजियारा फैलाएँ\nसुबह की बारिश में एक बीज लगाएँ\nथकी हुई धरती को साँस दिलाएँ\nहर छोटा कदम बदल सकता है दिन\nराह में छोड़ें एक बेहतर दुनिया\n\n[Verse 2]\nपड़ोसी बीजों की टोकरी ले आए\nखरपतवार हटाकर खाली गमले धुलवाए\nएक बच्चा गिनता है उगते पत्ते\nबुज़ुर्ग सुनाते हैं गर्मियों के किस्से\nमिलकर काम करें और बाँटें पानी\nनई जड़ों को मिली मिट्टी सुहानी\n\n[Pre-Chorus]\nशहर की धीमी हलचल को सुन लो\nछोटी छोटी चिंताओं को थोड़ा रुकने दो\nउम्मीद के लिए एक जगह बनाएँ\nधीरज और दया के बीज लगाएँ\n\n[Chorus]\nआज रात आँगन में लालटेन जलाएँ\nउसकी सुनहरी लौ से उजियारा फैलाएँ\nसुबह की बारिश में एक बीज लगाएँ\nथकी हुई धरती को साँस दिलाएँ\nहर छोटा कदम बदल सकता है दिन\nराह में छोड़ें एक बेहतर दुनिया\n\n[Bridge]\nबादल लौटें और परछाइयाँ बढ़ जाएँ\nएक एक पत्ते को हम सँभालते जाएँ\nहाथ थकें फिर भी नदियाँ बहती जाएँ\nजो चीज़ें पालें वो हमें बढ़ना सिखाएँ\n\n[Instrumental Break]\n\n[Final Chorus]\nआज रात आँगन में लालटेन जलाएँ\nउसकी सुनहरी लौ से उजियारा फैलाएँ\nसुबह की बारिश में एक बीज लगाएँ\nथकी हुई धरती को साँस दिलाएँ\nहर छोटा कदम बदल सकता है दिन\nराह में छोड़ें एक बेहतर दुनिया\n\n[Outro]\nसुबह हमारे खुले दर पर जब आए\nजितना यहाँ था उससे ज़्यादा सौंप जाएँ",
+      "options": {
+        "duration_sec": 180,
+        "num_inference_steps": 15,
+        "language": "hi"
+      }
+    },
+    "actual_request_sha256": "fad49ed0ced998a28936479ae29829d6f0506fc269a8a2098b44b49283137d1e",
+    "checkpoint_manifest": {
+      "repo": "audio-cpp/ACE-Music-V1-Flash-GGUF",
+      "revision": "61ee69f3f79198fad2618a53cb94059f6c5697f7",
+      "family": "ace_music",
+      "precision": "Q8_0",
+      "files": [
+        {
+          "path": "ace-music-v1-flash-q8_0.gguf",
+          "bytes": 6772988896,
+          "sha256": "3b4269826d5229b4a7dfa0dabc31fed0a88217a99372372e7e0062f343fba2c6",
+          "git_blob": "6854c65e2b201e5c0aea4056bde6c7ff3212d64f"
+        }
+      ],
+      "session_options": {
+        "ace_music.mem_saver_level": 2
+      }
+    },
+    "runtime_version": "audio.cpp v0.9.9",
+    "runtime_assets": {
+      "audio-v0.9.9-bin-ubuntu-x64-cuda12.8-colab.tar.gz": {
+        "url": "https://github.com/0xShug0/audio.cpp/releases/download/v0.9.9/audio-v0.9.9-bin-ubuntu-x64-cuda12.8-colab.tar.gz",
+        "bytes": 238870287,
+        "sha256": "75d16b23bbfa6deca87ce5c9ca3933cf97831f0bbd7b6ea8738feb8b5e078312"
+      },
+      "audio-v0.9.9-cudart-ubuntu-x64-cuda12.8.tar.gz": {
+        "url": "https://github.com/0xShug0/audio.cpp/releases/download/v0.9.9/audio-v0.9.9-cudart-ubuntu-x64-cuda12.8.tar.gz",
+        "bytes": 787024834,
+        "sha256": "b46bc4a875e74e773a216946a80b57f81c669a7181ec65975aae1d5671cbef41"
+      }
+    },
+    "runtime_docs": {
+      "ace_xl": "https://github.com/0xShug0/audio.cpp/blob/v0.9.9/docs/models/ace_step.md",
+      "flash": "https://github.com/0xShug0/audio.cpp/blob/v0.9.9/docs/models/ace_music.md",
+      "yue2": "https://github.com/0xShug0/audio.cpp/blob/v0.9.9/docs/models/yue2.md",
+      "api": "https://github.com/0xShug0/audio.cpp/blob/v0.9.9/app/server/api.md#schema-taskrequest",
+      "release": "https://github.com/0xShug0/audio.cpp/releases/tag/v0.9.9"
+    }
+  },
+  "verified_metrics": {
+    "native_seconds": 179.36,
+    "sample_rate": 48000,
+    "channels": 2,
+    "frames": 8609280,
+    "sample_format": "PCM16LE",
+    "sample_peak": 0.999969482421875,
+    "rms": 0.1577566849075279,
+    "near_fullscale_samples_abs_ge_0_9999": 1037,
+    "original_sha256": "05dfcfae9d5a4e6d1e76c75e73b5acb263a3352ac4bb25398ac624a1d2c396e0",
+    "raw_wav_bytes": 34437164,
+    "case": "flash_q8_180s_explicit_hi",
+    "status": "native_audio_validated",
+    "family": "ace_music",
+    "precision": "Q8_0",
+    "language": "Hindi",
+    "language_code": "hi",
+    "actual_request_sha256": "fad49ed0ced998a28936479ae29829d6f0506fc269a8a2098b44b49283137d1e",
+    "seed": 28301,
+    "target_duration_sec": 180,
+    "native_duration_delta_s": -0.6399999999999864,
+    "native_duration_status": "near target (within 5s)",
+    "server_ready_seconds": 4.00496565100002,
+    "generation_wall_s": 281.4677317610003,
+    "wall_per_native_audio_s": 1.569289316241081,
+    "server_timing": {
+      "wall_ms": 280737,
+      "audio_duration_ms": 179360,
+      "rtf": 1.56521
+    },
+    "native_artifact_score_present": false,
+    "generated_artifacts": [],
+    "artifact_error": null,
+    "listening_copy": {
+      "file": "listening.mp3",
+      "bytes": 4306221,
+      "sha256": "c0cc380db763c074af738fb74a78c1377da2363bda86a7c6463e6db5744d1e35",
+      "note": "MP3 encoder only; no trim/pad/speed/pitch/gain changes"
+    },
+    "model_checkpoint": {
+      "repo": "audio-cpp/ACE-Music-V1-Flash-GGUF",
+      "revision": "61ee69f3f79198fad2618a53cb94059f6c5697f7",
+      "family": "ace_music",
+      "precision": "Q8_0",
+      "files": [
+        {
+          "path": "ace-music-v1-flash-q8_0.gguf",
+          "bytes": 6772988896,
+          "sha256": "3b4269826d5229b4a7dfa0dabc31fed0a88217a99372372e7e0062f343fba2c6",
+          "git_blob": "6854c65e2b201e5c0aea4056bde6c7ff3212d64f"
+        }
+      ],
+      "session_options": {
+        "ace_music.mem_saver_level": 2
+      }
+    },
+    "metrics_limitations": "Waveform/duration/speed only. No singing ASR or listening claim. Raw WAV unaltered; separately encoded MP3, if present.",
+    "whole_GPU_used_MiB_baseline_sample": 2003,
+    "whole_GPU_used_MiB_peak_sample": 3439,
+    "memory_samples": 525,
+    "method": "nvidia-smi GPU0 at approximately 0.5s, includes all other allocations"
+  },
+  "independent_checks": "CRC and original WAV/MP3 SHA matched; PCM16 48k stereo, waveform RMS and near-fullscale count recomputed; original caption/lyrics matched manifest.",
+  "native_wav_backup": {
+    "sha256": "05dfcfae9d5a4e6d1e76c75e73b5acb263a3352ac4bb25398ac624a1d2c396e0",
+    "bytes": 34437164
+  }
+}
