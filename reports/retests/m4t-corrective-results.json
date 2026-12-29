@@ -1,0 +1,2187 @@
+{
+  "configuration": {
+    "repo": "facebook/seamless-m4t-v2-large",
+    "revision": "a9a2b5db56668902d716030f9b6c50ca7ae993b4",
+    "transformers": "4.51.3",
+    "dtype": "float16",
+    "speech_sample_rate": 16000,
+    "source_rate": 16000,
+    "speaker_ids": [
+      0,
+      2
+    ],
+    "vocoder_num_spkrs": 200,
+    "load_seconds": 18.16298424599995,
+    "loading_info": {
+      "missing_keys": [],
+      "unexpected_keys": [],
+      "mismatched_keys": [],
+      "error_msgs": []
+    },
+    "note": "Speaker numbers are identifiers, not verified gender labels",
+    "generation_config_selected": {
+      "max_length": 20,
+      "max_new_tokens": 256,
+      "num_beams": 1,
+      "do_sample": false,
+      "temperature": 1,
+      "eos_token_id": 3,
+      "bos_token_id": 2,
+      "pad_token_id": 0
+    }
+  },
+  "environment": {
+    "cuda": "12.4",
+    "torch": "2.6.0+cu124",
+    "gpu": "Tesla T4",
+    "gpu_capability": [
+      7,
+      5
+    ]
+  },
+  "checkpoint_manifest": {
+    "repo": "facebook/seamless-m4t-v2-large",
+    "revision": "a9a2b5db56668902d716030f9b6c50ca7ae993b4",
+    "verified_files": [
+      {
+        "path": "added_tokens.json",
+        "bytes": 2066,
+        "sha256": "9ac8a85d4e97d27fad026a813d52a069680e4e0cae701ef145b204bd533251b2",
+        "official_lfs_sha256": null,
+        "official_git_blob": "8e2982fdbfaf602b6c7c9e5b52f7153e14d832e3"
+      },
+      {
+        "path": "config.json",
+        "bytes": 2716,
+        "sha256": "4b2fa9d863cc3033adaf261e6c3e32ad90347ee2f199a349ba1c77d5e26a605f",
+        "official_lfs_sha256": null,
+        "official_git_blob": "44fc602f86a67ad9b25442ebe2116459952d8a98"
+      },
+      {
+        "path": "generation_config.json",
+        "bytes": 9906948,
+        "sha256": "febbbbac4f0b122473a0125165c9291add850956315e35a025e16474cc0da5f4",
+        "official_lfs_sha256": null,
+        "official_git_blob": "cab705d447c28aee5e50ebd31e33ccf267d65219"
+      },
+      {
+        "path": "model-00001-of-00002.safetensors",
+        "bytes": 4999163080,
+        "sha256": "85cab984fbc111f8713827c440499453b9e66f262862866eeed8725c302ba2ac",
+        "official_lfs_sha256": "85cab984fbc111f8713827c440499453b9e66f262862866eeed8725c302ba2ac",
+        "official_git_blob": "ad4eb86cdcca14139bf6a340025504b9083fb214"
+      },
+      {
+        "path": "model-00002-of-00002.safetensors",
+        "bytes": 4238114628,
+        "sha256": "9536dc05892a6ca8410bcfea763dde422e2430c3cc1f3acd26c55182c8989017",
+        "official_lfs_sha256": "9536dc05892a6ca8410bcfea763dde422e2430c3cc1f3acd26c55182c8989017",
+        "official_git_blob": "02363e319d74e64fe38f85b2fc5b277e39312015"
+      },
+      {
+        "path": "model.safetensors.index.json",
+        "bytes": 210713,
+        "sha256": "79d33aa045308d1a93b11952f2a3e6a647c107b688e5fdf1124c4601626dcdb2",
+        "official_lfs_sha256": null,
+        "official_git_blob": "f37bceddd602f9ffd93d6d329e5b2ed67b5251c6"
+      },
+      {
+        "path": "preprocessor_config.json",
+        "bytes": 1776,
+        "sha256": "59294da7ee216cf80f8083180cdb0ace7efabbe35a8b9009c5cab341af2bd1c7",
+        "official_lfs_sha256": null,
+        "official_git_blob": "7472c1ede2bb52298c22c063a0ad071c420e1e97"
+      },
+      {
+        "path": "sentencepiece.bpe.model",
+        "bytes": 5165809,
+        "sha256": "026a76827537db9f1348e4d5aaa127bb10a2f2ff633243f3a52d16be82d73f9d",
+        "official_lfs_sha256": "026a76827537db9f1348e4d5aaa127bb10a2f2ff633243f3a52d16be82d73f9d",
+        "official_git_blob": "663d633d47f4bf1fb984ca937b06cb7da3b9dfcc"
+      },
+      {
+        "path": "special_tokens_map.json",
+        "bytes": 2337,
+        "sha256": "36ba9ab56ea9a4d0182ae18aed1ff16a15bf91b8aa544722c686744d5972b522",
+        "official_lfs_sha256": null,
+        "official_git_blob": "742ad0be48090d31be618d4d152f734c26836fdb"
+      },
+      {
+        "path": "tokenizer_config.json",
+        "bytes": 19667,
+        "sha256": "0a184dd2f5b9ee02ddfa7fc2110b7e919c471f29e2e771d8c18b22b7758827c8",
+        "official_lfs_sha256": null,
+        "official_git_blob": "9868dae7e93dc4a41184f571b32b7b0a8627c7af"
+      }
+    ]
+  },
+  "worker_exit": 0,
+  "archive_sha256": "4458db59d5448d28d2425e7c2d0e28e08774c12bc4ed2a369452bd5cd8ed7997",
+  "rows": [
+    {
+      "model": "facebook/seamless-m4t-v2-large",
+      "revision": "a9a2b5db56668902d716030f9b6c50ca7ae993b4",
+      "task": "native_s2st",
+      "source_language": "cmn",
+      "target_language": "eng",
+      "source_file": "mandarin_01.wav",
+      "source_sha256": "8f4741daeb55e487f5f02ba721dc493f251fbfedb862fc833056e65a9e12d9dd",
+      "input_text": "环境对每一个人都很重要。干净的空气、清洁的水和肥沃的土壤让人们能够健康地生活。森林和河流也为许多动物提供食物和住所。如果我们保护这些自然资源，下一代就能拥有更安全、更健康的生活。",
+      "reference_english": "The environment is important to everyone. Clean air, clean water and fertile soil allow people to live healthy lives. Forests and rivers also provide food and shelter for many animals. If we protect these natural resources, the next generation can have a safer, healthier life.",
+      "source_seconds": 16.85333333333333,
+      "encoder_input_frames": 269654,
+      "encoder_input_sr": 16000,
+      "speaker_id": 0,
+      "strategy": "default",
+      "generation_kwargs": {},
+      "seed": 0,
+      "model_text": "The environment is important for everyone, clean air, clean water and fertile soil allow people to live healthy lives, forests and rivers also provide food and shelter for many animals, and if we protect these natural resources, the next generation will have a safer and healthier life.",
+      "waveform_length": 255680,
+      "native_compute_s": 3.9624068970001645,
+      "peak_cuda_gib": 4.653830528259277,
+      "sample_rate": 16000,
+      "frames": 255680,
+      "duration_s": 15.98,
+      "rms": 0.08516809978491606,
+      "peak": 0.8369140625,
+      "near_fullscale": 0,
+      "output_file": "m4t-default-speaker0-turn01.wav",
+      "output_sha256": "d2dcd7381eeb8125fee47f25765d650b7ec744339b8dbdcd7ac7185dff99b6a0",
+      "wav_subtype": "FLOAT",
+      "independently_verified_waveform": {
+        "sample_rate": 16000,
+        "frames": 255680,
+        "duration_s": 15.98,
+        "peak": 0.8369140625,
+        "rms": 0.08516809978491606,
+        "near_fullscale": 0,
+        "over_1": 0,
+        "low_amplitude_fraction_0_005": 0.25378989361702126,
+        "sha256": "d2dcd7381eeb8125fee47f25765d650b7ec744339b8dbdcd7ac7185dff99b6a0",
+        "finite_non_silent": true
+      },
+      "text_token_count": 65,
+      "unit_token_count": 794,
+      "same_text_and_unit_ids_as_other_speaker": true,
+      "independent_asr": {
+        "model": "Systran/faster-whisper-tiny.en",
+        "device": "CPU int8",
+        "language": "en",
+        "source_wav_sha256": "d2dcd7381eeb8125fee47f25765d650b7ec744339b8dbdcd7ac7185dff99b6a0",
+        "asr_text": "The environment is important for everyone, clean air, clean water and fertile soil allow people to live healthy lives. Forests and rivers also provide food and shelter for many animals. And if we protect these natural resources, the next generation will have a safer and healthier life.",
+        "segments": [
+          {
+            "start": 0,
+            "end": 6.88,
+            "text": "The environment is important for everyone, clean air, clean water and fertile soil allow people to live healthy lives."
+          },
+          {
+            "start": 6.88,
+            "end": 11.040000000000001,
+            "text": "Forests and rivers also provide food and shelter for many animals."
+          },
+          {
+            "start": 11.040000000000001,
+            "end": 15.92,
+            "text": "And if we protect these natural resources, the next generation will have a safer and healthier life."
+          }
+        ]
+      },
+      "original_wav_path": "evidence/retests/m4t-corrective/native/m4t-default-speaker0-turn01.wav",
+      "mp3_listening_path": "audio/retests/m4t-corrective/m4t-default-speaker0-turn01.mp3",
+      "mp3_listening_sha256": "334109390c5ebfb6a8e1aecd64393d0463049bec47d8e96d85385666f5bf2c8b",
+      "mp3_listening_gain_db": 0,
+      "model_text_lexical_f1_vs_reference": 0.9347826086956522,
+      "output_asr_lexical_f1_vs_reference": 0.9347826086956522,
+      "output_asr_wer_vs_model_text": 0
+    },
+    {
+      "model": "facebook/seamless-m4t-v2-large",
+      "revision": "a9a2b5db56668902d716030f9b6c50ca7ae993b4",
+      "task": "native_s2st",
+      "source_language": "cmn",
+      "target_language": "eng",
+      "source_file": "mandarin_01.wav",
+      "source_sha256": "8f4741daeb55e487f5f02ba721dc493f251fbfedb862fc833056e65a9e12d9dd",
+      "input_text": "环境对每一个人都很重要。干净的空气、清洁的水和肥沃的土壤让人们能够健康地生活。森林和河流也为许多动物提供食物和住所。如果我们保护这些自然资源，下一代就能拥有更安全、更健康的生活。",
+      "reference_english": "The environment is important to everyone. Clean air, clean water and fertile soil allow people to live healthy lives. Forests and rivers also provide food and shelter for many animals. If we protect these natural resources, the next generation can have a safer, healthier life.",
+      "source_seconds": 16.85333333333333,
+      "encoder_input_frames": 269654,
+      "encoder_input_sr": 16000,
+      "speaker_id": 2,
+      "strategy": "default",
+      "generation_kwargs": {},
+      "seed": 0,
+      "model_text": "The environment is important for everyone, clean air, clean water and fertile soil allow people to live healthy lives, forests and rivers also provide food and shelter for many animals, and if we protect these natural resources, the next generation will have a safer and healthier life.",
+      "waveform_length": 255680,
+      "native_compute_s": 2.4165606760000173,
+      "peak_cuda_gib": 4.654183864593506,
+      "sample_rate": 16000,
+      "frames": 255680,
+      "duration_s": 15.98,
+      "rms": 0.07185101134269448,
+      "peak": 0.76318359375,
+      "near_fullscale": 0,
+      "output_file": "m4t-default-speaker2-turn01.wav",
+      "output_sha256": "ff308dc27d251c08d89e912775f15879d0b591f956ff92e64dd30227693ebbf6",
+      "wav_subtype": "FLOAT",
+      "independently_verified_waveform": {
+        "sample_rate": 16000,
+        "frames": 255680,
+        "duration_s": 15.98,
+        "peak": 0.76318359375,
+        "rms": 0.07185101134269448,
+        "near_fullscale": 0,
+        "over_1": 0,
+        "low_amplitude_fraction_0_005": 0.28526673967459326,
+        "sha256": "ff308dc27d251c08d89e912775f15879d0b591f956ff92e64dd30227693ebbf6",
+        "finite_non_silent": true
+      },
+      "text_token_count": 65,
+      "unit_token_count": 794,
+      "same_text_and_unit_ids_as_other_speaker": true,
+      "independent_asr": {
+        "model": "Systran/faster-whisper-tiny.en",
+        "device": "CPU int8",
+        "language": "en",
+        "source_wav_sha256": "ff308dc27d251c08d89e912775f15879d0b591f956ff92e64dd30227693ebbf6",
+        "asr_text": "The environment is important for everyone, clean air, clean water and fertile soil allow people to live healthy lives. Forests and rivers also provide food and shelter for many animals. And if we protect these natural resources, the next generation will have a safer and healthier life.",
+        "segments": [
+          {
+            "start": 0,
+            "end": 6.88,
+            "text": "The environment is important for everyone, clean air, clean water and fertile soil allow people to live healthy lives."
+          },
+          {
+            "start": 6.88,
+            "end": 11.040000000000001,
+            "text": "Forests and rivers also provide food and shelter for many animals."
+          },
+          {
+            "start": 11.040000000000001,
+            "end": 15.92,
+            "text": "And if we protect these natural resources, the next generation will have a safer and healthier life."
+          }
+        ]
+      },
+      "original_wav_path": "evidence/retests/m4t-corrective/native/m4t-default-speaker2-turn01.wav",
+      "mp3_listening_path": "audio/retests/m4t-corrective/m4t-default-speaker2-turn01.mp3",
+      "mp3_listening_sha256": "1d45981ad932666d5c79a8a14329d29ec395e1129b839ddf925272cd8d71ccf6",
+      "mp3_listening_gain_db": 0,
+      "model_text_lexical_f1_vs_reference": 0.9347826086956522,
+      "output_asr_lexical_f1_vs_reference": 0.9347826086956522,
+      "output_asr_wer_vs_model_text": 0
+    },
+    {
+      "model": "facebook/seamless-m4t-v2-large",
+      "revision": "a9a2b5db56668902d716030f9b6c50ca7ae993b4",
+      "task": "native_s2st",
+      "source_language": "cmn",
+      "target_language": "eng",
+      "source_file": "mandarin_02.wav",
+      "source_sha256": "577ce6f8e30e90597fdae38800e5069cfa31fd94dac44b1024c73c6bfe64819a",
+      "input_text": "近几十年来，人类大量燃烧煤炭、石油和天然气，释放了许多二氧化碳。这些气体使地球变暖。气候变化可能带来更频繁的热浪、严重的洪水和海平面上升。我们应该节约能源，并尽可能使用公共交通。",
+      "reference_english": "In recent decades, people have burned large amounts of coal, oil and natural gas, releasing much carbon dioxide. These gases warm the Earth. Climate change can bring more frequent heat waves, severe floods and rising sea levels. We should save energy and use public transport whenever possible.",
+      "source_seconds": 17.408,
+      "encoder_input_frames": 278528,
+      "encoder_input_sr": 16000,
+      "speaker_id": 0,
+      "strategy": "default",
+      "generation_kwargs": {},
+      "seed": 0,
+      "model_text": "In recent decades, humans have been burning a lot of coal, oil and natural gas, releasing a lot of carbon dioxide, and these gases are warming the Earth, and climate change could lead to more frequent heat waves, severe flooding, and rising sea levels.",
+      "waveform_length": 225600,
+      "native_compute_s": 2.3980521959999805,
+      "peak_cuda_gib": 4.663772106170654,
+      "sample_rate": 16000,
+      "frames": 225600,
+      "duration_s": 14.1,
+      "rms": 0.08317499116229006,
+      "peak": 0.8759765625,
+      "near_fullscale": 0,
+      "output_file": "m4t-default-speaker0-turn02.wav",
+      "output_sha256": "c880709cb7036eea82ebc08b6e8530b4f8f2d5f033cc13128ae06e6c603eb81e",
+      "wav_subtype": "FLOAT",
+      "independently_verified_waveform": {
+        "sample_rate": 16000,
+        "frames": 225600,
+        "duration_s": 14.1,
+        "peak": 0.8759765625,
+        "rms": 0.08317499116229006,
+        "near_fullscale": 0,
+        "over_1": 0,
+        "low_amplitude_fraction_0_005": 0.28901152482269504,
+        "sha256": "c880709cb7036eea82ebc08b6e8530b4f8f2d5f033cc13128ae06e6c603eb81e",
+        "finite_non_silent": true
+      },
+      "text_token_count": 62,
+      "unit_token_count": 701,
+      "same_text_and_unit_ids_as_other_speaker": true,
+      "independent_asr": {
+        "model": "Systran/faster-whisper-tiny.en",
+        "device": "CPU int8",
+        "language": "en",
+        "source_wav_sha256": "c880709cb7036eea82ebc08b6e8530b4f8f2d5f033cc13128ae06e6c603eb81e",
+        "asr_text": "In recent decades, humans have been burning a lot of coal, oil and natural gas, releasing a lot of carbon dioxide, and these gases are warming the earth, and climate change could lead to more frequent heat waves, severe flooding and rising sea levels.",
+        "segments": [
+          {
+            "start": 0,
+            "end": 5.08,
+            "text": "In recent decades, humans have been burning a lot of coal, oil and natural gas, releasing"
+          },
+          {
+            "start": 5.08,
+            "end": 10.040000000000001,
+            "text": "a lot of carbon dioxide, and these gases are warming the earth, and climate change could"
+          },
+          {
+            "start": 10.040000000000001,
+            "end": 14,
+            "text": "lead to more frequent heat waves, severe flooding and rising sea levels."
+          }
+        ]
+      },
+      "original_wav_path": "evidence/retests/m4t-corrective/native/m4t-default-speaker0-turn02.wav",
+      "mp3_listening_path": "audio/retests/m4t-corrective/m4t-default-speaker0-turn02.mp3",
+      "mp3_listening_sha256": "9ad57a0a000e4c3d1b25152b1058216aedf5e2a786a70cd7da9bbdf5f0f3c092",
+      "mp3_listening_gain_db": 0,
+      "model_text_lexical_f1_vs_reference": 0.6373626373626373,
+      "output_asr_lexical_f1_vs_reference": 0.6373626373626373,
+      "output_asr_wer_vs_model_text": 0
+    },
+    {
+      "model": "facebook/seamless-m4t-v2-large",
+      "revision": "a9a2b5db56668902d716030f9b6c50ca7ae993b4",
+      "task": "native_s2st",
+      "source_language": "cmn",
+      "target_language": "eng",
+      "source_file": "mandarin_02.wav",
+      "source_sha256": "577ce6f8e30e90597fdae38800e5069cfa31fd94dac44b1024c73c6bfe64819a",
+      "input_text": "近几十年来，人类大量燃烧煤炭、石油和天然气，释放了许多二氧化碳。这些气体使地球变暖。气候变化可能带来更频繁的热浪、严重的洪水和海平面上升。我们应该节约能源，并尽可能使用公共交通。",
+      "reference_english": "In recent decades, people have burned large amounts of coal, oil and natural gas, releasing much carbon dioxide. These gases warm the Earth. Climate change can bring more frequent heat waves, severe floods and rising sea levels. We should save energy and use public transport whenever possible.",
+      "source_seconds": 17.408,
+      "encoder_input_frames": 278528,
+      "encoder_input_sr": 16000,
+      "speaker_id": 2,
+      "strategy": "default",
+      "generation_kwargs": {},
+      "seed": 0,
+      "model_text": "In recent decades, humans have been burning a lot of coal, oil and natural gas, releasing a lot of carbon dioxide, and these gases are warming the Earth, and climate change could lead to more frequent heat waves, severe flooding, and rising sea levels.",
+      "waveform_length": 225600,
+      "native_compute_s": 2.3534973330001776,
+      "peak_cuda_gib": 4.66371488571167,
+      "sample_rate": 16000,
+      "frames": 225600,
+      "duration_s": 14.1,
+      "rms": 0.07248374762322181,
+      "peak": 0.8720703125,
+      "near_fullscale": 0,
+      "output_file": "m4t-default-speaker2-turn02.wav",
+      "output_sha256": "bba04b1d2c67284a3293b74e6d66da01d941dbb7d9b39c3ae4eb59e6e5a25f97",
+      "wav_subtype": "FLOAT",
+      "independently_verified_waveform": {
+        "sample_rate": 16000,
+        "frames": 225600,
+        "duration_s": 14.1,
+        "peak": 0.8720703125,
+        "rms": 0.07248374762322181,
+        "near_fullscale": 0,
+        "over_1": 0,
+        "low_amplitude_fraction_0_005": 0.326968085106383,
+        "sha256": "bba04b1d2c67284a3293b74e6d66da01d941dbb7d9b39c3ae4eb59e6e5a25f97",
+        "finite_non_silent": true
+      },
+      "text_token_count": 62,
+      "unit_token_count": 701,
+      "same_text_and_unit_ids_as_other_speaker": true,
+      "independent_asr": {
+        "model": "Systran/faster-whisper-tiny.en",
+        "device": "CPU int8",
+        "language": "en",
+        "source_wav_sha256": "bba04b1d2c67284a3293b74e6d66da01d941dbb7d9b39c3ae4eb59e6e5a25f97",
+        "asr_text": "In recent decades, humans have been burning a lot of coal, oil and natural gas, releasing a lot of carbon dioxide, and these gases are warming the earth, and climate change could lead to more frequent heat waves severe flooding and rising sea levels.",
+        "segments": [
+          {
+            "start": 0,
+            "end": 5.08,
+            "text": "In recent decades, humans have been burning a lot of coal, oil and natural gas, releasing"
+          },
+          {
+            "start": 5.08,
+            "end": 10.040000000000001,
+            "text": "a lot of carbon dioxide, and these gases are warming the earth, and climate change could"
+          },
+          {
+            "start": 10.040000000000001,
+            "end": 14,
+            "text": "lead to more frequent heat waves severe flooding and rising sea levels."
+          }
+        ]
+      },
+      "original_wav_path": "evidence/retests/m4t-corrective/native/m4t-default-speaker2-turn02.wav",
+      "mp3_listening_path": "audio/retests/m4t-corrective/m4t-default-speaker2-turn02.mp3",
+      "mp3_listening_sha256": "7e4d32f71fa4ee004e2ef66abec1628659cee30ffbc1e4f16c83c82e29bca288",
+      "mp3_listening_gain_db": 0,
+      "model_text_lexical_f1_vs_reference": 0.6373626373626373,
+      "output_asr_lexical_f1_vs_reference": 0.6373626373626373,
+      "output_asr_wer_vs_model_text": 0
+    },
+    {
+      "model": "facebook/seamless-m4t-v2-large",
+      "revision": "a9a2b5db56668902d716030f9b6c50ca7ae993b4",
+      "task": "native_s2st",
+      "source_language": "cmn",
+      "target_language": "eng",
+      "source_file": "mandarin_03.wav",
+      "source_sha256": "6506801d5bf6e92cdf53f7b0941b610e5525cecdc7d99315407d01c04822939d",
+      "input_text": "塑料垃圾进入海洋后，很容易伤害海龟、海鸟和鱼类。它还可能变成越来越小的颗粒，进入食物链。请大家尽量使用可重复使用的水瓶和购物袋，不要把垃圾扔进河里，并参加社区的海滩清洁活动。",
+      "reference_english": "Plastic waste entering the ocean can easily harm sea turtles, seabirds and fish. It may also break into smaller particles and enter the food chain. Please use reusable water bottles and shopping bags whenever possible, never throw rubbish into rivers, and take part in community beach cleanups.",
+      "source_seconds": 16.469333333333335,
+      "encoder_input_frames": 263510,
+      "encoder_input_sr": 16000,
+      "speaker_id": 0,
+      "strategy": "default",
+      "generation_kwargs": {},
+      "seed": 0,
+      "model_text": "Plastic waste enters the ocean after it is easy to harm seabirds and fish, and it can become smaller and smaller particles in the food chain. Please try to use reusable water bottles and shopping bags, do not throw garbage into the river and participate in community beach cleaning activities.",
+      "waveform_length": 256320,
+      "native_compute_s": 2.6910277790000237,
+      "peak_cuda_gib": 4.65077018737793,
+      "sample_rate": 16000,
+      "frames": 256320,
+      "duration_s": 16.02,
+      "rms": 0.08690414539137047,
+      "peak": 0.66845703125,
+      "near_fullscale": 0,
+      "output_file": "m4t-default-speaker0-turn03.wav",
+      "output_sha256": "5fe102a440b0efeb2c83e4175ca9754dd8df6e32f429bd4082481ef449ea8011",
+      "wav_subtype": "FLOAT",
+      "independently_verified_waveform": {
+        "sample_rate": 16000,
+        "frames": 256320,
+        "duration_s": 16.02,
+        "peak": 0.66845703125,
+        "rms": 0.08690414539137047,
+        "near_fullscale": 0,
+        "over_1": 0,
+        "low_amplitude_fraction_0_005": 0.24685549313358301,
+        "sha256": "5fe102a440b0efeb2c83e4175ca9754dd8df6e32f429bd4082481ef449ea8011",
+        "finite_non_silent": true
+      },
+      "text_token_count": 72,
+      "unit_token_count": 797,
+      "same_text_and_unit_ids_as_other_speaker": true,
+      "independent_asr": {
+        "model": "Systran/faster-whisper-tiny.en",
+        "device": "CPU int8",
+        "language": "en",
+        "source_wav_sha256": "5fe102a440b0efeb2c83e4175ca9754dd8df6e32f429bd4082481ef449ea8011",
+        "asr_text": "Plastic waste enters the ocean after it is easy to harm seabirds and fish, and it can become smaller and smaller particles in the food chain. Please try to use reusable water bottles and shopping bags, do not throw garbage into the river and participate in community beach cleaning activities.",
+        "segments": [
+          {
+            "start": 0,
+            "end": 4.5,
+            "text": "Plastic waste enters the ocean after it is easy to harm seabirds and fish,"
+          },
+          {
+            "start": 4.5,
+            "end": 8.2,
+            "text": "and it can become smaller and smaller particles in the food chain."
+          },
+          {
+            "start": 8.2,
+            "end": 11.5,
+            "text": "Please try to use reusable water bottles and shopping bags,"
+          },
+          {
+            "start": 11.5,
+            "end": 16,
+            "text": "do not throw garbage into the river and participate in community beach cleaning activities."
+          }
+        ]
+      },
+      "original_wav_path": "evidence/retests/m4t-corrective/native/m4t-default-speaker0-turn03.wav",
+      "mp3_listening_path": "audio/retests/m4t-corrective/m4t-default-speaker0-turn03.mp3",
+      "mp3_listening_sha256": "2ac78d5075bfe065c191510ae676cc470aa94756d03d2f8e0f75bdeff2f3cef1",
+      "mp3_listening_gain_db": 0,
+      "model_text_lexical_f1_vs_reference": 0.6185567010309279,
+      "output_asr_lexical_f1_vs_reference": 0.6185567010309279,
+      "output_asr_wer_vs_model_text": 0
+    },
+    {
+      "model": "facebook/seamless-m4t-v2-large",
+      "revision": "a9a2b5db56668902d716030f9b6c50ca7ae993b4",
+      "task": "native_s2st",
+      "source_language": "cmn",
+      "target_language": "eng",
+      "source_file": "mandarin_03.wav",
+      "source_sha256": "6506801d5bf6e92cdf53f7b0941b610e5525cecdc7d99315407d01c04822939d",
+      "input_text": "塑料垃圾进入海洋后，很容易伤害海龟、海鸟和鱼类。它还可能变成越来越小的颗粒，进入食物链。请大家尽量使用可重复使用的水瓶和购物袋，不要把垃圾扔进河里，并参加社区的海滩清洁活动。",
+      "reference_english": "Plastic waste entering the ocean can easily harm sea turtles, seabirds and fish. It may also break into smaller particles and enter the food chain. Please use reusable water bottles and shopping bags whenever possible, never throw rubbish into rivers, and take part in community beach cleanups.",
+      "source_seconds": 16.469333333333335,
+      "encoder_input_frames": 263510,
+      "encoder_input_sr": 16000,
+      "speaker_id": 2,
+      "strategy": "default",
+      "generation_kwargs": {},
+      "seed": 0,
+      "model_text": "Plastic waste enters the ocean after it is easy to harm seabirds and fish, and it can become smaller and smaller particles in the food chain. Please try to use reusable water bottles and shopping bags, do not throw garbage into the river and participate in community beach cleaning activities.",
+      "waveform_length": 256320,
+      "native_compute_s": 2.70894046300009,
+      "peak_cuda_gib": 4.650828838348389,
+      "sample_rate": 16000,
+      "frames": 256320,
+      "duration_s": 16.02,
+      "rms": 0.0740508860961767,
+      "peak": 0.6884765625,
+      "near_fullscale": 0,
+      "output_file": "m4t-default-speaker2-turn03.wav",
+      "output_sha256": "b64b38699b978c458b805a5ac6abcd6e55e605a1a23c9578ab53fa11c25c77d8",
+      "wav_subtype": "FLOAT",
+      "independently_verified_waveform": {
+        "sample_rate": 16000,
+        "frames": 256320,
+        "duration_s": 16.02,
+        "peak": 0.6884765625,
+        "rms": 0.0740508860961767,
+        "near_fullscale": 0,
+        "over_1": 0,
+        "low_amplitude_fraction_0_005": 0.2861072097378277,
+        "sha256": "b64b38699b978c458b805a5ac6abcd6e55e605a1a23c9578ab53fa11c25c77d8",
+        "finite_non_silent": true
+      },
+      "text_token_count": 72,
+      "unit_token_count": 797,
+      "same_text_and_unit_ids_as_other_speaker": true,
+      "independent_asr": {
+        "model": "Systran/faster-whisper-tiny.en",
+        "device": "CPU int8",
+        "language": "en",
+        "source_wav_sha256": "b64b38699b978c458b805a5ac6abcd6e55e605a1a23c9578ab53fa11c25c77d8",
+        "asr_text": "Plastic waste enters the ocean after it is easy to harm seabirds and fish, and it can become smaller and smaller particles in the food chain. Please try to use reusable water bottles and shopping bags, do not throw garbage into the river and participate in community beach cleaning activities.",
+        "segments": [
+          {
+            "start": 0,
+            "end": 4.5,
+            "text": "Plastic waste enters the ocean after it is easy to harm seabirds and fish,"
+          },
+          {
+            "start": 4.5,
+            "end": 8.2,
+            "text": "and it can become smaller and smaller particles in the food chain."
+          },
+          {
+            "start": 8.2,
+            "end": 11.5,
+            "text": "Please try to use reusable water bottles and shopping bags,"
+          },
+          {
+            "start": 11.5,
+            "end": 16,
+            "text": "do not throw garbage into the river and participate in community beach cleaning activities."
+          }
+        ]
+      },
+      "original_wav_path": "evidence/retests/m4t-corrective/native/m4t-default-speaker2-turn03.wav",
+      "mp3_listening_path": "audio/retests/m4t-corrective/m4t-default-speaker2-turn03.mp3",
+      "mp3_listening_sha256": "e6bbd5cf5140cc46cd9282dc3541d1d5727cf54c8cfec91795b9ff029258ab31",
+      "mp3_listening_gain_db": 0,
+      "model_text_lexical_f1_vs_reference": 0.6185567010309279,
+      "output_asr_lexical_f1_vs_reference": 0.6185567010309279,
+      "output_asr_wer_vs_model_text": 0
+    },
+    {
+      "model": "facebook/seamless-m4t-v2-large",
+      "revision": "a9a2b5db56668902d716030f9b6c50ca7ae993b4",
+      "task": "native_s2st",
+      "source_language": "cmn",
+      "target_language": "eng",
+      "source_file": "mandarin_04.wav",
+      "source_sha256": "3f13874a33ef79a1d242ab9c9ad3ca4dd2790c1ec280c5d1335098b1ea46ce9d",
+      "input_text": "生物多样性意味着一个地区拥有许多不同的植物、动物和微生物。蜜蜂帮助花朵授粉，树木为鸟儿提供住所，土壤中的生物则帮助分解落叶。我们可以种植本地植物，减少农药使用，并保护野生动物的栖息地。",
+      "reference_english": "Biodiversity means an area has many different plants, animals and microorganisms. Bees help pollinate flowers, trees provide shelter for birds, and organisms in the soil help break down fallen leaves. We can plant native species, reduce pesticide use and protect wildlife habitats.",
+      "source_seconds": 17.237333333333332,
+      "encoder_input_frames": 275798,
+      "encoder_input_sr": 16000,
+      "speaker_id": 0,
+      "strategy": "default",
+      "generation_kwargs": {},
+      "seed": 0,
+      "model_text": "Biodiversity means that a region has many different plants, animals and microbes. Bees help pollinate flowers, trees provide shelter for birds, and the soil's organisms help decompose the leaves. We can grow local plants, reduce pesticide use, and protect wildlife.",
+      "waveform_length": 246080,
+      "native_compute_s": 2.640448233999905,
+      "peak_cuda_gib": 4.666804790496826,
+      "sample_rate": 16000,
+      "frames": 246080,
+      "duration_s": 15.38,
+      "rms": 0.08058700015525662,
+      "peak": 0.6591796875,
+      "near_fullscale": 0,
+      "output_file": "m4t-default-speaker0-turn04.wav",
+      "output_sha256": "85e108f12a23ce819292c0114a47dd9f1ca86ebb9a1d5182a91630b7cd36a980",
+      "wav_subtype": "FLOAT",
+      "independently_verified_waveform": {
+        "sample_rate": 16000,
+        "frames": 246080,
+        "duration_s": 15.38,
+        "peak": 0.6591796875,
+        "rms": 0.08058700015525662,
+        "near_fullscale": 0,
+        "over_1": 0,
+        "low_amplitude_fraction_0_005": 0.32028608582574775,
+        "sha256": "85e108f12a23ce819292c0114a47dd9f1ca86ebb9a1d5182a91630b7cd36a980",
+        "finite_non_silent": true
+      },
+      "text_token_count": 70,
+      "unit_token_count": 763,
+      "same_text_and_unit_ids_as_other_speaker": true,
+      "independent_asr": {
+        "model": "Systran/faster-whisper-tiny.en",
+        "device": "CPU int8",
+        "language": "en",
+        "source_wav_sha256": "85e108f12a23ce819292c0114a47dd9f1ca86ebb9a1d5182a91630b7cd36a980",
+        "asr_text": "Biodiversity means that a region has many different plants, animals and microbes. Bees help pollinate flowers, trees provide shelter for birds, and the soil's organisms help decompose the leaves. We can grow local plants, reduce pesticide use, and protect wildlife.",
+        "segments": [
+          {
+            "start": 0,
+            "end": 4.76,
+            "text": "Biodiversity means that a region has many different plants, animals and microbes."
+          },
+          {
+            "start": 4.76,
+            "end": 9.76,
+            "text": "Bees help pollinate flowers, trees provide shelter for birds, and the soil's organisms"
+          },
+          {
+            "start": 9.76,
+            "end": 11.56,
+            "text": "help decompose the leaves."
+          },
+          {
+            "start": 11.56,
+            "end": 15.24,
+            "text": "We can grow local plants, reduce pesticide use, and protect wildlife."
+          }
+        ]
+      },
+      "original_wav_path": "evidence/retests/m4t-corrective/native/m4t-default-speaker0-turn04.wav",
+      "mp3_listening_path": "audio/retests/m4t-corrective/m4t-default-speaker0-turn04.mp3",
+      "mp3_listening_sha256": "988f57197bab34dd71210798f746285ab48f82d02e31d30a8aeb46c61c61fd9a",
+      "mp3_listening_gain_db": 0,
+      "model_text_lexical_f1_vs_reference": 0.7469879518072289,
+      "output_asr_lexical_f1_vs_reference": 0.7469879518072289,
+      "output_asr_wer_vs_model_text": 0
+    },
+    {
+      "model": "facebook/seamless-m4t-v2-large",
+      "revision": "a9a2b5db56668902d716030f9b6c50ca7ae993b4",
+      "task": "native_s2st",
+      "source_language": "cmn",
+      "target_language": "eng",
+      "source_file": "mandarin_04.wav",
+      "source_sha256": "3f13874a33ef79a1d242ab9c9ad3ca4dd2790c1ec280c5d1335098b1ea46ce9d",
+      "input_text": "生物多样性意味着一个地区拥有许多不同的植物、动物和微生物。蜜蜂帮助花朵授粉，树木为鸟儿提供住所，土壤中的生物则帮助分解落叶。我们可以种植本地植物，减少农药使用，并保护野生动物的栖息地。",
+      "reference_english": "Biodiversity means an area has many different plants, animals and microorganisms. Bees help pollinate flowers, trees provide shelter for birds, and organisms in the soil help break down fallen leaves. We can plant native species, reduce pesticide use and protect wildlife habitats.",
+      "source_seconds": 17.237333333333332,
+      "encoder_input_frames": 275798,
+      "encoder_input_sr": 16000,
+      "speaker_id": 2,
+      "strategy": "default",
+      "generation_kwargs": {},
+      "seed": 0,
+      "model_text": "Biodiversity means that a region has many different plants, animals and microbes. Bees help pollinate flowers, trees provide shelter for birds, and the soil's organisms help decompose the leaves. We can grow local plants, reduce pesticide use, and protect wildlife.",
+      "waveform_length": 246080,
+      "native_compute_s": 2.6314808100000846,
+      "peak_cuda_gib": 4.66678524017334,
+      "sample_rate": 16000,
+      "frames": 246080,
+      "duration_s": 15.38,
+      "rms": 0.06868462979929484,
+      "peak": 0.72119140625,
+      "near_fullscale": 0,
+      "output_file": "m4t-default-speaker2-turn04.wav",
+      "output_sha256": "360475a5db68d88b56fa048b46039b7fa8337b1b014b30ddc4787d43eca1420e",
+      "wav_subtype": "FLOAT",
+      "independently_verified_waveform": {
+        "sample_rate": 16000,
+        "frames": 246080,
+        "duration_s": 15.38,
+        "peak": 0.72119140625,
+        "rms": 0.06868462979929484,
+        "near_fullscale": 0,
+        "over_1": 0,
+        "low_amplitude_fraction_0_005": 0.35,
+        "sha256": "360475a5db68d88b56fa048b46039b7fa8337b1b014b30ddc4787d43eca1420e",
+        "finite_non_silent": true
+      },
+      "text_token_count": 70,
+      "unit_token_count": 763,
+      "same_text_and_unit_ids_as_other_speaker": true,
+      "independent_asr": {
+        "model": "Systran/faster-whisper-tiny.en",
+        "device": "CPU int8",
+        "language": "en",
+        "source_wav_sha256": "360475a5db68d88b56fa048b46039b7fa8337b1b014b30ddc4787d43eca1420e",
+        "asr_text": "Biodiversity means that a region has many different plants, animals and microbes. Bees help pollinate flowers, trees provide shelter for birds, and the soil organisms help decompose the leaves. We can grow local plants, reduce pesticide use and protect wildlife.",
+        "segments": [
+          {
+            "start": 0,
+            "end": 4.76,
+            "text": "Biodiversity means that a region has many different plants, animals and microbes."
+          },
+          {
+            "start": 4.76,
+            "end": 10.08,
+            "text": "Bees help pollinate flowers, trees provide shelter for birds, and the soil organisms help"
+          },
+          {
+            "start": 10.08,
+            "end": 11.56,
+            "text": "decompose the leaves."
+          },
+          {
+            "start": 11.56,
+            "end": 15.24,
+            "text": "We can grow local plants, reduce pesticide use and protect wildlife."
+          }
+        ]
+      },
+      "original_wav_path": "evidence/retests/m4t-corrective/native/m4t-default-speaker2-turn04.wav",
+      "mp3_listening_path": "audio/retests/m4t-corrective/m4t-default-speaker2-turn04.mp3",
+      "mp3_listening_sha256": "7d638cfd7bc2b61f730007c4b8222ede9c9292722ee0abd46be66a91f8f53f2f",
+      "mp3_listening_gain_db": 0,
+      "model_text_lexical_f1_vs_reference": 0.7469879518072289,
+      "output_asr_lexical_f1_vs_reference": 0.7560975609756098,
+      "output_asr_wer_vs_model_text": 0.024390243902439025
+    },
+    {
+      "model": "facebook/seamless-m4t-v2-large",
+      "revision": "a9a2b5db56668902d716030f9b6c50ca7ae993b4",
+      "task": "native_s2st",
+      "source_language": "cmn",
+      "target_language": "eng",
+      "source_file": "mandarin_05.wav",
+      "source_sha256": "3b9f999932a955c16392c030ff193c8cf86bfbd317d7fff5b08e3b44210e70ce",
+      "input_text": "在学校，我们可以通过小小的改变来节约水和电。离开教室时关灯，洗手后关紧水龙头，并及时报告漏水的地方。假设一个水龙头每分钟浪费两升水，那么十分钟就会浪费二十升水。请大家记住这个简单的例子。",
+      "reference_english": "At school, we can save water and electricity through small changes. Switch off lights when leaving a classroom, close taps tightly after washing your hands, and report leaks promptly. If a tap wastes two litres of water per minute, it will waste twenty litres in ten minutes. Please remember this simple example.",
+      "source_seconds": 17.6,
+      "encoder_input_frames": 281600,
+      "encoder_input_sr": 16000,
+      "speaker_id": 0,
+      "strategy": "default",
+      "generation_kwargs": {},
+      "seed": 0,
+      "model_text": "In schools, we can save water and electricity by making small changes, turning off the lights when leaving the classroom, washing our hands, and closing the faucet and reporting the leakage in a timely manner.",
+      "waveform_length": 176960,
+      "native_compute_s": 2.237295796000126,
+      "peak_cuda_gib": 4.659795761108398,
+      "sample_rate": 16000,
+      "frames": 176960,
+      "duration_s": 11.06,
+      "rms": 0.08186065620017503,
+      "peak": 0.64306640625,
+      "near_fullscale": 0,
+      "output_file": "m4t-default-speaker0-turn05.wav",
+      "output_sha256": "ccf9ce66080aecac0fabe5ed95a06b0c13f9b9cbad5f5a095171c56edbfcefa2",
+      "wav_subtype": "FLOAT",
+      "independently_verified_waveform": {
+        "sample_rate": 16000,
+        "frames": 176960,
+        "duration_s": 11.06,
+        "peak": 0.64306640625,
+        "rms": 0.08186065620017503,
+        "near_fullscale": 0,
+        "over_1": 0,
+        "low_amplitude_fraction_0_005": 0.27364376130198914,
+        "sha256": "ccf9ce66080aecac0fabe5ed95a06b0c13f9b9cbad5f5a095171c56edbfcefa2",
+        "finite_non_silent": true
+      },
+      "text_token_count": 55,
+      "unit_token_count": 552,
+      "same_text_and_unit_ids_as_other_speaker": true,
+      "independent_asr": {
+        "model": "Systran/faster-whisper-tiny.en",
+        "device": "CPU int8",
+        "language": "en",
+        "source_wav_sha256": "ccf9ce66080aecac0fabe5ed95a06b0c13f9b9cbad5f5a095171c56edbfcefa2",
+        "asr_text": "In schools we can save water and electricity by making small changes, turning off the lights when leaving the classroom, washing our hands and closing the faucet and reporting the leakage in a timely manner.",
+        "segments": [
+          {
+            "start": 0,
+            "end": 5.2,
+            "text": "In schools we can save water and electricity by making small changes, turning off the lights"
+          },
+          {
+            "start": 5.2,
+            "end": 10.120000000000001,
+            "text": "when leaving the classroom, washing our hands and closing the faucet and reporting the leakage"
+          },
+          {
+            "start": 10.120000000000001,
+            "end": 11.120000000000001,
+            "text": "in a timely manner."
+          }
+        ]
+      },
+      "original_wav_path": "evidence/retests/m4t-corrective/native/m4t-default-speaker0-turn05.wav",
+      "mp3_listening_path": "audio/retests/m4t-corrective/m4t-default-speaker0-turn05.mp3",
+      "mp3_listening_sha256": "9e9cf77c98687e762afb6c35d0b8ba7f4ba7b8d2d47e2f9eb4412ac1a315df4f",
+      "mp3_listening_gain_db": 0,
+      "model_text_lexical_f1_vs_reference": 0.41379310344827586,
+      "output_asr_lexical_f1_vs_reference": 0.41379310344827586,
+      "output_asr_wer_vs_model_text": 0
+    },
+    {
+      "model": "facebook/seamless-m4t-v2-large",
+      "revision": "a9a2b5db56668902d716030f9b6c50ca7ae993b4",
+      "task": "native_s2st",
+      "source_language": "cmn",
+      "target_language": "eng",
+      "source_file": "mandarin_05.wav",
+      "source_sha256": "3b9f999932a955c16392c030ff193c8cf86bfbd317d7fff5b08e3b44210e70ce",
+      "input_text": "在学校，我们可以通过小小的改变来节约水和电。离开教室时关灯，洗手后关紧水龙头，并及时报告漏水的地方。假设一个水龙头每分钟浪费两升水，那么十分钟就会浪费二十升水。请大家记住这个简单的例子。",
+      "reference_english": "At school, we can save water and electricity through small changes. Switch off lights when leaving a classroom, close taps tightly after washing your hands, and report leaks promptly. If a tap wastes two litres of water per minute, it will waste twenty litres in ten minutes. Please remember this simple example.",
+      "source_seconds": 17.6,
+      "encoder_input_frames": 281600,
+      "encoder_input_sr": 16000,
+      "speaker_id": 2,
+      "strategy": "default",
+      "generation_kwargs": {},
+      "seed": 0,
+      "model_text": "In schools, we can save water and electricity by making small changes, turning off the lights when leaving the classroom, washing our hands, and closing the faucet and reporting the leakage in a timely manner.",
+      "waveform_length": 176960,
+      "native_compute_s": 2.224782538999989,
+      "peak_cuda_gib": 4.659665107727051,
+      "sample_rate": 16000,
+      "frames": 176960,
+      "duration_s": 11.06,
+      "rms": 0.0668265110363276,
+      "peak": 0.52685546875,
+      "near_fullscale": 0,
+      "output_file": "m4t-default-speaker2-turn05.wav",
+      "output_sha256": "6d40af3a9dc430c64f8d900ae2a6695b18692221e90809d8a4d644208a67adf5",
+      "wav_subtype": "FLOAT",
+      "independently_verified_waveform": {
+        "sample_rate": 16000,
+        "frames": 176960,
+        "duration_s": 11.06,
+        "peak": 0.52685546875,
+        "rms": 0.0668265110363276,
+        "near_fullscale": 0,
+        "over_1": 0,
+        "low_amplitude_fraction_0_005": 0.3095784358047016,
+        "sha256": "6d40af3a9dc430c64f8d900ae2a6695b18692221e90809d8a4d644208a67adf5",
+        "finite_non_silent": true
+      },
+      "text_token_count": 55,
+      "unit_token_count": 552,
+      "same_text_and_unit_ids_as_other_speaker": true,
+      "independent_asr": {
+        "model": "Systran/faster-whisper-tiny.en",
+        "device": "CPU int8",
+        "language": "en",
+        "source_wav_sha256": "6d40af3a9dc430c64f8d900ae2a6695b18692221e90809d8a4d644208a67adf5",
+        "asr_text": "In schools we can save water and electricity by making small changes, turning off the lights when leaving the classroom, washing our hands, and closing the faucet and reporting the leakage in a time be matter.",
+        "segments": [
+          {
+            "start": 0,
+            "end": 5.16,
+            "text": "In schools we can save water and electricity by making small changes, turning off the lights"
+          },
+          {
+            "start": 5.16,
+            "end": 10.08,
+            "text": "when leaving the classroom, washing our hands, and closing the faucet and reporting the leakage"
+          },
+          {
+            "start": 10.08,
+            "end": 11.08,
+            "text": "in a time be matter."
+          }
+        ]
+      },
+      "original_wav_path": "evidence/retests/m4t-corrective/native/m4t-default-speaker2-turn05.wav",
+      "mp3_listening_path": "audio/retests/m4t-corrective/m4t-default-speaker2-turn05.mp3",
+      "mp3_listening_sha256": "3ade8cd3d0ff78d618538c2973ea15b070e77dbab666810770b0e211b8d5a365",
+      "mp3_listening_gain_db": 0,
+      "model_text_lexical_f1_vs_reference": 0.41379310344827586,
+      "output_asr_lexical_f1_vs_reference": 0.4090909090909091,
+      "output_asr_wer_vs_model_text": 0.08571428571428572
+    },
+    {
+      "model": "facebook/seamless-m4t-v2-large",
+      "revision": "a9a2b5db56668902d716030f9b6c50ca7ae993b4",
+      "task": "native_s2st",
+      "source_language": "cmn",
+      "target_language": "eng",
+      "source_file": "mandarin_06.wav",
+      "source_sha256": "3ce5caca7bc3db9831112f3644c3cd40334caec543fff1b5f63c962d10c6c2d2",
+      "input_text": "请从今天开始选择三个实际行动。第一，走路或者骑自行车去附近的地方。第二，减少一次性塑料用品的使用。第三，不要浪费食物。每周记录自己的进展，并和同学分享经验。如果大家一起努力，就能为保护地球作出贡献。",
+      "reference_english": "Choose three practical actions starting today. First, walk or cycle to nearby places. Second, reduce the use of single-use plastic products. Third, do not waste food. Record your progress every week and share your experiences with classmates. If everyone works together, we can contribute to protecting the Earth.",
+      "source_seconds": 19.248666666666665,
+      "encoder_input_frames": 307979,
+      "encoder_input_sr": 16000,
+      "speaker_id": 0,
+      "strategy": "default",
+      "generation_kwargs": {},
+      "seed": 0,
+      "model_text": "Please start today by choosing three practical actions: first, walk or ride a bicycle to nearby places, second, reduce the use of disposable plastic items, third, don't waste food, record your progress every week and share your experiences with your classmates.",
+      "waveform_length": 235840,
+      "native_compute_s": 2.5191926180000337,
+      "peak_cuda_gib": 4.711411952972412,
+      "sample_rate": 16000,
+      "frames": 235840,
+      "duration_s": 14.74,
+      "rms": 0.084253174065367,
+      "peak": 0.85595703125,
+      "near_fullscale": 0,
+      "output_file": "m4t-default-speaker0-turn06.wav",
+      "output_sha256": "fc96e10e544e2d48c2475c369c9e93d9963292141c6e7f61b6e85469ff9b2d00",
+      "wav_subtype": "FLOAT",
+      "independently_verified_waveform": {
+        "sample_rate": 16000,
+        "frames": 235840,
+        "duration_s": 14.74,
+        "peak": 0.85595703125,
+        "rms": 0.084253174065367,
+        "near_fullscale": 0,
+        "over_1": 0,
+        "low_amplitude_fraction_0_005": 0.346455223880597,
+        "sha256": "fc96e10e544e2d48c2475c369c9e93d9963292141c6e7f61b6e85469ff9b2d00",
+        "finite_non_silent": true
+      },
+      "text_token_count": 63,
+      "unit_token_count": 732,
+      "same_text_and_unit_ids_as_other_speaker": true,
+      "independent_asr": {
+        "model": "Systran/faster-whisper-tiny.en",
+        "device": "CPU int8",
+        "language": "en",
+        "source_wav_sha256": "fc96e10e544e2d48c2475c369c9e93d9963292141c6e7f61b6e85469ff9b2d00",
+        "asr_text": "Please start today by choosing three practical actions. First, walk or ride a bicycle to nearby places. Second, reduce the use of disposable plastic items. Third, don't waste food. Record your progress every week and share your experiences with your classmates.",
+        "segments": [
+          {
+            "start": 0,
+            "end": 3.04,
+            "text": "Please start today by choosing three practical actions."
+          },
+          {
+            "start": 3.04,
+            "end": 6.16,
+            "text": "First, walk or ride a bicycle to nearby places."
+          },
+          {
+            "start": 6.16,
+            "end": 9.36,
+            "text": "Second, reduce the use of disposable plastic items."
+          },
+          {
+            "start": 9.36,
+            "end": 10.88,
+            "text": "Third, don't waste food."
+          },
+          {
+            "start": 10.88,
+            "end": 14.64,
+            "text": "Record your progress every week and share your experiences with your classmates."
+          }
+        ]
+      },
+      "original_wav_path": "evidence/retests/m4t-corrective/native/m4t-default-speaker0-turn06.wav",
+      "mp3_listening_path": "audio/retests/m4t-corrective/m4t-default-speaker0-turn06.mp3",
+      "mp3_listening_sha256": "c7aa2b1f8a337c631077799ce2ea102f89989f4205cb4705ac39a5ac56a17d07",
+      "mp3_listening_gain_db": 0,
+      "model_text_lexical_f1_vs_reference": 0.6593406593406593,
+      "output_asr_lexical_f1_vs_reference": 0.6593406593406593,
+      "output_asr_wer_vs_model_text": 0
+    },
+    {
+      "model": "facebook/seamless-m4t-v2-large",
+      "revision": "a9a2b5db56668902d716030f9b6c50ca7ae993b4",
+      "task": "native_s2st",
+      "source_language": "cmn",
+      "target_language": "eng",
+      "source_file": "mandarin_06.wav",
+      "source_sha256": "3ce5caca7bc3db9831112f3644c3cd40334caec543fff1b5f63c962d10c6c2d2",
+      "input_text": "请从今天开始选择三个实际行动。第一，走路或者骑自行车去附近的地方。第二，减少一次性塑料用品的使用。第三，不要浪费食物。每周记录自己的进展，并和同学分享经验。如果大家一起努力，就能为保护地球作出贡献。",
+      "reference_english": "Choose three practical actions starting today. First, walk or cycle to nearby places. Second, reduce the use of single-use plastic products. Third, do not waste food. Record your progress every week and share your experiences with classmates. If everyone works together, we can contribute to protecting the Earth.",
+      "source_seconds": 19.248666666666665,
+      "encoder_input_frames": 307979,
+      "encoder_input_sr": 16000,
+      "speaker_id": 2,
+      "strategy": "default",
+      "generation_kwargs": {},
+      "seed": 0,
+      "model_text": "Please start today by choosing three practical actions: first, walk or ride a bicycle to nearby places, second, reduce the use of disposable plastic items, third, don't waste food, record your progress every week and share your experiences with your classmates.",
+      "waveform_length": 235840,
+      "native_compute_s": 2.613513712999975,
+      "peak_cuda_gib": 4.711523056030273,
+      "sample_rate": 16000,
+      "frames": 235840,
+      "duration_s": 14.74,
+      "rms": 0.07044620292885123,
+      "peak": 0.70654296875,
+      "near_fullscale": 0,
+      "output_file": "m4t-default-speaker2-turn06.wav",
+      "output_sha256": "0048e72b9c26e5ff8e6b29bad4d24b366a3f1baa9191c22ac5f8a2b80e5e49fa",
+      "wav_subtype": "FLOAT",
+      "independently_verified_waveform": {
+        "sample_rate": 16000,
+        "frames": 235840,
+        "duration_s": 14.74,
+        "peak": 0.70654296875,
+        "rms": 0.07044620292885123,
+        "near_fullscale": 0,
+        "over_1": 0,
+        "low_amplitude_fraction_0_005": 0.37540705563093624,
+        "sha256": "0048e72b9c26e5ff8e6b29bad4d24b366a3f1baa9191c22ac5f8a2b80e5e49fa",
+        "finite_non_silent": true
+      },
+      "text_token_count": 63,
+      "unit_token_count": 732,
+      "same_text_and_unit_ids_as_other_speaker": true,
+      "independent_asr": {
+        "model": "Systran/faster-whisper-tiny.en",
+        "device": "CPU int8",
+        "language": "en",
+        "source_wav_sha256": "0048e72b9c26e5ff8e6b29bad4d24b366a3f1baa9191c22ac5f8a2b80e5e49fa",
+        "asr_text": "Please start today by choosing three practical actions. First, walk or ride a bicycle to nearby places. Second, reduce the use of disposable plastic items. Third, don't waste food. Record your progress every week and share your experiences with your classmates.",
+        "segments": [
+          {
+            "start": 0,
+            "end": 3.04,
+            "text": "Please start today by choosing three practical actions."
+          },
+          {
+            "start": 3.04,
+            "end": 6.2,
+            "text": "First, walk or ride a bicycle to nearby places."
+          },
+          {
+            "start": 6.2,
+            "end": 9.36,
+            "text": "Second, reduce the use of disposable plastic items."
+          },
+          {
+            "start": 9.36,
+            "end": 10.92,
+            "text": "Third, don't waste food."
+          },
+          {
+            "start": 10.92,
+            "end": 12.6,
+            "text": "Record your progress every week"
+          },
+          {
+            "start": 12.6,
+            "end": 14.8,
+            "text": "and share your experiences with your classmates."
+          }
+        ]
+      },
+      "original_wav_path": "evidence/retests/m4t-corrective/native/m4t-default-speaker2-turn06.wav",
+      "mp3_listening_path": "audio/retests/m4t-corrective/m4t-default-speaker2-turn06.mp3",
+      "mp3_listening_sha256": "c492ad383200ebd6943aa7518bc0bc5c1780bd23d87cff85f121685f0dc9c604",
+      "mp3_listening_gain_db": 0,
+      "model_text_lexical_f1_vs_reference": 0.6593406593406593,
+      "output_asr_lexical_f1_vs_reference": 0.6593406593406593,
+      "output_asr_wer_vs_model_text": 0
+    },
+    {
+      "model": "facebook/seamless-m4t-v2-large",
+      "revision": "a9a2b5db56668902d716030f9b6c50ca7ae993b4",
+      "task": "native_s2st",
+      "source_language": "cmn",
+      "target_language": "eng",
+      "source_file": "mandarin_01.wav",
+      "source_sha256": "8f4741daeb55e487f5f02ba721dc493f251fbfedb862fc833056e65a9e12d9dd",
+      "input_text": "环境对每一个人都很重要。干净的空气、清洁的水和肥沃的土壤让人们能够健康地生活。森林和河流也为许多动物提供食物和住所。如果我们保护这些自然资源，下一代就能拥有更安全、更健康的生活。",
+      "reference_english": "The environment is important to everyone. Clean air, clean water and fertile soil allow people to live healthy lives. Forests and rivers also provide food and shelter for many animals. If we protect these natural resources, the next generation can have a safer, healthier life.",
+      "source_seconds": 16.85333333333333,
+      "encoder_input_frames": 269654,
+      "encoder_input_sr": 16000,
+      "speaker_id": 0,
+      "strategy": "beam4",
+      "generation_kwargs": {
+        "text_num_beams": 4,
+        "text_max_new_tokens": 256
+      },
+      "seed": 0,
+      "model_text": "The environment is important for everyone. Clean air, clean water and fertile soil allow people to live healthy lives. Forests and rivers also provide food and shelter for many animals. If we protect these natural resources, the next generation will have a safer and healthier life.",
+      "waveform_length": 258560,
+      "native_compute_s": 2.8063678280000204,
+      "peak_cuda_gib": 4.897568225860596,
+      "sample_rate": 16000,
+      "frames": 258560,
+      "duration_s": 16.16,
+      "rms": 0.08508294600221154,
+      "peak": 0.84423828125,
+      "near_fullscale": 0,
+      "output_file": "m4t-beam4-speaker0-turn01.wav",
+      "output_sha256": "016c3be5653be1e0079d842db4db4099e3aa0486499e29e66d9c719d49d6cebd",
+      "wav_subtype": "FLOAT",
+      "independently_verified_waveform": {
+        "sample_rate": 16000,
+        "frames": 258560,
+        "duration_s": 16.16,
+        "peak": 0.84423828125,
+        "rms": 0.08508294600221154,
+        "near_fullscale": 0,
+        "over_1": 0,
+        "low_amplitude_fraction_0_005": 0.2943030631188119,
+        "sha256": "016c3be5653be1e0079d842db4db4099e3aa0486499e29e66d9c719d49d6cebd",
+        "finite_non_silent": true
+      },
+      "text_token_count": 64,
+      "unit_token_count": 802,
+      "same_text_and_unit_ids_as_other_speaker": true,
+      "independent_asr": {
+        "model": "Systran/faster-whisper-tiny.en",
+        "device": "CPU int8",
+        "language": "en",
+        "source_wav_sha256": "016c3be5653be1e0079d842db4db4099e3aa0486499e29e66d9c719d49d6cebd",
+        "asr_text": "The environment is important for everyone. Clean air, clean water and fertile soil allow people to live healthy lives. Forests and rivers also provide food and shelter for many animals. If we protect these natural resources, the next generation will have a safer and healthier life.",
+        "segments": [
+          {
+            "start": 0,
+            "end": 2.48,
+            "text": "The environment is important for everyone."
+          },
+          {
+            "start": 2.48,
+            "end": 7.16,
+            "text": "Clean air, clean water and fertile soil allow people to live healthy lives."
+          },
+          {
+            "start": 7.16,
+            "end": 11.44,
+            "text": "Forests and rivers also provide food and shelter for many animals."
+          },
+          {
+            "start": 11.44,
+            "end": 16.04,
+            "text": "If we protect these natural resources, the next generation will have a safer and healthier life."
+          }
+        ]
+      },
+      "original_wav_path": "evidence/retests/m4t-corrective/native/m4t-beam4-speaker0-turn01.wav",
+      "mp3_listening_path": "audio/retests/m4t-corrective/m4t-beam4-speaker0-turn01.mp3",
+      "mp3_listening_sha256": "f710779e941f78b94e509e04c660573fb33942c30814d82890db967856b09c84",
+      "mp3_listening_gain_db": 0,
+      "model_text_lexical_f1_vs_reference": 0.945054945054945,
+      "output_asr_lexical_f1_vs_reference": 0.945054945054945,
+      "output_asr_wer_vs_model_text": 0
+    },
+    {
+      "model": "facebook/seamless-m4t-v2-large",
+      "revision": "a9a2b5db56668902d716030f9b6c50ca7ae993b4",
+      "task": "native_s2st",
+      "source_language": "cmn",
+      "target_language": "eng",
+      "source_file": "mandarin_01.wav",
+      "source_sha256": "8f4741daeb55e487f5f02ba721dc493f251fbfedb862fc833056e65a9e12d9dd",
+      "input_text": "环境对每一个人都很重要。干净的空气、清洁的水和肥沃的土壤让人们能够健康地生活。森林和河流也为许多动物提供食物和住所。如果我们保护这些自然资源，下一代就能拥有更安全、更健康的生活。",
+      "reference_english": "The environment is important to everyone. Clean air, clean water and fertile soil allow people to live healthy lives. Forests and rivers also provide food and shelter for many animals. If we protect these natural resources, the next generation can have a safer, healthier life.",
+      "source_seconds": 16.85333333333333,
+      "encoder_input_frames": 269654,
+      "encoder_input_sr": 16000,
+      "speaker_id": 2,
+      "strategy": "beam4",
+      "generation_kwargs": {
+        "text_num_beams": 4,
+        "text_max_new_tokens": 256
+      },
+      "seed": 0,
+      "model_text": "The environment is important for everyone. Clean air, clean water and fertile soil allow people to live healthy lives. Forests and rivers also provide food and shelter for many animals. If we protect these natural resources, the next generation will have a safer and healthier life.",
+      "waveform_length": 258560,
+      "native_compute_s": 2.7391270850000637,
+      "peak_cuda_gib": 4.897618293762207,
+      "sample_rate": 16000,
+      "frames": 258560,
+      "duration_s": 16.16,
+      "rms": 0.07099998874349625,
+      "peak": 0.73291015625,
+      "near_fullscale": 0,
+      "output_file": "m4t-beam4-speaker2-turn01.wav",
+      "output_sha256": "6e48ebd32f8cb92c94559c139beace79177f1f0d267a5f1e963ae4c67f7bc2f0",
+      "wav_subtype": "FLOAT",
+      "independently_verified_waveform": {
+        "sample_rate": 16000,
+        "frames": 258560,
+        "duration_s": 16.16,
+        "peak": 0.73291015625,
+        "rms": 0.07099998874349625,
+        "near_fullscale": 0,
+        "over_1": 0,
+        "low_amplitude_fraction_0_005": 0.32661664603960394,
+        "sha256": "6e48ebd32f8cb92c94559c139beace79177f1f0d267a5f1e963ae4c67f7bc2f0",
+        "finite_non_silent": true
+      },
+      "text_token_count": 64,
+      "unit_token_count": 802,
+      "same_text_and_unit_ids_as_other_speaker": true,
+      "independent_asr": {
+        "model": "Systran/faster-whisper-tiny.en",
+        "device": "CPU int8",
+        "language": "en",
+        "source_wav_sha256": "6e48ebd32f8cb92c94559c139beace79177f1f0d267a5f1e963ae4c67f7bc2f0",
+        "asr_text": "The environment is important for everyone. Clean air, clean water and fertile soil allow people to live healthy lives. Forests and rivers also provide food and shelter for many animals. If we protect these natural resources, the next generation will have a safer and healthier life.",
+        "segments": [
+          {
+            "start": 0,
+            "end": 2.48,
+            "text": "The environment is important for everyone."
+          },
+          {
+            "start": 2.48,
+            "end": 5,
+            "text": "Clean air, clean water and fertile soil"
+          },
+          {
+            "start": 5,
+            "end": 7.2,
+            "text": "allow people to live healthy lives."
+          },
+          {
+            "start": 7.2,
+            "end": 10.120000000000001,
+            "text": "Forests and rivers also provide food and shelter"
+          },
+          {
+            "start": 10.120000000000001,
+            "end": 11.44,
+            "text": "for many animals."
+          },
+          {
+            "start": 11.44,
+            "end": 13.4,
+            "text": "If we protect these natural resources,"
+          },
+          {
+            "start": 13.4,
+            "end": 16.2,
+            "text": "the next generation will have a safer and healthier life."
+          }
+        ]
+      },
+      "original_wav_path": "evidence/retests/m4t-corrective/native/m4t-beam4-speaker2-turn01.wav",
+      "mp3_listening_path": "audio/retests/m4t-corrective/m4t-beam4-speaker2-turn01.mp3",
+      "mp3_listening_sha256": "c2a6ca4f4f136d95e4b12ca062e155ce4793f4059ed1752a826f4773b50fcbfb",
+      "mp3_listening_gain_db": 0,
+      "model_text_lexical_f1_vs_reference": 0.945054945054945,
+      "output_asr_lexical_f1_vs_reference": 0.945054945054945,
+      "output_asr_wer_vs_model_text": 0
+    },
+    {
+      "model": "facebook/seamless-m4t-v2-large",
+      "revision": "a9a2b5db56668902d716030f9b6c50ca7ae993b4",
+      "task": "native_s2st",
+      "source_language": "cmn",
+      "target_language": "eng",
+      "source_file": "mandarin_02.wav",
+      "source_sha256": "577ce6f8e30e90597fdae38800e5069cfa31fd94dac44b1024c73c6bfe64819a",
+      "input_text": "近几十年来，人类大量燃烧煤炭、石油和天然气，释放了许多二氧化碳。这些气体使地球变暖。气候变化可能带来更频繁的热浪、严重的洪水和海平面上升。我们应该节约能源，并尽可能使用公共交通。",
+      "reference_english": "In recent decades, people have burned large amounts of coal, oil and natural gas, releasing much carbon dioxide. These gases warm the Earth. Climate change can bring more frequent heat waves, severe floods and rising sea levels. We should save energy and use public transport whenever possible.",
+      "source_seconds": 17.408,
+      "encoder_input_frames": 278528,
+      "encoder_input_sr": 16000,
+      "speaker_id": 0,
+      "strategy": "beam4",
+      "generation_kwargs": {
+        "text_num_beams": 4,
+        "text_max_new_tokens": 256
+      },
+      "seed": 0,
+      "model_text": "In the last few decades, humans have been burning a lot of coal, oil and natural gas, releasing a lot of carbon dioxide, and these gases are warming the Earth, and climate change could lead to more frequent heat waves, severe flooding, and rising sea levels.",
+      "waveform_length": 227520,
+      "native_compute_s": 2.6772902339998836,
+      "peak_cuda_gib": 4.901899814605713,
+      "sample_rate": 16000,
+      "frames": 227520,
+      "duration_s": 14.22,
+      "rms": 0.08370365767660348,
+      "peak": 0.794921875,
+      "near_fullscale": 0,
+      "output_file": "m4t-beam4-speaker0-turn02.wav",
+      "output_sha256": "a7e77f6b7c5a19d5b073398b6f6076ac86a2990692ea42059f0e481c6d94b1dd",
+      "wav_subtype": "FLOAT",
+      "independently_verified_waveform": {
+        "sample_rate": 16000,
+        "frames": 227520,
+        "duration_s": 14.22,
+        "peak": 0.794921875,
+        "rms": 0.08370365767660348,
+        "near_fullscale": 0,
+        "over_1": 0,
+        "low_amplitude_fraction_0_005": 0.2852320675105485,
+        "sha256": "a7e77f6b7c5a19d5b073398b6f6076ac86a2990692ea42059f0e481c6d94b1dd",
+        "finite_non_silent": true
+      },
+      "text_token_count": 64,
+      "unit_token_count": 705,
+      "same_text_and_unit_ids_as_other_speaker": true,
+      "independent_asr": {
+        "model": "Systran/faster-whisper-tiny.en",
+        "device": "CPU int8",
+        "language": "en",
+        "source_wav_sha256": "a7e77f6b7c5a19d5b073398b6f6076ac86a2990692ea42059f0e481c6d94b1dd",
+        "asr_text": "In the last few decades, humans have been burning a lot of coal, oil and natural gas, releasing a lot of carbon dioxide, and these gases are warming the earth, and climate change could lead to more frequent heat waves, severe flooding and rising sea levels.",
+        "segments": [
+          {
+            "start": 0,
+            "end": 4.84,
+            "text": "In the last few decades, humans have been burning a lot of coal, oil and natural gas,"
+          },
+          {
+            "start": 4.84,
+            "end": 9.64,
+            "text": "releasing a lot of carbon dioxide, and these gases are warming the earth, and climate"
+          },
+          {
+            "start": 9.64,
+            "end": 14.120000000000001,
+            "text": "change could lead to more frequent heat waves, severe flooding and rising sea levels."
+          }
+        ]
+      },
+      "original_wav_path": "evidence/retests/m4t-corrective/native/m4t-beam4-speaker0-turn02.wav",
+      "mp3_listening_path": "audio/retests/m4t-corrective/m4t-beam4-speaker0-turn02.mp3",
+      "mp3_listening_sha256": "e30f2e98ca26b494fe72e3a041c71bfb8a5b6fd5a375cf1394d0604577402eab",
+      "mp3_listening_gain_db": 0,
+      "model_text_lexical_f1_vs_reference": 0.6021505376344086,
+      "output_asr_lexical_f1_vs_reference": 0.6021505376344086,
+      "output_asr_wer_vs_model_text": 0
+    },
+    {
+      "model": "facebook/seamless-m4t-v2-large",
+      "revision": "a9a2b5db56668902d716030f9b6c50ca7ae993b4",
+      "task": "native_s2st",
+      "source_language": "cmn",
+      "target_language": "eng",
+      "source_file": "mandarin_02.wav",
+      "source_sha256": "577ce6f8e30e90597fdae38800e5069cfa31fd94dac44b1024c73c6bfe64819a",
+      "input_text": "近几十年来，人类大量燃烧煤炭、石油和天然气，释放了许多二氧化碳。这些气体使地球变暖。气候变化可能带来更频繁的热浪、严重的洪水和海平面上升。我们应该节约能源，并尽可能使用公共交通。",
+      "reference_english": "In recent decades, people have burned large amounts of coal, oil and natural gas, releasing much carbon dioxide. These gases warm the Earth. Climate change can bring more frequent heat waves, severe floods and rising sea levels. We should save energy and use public transport whenever possible.",
+      "source_seconds": 17.408,
+      "encoder_input_frames": 278528,
+      "encoder_input_sr": 16000,
+      "speaker_id": 2,
+      "strategy": "beam4",
+      "generation_kwargs": {
+        "text_num_beams": 4,
+        "text_max_new_tokens": 256
+      },
+      "seed": 0,
+      "model_text": "In the last few decades, humans have been burning a lot of coal, oil and natural gas, releasing a lot of carbon dioxide, and these gases are warming the Earth, and climate change could lead to more frequent heat waves, severe flooding, and rising sea levels.",
+      "waveform_length": 227520,
+      "native_compute_s": 2.626164913999901,
+      "peak_cuda_gib": 4.901841640472412,
+      "sample_rate": 16000,
+      "frames": 227520,
+      "duration_s": 14.22,
+      "rms": 0.07110219620817834,
+      "peak": 0.845703125,
+      "near_fullscale": 0,
+      "output_file": "m4t-beam4-speaker2-turn02.wav",
+      "output_sha256": "0b0d29423e87c5cd4127cc62f5fac476588195a5f9fcd08a85412d32bee31642",
+      "wav_subtype": "FLOAT",
+      "independently_verified_waveform": {
+        "sample_rate": 16000,
+        "frames": 227520,
+        "duration_s": 14.22,
+        "peak": 0.845703125,
+        "rms": 0.07110219620817834,
+        "near_fullscale": 0,
+        "over_1": 0,
+        "low_amplitude_fraction_0_005": 0.3236286919831224,
+        "sha256": "0b0d29423e87c5cd4127cc62f5fac476588195a5f9fcd08a85412d32bee31642",
+        "finite_non_silent": true
+      },
+      "text_token_count": 64,
+      "unit_token_count": 705,
+      "same_text_and_unit_ids_as_other_speaker": true,
+      "independent_asr": {
+        "model": "Systran/faster-whisper-tiny.en",
+        "device": "CPU int8",
+        "language": "en",
+        "source_wav_sha256": "0b0d29423e87c5cd4127cc62f5fac476588195a5f9fcd08a85412d32bee31642",
+        "asr_text": "In the last few decades, humans have been burning a lot of coal, oil and natural gas, releasing a lot of carbon dioxide, and these gases are warming the earth, and climate change could lead to more frequent heat waves, severe flooding and rising sea levels.",
+        "segments": [
+          {
+            "start": 0,
+            "end": 4.8,
+            "text": "In the last few decades, humans have been burning a lot of coal, oil and natural gas,"
+          },
+          {
+            "start": 4.8,
+            "end": 9.040000000000001,
+            "text": "releasing a lot of carbon dioxide, and these gases are warming the earth,"
+          },
+          {
+            "start": 9.040000000000001,
+            "end": 14.16,
+            "text": "and climate change could lead to more frequent heat waves, severe flooding and rising sea levels."
+          }
+        ]
+      },
+      "original_wav_path": "evidence/retests/m4t-corrective/native/m4t-beam4-speaker2-turn02.wav",
+      "mp3_listening_path": "audio/retests/m4t-corrective/m4t-beam4-speaker2-turn02.mp3",
+      "mp3_listening_sha256": "257f105482971c72384a1712baaef3693a71f4b8c59b37d87b64595d3157d0e1",
+      "mp3_listening_gain_db": 0,
+      "model_text_lexical_f1_vs_reference": 0.6021505376344086,
+      "output_asr_lexical_f1_vs_reference": 0.6021505376344086,
+      "output_asr_wer_vs_model_text": 0
+    },
+    {
+      "model": "facebook/seamless-m4t-v2-large",
+      "revision": "a9a2b5db56668902d716030f9b6c50ca7ae993b4",
+      "task": "native_s2st",
+      "source_language": "cmn",
+      "target_language": "eng",
+      "source_file": "mandarin_03.wav",
+      "source_sha256": "6506801d5bf6e92cdf53f7b0941b610e5525cecdc7d99315407d01c04822939d",
+      "input_text": "塑料垃圾进入海洋后，很容易伤害海龟、海鸟和鱼类。它还可能变成越来越小的颗粒，进入食物链。请大家尽量使用可重复使用的水瓶和购物袋，不要把垃圾扔进河里，并参加社区的海滩清洁活动。",
+      "reference_english": "Plastic waste entering the ocean can easily harm sea turtles, seabirds and fish. It may also break into smaller particles and enter the food chain. Please use reusable water bottles and shopping bags whenever possible, never throw rubbish into rivers, and take part in community beach cleanups.",
+      "source_seconds": 16.469333333333335,
+      "encoder_input_frames": 263510,
+      "encoder_input_sr": 16000,
+      "speaker_id": 0,
+      "strategy": "beam4",
+      "generation_kwargs": {
+        "text_num_beams": 4,
+        "text_max_new_tokens": 256
+      },
+      "seed": 0,
+      "model_text": "Plastic waste enters the ocean after it's easy to harm turtles, seabirds and fish, and it can become smaller and smaller particles in the food chain. Please try to use reusable water bottles and shopping bags, don't throw garbage into the river, and participate in community beach cleaning activities.",
+      "waveform_length": 258560,
+      "native_compute_s": 3.215212326000028,
+      "peak_cuda_gib": 4.940526962280273,
+      "sample_rate": 16000,
+      "frames": 258560,
+      "duration_s": 16.16,
+      "rms": 0.08946370941475407,
+      "peak": 0.7373046875,
+      "near_fullscale": 0,
+      "output_file": "m4t-beam4-speaker0-turn03.wav",
+      "output_sha256": "401917b5d8f5a62421883e8770b3bc585d2059ed24a2ef722530c38f84bfffc2",
+      "wav_subtype": "FLOAT",
+      "independently_verified_waveform": {
+        "sample_rate": 16000,
+        "frames": 258560,
+        "duration_s": 16.16,
+        "peak": 0.7373046875,
+        "rms": 0.08946370941475407,
+        "near_fullscale": 0,
+        "over_1": 0,
+        "low_amplitude_fraction_0_005": 0.25606435643564357,
+        "sha256": "401917b5d8f5a62421883e8770b3bc585d2059ed24a2ef722530c38f84bfffc2",
+        "finite_non_silent": true
+      },
+      "text_token_count": 78,
+      "unit_token_count": 801,
+      "same_text_and_unit_ids_as_other_speaker": true,
+      "independent_asr": {
+        "model": "Systran/faster-whisper-tiny.en",
+        "device": "CPU int8",
+        "language": "en",
+        "source_wav_sha256": "401917b5d8f5a62421883e8770b3bc585d2059ed24a2ef722530c38f84bfffc2",
+        "asr_text": "Plastic waste enters the ocean after it's easy to harm turtles, seabirds and fish, and it can become smaller and smaller particles in the food chain. Please try to use reusable water bottles and shopping bags. Don't throw garbage into the river and participate in community beach cleaning activities.",
+        "segments": [
+          {
+            "start": 0,
+            "end": 5,
+            "text": "Plastic waste enters the ocean after it's easy to harm turtles, seabirds and fish,"
+          },
+          {
+            "start": 5,
+            "end": 8.6,
+            "text": "and it can become smaller and smaller particles in the food chain."
+          },
+          {
+            "start": 8.6,
+            "end": 11.8,
+            "text": "Please try to use reusable water bottles and shopping bags."
+          },
+          {
+            "start": 11.8,
+            "end": 16.2,
+            "text": "Don't throw garbage into the river and participate in community beach cleaning activities."
+          }
+        ]
+      },
+      "original_wav_path": "evidence/retests/m4t-corrective/native/m4t-beam4-speaker0-turn03.wav",
+      "mp3_listening_path": "audio/retests/m4t-corrective/m4t-beam4-speaker0-turn03.mp3",
+      "mp3_listening_sha256": "1a31cbb460668d8cd39c9946e00ba0d759f1b98fb408ac550b12a3a7a987796b",
+      "mp3_listening_gain_db": 0,
+      "model_text_lexical_f1_vs_reference": 0.6326530612244898,
+      "output_asr_lexical_f1_vs_reference": 0.6326530612244898,
+      "output_asr_wer_vs_model_text": 0
+    },
+    {
+      "model": "facebook/seamless-m4t-v2-large",
+      "revision": "a9a2b5db56668902d716030f9b6c50ca7ae993b4",
+      "task": "native_s2st",
+      "source_language": "cmn",
+      "target_language": "eng",
+      "source_file": "mandarin_03.wav",
+      "source_sha256": "6506801d5bf6e92cdf53f7b0941b610e5525cecdc7d99315407d01c04822939d",
+      "input_text": "塑料垃圾进入海洋后，很容易伤害海龟、海鸟和鱼类。它还可能变成越来越小的颗粒，进入食物链。请大家尽量使用可重复使用的水瓶和购物袋，不要把垃圾扔进河里，并参加社区的海滩清洁活动。",
+      "reference_english": "Plastic waste entering the ocean can easily harm sea turtles, seabirds and fish. It may also break into smaller particles and enter the food chain. Please use reusable water bottles and shopping bags whenever possible, never throw rubbish into rivers, and take part in community beach cleanups.",
+      "source_seconds": 16.469333333333335,
+      "encoder_input_frames": 263510,
+      "encoder_input_sr": 16000,
+      "speaker_id": 2,
+      "strategy": "beam4",
+      "generation_kwargs": {
+        "text_num_beams": 4,
+        "text_max_new_tokens": 256
+      },
+      "seed": 0,
+      "model_text": "Plastic waste enters the ocean after it's easy to harm turtles, seabirds and fish, and it can become smaller and smaller particles in the food chain. Please try to use reusable water bottles and shopping bags, don't throw garbage into the river, and participate in community beach cleaning activities.",
+      "waveform_length": 258560,
+      "native_compute_s": 3.1122889020000457,
+      "peak_cuda_gib": 4.940585136413574,
+      "sample_rate": 16000,
+      "frames": 258560,
+      "duration_s": 16.16,
+      "rms": 0.0758007796906218,
+      "peak": 0.79443359375,
+      "near_fullscale": 0,
+      "output_file": "m4t-beam4-speaker2-turn03.wav",
+      "output_sha256": "dad95a413bc17d953b1a2b5188ec3007a34ec1caed446d78c35fc4591dcf85b6",
+      "wav_subtype": "FLOAT",
+      "independently_verified_waveform": {
+        "sample_rate": 16000,
+        "frames": 258560,
+        "duration_s": 16.16,
+        "peak": 0.79443359375,
+        "rms": 0.0758007796906218,
+        "near_fullscale": 0,
+        "over_1": 0,
+        "low_amplitude_fraction_0_005": 0.295130724009901,
+        "sha256": "dad95a413bc17d953b1a2b5188ec3007a34ec1caed446d78c35fc4591dcf85b6",
+        "finite_non_silent": true
+      },
+      "text_token_count": 78,
+      "unit_token_count": 801,
+      "same_text_and_unit_ids_as_other_speaker": true,
+      "independent_asr": {
+        "model": "Systran/faster-whisper-tiny.en",
+        "device": "CPU int8",
+        "language": "en",
+        "source_wav_sha256": "dad95a413bc17d953b1a2b5188ec3007a34ec1caed446d78c35fc4591dcf85b6",
+        "asr_text": "Plastic waste enters the ocean after it's easy to harm turtles, seabirds and fish, and it can become smaller and smaller particles in the food chain. Please try to use reusable water bottles and shopping bags don't throw garbage into the river and participate in community beach cleaning activities.",
+        "segments": [
+          {
+            "start": 0,
+            "end": 4.88,
+            "text": "Plastic waste enters the ocean after it's easy to harm turtles, seabirds and fish,"
+          },
+          {
+            "start": 4.88,
+            "end": 8.48,
+            "text": "and it can become smaller and smaller particles in the food chain."
+          },
+          {
+            "start": 8.48,
+            "end": 11.68,
+            "text": "Please try to use reusable water bottles and shopping bags"
+          },
+          {
+            "start": 11.68,
+            "end": 16.48,
+            "text": "don't throw garbage into the river and participate in community beach cleaning activities."
+          }
+        ]
+      },
+      "original_wav_path": "evidence/retests/m4t-corrective/native/m4t-beam4-speaker2-turn03.wav",
+      "mp3_listening_path": "audio/retests/m4t-corrective/m4t-beam4-speaker2-turn03.mp3",
+      "mp3_listening_sha256": "7cdb84594dffdf779c689a1397e938c60f2075c5b5415d9aba1fbf1597192099",
+      "mp3_listening_gain_db": 0,
+      "model_text_lexical_f1_vs_reference": 0.6326530612244898,
+      "output_asr_lexical_f1_vs_reference": 0.6326530612244898,
+      "output_asr_wer_vs_model_text": 0
+    },
+    {
+      "model": "facebook/seamless-m4t-v2-large",
+      "revision": "a9a2b5db56668902d716030f9b6c50ca7ae993b4",
+      "task": "native_s2st",
+      "source_language": "cmn",
+      "target_language": "eng",
+      "source_file": "mandarin_04.wav",
+      "source_sha256": "3f13874a33ef79a1d242ab9c9ad3ca4dd2790c1ec280c5d1335098b1ea46ce9d",
+      "input_text": "生物多样性意味着一个地区拥有许多不同的植物、动物和微生物。蜜蜂帮助花朵授粉，树木为鸟儿提供住所，土壤中的生物则帮助分解落叶。我们可以种植本地植物，减少农药使用，并保护野生动物的栖息地。",
+      "reference_english": "Biodiversity means an area has many different plants, animals and microorganisms. Bees help pollinate flowers, trees provide shelter for birds, and organisms in the soil help break down fallen leaves. We can plant native species, reduce pesticide use and protect wildlife habitats.",
+      "source_seconds": 17.237333333333332,
+      "encoder_input_frames": 275798,
+      "encoder_input_sr": 16000,
+      "speaker_id": 0,
+      "strategy": "beam4",
+      "generation_kwargs": {
+        "text_num_beams": 4,
+        "text_max_new_tokens": 256
+      },
+      "seed": 0,
+      "model_text": "Biodiversity means that a region has many different plants, animals and microbes. Bees help pollinate flowers, trees provide shelter for birds, and organisms in the soil help decompose leaves. We can grow local plants, reduce the use of pesticides, and protect wildlife.",
+      "waveform_length": 249600,
+      "native_compute_s": 3.040722780999886,
+      "peak_cuda_gib": 4.9422197341918945,
+      "sample_rate": 16000,
+      "frames": 249600,
+      "duration_s": 15.6,
+      "rms": 0.0816191889375387,
+      "peak": 0.65966796875,
+      "near_fullscale": 0,
+      "output_file": "m4t-beam4-speaker0-turn04.wav",
+      "output_sha256": "1afa2e975e2ed9371ad981febcb77218c4bb3554aea4240285b661524764b927",
+      "wav_subtype": "FLOAT",
+      "independently_verified_waveform": {
+        "sample_rate": 16000,
+        "frames": 249600,
+        "duration_s": 15.6,
+        "peak": 0.65966796875,
+        "rms": 0.0816191889375387,
+        "near_fullscale": 0,
+        "over_1": 0,
+        "low_amplitude_fraction_0_005": 0.3199679487179487,
+        "sha256": "1afa2e975e2ed9371ad981febcb77218c4bb3554aea4240285b661524764b927",
+        "finite_non_silent": true
+      },
+      "text_token_count": 70,
+      "unit_token_count": 772,
+      "same_text_and_unit_ids_as_other_speaker": true,
+      "independent_asr": {
+        "model": "Systran/faster-whisper-tiny.en",
+        "device": "CPU int8",
+        "language": "en",
+        "source_wav_sha256": "1afa2e975e2ed9371ad981febcb77218c4bb3554aea4240285b661524764b927",
+        "asr_text": "Biodiversity means that a region has many different plants, animals and microbes. Bees help pollinate flowers, trees provide shelter for birds, and organisms in the soil help decompose leaves. We can grow local plants, reduce the use of pesticides, and protect wildlife.",
+        "segments": [
+          {
+            "start": 0,
+            "end": 4.76,
+            "text": "Biodiversity means that a region has many different plants, animals and microbes."
+          },
+          {
+            "start": 4.76,
+            "end": 9.84,
+            "text": "Bees help pollinate flowers, trees provide shelter for birds, and organisms in the soil"
+          },
+          {
+            "start": 9.84,
+            "end": 11.48,
+            "text": "help decompose leaves."
+          },
+          {
+            "start": 11.48,
+            "end": 15.48,
+            "text": "We can grow local plants, reduce the use of pesticides, and protect wildlife."
+          }
+        ]
+      },
+      "original_wav_path": "evidence/retests/m4t-corrective/native/m4t-beam4-speaker0-turn04.wav",
+      "mp3_listening_path": "audio/retests/m4t-corrective/m4t-beam4-speaker0-turn04.mp3",
+      "mp3_listening_sha256": "779811477b94527e82e178d2cb2c31c80825164e45addc9549b08aede5328c33",
+      "mp3_listening_gain_db": 0,
+      "model_text_lexical_f1_vs_reference": 0.7380952380952381,
+      "output_asr_lexical_f1_vs_reference": 0.7380952380952381,
+      "output_asr_wer_vs_model_text": 0
+    },
+    {
+      "model": "facebook/seamless-m4t-v2-large",
+      "revision": "a9a2b5db56668902d716030f9b6c50ca7ae993b4",
+      "task": "native_s2st",
+      "source_language": "cmn",
+      "target_language": "eng",
+      "source_file": "mandarin_04.wav",
+      "source_sha256": "3f13874a33ef79a1d242ab9c9ad3ca4dd2790c1ec280c5d1335098b1ea46ce9d",
+      "input_text": "生物多样性意味着一个地区拥有许多不同的植物、动物和微生物。蜜蜂帮助花朵授粉，树木为鸟儿提供住所，土壤中的生物则帮助分解落叶。我们可以种植本地植物，减少农药使用，并保护野生动物的栖息地。",
+      "reference_english": "Biodiversity means an area has many different plants, animals and microorganisms. Bees help pollinate flowers, trees provide shelter for birds, and organisms in the soil help break down fallen leaves. We can plant native species, reduce pesticide use and protect wildlife habitats.",
+      "source_seconds": 17.237333333333332,
+      "encoder_input_frames": 275798,
+      "encoder_input_sr": 16000,
+      "speaker_id": 2,
+      "strategy": "beam4",
+      "generation_kwargs": {
+        "text_num_beams": 4,
+        "text_max_new_tokens": 256
+      },
+      "seed": 0,
+      "model_text": "Biodiversity means that a region has many different plants, animals and microbes. Bees help pollinate flowers, trees provide shelter for birds, and organisms in the soil help decompose leaves. We can grow local plants, reduce the use of pesticides, and protect wildlife.",
+      "waveform_length": 249600,
+      "native_compute_s": 2.992511721000028,
+      "peak_cuda_gib": 4.942203044891357,
+      "sample_rate": 16000,
+      "frames": 249600,
+      "duration_s": 15.6,
+      "rms": 0.07033209649509273,
+      "peak": 0.7216796875,
+      "near_fullscale": 0,
+      "output_file": "m4t-beam4-speaker2-turn04.wav",
+      "output_sha256": "db380cae7d25dbbb51d6375577cd3d39ee0472662c04a0be12fef893eb486e64",
+      "wav_subtype": "FLOAT",
+      "independently_verified_waveform": {
+        "sample_rate": 16000,
+        "frames": 249600,
+        "duration_s": 15.6,
+        "peak": 0.7216796875,
+        "rms": 0.07033209649509273,
+        "near_fullscale": 0,
+        "over_1": 0,
+        "low_amplitude_fraction_0_005": 0.3452724358974359,
+        "sha256": "db380cae7d25dbbb51d6375577cd3d39ee0472662c04a0be12fef893eb486e64",
+        "finite_non_silent": true
+      },
+      "text_token_count": 70,
+      "unit_token_count": 772,
+      "same_text_and_unit_ids_as_other_speaker": true,
+      "independent_asr": {
+        "model": "Systran/faster-whisper-tiny.en",
+        "device": "CPU int8",
+        "language": "en",
+        "source_wav_sha256": "db380cae7d25dbbb51d6375577cd3d39ee0472662c04a0be12fef893eb486e64",
+        "asr_text": "Biodiversity means that a region has many different plants, animals and microbes. Bees help pollinate flowers, trees provide shelter for birds, and organisms in the soil help decompose leaves. We can grow local plants, reduce the use of pesticides, and protect wildlife.",
+        "segments": [
+          {
+            "start": 0,
+            "end": 4.88,
+            "text": "Biodiversity means that a region has many different plants, animals and microbes."
+          },
+          {
+            "start": 4.88,
+            "end": 9.84,
+            "text": "Bees help pollinate flowers, trees provide shelter for birds, and organisms in the soil"
+          },
+          {
+            "start": 9.84,
+            "end": 11.48,
+            "text": "help decompose leaves."
+          },
+          {
+            "start": 11.48,
+            "end": 15.48,
+            "text": "We can grow local plants, reduce the use of pesticides, and protect wildlife."
+          }
+        ]
+      },
+      "original_wav_path": "evidence/retests/m4t-corrective/native/m4t-beam4-speaker2-turn04.wav",
+      "mp3_listening_path": "audio/retests/m4t-corrective/m4t-beam4-speaker2-turn04.mp3",
+      "mp3_listening_sha256": "8e0cf90f566e39fe126ad2a3391db3a3304f1c1b120bfb9ba558262b5556b67f",
+      "mp3_listening_gain_db": 0,
+      "model_text_lexical_f1_vs_reference": 0.7380952380952381,
+      "output_asr_lexical_f1_vs_reference": 0.7380952380952381,
+      "output_asr_wer_vs_model_text": 0
+    },
+    {
+      "model": "facebook/seamless-m4t-v2-large",
+      "revision": "a9a2b5db56668902d716030f9b6c50ca7ae993b4",
+      "task": "native_s2st",
+      "source_language": "cmn",
+      "target_language": "eng",
+      "source_file": "mandarin_05.wav",
+      "source_sha256": "3b9f999932a955c16392c030ff193c8cf86bfbd317d7fff5b08e3b44210e70ce",
+      "input_text": "在学校，我们可以通过小小的改变来节约水和电。离开教室时关灯，洗手后关紧水龙头，并及时报告漏水的地方。假设一个水龙头每分钟浪费两升水，那么十分钟就会浪费二十升水。请大家记住这个简单的例子。",
+      "reference_english": "At school, we can save water and electricity through small changes. Switch off lights when leaving a classroom, close taps tightly after washing your hands, and report leaks promptly. If a tap wastes two litres of water per minute, it will waste twenty litres in ten minutes. Please remember this simple example.",
+      "source_seconds": 17.6,
+      "encoder_input_frames": 281600,
+      "encoder_input_sr": 16000,
+      "speaker_id": 0,
+      "strategy": "beam4",
+      "generation_kwargs": {
+        "text_num_beams": 4,
+        "text_max_new_tokens": 256
+      },
+      "seed": 0,
+      "model_text": "In school, we can save water and electricity by making small changes. When we leave the classroom, turn off the lights, wash our hands, close the faucet, and report the leak in a timely manner. Let's say a faucet wastes two liters of water per minute.",
+      "waveform_length": 217600,
+      "native_compute_s": 3.247164795999879,
+      "peak_cuda_gib": 4.982930660247803,
+      "sample_rate": 16000,
+      "frames": 217600,
+      "duration_s": 13.6,
+      "rms": 0.08423836406845062,
+      "peak": 0.71337890625,
+      "near_fullscale": 0,
+      "output_file": "m4t-beam4-speaker0-turn05.wav",
+      "output_sha256": "cdc173e178725f50d64f3367bc07eb78f895339511e7e222373e4e308ba9752b",
+      "wav_subtype": "FLOAT",
+      "independently_verified_waveform": {
+        "sample_rate": 16000,
+        "frames": 217600,
+        "duration_s": 13.6,
+        "peak": 0.71337890625,
+        "rms": 0.08423836406845062,
+        "near_fullscale": 0,
+        "over_1": 0,
+        "low_amplitude_fraction_0_005": 0.3088235294117647,
+        "sha256": "cdc173e178725f50d64f3367bc07eb78f895339511e7e222373e4e308ba9752b",
+        "finite_non_silent": true
+      },
+      "text_token_count": 70,
+      "unit_token_count": 672,
+      "same_text_and_unit_ids_as_other_speaker": true,
+      "independent_asr": {
+        "model": "Systran/faster-whisper-tiny.en",
+        "device": "CPU int8",
+        "language": "en",
+        "source_wav_sha256": "cdc173e178725f50d64f3367bc07eb78f895339511e7e222373e4e308ba9752b",
+        "asr_text": "In school, we can save water and electricity by making small changes. When we leave the classroom, turn off the lights, wash our hands, close the faucet, and report the leak in a timely manner. Let's say a faucet weighs two liters of water per minute.",
+        "segments": [
+          {
+            "start": 0,
+            "end": 4.16,
+            "text": "In school, we can save water and electricity by making small changes."
+          },
+          {
+            "start": 4.16,
+            "end": 8.8,
+            "text": "When we leave the classroom, turn off the lights, wash our hands, close the faucet,"
+          },
+          {
+            "start": 8.8,
+            "end": 10.88,
+            "text": "and report the leak in a timely manner."
+          },
+          {
+            "start": 10.88,
+            "end": 13.6,
+            "text": "Let's say a faucet weighs two liters of water per minute."
+          }
+        ]
+      },
+      "original_wav_path": "evidence/retests/m4t-corrective/native/m4t-beam4-speaker0-turn05.wav",
+      "mp3_listening_path": "audio/retests/m4t-corrective/m4t-beam4-speaker0-turn05.mp3",
+      "mp3_listening_sha256": "fbb04b9c06f00490d851793dcef9ff823adcb731625673fdcd7023f654417e40",
+      "mp3_listening_gain_db": 0,
+      "model_text_lexical_f1_vs_reference": 0.5252525252525253,
+      "output_asr_lexical_f1_vs_reference": 0.5050505050505051,
+      "output_asr_wer_vs_model_text": 0.02127659574468085
+    },
+    {
+      "model": "facebook/seamless-m4t-v2-large",
+      "revision": "a9a2b5db56668902d716030f9b6c50ca7ae993b4",
+      "task": "native_s2st",
+      "source_language": "cmn",
+      "target_language": "eng",
+      "source_file": "mandarin_05.wav",
+      "source_sha256": "3b9f999932a955c16392c030ff193c8cf86bfbd317d7fff5b08e3b44210e70ce",
+      "input_text": "在学校，我们可以通过小小的改变来节约水和电。离开教室时关灯，洗手后关紧水龙头，并及时报告漏水的地方。假设一个水龙头每分钟浪费两升水，那么十分钟就会浪费二十升水。请大家记住这个简单的例子。",
+      "reference_english": "At school, we can save water and electricity through small changes. Switch off lights when leaving a classroom, close taps tightly after washing your hands, and report leaks promptly. If a tap wastes two litres of water per minute, it will waste twenty litres in ten minutes. Please remember this simple example.",
+      "source_seconds": 17.6,
+      "encoder_input_frames": 281600,
+      "encoder_input_sr": 16000,
+      "speaker_id": 2,
+      "strategy": "beam4",
+      "generation_kwargs": {
+        "text_num_beams": 4,
+        "text_max_new_tokens": 256
+      },
+      "seed": 0,
+      "model_text": "In school, we can save water and electricity by making small changes. When we leave the classroom, turn off the lights, wash our hands, close the faucet, and report the leak in a timely manner. Let's say a faucet wastes two liters of water per minute.",
+      "waveform_length": 217600,
+      "native_compute_s": 3.2003493850002087,
+      "peak_cuda_gib": 4.982926368713379,
+      "sample_rate": 16000,
+      "frames": 217600,
+      "duration_s": 13.6,
+      "rms": 0.0698537887839792,
+      "peak": 0.69580078125,
+      "near_fullscale": 0,
+      "output_file": "m4t-beam4-speaker2-turn05.wav",
+      "output_sha256": "f96b09ac876695149ebfce4d6df33b6e9468f588a50c7123b639e14b4596adcd",
+      "wav_subtype": "FLOAT",
+      "independently_verified_waveform": {
+        "sample_rate": 16000,
+        "frames": 217600,
+        "duration_s": 13.6,
+        "peak": 0.69580078125,
+        "rms": 0.0698537887839792,
+        "near_fullscale": 0,
+        "over_1": 0,
+        "low_amplitude_fraction_0_005": 0.34572610294117645,
+        "sha256": "f96b09ac876695149ebfce4d6df33b6e9468f588a50c7123b639e14b4596adcd",
+        "finite_non_silent": true
+      },
+      "text_token_count": 70,
+      "unit_token_count": 672,
+      "same_text_and_unit_ids_as_other_speaker": true,
+      "independent_asr": {
+        "model": "Systran/faster-whisper-tiny.en",
+        "device": "CPU int8",
+        "language": "en",
+        "source_wav_sha256": "f96b09ac876695149ebfce4d6df33b6e9468f588a50c7123b639e14b4596adcd",
+        "asr_text": "In school, we can save water and electricity by making small changes. When we leave the classroom, turn off the lights, wash our hands, close the faucet, and report the leak in a timely manner. Let's say a faucet weighs two liters of water per minute.",
+        "segments": [
+          {
+            "start": 0,
+            "end": 4.16,
+            "text": "In school, we can save water and electricity by making small changes."
+          },
+          {
+            "start": 4.16,
+            "end": 8.8,
+            "text": "When we leave the classroom, turn off the lights, wash our hands, close the faucet,"
+          },
+          {
+            "start": 8.8,
+            "end": 10.88,
+            "text": "and report the leak in a timely manner."
+          },
+          {
+            "start": 10.88,
+            "end": 13.6,
+            "text": "Let's say a faucet weighs two liters of water per minute."
+          }
+        ]
+      },
+      "original_wav_path": "evidence/retests/m4t-corrective/native/m4t-beam4-speaker2-turn05.wav",
+      "mp3_listening_path": "audio/retests/m4t-corrective/m4t-beam4-speaker2-turn05.mp3",
+      "mp3_listening_sha256": "3f4b89d381c1f1b9e5691e69080bb944d22707ef9126f91be96158c94461af27",
+      "mp3_listening_gain_db": 0,
+      "model_text_lexical_f1_vs_reference": 0.5252525252525253,
+      "output_asr_lexical_f1_vs_reference": 0.5050505050505051,
+      "output_asr_wer_vs_model_text": 0.02127659574468085
+    },
+    {
+      "model": "facebook/seamless-m4t-v2-large",
+      "revision": "a9a2b5db56668902d716030f9b6c50ca7ae993b4",
+      "task": "native_s2st",
+      "source_language": "cmn",
+      "target_language": "eng",
+      "source_file": "mandarin_06.wav",
+      "source_sha256": "3ce5caca7bc3db9831112f3644c3cd40334caec543fff1b5f63c962d10c6c2d2",
+      "input_text": "请从今天开始选择三个实际行动。第一，走路或者骑自行车去附近的地方。第二，减少一次性塑料用品的使用。第三，不要浪费食物。每周记录自己的进展，并和同学分享经验。如果大家一起努力，就能为保护地球作出贡献。",
+      "reference_english": "Choose three practical actions starting today. First, walk or cycle to nearby places. Second, reduce the use of single-use plastic products. Third, do not waste food. Record your progress every week and share your experiences with classmates. If everyone works together, we can contribute to protecting the Earth.",
+      "source_seconds": 19.248666666666665,
+      "encoder_input_frames": 307979,
+      "encoder_input_sr": 16000,
+      "speaker_id": 0,
+      "strategy": "beam4",
+      "generation_kwargs": {
+        "text_num_beams": 4,
+        "text_max_new_tokens": 256
+      },
+      "seed": 0,
+      "model_text": "Please start today by choosing three practical actions: first, walk or ride a bicycle to nearby places, second, reduce the use of disposable plastic items, third, don't waste food, record your progress every week, and share your experiences with your classmates.",
+      "waveform_length": 235840,
+      "native_compute_s": 2.728152345000126,
+      "peak_cuda_gib": 4.954326152801514,
+      "sample_rate": 16000,
+      "frames": 235840,
+      "duration_s": 14.74,
+      "rms": 0.0832928967913637,
+      "peak": 0.859375,
+      "near_fullscale": 0,
+      "output_file": "m4t-beam4-speaker0-turn06.wav",
+      "output_sha256": "9c3e20d76e766e0db1adfeaf4f0b716fa4ce8b6bf7e8d6ec0a78f1fea25596af",
+      "wav_subtype": "FLOAT",
+      "independently_verified_waveform": {
+        "sample_rate": 16000,
+        "frames": 235840,
+        "duration_s": 14.74,
+        "peak": 0.859375,
+        "rms": 0.0832928967913637,
+        "near_fullscale": 0,
+        "over_1": 0,
+        "low_amplitude_fraction_0_005": 0.348689789687924,
+        "sha256": "9c3e20d76e766e0db1adfeaf4f0b716fa4ce8b6bf7e8d6ec0a78f1fea25596af",
+        "finite_non_silent": true
+      },
+      "text_token_count": 64,
+      "unit_token_count": 733,
+      "same_text_and_unit_ids_as_other_speaker": true,
+      "independent_asr": {
+        "model": "Systran/faster-whisper-tiny.en",
+        "device": "CPU int8",
+        "language": "en",
+        "source_wav_sha256": "9c3e20d76e766e0db1adfeaf4f0b716fa4ce8b6bf7e8d6ec0a78f1fea25596af",
+        "asr_text": "Please start today by choosing three practical actions. First, walk or ride a bicycle to nearby places. Second, reduce the use of disposable plastic items. Third, don't waste food. Record your progress every week and share your experiences with your classmates.",
+        "segments": [
+          {
+            "start": 0,
+            "end": 3,
+            "text": "Please start today by choosing three practical actions."
+          },
+          {
+            "start": 3,
+            "end": 6,
+            "text": "First, walk or ride a bicycle to nearby places."
+          },
+          {
+            "start": 6,
+            "end": 9,
+            "text": "Second, reduce the use of disposable plastic items."
+          },
+          {
+            "start": 9,
+            "end": 11,
+            "text": "Third, don't waste food."
+          },
+          {
+            "start": 11,
+            "end": 15,
+            "text": "Record your progress every week and share your experiences with your classmates."
+          }
+        ]
+      },
+      "original_wav_path": "evidence/retests/m4t-corrective/native/m4t-beam4-speaker0-turn06.wav",
+      "mp3_listening_path": "audio/retests/m4t-corrective/m4t-beam4-speaker0-turn06.mp3",
+      "mp3_listening_sha256": "1e0f2d37df48c9f1612b905eb736078cd9904a07c89888872c863b93ba3600b3",
+      "mp3_listening_gain_db": 0,
+      "model_text_lexical_f1_vs_reference": 0.6593406593406593,
+      "output_asr_lexical_f1_vs_reference": 0.6593406593406593,
+      "output_asr_wer_vs_model_text": 0
+    },
+    {
+      "model": "facebook/seamless-m4t-v2-large",
+      "revision": "a9a2b5db56668902d716030f9b6c50ca7ae993b4",
+      "task": "native_s2st",
+      "source_language": "cmn",
+      "target_language": "eng",
+      "source_file": "mandarin_06.wav",
+      "source_sha256": "3ce5caca7bc3db9831112f3644c3cd40334caec543fff1b5f63c962d10c6c2d2",
+      "input_text": "请从今天开始选择三个实际行动。第一，走路或者骑自行车去附近的地方。第二，减少一次性塑料用品的使用。第三，不要浪费食物。每周记录自己的进展，并和同学分享经验。如果大家一起努力，就能为保护地球作出贡献。",
+      "reference_english": "Choose three practical actions starting today. First, walk or cycle to nearby places. Second, reduce the use of single-use plastic products. Third, do not waste food. Record your progress every week and share your experiences with classmates. If everyone works together, we can contribute to protecting the Earth.",
+      "source_seconds": 19.248666666666665,
+      "encoder_input_frames": 307979,
+      "encoder_input_sr": 16000,
+      "speaker_id": 2,
+      "strategy": "beam4",
+      "generation_kwargs": {
+        "text_num_beams": 4,
+        "text_max_new_tokens": 256
+      },
+      "seed": 0,
+      "model_text": "Please start today by choosing three practical actions: first, walk or ride a bicycle to nearby places, second, reduce the use of disposable plastic items, third, don't waste food, record your progress every week, and share your experiences with your classmates.",
+      "waveform_length": 235840,
+      "native_compute_s": 2.7508093060000647,
+      "peak_cuda_gib": 4.9543609619140625,
+      "sample_rate": 16000,
+      "frames": 235840,
+      "duration_s": 14.74,
+      "rms": 0.07129809931372313,
+      "peak": 0.71337890625,
+      "near_fullscale": 0,
+      "output_file": "m4t-beam4-speaker2-turn06.wav",
+      "output_sha256": "d07a85d88bc4f345ea94a4118da3806a623626767a6a6d5bcb316d4ad380a496",
+      "wav_subtype": "FLOAT",
+      "independently_verified_waveform": {
+        "sample_rate": 16000,
+        "frames": 235840,
+        "duration_s": 14.74,
+        "peak": 0.71337890625,
+        "rms": 0.07129809931372313,
+        "near_fullscale": 0,
+        "over_1": 0,
+        "low_amplitude_fraction_0_005": 0.37709464043419266,
+        "sha256": "d07a85d88bc4f345ea94a4118da3806a623626767a6a6d5bcb316d4ad380a496",
+        "finite_non_silent": true
+      },
+      "text_token_count": 64,
+      "unit_token_count": 733,
+      "same_text_and_unit_ids_as_other_speaker": true,
+      "independent_asr": {
+        "model": "Systran/faster-whisper-tiny.en",
+        "device": "CPU int8",
+        "language": "en",
+        "source_wav_sha256": "d07a85d88bc4f345ea94a4118da3806a623626767a6a6d5bcb316d4ad380a496",
+        "asr_text": "Please start today by choosing three practical actions. First, walk or ride a bicycle to nearby places. Second, reduce the use of disposable plastic items. Third, don't waste food. Record your progress every week and share your experiences with your classmates.",
+        "segments": [
+          {
+            "start": 0,
+            "end": 3.04,
+            "text": "Please start today by choosing three practical actions."
+          },
+          {
+            "start": 3.04,
+            "end": 6.16,
+            "text": "First, walk or ride a bicycle to nearby places."
+          },
+          {
+            "start": 6.16,
+            "end": 9.24,
+            "text": "Second, reduce the use of disposable plastic items."
+          },
+          {
+            "start": 9.24,
+            "end": 10.76,
+            "text": "Third, don't waste food."
+          },
+          {
+            "start": 10.76,
+            "end": 12.48,
+            "text": "Record your progress every week"
+          },
+          {
+            "start": 12.48,
+            "end": 14.8,
+            "text": "and share your experiences with your classmates."
+          }
+        ]
+      },
+      "original_wav_path": "evidence/retests/m4t-corrective/native/m4t-beam4-speaker2-turn06.wav",
+      "mp3_listening_path": "audio/retests/m4t-corrective/m4t-beam4-speaker2-turn06.mp3",
+      "mp3_listening_sha256": "88e4e8abfcfc5f6c99d839a307c4e5b594d1f7828ea374b711e665bf7617f57c",
+      "mp3_listening_gain_db": 0,
+      "model_text_lexical_f1_vs_reference": 0.6593406593406593,
+      "output_asr_lexical_f1_vs_reference": 0.6593406593406593,
+      "output_asr_wer_vs_model_text": 0
+    }
+  ],
+  "aggregate": [
+    {
+      "strategy": "default",
+      "speaker_id": 0,
+      "count": 6,
+      "native_seconds": 87.27999999999999,
+      "generation_seconds": 16.448423520000233,
+      "mean_emitted_text_lexical_f1": 0.6684706102808969,
+      "mean_asr_lexical_f1": 0.6684706102808969,
+      "mean_asr_wer_vs_model_text": 0,
+      "max_vram_gib": 4.711411952972412,
+      "near_fullscale": 0
+    },
+    {
+      "strategy": "default",
+      "speaker_id": 2,
+      "count": 6,
+      "native_seconds": 87.27999999999999,
+      "generation_seconds": 14.948775534000333,
+      "mean_emitted_text_lexical_f1": 0.6684706102808969,
+      "mean_asr_lexical_f1": 0.6692051794160659,
+      "mean_asr_wer_vs_model_text": 0.01835075493612079,
+      "max_vram_gib": 4.711523056030273,
+      "near_fullscale": 0
+    },
+    {
+      "strategy": "beam4",
+      "speaker_id": 0,
+      "count": 6,
+      "native_seconds": 90.48,
+      "generation_seconds": 17.714910309999823,
+      "mean_emitted_text_lexical_f1": 0.6837578277670445,
+      "mean_asr_lexical_f1": 0.6803908244000411,
+      "mean_asr_wer_vs_model_text": 0.0035460992907801418,
+      "max_vram_gib": 4.982930660247803,
+      "near_fullscale": 0
+    },
+    {
+      "strategy": "beam4",
+      "speaker_id": 2,
+      "count": 6,
+      "native_seconds": 90.48,
+      "generation_seconds": 17.42125131300031,
+      "mean_emitted_text_lexical_f1": 0.6837578277670445,
+      "mean_asr_lexical_f1": 0.6803908244000411,
+      "mean_asr_wer_vs_model_text": 0.0035460992907801418,
+      "max_vram_gib": 4.982926368713379,
+      "near_fullscale": 0
+    }
+  ],
+  "notes": [
+    "Lexical F1 is normalized ASCII word multiset overlap (lower/upper case ignored; no number conversion); it is not translation accuracy or validated naturalness.",
+    "Speaker 0 and 2 text and unit IDs identical for every same-input/strategy pair (checked in original records; raw token arrays excluded).",
+    "All six original source file hashes independently checked against original archive volume bytes.",
+    "All raw WAV frame/rate/hash/RMS/peak/finite checks verified; ASR independently run from exact raw WAV bytes."
+  ]
+}

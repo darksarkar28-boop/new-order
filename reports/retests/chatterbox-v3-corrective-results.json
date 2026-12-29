@@ -1,0 +1,386 @@
+{
+  "configuration": {
+    "repo": "ResembleAI/chatterbox",
+    "revision": "5bb1f6ee58e50c3b8d408bc82a6d3740c2db6e18",
+    "code_commit": "cc812d31d4a9b05452a1b906b086f5417a4cbd4a",
+    "perth_commit": "ff1c8ac55a976971245cdd53c18d6131ca00d993",
+    "t3_checkpoint": "t3_mtl23ls_v3.safetensors",
+    "voice": "official built-in conds.pt, no external reference",
+    "precision": "official default (FP32)",
+    "watermark": "PerthImplicitWatermarker",
+    "load_seconds": 16.3711805490002
+  },
+  "environment": {
+    "cuda": "12.4",
+    "torch": "2.6.0+cu124",
+    "gpu": "Tesla T4",
+    "gpu_capability": [
+      7,
+      5
+    ]
+  },
+  "checkpoint_manifest": {
+    "repo": "ResembleAI/chatterbox",
+    "revision": "5bb1f6ee58e50c3b8d408bc82a6d3740c2db6e18",
+    "verified_files": [
+      {
+        "path": "ve.pt",
+        "bytes": 5698626,
+        "sha256": "4b16d836bc598509860f6fa068165a8bb5e9ac84f05582dfcf278a5a372879f1",
+        "official_lfs_sha256": "4b16d836bc598509860f6fa068165a8bb5e9ac84f05582dfcf278a5a372879f1",
+        "official_git_blob": "adae22451d455ceb0592efc42464cadb21978b2a"
+      },
+      {
+        "path": "s3gen.pt",
+        "bytes": 1057165844,
+        "sha256": "9b9ff07e60b20c136e2b1b3d7563a24604e8d2c4c267888d1ee929dd0151d2a3",
+        "official_lfs_sha256": "9b9ff07e60b20c136e2b1b3d7563a24604e8d2c4c267888d1ee929dd0151d2a3",
+        "official_git_blob": "d4ef76740efef1aeb5eb1415214083288cf2cfde"
+      },
+      {
+        "path": "t3_mtl23ls_v3.safetensors",
+        "bytes": 2143989928,
+        "sha256": "5abca8321ede76f8e61f1cc0d19aea6c946b28871017ce8726f8a69203f05953",
+        "official_lfs_sha256": "5abca8321ede76f8e61f1cc0d19aea6c946b28871017ce8726f8a69203f05953",
+        "official_git_blob": "1c209b87ad60fc1d4924b0ae2aee5c830c2a4a91"
+      },
+      {
+        "path": "grapheme_mtl_merged_expanded_v1.json",
+        "bytes": 69989,
+        "sha256": "69632f47220a788a52ce2661d096453c5655e9bf25289d89a8d832c46ee07dbf",
+        "official_lfs_sha256": null,
+        "official_git_blob": "d27fb3f2fd38ca39b7bbfbf83a13b3c617e551df"
+      },
+      {
+        "path": "conds.pt",
+        "bytes": 107374,
+        "sha256": "6552d70568833628ba019c6b03459e77fe71ca197d5c560cef9411bee9d87f4e",
+        "official_lfs_sha256": "6552d70568833628ba019c6b03459e77fe71ca197d5c560cef9411bee9d87f4e",
+        "official_git_blob": "e13b43d1ce809473454627428ff413ebfc7e8660"
+      },
+      {
+        "path": "Cangjie5_TC.json",
+        "bytes": 1920163,
+        "sha256": "7073fd9de919443ae88e0bd2449917a65fe54898a4413ed1edcc4b67f28bce8c",
+        "official_lfs_sha256": null,
+        "official_git_blob": "d77891f84ca1db0d6f7058a4ee081d4bb0bfe88e"
+      }
+    ]
+  },
+  "worker_exit": 0,
+  "archive_sha256": "a54cdc0abc8dc6045417c514bc436e8cfa009c440b36f3eecfd24adaec91b539",
+  "rows": [
+    {
+      "model": "ResembleAI/chatterbox",
+      "revision": "5bb1f6ee58e50c3b8d408bc82a6d3740c2db6e18",
+      "source_commit": "cc812d31d4a9b05452a1b906b086f5417a4cbd4a",
+      "task": "text_to_speech",
+      "t3_model": "v3",
+      "voice": "official built-in default",
+      "input_text": "Hi Arjun! I finally found a train to Jaipur for Saturday morning. It leaves New Delhi at seven fifteen. Does that work for you?",
+      "language_id": "en",
+      "generation_kwargs": {
+        "language_id": "en",
+        "exaggeration": 0.5,
+        "cfg_weight": 0.5,
+        "temperature": 0.8,
+        "repetition_penalty": 1.2,
+        "min_p": 0.05,
+        "top_p": 1
+      },
+      "variant": "default",
+      "seed": 0,
+      "native_compute_s": 20.7304130120001,
+      "peak_cuda_gib": 3.156801223754883,
+      "watermark_class": "PerthImplicitWatermarker",
+      "watermark_scores": [
+        1
+      ],
+      "watermark_detected": true,
+      "sample_rate": 24000,
+      "frames": 164160,
+      "duration_s": 6.84,
+      "rms": 0.13750719083068141,
+      "peak": 0.9919390678405762,
+      "near_fullscale": 0,
+      "output_file": "chatterbox-v3-en-default-turn01.wav",
+      "output_sha256": "3c9136f25775013e88d9a9672f69f7b8a9a9baef5c0d629cea3ceca99558f8ef",
+      "wav_subtype": "FLOAT",
+      "independently_verified_waveform": {
+        "sample_rate": 24000,
+        "frames": 164160,
+        "duration_s": 6.84,
+        "peak": 0.9919390678405762,
+        "rms": 0.13750719083068141,
+        "near_fullscale": 0,
+        "over_1": 0,
+        "low_amplitude_fraction_0_005": 0.20022538986354776,
+        "sha256": "3c9136f25775013e88d9a9672f69f7b8a9a9baef5c0d629cea3ceca99558f8ef",
+        "finite_non_silent": true
+      },
+      "independent_asr": {
+        "model": "Systran/faster-whisper-tiny.en",
+        "device": "CPU int8",
+        "language": "en",
+        "source_wav_sha256": "3c9136f25775013e88d9a9672f69f7b8a9a9baef5c0d629cea3ceca99558f8ef",
+        "asr_text": "Hi, Arjun. I finally found a train to Jaipur for Saturday morning. It leaves New Deli at 715. Does that work for you?",
+        "segments": [
+          {
+            "start": 0,
+            "end": 3.6,
+            "text": "Hi, Arjun. I finally found a train to Jaipur for Saturday morning."
+          },
+          {
+            "start": 3.6,
+            "end": 6.6000000000000005,
+            "text": "It leaves New Deli at 715. Does that work for you?"
+          }
+        ]
+      },
+      "original_wav_path": "evidence/retests/chatterbox-v3-corrective/native/chatterbox-v3-en-default-turn01.wav",
+      "mp3_listening_path": "audio/retests/chatterbox-v3-corrective/chatterbox-v3-en-default-turn01.mp3",
+      "mp3_listening_sha256": "1a48b974001d98669489cbfccde36d807c8cb1c8bb872155def58ce16c4285d6",
+      "mp3_listening_gain_db": 0,
+      "output_asr_wer_vs_input_text": 0.125
+    },
+    {
+      "model": "ResembleAI/chatterbox",
+      "revision": "5bb1f6ee58e50c3b8d408bc82a6d3740c2db6e18",
+      "source_commit": "cc812d31d4a9b05452a1b906b086f5417a4cbd4a",
+      "task": "text_to_speech",
+      "t3_model": "v3",
+      "voice": "official built-in default",
+      "input_text": "Hi Arjun! I finally found a train to Jaipur for Saturday morning. It leaves New Delhi at seven fifteen. Does that work for you?",
+      "language_id": "en",
+      "generation_kwargs": {
+        "language_id": "en",
+        "exaggeration": 0.5,
+        "cfg_weight": 0.3,
+        "temperature": 0.8,
+        "repetition_penalty": 1.2,
+        "min_p": 0.05,
+        "top_p": 1
+      },
+      "variant": "controlled",
+      "seed": 0,
+      "native_compute_s": 6.24102818099982,
+      "peak_cuda_gib": 3.1874794960021973,
+      "watermark_class": "PerthImplicitWatermarker",
+      "watermark_scores": [
+        1
+      ],
+      "watermark_detected": true,
+      "sample_rate": 24000,
+      "frames": 159360,
+      "duration_s": 6.64,
+      "rms": 0.13955250464915323,
+      "peak": 0.9921594262123108,
+      "near_fullscale": 0,
+      "output_file": "chatterbox-v3-en-controlled-turn01.wav",
+      "output_sha256": "209f0577df1ba4c2d3199e683916f5ee972ee214fe724e7f13ebdadef6acb545",
+      "wav_subtype": "FLOAT",
+      "independently_verified_waveform": {
+        "sample_rate": 24000,
+        "frames": 159360,
+        "duration_s": 6.64,
+        "peak": 0.9921594262123108,
+        "rms": 0.13955250464915323,
+        "near_fullscale": 0,
+        "over_1": 0,
+        "low_amplitude_fraction_0_005": 0.21623368473895582,
+        "sha256": "209f0577df1ba4c2d3199e683916f5ee972ee214fe724e7f13ebdadef6acb545",
+        "finite_non_silent": true
+      },
+      "independent_asr": {
+        "model": "Systran/faster-whisper-tiny.en",
+        "device": "CPU int8",
+        "language": "en",
+        "source_wav_sha256": "209f0577df1ba4c2d3199e683916f5ee972ee214fe724e7f13ebdadef6acb545",
+        "asr_text": "Hi, Arjun. I finally found a train to Jaipur for Saturday morning. It leaves new Deli at 715. Does that work for you?",
+        "segments": [
+          {
+            "start": 0,
+            "end": 1.04,
+            "text": "Hi, Arjun."
+          },
+          {
+            "start": 1.04,
+            "end": 3.56,
+            "text": "I finally found a train to Jaipur for Saturday morning."
+          },
+          {
+            "start": 3.56,
+            "end": 5.32,
+            "text": "It leaves new Deli at 715."
+          },
+          {
+            "start": 5.32,
+            "end": 6.6000000000000005,
+            "text": "Does that work for you?"
+          }
+        ]
+      },
+      "original_wav_path": "evidence/retests/chatterbox-v3-corrective/native/chatterbox-v3-en-controlled-turn01.wav",
+      "mp3_listening_path": "audio/retests/chatterbox-v3-corrective/chatterbox-v3-en-controlled-turn01.mp3",
+      "mp3_listening_sha256": "8f26a0206c0eae19fb4364604cd4ca76a03eeda494e9f79e32bfbf83ac586370",
+      "mp3_listening_gain_db": 0,
+      "output_asr_wer_vs_input_text": 0.125
+    },
+    {
+      "model": "ResembleAI/chatterbox",
+      "revision": "5bb1f6ee58e50c3b8d408bc82a6d3740c2db6e18",
+      "source_commit": "cc812d31d4a9b05452a1b906b086f5417a4cbd4a",
+      "task": "text_to_speech",
+      "t3_model": "v3",
+      "voice": "official built-in default",
+      "input_text": "हाँ, यह समय बिल्कुल ठीक है। बस ध्यान रखना कि हमें स्टेशन पर आधा घंटा पहले पहुँचना है। मैं सुबह छह बजे घर से निकल जाऊँगा।",
+      "language_id": "hi",
+      "generation_kwargs": {
+        "language_id": "hi",
+        "exaggeration": 0.5,
+        "cfg_weight": 0.5,
+        "temperature": 0.8,
+        "repetition_penalty": 1.2,
+        "min_p": 0.05,
+        "top_p": 1
+      },
+      "variant": "default",
+      "seed": 0,
+      "native_compute_s": 6.534111972000119,
+      "peak_cuda_gib": 3.2090516090393066,
+      "watermark_class": "PerthImplicitWatermarker",
+      "watermark_scores": [
+        1
+      ],
+      "watermark_detected": true,
+      "sample_rate": 24000,
+      "frames": 166080,
+      "duration_s": 6.92,
+      "rms": 0.13684047822099507,
+      "peak": 1.0174062252044678,
+      "near_fullscale": 1,
+      "output_file": "chatterbox-v3-hi-default-turn02.wav",
+      "output_sha256": "1f7f65c295b38cb99f1584a06597fe9e0638680eb765087909b504baef849e2f",
+      "wav_subtype": "FLOAT",
+      "independently_verified_waveform": {
+        "sample_rate": 24000,
+        "frames": 166080,
+        "duration_s": 6.92,
+        "peak": 1.0174062252044678,
+        "rms": 0.13684047822099504,
+        "near_fullscale": 1,
+        "over_1": 1,
+        "low_amplitude_fraction_0_005": 0.23041907514450868,
+        "sha256": "1f7f65c295b38cb99f1584a06597fe9e0638680eb765087909b504baef849e2f",
+        "finite_non_silent": true
+      },
+      "independent_asr": {
+        "model": "Systran/faster-whisper-tiny",
+        "device": "CPU int8",
+        "language": "hi",
+        "source_wav_sha256": "1f7f65c295b38cb99f1584a06597fe9e0638680eb765087909b504baef849e2f",
+        "asr_text": "Yes, yes, in this we have to keep on doing good. We must keep on doing good, but we must keep on doing good. I will keep on doing good.",
+        "segments": [
+          {
+            "start": 0,
+            "end": 1.68,
+            "text": "Yes, yes, in this we have to keep on doing good."
+          },
+          {
+            "start": 1.68,
+            "end": 4.64,
+            "text": "We must keep on doing good, but we must keep on doing good."
+          },
+          {
+            "start": 4.64,
+            "end": 6.54,
+            "text": "I will keep on doing good."
+          }
+        ]
+      },
+      "original_wav_path": "evidence/retests/chatterbox-v3-corrective/native/chatterbox-v3-hi-default-turn02.wav",
+      "mp3_listening_path": "audio/retests/chatterbox-v3-corrective/chatterbox-v3-hi-default-turn02.mp3",
+      "mp3_listening_sha256": "2ace84b21d637cb3d3a6c7d6e39c1f07e6ffa2089b6b37f8cc88cb9d6a8d1fb0",
+      "mp3_listening_gain_db": -1,
+      "asr_quality_caveat": "Tiny multilingual ASR returned non-Devanagari output despite language='hi'; recognition reliability insufficient for WER against Hindi script."
+    },
+    {
+      "model": "ResembleAI/chatterbox",
+      "revision": "5bb1f6ee58e50c3b8d408bc82a6d3740c2db6e18",
+      "source_commit": "cc812d31d4a9b05452a1b906b086f5417a4cbd4a",
+      "task": "text_to_speech",
+      "t3_model": "v3",
+      "voice": "official built-in default",
+      "input_text": "हाँ, यह समय बिल्कुल ठीक है। बस ध्यान रखना कि हमें स्टेशन पर आधा घंटा पहले पहुँचना है। मैं सुबह छह बजे घर से निकल जाऊँगा।",
+      "language_id": "hi",
+      "generation_kwargs": {
+        "language_id": "hi",
+        "exaggeration": 0.5,
+        "cfg_weight": 0,
+        "temperature": 0.8,
+        "repetition_penalty": 1.2,
+        "min_p": 0.05,
+        "top_p": 1
+      },
+      "variant": "controlled",
+      "seed": 0,
+      "native_compute_s": 6.596775113000149,
+      "peak_cuda_gib": 3.21126651763916,
+      "watermark_class": "PerthImplicitWatermarker",
+      "watermark_scores": [
+        1
+      ],
+      "watermark_detected": true,
+      "sample_rate": 24000,
+      "frames": 170880,
+      "duration_s": 7.12,
+      "rms": 0.14934793623633894,
+      "peak": 0.9830508232116699,
+      "near_fullscale": 0,
+      "output_file": "chatterbox-v3-hi-controlled-turn02.wav",
+      "output_sha256": "cf47c8f52d01cc5f4d827c5833ca8dfabe282c1892bbbc888c35a3b6708d8826",
+      "wav_subtype": "FLOAT",
+      "independently_verified_waveform": {
+        "sample_rate": 24000,
+        "frames": 170880,
+        "duration_s": 7.12,
+        "peak": 0.9830508232116699,
+        "rms": 0.1493479362363389,
+        "near_fullscale": 0,
+        "over_1": 0,
+        "low_amplitude_fraction_0_005": 0.18920294943820223,
+        "sha256": "cf47c8f52d01cc5f4d827c5833ca8dfabe282c1892bbbc888c35a3b6708d8826",
+        "finite_non_silent": true
+      },
+      "independent_asr": {
+        "model": "Systran/faster-whisper-tiny",
+        "device": "CPU int8",
+        "language": "hi",
+        "source_wav_sha256": "cf47c8f52d01cc5f4d827c5833ca8dfabe282c1892bbbc888c35a3b6708d8826",
+        "asr_text": "High asa me bilkulti khe bhas diandukna khi amestation par ataganta pehri bhochna hai me sube che bhaji kharsinika jonga",
+        "segments": [
+          {
+            "start": 0,
+            "end": 4.6000000000000005,
+            "text": "High asa me bilkulti khe bhas diandukna khi amestation par ataganta pehri bhochna hai"
+          },
+          {
+            "start": 4.6000000000000005,
+            "end": 6.8,
+            "text": "me sube che bhaji kharsinika jonga"
+          }
+        ]
+      },
+      "original_wav_path": "evidence/retests/chatterbox-v3-corrective/native/chatterbox-v3-hi-controlled-turn02.wav",
+      "mp3_listening_path": "audio/retests/chatterbox-v3-corrective/chatterbox-v3-hi-controlled-turn02.mp3",
+      "mp3_listening_sha256": "fe151e37f70b6ba291fb9dcab03766adfb5a29427d21bd483a3d00e09a100c4b",
+      "mp3_listening_gain_db": 0,
+      "asr_quality_caveat": "Tiny multilingual ASR returned non-Devanagari output despite language='hi'; recognition reliability insufficient for WER against Hindi script."
+    }
+  ],
+  "notes": [
+    "Official native watermark detector returned 1.0 on every untouched FLOAT WAV. MP3 listening copies are not the basis of watermark validation; the Hindi default listening copy has -1 dB gain to avoid playback clipping (native float preserved).",
+    "Tiny multilingual Hindi ASR forced language hi but produced poor transcript; no human Hindi voice correctness or MOS asserted.",
+    "No external reference; official default conds.pt and actual t3_model=v3 verified."
+  ]
+}
