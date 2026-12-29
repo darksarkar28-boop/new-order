@@ -20,6 +20,8 @@ The available Kaggle accelerator menu shows T4 ×2, TPU v5e-8, and None. T4 ×2 
 
 **Latest checkpoint (29 Dec, 16:49 IST):** the replacement interactive GPU session restored all 36 verified images and logged another Base T14 completion with the same SHA-256 as the prior attempt. T14/T15 have appeared in notebook logs but their PNG files have not been independently recovered. The working directory remains inaccessible during reconnects. The verified count stays at 36/101 (36/58 T4-compatible cases). No additional completed image is claimed.
 
+**17:18 IST:** Kaggle shows the replacement interactive runtime is off, with no recoverable files shown in the working directory. The 36 verified GitHub PNGs remain intact. The remaining 22 Base cases are paused pending a decision on restarting interactively or using the same notebook's free background execution. No GPU is currently running.
+
 Final evidence will list actual prompt/source input, output file, measured wall time, SHA-256 and error per case. Original guarded Seoul outputs require visual review before any publication; raw street samples are not shared.
 
 
