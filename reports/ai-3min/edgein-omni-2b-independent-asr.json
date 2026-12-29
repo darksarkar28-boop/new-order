@@ -1,0 +1,323 @@
+{
+  "recognizer": "faster-whisper tiny.en, CPU int8, beam 5 English, no VAD or previous-text conditioning; verified exact native WAV bytes. Diagnostic only, not human MOS.",
+  "rows": [
+    {
+      "model": "EdgeIn-Omni-2B FP16",
+      "section": "01",
+      "wav_sha256": "d2166efefd70eea2c8d5154a2bce3eafaf6cbccc019a8594ef0d9bfcf654f9ae",
+      "emitted_text": "Artificial intelligence is simply a computer system that can learn and make decisions without being explicitly programmed for every task. A simple example is how your phone's voice assistant understands your commands and responds to your questions. Would you like to know how this technology works behind the scenes?",
+      "independent_asr": "Artificial intelligence is simply a computer system that can learn and make decisions without being explicitly programmed for every task. A simple example is how your phone's voice assistant understands your commands and responds to your questions. Would you like to know how this technology works behind the scenes?",
+      "segments": [
+        {
+          "start": 0,
+          "end": 4.88,
+          "text": " Artificial intelligence is simply a computer system that can learn and make decisions"
+        },
+        {
+          "start": 4.88,
+          "end": 8.16,
+          "text": " without being explicitly programmed for every task."
+        },
+        {
+          "start": 8.16,
+          "end": 12.4,
+          "text": " A simple example is how your phone's voice assistant understands your commands"
+        },
+        {
+          "start": 12.4,
+          "end": 13.92,
+          "text": " and responds to your questions."
+        },
+        {
+          "start": 14.72,
+          "end": 18.56,
+          "text": " Would you like to know how this technology works behind the scenes?"
+        }
+      ],
+      "word_edits_vs_emitted_text": 0,
+      "emitted_words": 49,
+      "word_edit_ratio": 0
+    },
+    {
+      "model": "EdgeIn-Omni-2B FP16",
+      "section": "02",
+      "wav_sha256": "002804d3b5d4b88cf8fa0ec3bdfe333f5920022122831018bd46d05ab3a4ead8",
+      "emitted_text": "Machine learning learns by finding patterns in data, like how a spam filter learns to spot fake emails by looking at thousands of examples. Generative AI takes that learned knowledge and creates new content, such as writing a story or drawing a picture based on your description. Imagine a friend who can instantly write a perfect essay or draw a beautiful landscape just by describing what you want to see.",
+      "independent_asr": "Machine learning learns by finding patterns in data, like how a spam filter learns to spot fake emails by looking at thousands of examples. Generative AI takes that learn knowledge and creates new content, such as writing a story or drawing a picture based on your description. Imagine a friend who can instantly write a perfect essay or draw a beautiful landscape just by by describing what you want to see.",
+      "segments": [
+        {
+          "start": 0,
+          "end": 3.2800000000000002,
+          "text": " Machine learning learns by finding patterns in data,"
+        },
+        {
+          "start": 3.2800000000000002,
+          "end": 7.92,
+          "text": " like how a spam filter learns to spot fake emails by looking at thousands of examples."
+        },
+        {
+          "start": 8.64,
+          "end": 12.48,
+          "text": " Generative AI takes that learn knowledge and creates new content,"
+        },
+        {
+          "start": 12.48,
+          "end": 15.84,
+          "text": " such as writing a story or drawing a picture based on your description."
+        },
+        {
+          "start": 16.48,
+          "end": 21.12,
+          "text": " Imagine a friend who can instantly write a perfect essay or draw a beautiful landscape just by"
+        },
+        {
+          "start": 21.12,
+          "end": 22.720000000000002,
+          "text": " by describing what you want to see."
+        }
+      ],
+      "word_edits_vs_emitted_text": 2,
+      "emitted_words": 70,
+      "word_edit_ratio": 0.02857142857142857
+    },
+    {
+      "model": "EdgeIn-Omni-2B FP16",
+      "section": "03",
+      "wav_sha256": "a0be34fd5ae8ed1ea09edf1604c29959986f1012c5ad05c12af3940fbda5a385",
+      "emitted_text": "AI helps students by personalizing lessons so they learn at their own pace, while doctors use it to spot diseases early in patients. In daily work, it automates repetitive tasks like data entry, letting humans focus on creative problem-solving. For example, a teacher might use an AI tool to instantly grade a student's homework and suggest specific study tips based on their mistakes.",
+      "independent_asr": "AI helps students by personalizing lessons so they learn at their own pace, while doctors use it to spot diseases early in patients. In daily work, it automates repetitive tasks like data entry, letting humans focus on creative problem-solving. For example, a teacher might use an AI tool to instantly grade a student's homework and suggest the specific study tips based on their mistakes.",
+      "segments": [
+        {
+          "start": 0,
+          "end": 4.88,
+          "text": " AI helps students by personalizing lessons so they learn at their own pace,"
+        },
+        {
+          "start": 4.88,
+          "end": 8.48,
+          "text": " while doctors use it to spot diseases early in patients."
+        },
+        {
+          "start": 8.48,
+          "end": 12.96,
+          "text": " In daily work, it automates repetitive tasks like data entry,"
+        },
+        {
+          "start": 12.96,
+          "end": 16.4,
+          "text": " letting humans focus on creative problem-solving."
+        },
+        {
+          "start": 16.4,
+          "end": 21.36,
+          "text": " For example, a teacher might use an AI tool to instantly grade a student's homework"
+        },
+        {
+          "start": 21.36,
+          "end": 25.28,
+          "text": " and suggest the specific study tips based on their mistakes."
+        }
+      ],
+      "word_edits_vs_emitted_text": 1,
+      "emitted_words": 64,
+      "word_edit_ratio": 0.015625
+    },
+    {
+      "model": "EdgeIn-Omni-2B FP16",
+      "section": "04",
+      "wav_sha256": "cd80f123773a417eadeb9fa2497ab42b198df3a3d8c3b66c33a9dfa0743ff4fe",
+      "emitted_text": "AI can make mistakes because it relies on the data it was trained on, which might contain errors or outdated information. If the training data has bias, the AI will likely learn and repeat those unfair patterns. Therefore, it is crucial for people to always double-check important information before trusting it completely.",
+      "independent_asr": "AI can make mistakes because it relies on the data it was trained on, which might contain errors or outdated information. If the training data has bias, the AI will likely learn and repeat those unfair patterns. Therefore, it is crucial for people to always double-check important information before trusting it completely.",
+      "segments": [
+        {
+          "start": 0,
+          "end": 3.92,
+          "text": " AI can make mistakes because it relies on the data it was trained on,"
+        },
+        {
+          "start": 3.92,
+          "end": 6.5600000000000005,
+          "text": " which might contain errors or outdated information."
+        },
+        {
+          "start": 7.44,
+          "end": 12.4,
+          "text": " If the training data has bias, the AI will likely learn and repeat those unfair patterns."
+        },
+        {
+          "start": 13.040000000000001,
+          "end": 18.72,
+          "text": " Therefore, it is crucial for people to always double-check important information before trusting it completely."
+        }
+      ],
+      "word_edits_vs_emitted_text": 0,
+      "emitted_words": 53,
+      "word_edit_ratio": 0
+    },
+    {
+      "model": "EdgeIn-Omni-2B FP16",
+      "section": "05",
+      "wav_sha256": "baf5867e9b5433c45c5c403d805cd45e5b77961dcb52c0ceaef03b56771d243f",
+      "emitted_text": "Responsible AI means protecting your personal data and ensuring algorithms treat everyone fairly without bias. A practical tip is to always ask how an AI tool was trained and what data it used before relying on its results. This helps you stay in control and make sure the technology serves you well.",
+      "independent_asr": "Responsible AI means protecting your personal data and ensuring algorithms treat everyone fairly without bias. A practical tip is to always ask how an AI tool was trained and what data it used before relying on its results. This helps you stay in control and make sure the technology serves you well.",
+      "segments": [
+        {
+          "start": 0,
+          "end": 5.5600000000000005,
+          "text": " Responsible AI means protecting your personal data and ensuring algorithms treat everyone"
+        },
+        {
+          "start": 5.5600000000000005,
+          "end": 7.44,
+          "text": " fairly without bias."
+        },
+        {
+          "start": 7.44,
+          "end": 12.64,
+          "text": " A practical tip is to always ask how an AI tool was trained and what data it used before"
+        },
+        {
+          "start": 12.64,
+          "end": 14.88,
+          "text": " relying on its results."
+        },
+        {
+          "start": 14.88,
+          "end": 18.6,
+          "text": " This helps you stay in control and make sure the technology serves you well."
+        }
+      ],
+      "word_edits_vs_emitted_text": 0,
+      "emitted_words": 52,
+      "word_edit_ratio": 0
+    },
+    {
+      "model": "EdgeIn-Omni-2B FP16",
+      "section": "06",
+      "wav_sha256": "9d572406a37c2683f493ff5241d82c67b9e660a59d2b778aa69195649968877d",
+      "emitted_text": "AI will likely automate routine tasks, freeing up humans to focus on creative and strategic work. While this changes how we learn and do jobs, it also opens up new opportunities for everyone to grow and adapt. The key is to use these tools thoughtfully, learning how to work alongside them rather than replacing us.",
+      "independent_asr": "AI will likely automate routine tasks, freeing up humans to focus on creative and strategic work. While this changes how we learn and do jobs, it also opens up new opportunities for everyone to grow and adapt. The key is to use these tools thoughtfully, learning how to work alongside them rather than replacing us.",
+      "segments": [
+        {
+          "start": 0,
+          "end": 5.92,
+          "text": " AI will likely automate routine tasks, freeing up humans to focus on creative and strategic work."
+        },
+        {
+          "start": 6.5600000000000005,
+          "end": 11.6,
+          "text": " While this changes how we learn and do jobs, it also opens up new opportunities for everyone to"
+        },
+        {
+          "start": 11.6,
+          "end": 16.88,
+          "text": " grow and adapt. The key is to use these tools thoughtfully, learning how to work alongside them"
+        },
+        {
+          "start": 16.88,
+          "end": 18.88,
+          "text": " rather than replacing us."
+        }
+      ],
+      "word_edits_vs_emitted_text": 0,
+      "emitted_words": 55,
+      "word_edit_ratio": 0
+    },
+    {
+      "model": "EdgeIn-Omni-2B FP16",
+      "section": "07",
+      "wav_sha256": "9418673dd5b5c500da4e5fdec2e65df17dd196907b4cbea066ed4cac70602321",
+      "emitted_text": "AI excels at processing vast amounts of data quickly, while human creativity brings unique emotional depth and innovative ideas to the table. A great example is a designer using AI to generate initial sketches, then adding personal touches and finalizing the artwork with human judgment. This partnership allows both sides to leverage their strengths for better results.",
+      "independent_asr": "AI excels at processing vast amounts of data quickly, while human creativity brings unique emotional depth and innovative ideas to the table. A great example is a designer using AI to generate initial sketches, then adding personal touches and finalizing the artwork with human judgment. This partnership allows both sides to leverage their strengths for better results.",
+      "segments": [
+        {
+          "start": 0,
+          "end": 3.7600000000000002,
+          "text": " AI excels at processing vast amounts of data quickly,"
+        },
+        {
+          "start": 3.7600000000000002,
+          "end": 9.040000000000001,
+          "text": " while human creativity brings unique emotional depth and innovative ideas to the table."
+        },
+        {
+          "start": 9.040000000000001,
+          "end": 13.36,
+          "text": " A great example is a designer using AI to generate initial sketches,"
+        },
+        {
+          "start": 13.36,
+          "end": 17.28,
+          "text": " then adding personal touches and finalizing the artwork with human judgment."
+        },
+        {
+          "start": 18,
+          "end": 22.8,
+          "text": " This partnership allows both sides to leverage their strengths for better results."
+        }
+      ],
+      "word_edits_vs_emitted_text": 0,
+      "emitted_words": 57,
+      "word_edit_ratio": 0
+    },
+    {
+      "model": "EdgeIn-Omni-2B FP16",
+      "section": "08",
+      "wav_sha256": "4d36cab9daa69594d4d57cdc7a08f6c870c51287a85105dc766e3d0d64ea0a6f",
+      "emitted_text": "AI helps conserve resources by analyzing energy usage patterns to optimize how we power our homes and businesses. It also understands climate patterns by processing massive amounts of weather data to predict storms and help farmers plan better. This technology ensures we use nature's gifts wisely while adapting to changing conditions.",
+      "independent_asr": "AI helps conserve resources by analyzing energy usage patterns to optimize how we power our homes and businesses. It also understands climate patterns by processing massive amounts of weather data to predict storms and help farmers plan better. This technology ensures we use nature's gifts wisely while adapting to changing conditions.",
+      "segments": [
+        {
+          "start": 0,
+          "end": 6,
+          "text": " AI helps conserve resources by analyzing energy usage patterns to optimize how we power our"
+        },
+        {
+          "start": 6,
+          "end": 11.52,
+          "text": " homes and businesses. It also understands climate patterns by processing massive amounts of"
+        },
+        {
+          "start": 11.52,
+          "end": 16.8,
+          "text": " weather data to predict storms and help farmers plan better. This technology ensures we use"
+        },
+        {
+          "start": 16.8,
+          "end": 23.8,
+          "text": " nature's gifts wisely while adapting to changing conditions."
+        }
+      ],
+      "word_edits_vs_emitted_text": 0,
+      "emitted_words": 51,
+      "word_edit_ratio": 0
+    },
+    {
+      "model": "EdgeIn-Omni-2B FP16",
+      "section": "09",
+      "wav_sha256": "6a644ffc242f2b7df0292ccded9c002785397a9f79bf076a807993b9816c2f68",
+      "emitted_text": "An AI chatbot converses with you in real time, while a search engine simply lists results based on your query. To verify an answer, always check the source and look for citations or links to original data before trusting it.",
+      "independent_asr": "An AI chatbot converses with you in real-time, while a search engine simply lists results based on your query. To verify an answer, always check the source and look for citations or links to original data before trusting it.",
+      "segments": [
+        {
+          "start": 0,
+          "end": 3.8000000000000003,
+          "text": " An AI chatbot converses with you in real-time,"
+        },
+        {
+          "start": 3.8000000000000003,
+          "end": 8.2,
+          "text": " while a search engine simply lists results based on your query."
+        },
+        {
+          "start": 8.2,
+          "end": 15.6,
+          "text": " To verify an answer, always check the source and look for citations or links to original data before trusting it."
+        }
+      ],
+      "word_edits_vs_emitted_text": 0,
+      "emitted_words": 40,
+      "word_edit_ratio": 0
+    }
+  ]
+}
