@@ -105,3 +105,8 @@ LIVoice-Simul-4B is a *translation* model covering English, Chinese, Japanese an
 
 ## 6. Reproducibility and limitations
 The notebooks were run in interactive Kaggle mode, never batch. The music CUDA runtime uses pinned checksums. The original Haru notebook URL/checksum mismatch (v1.0 release path with v1.1 expected digest) was repaired in the separate `Haru_Kaggle_reference_fix.py`; the final extension produced genuine 124.8 s native audio, no padding. Only clips, curated reports and code are published; raw archive backups are retained separately. No audio from protected songs, HF tokens, model weights, or personal account recordings.
+
+
+## 7. Independent quality audit update — 29 December 2026
+
+[Results and detailed methodology](quality-audit/README.md). All requested automated music quality audits completed, 16/16 Whisper mix/vocal, 17/17 AudioBox (including Haru), 16/16 SongEval, 7/7 Indic MMS; Haru 25 turns and final WAV independently transcribed (2.24% WER vs native text). ACE-Step XL is matched Indian-language predicted aesthetic winner; Turbo remains fastest. Human ABX/preference ratings have not been collected. The prior quality/ASR pending sections are historical and superseded by this update; the matched environmental Haru run and other blocked speech/translation tracks remain separate.

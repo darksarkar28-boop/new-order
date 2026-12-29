@@ -1,0 +1,826 @@
+{
+  "transcript": " Sure. Let me help you. What are you looking for today? Do you like books about animals, historical stories, or maybe something funny? That's a great choice. Short thommels are quick reads, perfect for beginners. Then a paperback book is perfect. You can pick it up anywhere. Shores. First, you should feel drawn to the description and cover. If it looks interesting, that's a good sign. That's a smart suggestion. Stories with shared characters are always fun. Perfect. Then look for a book with a happy ending that's great for sharing your thoughts it helps you reflect don't worry you can start small and build confidence just talk about what you liked and what surprised you everyone shares favorite parts favorite quotes and funny moments sometimes but you can always start a new one. Start small. Read one page every night. Make it consistent. That builds a routine over time. Boths are fine. Notes help you remember details, but don't stress about making them perfect. Try your library's catalog. You might find an unexpected favorite there. Yes, donating books helps reduce waste, and it gives new readers a chance to read those you love. Take care of them gently. They are soft pages. Treat them with kindness. A small book is always appreciated. Both can be helpful. A bookmark helps you remember the author and the story, and a notebook helps you keep notes about your favorite parts. I would put a comfortable chair, something cozy to sit with your favorite tea or coffee, even a blanket. Choose a short mystery that feels quick and engaging. The ending should seem to be curious. Yes, that works well. You both get to share the story with each other. What were your favorite parts? What surprised you? Don't overthink it. Your memory is just as important as your notes. Try a mix. A short story can give you a different style and tone. A longer novel can give you more depth. Check the copyright and the publisher. You want to make sure you are supporting a legal and reliable title.",
+  "detected_language": null,
+  "forced_language": "en",
+  "seconds": 39.65055944299996,
+  "segments": [
+    {
+      "timestamp": [
+        0.0,
+        4.34
+      ],
+      "text": " Sure. Let me help you. What are you looking for today? Do you like books about animals,"
+    },
+    {
+      "timestamp": [
+        65.86,
+        66.22
+      ],
+      "text": " historical stories, or maybe something funny? That's a great choice. Short thommels are quick reads, perfect for beginners. Then a paperback book is perfect. You can pick it up anywhere. Shores. First, you should feel drawn to the description and cover. If it looks interesting, that's a good sign. That's a smart suggestion. Stories with shared characters are always fun. Perfect. Then look for a book with a happy ending that's great for sharing your thoughts it helps you reflect don't worry you can start small and build confidence just talk about what you liked and what surprised you everyone shares favorite parts favorite quotes and funny moments sometimes but you can always start a new one. Start small. Read one page every night. Make it consistent. That builds a routine over time. Boths are fine. Notes help you remember details, but don't stress about making them perfect. Try your library's catalog. You might find an unexpected favorite there. Yes, donating books helps reduce waste, and it gives new readers a chance to read those you love."
+    },
+    {
+      "timestamp": [
+        67.32,
+        67.78
+      ],
+      "text": " Take care of them gently."
+    },
+    {
+      "timestamp": [
+        68.96,
+        69.44
+      ],
+      "text": " They are soft pages."
+    },
+    {
+      "timestamp": [
+        70.34,
+        70.74
+      ],
+      "text": " Treat them with kindness."
+    },
+    {
+      "timestamp": [
+        72.66,
+        73.1
+      ],
+      "text": " A small book is always appreciated."
+    },
+    {
+      "timestamp": [
+        73.98,
+        74.42
+      ],
+      "text": " Both can be helpful."
+    },
+    {
+      "timestamp": [
+        77.06,
+        77.44
+      ],
+      "text": " A bookmark helps you remember the author and the story,"
+    },
+    {
+      "timestamp": [
+        80.22,
+        84.72
+      ],
+      "text": " and a notebook helps you keep notes about your favorite parts. I would put a comfortable chair, something cozy to sit with your favorite tea or coffee,"
+    },
+    {
+      "timestamp": [
+        85.1,
+        85.76
+      ],
+      "text": " even a blanket."
+    },
+    {
+      "timestamp": [
+        86.24,
+        88.62
+      ],
+      "text": " Choose a short mystery that feels quick and engaging."
+    },
+    {
+      "timestamp": [
+        89.2,
+        88.62
+      ],
+      "text": ""
+    },
+    {
+      "timestamp": [
+        85.1,
+        119.76
+      ],
+      "text": " The ending should seem to be curious. Yes, that works well. You both get to share the story with each other. What were your favorite parts? What surprised you? Don't overthink it. Your memory is just as important as your notes. Try a mix. A short story can give you a different style and tone. A longer novel can give you more depth. Check the copyright and the publisher. You want to make sure you are supporting a legal and reliable title."
+    }
+  ],
+  "backend": "official PyTorch Whisper large-v3 FP16 CUDA",
+  "reference_normalized": "sure let me help you what are you looking for today do you like books about animals historical stories or maybe something funny that s a great choice short novels are quick reads perfect for beginners then a paperback book is perfect you can pick it up anywhere sure first you should feel drawn to the description and cover if it looks interesting that s a good sign that s a smart suggestion stories with shared characters are always fun perfect then look for a book with a happy ending that s great for sharing your thoughts it helps you reflect don t worry you can start small and build confidence just talk about what you liked and what surprised you everyone shares favorite parts favorite quotes and funny moments sometimes but you can always start a new one start small read one page every night make it consistent that builds a routine over time both are fine notes help you remember details but don t stress about making them perfect try your library s catalog you might find an unexpected favorite there yes donating books helps reduce waste and it gives new readers a chance to read those you love take care of them gently they are soft pages treat them with kindness a small book is always appreciated both can be helpful a book mark helps you remember the author and the story and a notebook helps you keep notes about your favorite parts i would put a comfortable chair something cozy to sit with your favorite tea or coffee even a blanket choose a short mystery that feels quick and engaging the ending should still leave you curious yes that works well you both get to share the story with each other what were your favorite parts what surprised you don t overthink it your memory is just as important as your notes try a mix a short story can give you a different style and tone a longer novel can give you more depth check the copyright and the publisher you want to make sure you are supporting a legal and reliable title",
+  "hypothesis_normalized": "sure let me help you what are you looking for today do you like books about animals historical stories or maybe something funny that s a great choice short thommels are quick reads perfect for beginners then a paperback book is perfect you can pick it up anywhere shores first you should feel drawn to the description and cover if it looks interesting that s a good sign that s a smart suggestion stories with shared characters are always fun perfect then look for a book with a happy ending that s great for sharing your thoughts it helps you reflect don t worry you can start small and build confidence just talk about what you liked and what surprised you everyone shares favorite parts favorite quotes and funny moments sometimes but you can always start a new one start small read one page every night make it consistent that builds a routine over time boths are fine notes help you remember details but don t stress about making them perfect try your library s catalog you might find an unexpected favorite there yes donating books helps reduce waste and it gives new readers a chance to read those you love take care of them gently they are soft pages treat them with kindness a small book is always appreciated both can be helpful a bookmark helps you remember the author and the story and a notebook helps you keep notes about your favorite parts i would put a comfortable chair something cozy to sit with your favorite tea or coffee even a blanket choose a short mystery that feels quick and engaging the ending should seem to be curious yes that works well you both get to share the story with each other what were your favorite parts what surprised you don t overthink it your memory is just as important as your notes try a mix a short story can give you a different style and tone a longer novel can give you more depth check the copyright and the publisher you want to make sure you are supporting a legal and reliable title",
+  "reference_chars": 1584,
+  "recognized_chars": 1584,
+  "cer_full": 0.011994949494949494,
+  "wer_full": 0.022408963585434174,
+  "prefix_cer_length_matched": 0.011994949494949494,
+  "recognized_char_ratio": 1.0,
+  "trigram_repeat_ratio": 0.014124293785310734,
+  "turns": [
+    {
+      "transcript": " Sure, let me help you. What are you looking for today?",
+      "detected_language": null,
+      "forced_language": "en",
+      "seconds": 6.481962076000002,
+      "segments": [
+        {
+          "timestamp": [
+            0.16,
+            2.72
+          ],
+          "text": " Sure, let me help you. What are you looking for today?"
+        }
+      ],
+      "backend": "official PyTorch Whisper large-v3 FP16 CUDA",
+      "turn": 1,
+      "native_text": "Sure, let me help you.  What are you looking for today?",
+      "reference_normalized": "sure let me help you what are you looking for today",
+      "hypothesis_normalized": "sure let me help you what are you looking for today",
+      "reference_chars": 41,
+      "recognized_chars": 41,
+      "cer_full": 0.0,
+      "wer_full": 0.0,
+      "prefix_cer_length_matched": 0.0,
+      "recognized_char_ratio": 1.0
+    },
+    {
+      "transcript": " Do you like books about animals, historical stories, or maybe something funny?",
+      "detected_language": null,
+      "forced_language": "en",
+      "seconds": 1.1403207379999571,
+      "segments": [
+        {
+          "timestamp": [
+            0.0,
+            3.92
+          ],
+          "text": " Do you like books about animals, historical stories, or maybe something funny?"
+        }
+      ],
+      "backend": "official PyTorch Whisper large-v3 FP16 CUDA",
+      "turn": 2,
+      "native_text": "Do you like books about animals, historical stories, or maybe something funny?",
+      "reference_normalized": "do you like books about animals historical stories or maybe something funny",
+      "hypothesis_normalized": "do you like books about animals historical stories or maybe something funny",
+      "reference_chars": 64,
+      "recognized_chars": 64,
+      "cer_full": 0.0,
+      "wer_full": 0.0,
+      "prefix_cer_length_matched": 0.0,
+      "recognized_char_ratio": 1.0
+    },
+    {
+      "transcript": " That's a great choice. Short thommels are quick reads, perfect for beginners.",
+      "detected_language": null,
+      "forced_language": "en",
+      "seconds": 1.3253754890000096,
+      "segments": [
+        {
+          "timestamp": [
+            0.0,
+            4.8
+          ],
+          "text": " That's a great choice. Short thommels are quick reads, perfect for beginners."
+        }
+      ],
+      "backend": "official PyTorch Whisper large-v3 FP16 CUDA",
+      "turn": 3,
+      "native_text": "That's a great choice.  Short novels are quick reads, perfect for beginners.",
+      "reference_normalized": "that s a great choice short novels are quick reads perfect for beginners",
+      "hypothesis_normalized": "that s a great choice short thommels are quick reads perfect for beginners",
+      "reference_chars": 60,
+      "recognized_chars": 62,
+      "cer_full": 0.06666666666666667,
+      "wer_full": 0.07692307692307693,
+      "prefix_cer_length_matched": 0.06666666666666667,
+      "recognized_char_ratio": 1.0333333333333334
+    },
+    {
+      "transcript": " Then a paper pack book is perfect. You can pick it up anywhere.",
+      "detected_language": null,
+      "forced_language": "en",
+      "seconds": 1.2570387349999805,
+      "segments": [
+        {
+          "timestamp": [
+            0.0,
+            3.24
+          ],
+          "text": " Then a paper pack book is perfect. You can pick it up anywhere."
+        }
+      ],
+      "backend": "official PyTorch Whisper large-v3 FP16 CUDA",
+      "turn": 4,
+      "native_text": "Then a paperback book is perfect.  You can pick it up anywhere.",
+      "reference_normalized": "then a paperback book is perfect you can pick it up anywhere",
+      "hypothesis_normalized": "then a paper pack book is perfect you can pick it up anywhere",
+      "reference_chars": 49,
+      "recognized_chars": 49,
+      "cer_full": 0.02040816326530612,
+      "wer_full": 0.16666666666666666,
+      "prefix_cer_length_matched": 0.02040816326530612,
+      "recognized_char_ratio": 1.0
+    },
+    {
+      "transcript": " Shores, first you should feel drawn to the description and cover. If it looks interesting, that's a good sign.",
+      "detected_language": null,
+      "forced_language": "en",
+      "seconds": 1.7981238190000113,
+      "segments": [
+        {
+          "timestamp": [
+            0.0,
+            3.46
+          ],
+          "text": " Shores, first you should feel drawn to the description and cover."
+        },
+        {
+          "timestamp": [
+            4.04,
+            6.6
+          ],
+          "text": " If it looks interesting, that's a good sign."
+        }
+      ],
+      "backend": "official PyTorch Whisper large-v3 FP16 CUDA",
+      "turn": 5,
+      "native_text": "Sure, first you should feel drawn to the description and cover.  If it looks interesting,  that's a good sign.",
+      "reference_normalized": "sure first you should feel drawn to the description and cover if it looks interesting that s a good sign",
+      "hypothesis_normalized": "shores first you should feel drawn to the description and cover if it looks interesting that s a good sign",
+      "reference_chars": 85,
+      "recognized_chars": 87,
+      "cer_full": 0.03529411764705882,
+      "wer_full": 0.05,
+      "prefix_cer_length_matched": 0.03529411764705882,
+      "recognized_char_ratio": 1.0235294117647058
+    },
+    {
+      "transcript": " That's a smart suggestion. Stories with shared characters are always fun.",
+      "detected_language": null,
+      "forced_language": "en",
+      "seconds": 1.1009810189999598,
+      "segments": [
+        {
+          "timestamp": [
+            0.0,
+            4.48
+          ],
+          "text": " That's a smart suggestion. Stories with shared characters are always fun."
+        }
+      ],
+      "backend": "official PyTorch Whisper large-v3 FP16 CUDA",
+      "turn": 6,
+      "native_text": "That's a smart suggestion.  Stories with shared characters are always fun.",
+      "reference_normalized": "that s a smart suggestion stories with shared characters are always fun",
+      "hypothesis_normalized": "that s a smart suggestion stories with shared characters are always fun",
+      "reference_chars": 60,
+      "recognized_chars": 60,
+      "cer_full": 0.0,
+      "wer_full": 0.0,
+      "prefix_cer_length_matched": 0.0,
+      "recognized_char_ratio": 1.0
+    },
+    {
+      "transcript": " Perfect. Then look for a book with a happy ending.",
+      "detected_language": null,
+      "forced_language": "en",
+      "seconds": 1.005080888000009,
+      "segments": [
+        {
+          "timestamp": [
+            0.0,
+            2.5
+          ],
+          "text": " Perfect. Then look for a book with a happy ending."
+        }
+      ],
+      "backend": "official PyTorch Whisper large-v3 FP16 CUDA",
+      "turn": 7,
+      "native_text": "Perfect, then look for a book with a happy ending.",
+      "reference_normalized": "perfect then look for a book with a happy ending",
+      "hypothesis_normalized": "perfect then look for a book with a happy ending",
+      "reference_chars": 39,
+      "recognized_chars": 39,
+      "cer_full": 0.0,
+      "wer_full": 0.0,
+      "prefix_cer_length_matched": 0.0,
+      "recognized_char_ratio": 1.0
+    },
+    {
+      "transcript": " That's great for sharing your thoughts. It helps you reflect.",
+      "detected_language": null,
+      "forced_language": "en",
+      "seconds": 1.1616352390000202,
+      "segments": [
+        {
+          "timestamp": [
+            0.0,
+            3.4
+          ],
+          "text": " That's great for sharing your thoughts. It helps you reflect."
+        }
+      ],
+      "backend": "official PyTorch Whisper large-v3 FP16 CUDA",
+      "turn": 8,
+      "native_text": "That's great for sharing your thoughts.  It helps you reflect.",
+      "reference_normalized": "that s great for sharing your thoughts it helps you reflect",
+      "hypothesis_normalized": "that s great for sharing your thoughts it helps you reflect",
+      "reference_chars": 49,
+      "recognized_chars": 49,
+      "cer_full": 0.0,
+      "wer_full": 0.0,
+      "prefix_cer_length_matched": 0.0,
+      "recognized_char_ratio": 1.0
+    },
+    {
+      "transcript": " Don't worry, you can start small and build confidence. Just talk about what you liked and what surprised you.",
+      "detected_language": null,
+      "forced_language": "en",
+      "seconds": 1.6624341179999647,
+      "segments": [
+        {
+          "timestamp": [
+            0.0,
+            2.94
+          ],
+          "text": " Don't worry, you can start small and build confidence."
+        },
+        {
+          "timestamp": [
+            3.48,
+            6.16
+          ],
+          "text": " Just talk about what you liked and what surprised you."
+        }
+      ],
+      "backend": "official PyTorch Whisper large-v3 FP16 CUDA",
+      "turn": 9,
+      "native_text": "Don't worry, you can start small and build confidence.  Just  talk about what you liked and what surprised you.",
+      "reference_normalized": "don t worry you can start small and build confidence just talk about what you liked and what surprised you",
+      "hypothesis_normalized": "don t worry you can start small and build confidence just talk about what you liked and what surprised you",
+      "reference_chars": 87,
+      "recognized_chars": 87,
+      "cer_full": 0.0,
+      "wer_full": 0.0,
+      "prefix_cer_length_matched": 0.0,
+      "recognized_char_ratio": 1.0
+    },
+    {
+      "transcript": " Everyone shares favorite parts, favorite quotes, and funny moments.",
+      "detected_language": null,
+      "forced_language": "en",
+      "seconds": 1.0140827029999855,
+      "segments": [
+        {
+          "timestamp": [
+            0.0,
+            4.04
+          ],
+          "text": " Everyone shares favorite parts, favorite quotes, and funny moments."
+        }
+      ],
+      "backend": "official PyTorch Whisper large-v3 FP16 CUDA",
+      "turn": 10,
+      "native_text": "Everyone shares favorite parts,  favorite quotes, and funny moments.",
+      "reference_normalized": "everyone shares favorite parts favorite quotes and funny moments",
+      "hypothesis_normalized": "everyone shares favorite parts favorite quotes and funny moments",
+      "reference_chars": 56,
+      "recognized_chars": 56,
+      "cer_full": 0.0,
+      "wer_full": 0.0,
+      "prefix_cer_length_matched": 0.0,
+      "recognized_char_ratio": 1.0
+    },
+    {
+      "transcript": " Sometimes, but you can always start a new one.",
+      "detected_language": null,
+      "forced_language": "en",
+      "seconds": 1.059067802999948,
+      "segments": [
+        {
+          "timestamp": [
+            0.0,
+            2.72
+          ],
+          "text": " Sometimes, but you can always start a new one."
+        }
+      ],
+      "backend": "official PyTorch Whisper large-v3 FP16 CUDA",
+      "turn": 11,
+      "native_text": "Sometimes, but you can always start a new one.",
+      "reference_normalized": "sometimes but you can always start a new one",
+      "hypothesis_normalized": "sometimes but you can always start a new one",
+      "reference_chars": 36,
+      "recognized_chars": 36,
+      "cer_full": 0.0,
+      "wer_full": 0.0,
+      "prefix_cer_length_matched": 0.0,
+      "recognized_char_ratio": 1.0
+    },
+    {
+      "transcript": " Start small. Read one page every night. Make it consistent. That builds a routine over time.",
+      "detected_language": null,
+      "forced_language": "en",
+      "seconds": 1.4593446069999914,
+      "segments": [
+        {
+          "timestamp": [
+            0.0,
+            6.4
+          ],
+          "text": " Start small. Read one page every night. Make it consistent. That builds a routine over time."
+        }
+      ],
+      "backend": "official PyTorch Whisper large-v3 FP16 CUDA",
+      "turn": 12,
+      "native_text": "Start small.  Read one page every night.  Make it consistent.  That builds a routine over time.",
+      "reference_normalized": "start small read one page every night make it consistent that builds a routine over time",
+      "hypothesis_normalized": "start small read one page every night make it consistent that builds a routine over time",
+      "reference_chars": 73,
+      "recognized_chars": 73,
+      "cer_full": 0.0,
+      "wer_full": 0.0,
+      "prefix_cer_length_matched": 0.0,
+      "recognized_char_ratio": 1.0
+    },
+    {
+      "transcript": " Both are fine. Notes help you remember details, but don't stress about making them perfect.",
+      "detected_language": null,
+      "forced_language": "en",
+      "seconds": 1.402034523999987,
+      "segments": [
+        {
+          "timestamp": [
+            0.0,
+            5.44
+          ],
+          "text": " Both are fine. Notes help you remember details, but don't stress about making them perfect."
+        }
+      ],
+      "backend": "official PyTorch Whisper large-v3 FP16 CUDA",
+      "turn": 13,
+      "native_text": "Both are fine.  Notes help you remember details,  but don't stress about making them perfect.",
+      "reference_normalized": "both are fine notes help you remember details but don t stress about making them perfect",
+      "hypothesis_normalized": "both are fine notes help you remember details but don t stress about making them perfect",
+      "reference_chars": 73,
+      "recognized_chars": 73,
+      "cer_full": 0.0,
+      "wer_full": 0.0,
+      "prefix_cer_length_matched": 0.0,
+      "recognized_char_ratio": 1.0
+    },
+    {
+      "transcript": " Try your library's catalog. You might find an unexpected favorite there.",
+      "detected_language": null,
+      "forced_language": "en",
+      "seconds": 1.1636204600000042,
+      "segments": [
+        {
+          "timestamp": [
+            0.0,
+            4.16
+          ],
+          "text": " Try your library's catalog. You might find an unexpected favorite there."
+        }
+      ],
+      "backend": "official PyTorch Whisper large-v3 FP16 CUDA",
+      "turn": 14,
+      "native_text": "Try your library's catalog.  You might find an unexpected favorite there.",
+      "reference_normalized": "try your library s catalog you might find an unexpected favorite there",
+      "hypothesis_normalized": "try your library s catalog you might find an unexpected favorite there",
+      "reference_chars": 59,
+      "recognized_chars": 59,
+      "cer_full": 0.0,
+      "wer_full": 0.0,
+      "prefix_cer_length_matched": 0.0,
+      "recognized_char_ratio": 1.0
+    },
+    {
+      "transcript": " Yes, donating books helps reduce waste, and it gives new readers a chance to read those you love.",
+      "detected_language": null,
+      "forced_language": "en",
+      "seconds": 1.5488950519999776,
+      "segments": [
+        {
+          "timestamp": [
+            0.0,
+            6.0
+          ],
+          "text": " Yes, donating books helps reduce waste, and it gives new readers a chance to read those you love."
+        }
+      ],
+      "backend": "official PyTorch Whisper large-v3 FP16 CUDA",
+      "turn": 15,
+      "native_text": "Yes,  donating books helps reduce waste, and it gives new readers a chance to read those you love.",
+      "reference_normalized": "yes donating books helps reduce waste and it gives new readers a chance to read those you love",
+      "hypothesis_normalized": "yes donating books helps reduce waste and it gives new readers a chance to read those you love",
+      "reference_chars": 77,
+      "recognized_chars": 77,
+      "cer_full": 0.0,
+      "wer_full": 0.0,
+      "prefix_cer_length_matched": 0.0,
+      "recognized_char_ratio": 1.0
+    },
+    {
+      "transcript": " take care of them gently. They are soft pages. Treat them with kindness.",
+      "detected_language": null,
+      "forced_language": "en",
+      "seconds": 1.4129056119999746,
+      "segments": [
+        {
+          "timestamp": [
+            0.0,
+            4.56
+          ],
+          "text": " take care of them gently. They are soft pages. Treat them with kindness."
+        }
+      ],
+      "backend": "official PyTorch Whisper large-v3 FP16 CUDA",
+      "turn": 16,
+      "native_text": "Take care of them gently.  They are soft pages.  Treat them with kindness.",
+      "reference_normalized": "take care of them gently they are soft pages treat them with kindness",
+      "hypothesis_normalized": "take care of them gently they are soft pages treat them with kindness",
+      "reference_chars": 57,
+      "recognized_chars": 57,
+      "cer_full": 0.0,
+      "wer_full": 0.0,
+      "prefix_cer_length_matched": 0.0,
+      "recognized_char_ratio": 1.0
+    },
+    {
+      "transcript": " A small book is always appreciated.",
+      "detected_language": null,
+      "forced_language": "en",
+      "seconds": 0.7616320780000478,
+      "segments": [
+        {
+          "timestamp": [
+            0.0,
+            2.26
+          ],
+          "text": " A small book is always appreciated."
+        }
+      ],
+      "backend": "official PyTorch Whisper large-v3 FP16 CUDA",
+      "turn": 17,
+      "native_text": "A small book is always appreciated.",
+      "reference_normalized": "a small book is always appreciated",
+      "hypothesis_normalized": "a small book is always appreciated",
+      "reference_chars": 29,
+      "recognized_chars": 29,
+      "cer_full": 0.0,
+      "wer_full": 0.0,
+      "prefix_cer_length_matched": 0.0,
+      "recognized_char_ratio": 1.0
+    },
+    {
+      "transcript": " Both can be helpful. A bookmark helps you remember the author and the story, and a notebook helps you keep notes about your favorite parts.",
+      "detected_language": null,
+      "forced_language": "en",
+      "seconds": 2.1003449780000096,
+      "segments": [
+        {
+          "timestamp": [
+            0.16,
+            1.12
+          ],
+          "text": " Both can be helpful."
+        },
+        {
+          "timestamp": [
+            1.6,
+            4.42
+          ],
+          "text": " A bookmark helps you remember the author and the story,"
+        },
+        {
+          "timestamp": [
+            4.8,
+            7.8
+          ],
+          "text": " and a notebook helps you keep notes about your favorite parts."
+        }
+      ],
+      "backend": "official PyTorch Whisper large-v3 FP16 CUDA",
+      "turn": 18,
+      "native_text": "Both can be helpful.  A book mark helps you remember the author and the story,  and a notebook helps you keep notes about your favorite parts.",
+      "reference_normalized": "both can be helpful a book mark helps you remember the author and the story and a notebook helps you keep notes about your favorite parts",
+      "hypothesis_normalized": "both can be helpful a bookmark helps you remember the author and the story and a notebook helps you keep notes about your favorite parts",
+      "reference_chars": 112,
+      "recognized_chars": 112,
+      "cer_full": 0.0,
+      "wer_full": 0.07692307692307693,
+      "prefix_cer_length_matched": 0.0,
+      "recognized_char_ratio": 1.0
+    },
+    {
+      "transcript": " I would put a comfortable chair, something cozy to sit with your favorite tea or coffee, even a blanket.",
+      "detected_language": null,
+      "forced_language": "en",
+      "seconds": 1.6224119659999587,
+      "segments": [
+        {
+          "timestamp": [
+            0.0,
+            4.58
+          ],
+          "text": " I would put a comfortable chair, something cozy to sit with your favorite tea or coffee,"
+        },
+        {
+          "timestamp": [
+            5.02,
+            5.72
+          ],
+          "text": " even a blanket."
+        }
+      ],
+      "backend": "official PyTorch Whisper large-v3 FP16 CUDA",
+      "turn": 19,
+      "native_text": "I would put a comfortable chair,  something cozy to sit with your favorite tea or coffee,  even a blanket.",
+      "reference_normalized": "i would put a comfortable chair something cozy to sit with your favorite tea or coffee even a blanket",
+      "hypothesis_normalized": "i would put a comfortable chair something cozy to sit with your favorite tea or coffee even a blanket",
+      "reference_chars": 83,
+      "recognized_chars": 83,
+      "cer_full": 0.0,
+      "wer_full": 0.0,
+      "prefix_cer_length_matched": 0.0,
+      "recognized_char_ratio": 1.0
+    },
+    {
+      "transcript": " Choose a short mystery that feels quick and engaging. The ending should still leave you curious.",
+      "detected_language": null,
+      "forced_language": "en",
+      "seconds": 1.4522063459999686,
+      "segments": [
+        {
+          "timestamp": [
+            0.0,
+            2.76
+          ],
+          "text": " Choose a short mystery that feels quick and engaging."
+        },
+        {
+          "timestamp": [
+            3.38,
+            5.24
+          ],
+          "text": " The ending should still leave you curious."
+        }
+      ],
+      "backend": "official PyTorch Whisper large-v3 FP16 CUDA",
+      "turn": 20,
+      "native_text": "Choose a short mystery that feels quick and engaging.  The ending should still leave you curious.",
+      "reference_normalized": "choose a short mystery that feels quick and engaging the ending should still leave you curious",
+      "hypothesis_normalized": "choose a short mystery that feels quick and engaging the ending should still leave you curious",
+      "reference_chars": 79,
+      "recognized_chars": 79,
+      "cer_full": 0.0,
+      "wer_full": 0.0,
+      "prefix_cer_length_matched": 0.0,
+      "recognized_char_ratio": 1.0
+    },
+    {
+      "transcript": " Yes, that works well. You both get to share the story with each other.",
+      "detected_language": null,
+      "forced_language": "en",
+      "seconds": 1.2776679059999765,
+      "segments": [
+        {
+          "timestamp": [
+            0.0,
+            4.04
+          ],
+          "text": " Yes, that works well. You both get to share the story with each other."
+        }
+      ],
+      "backend": "official PyTorch Whisper large-v3 FP16 CUDA",
+      "turn": 21,
+      "native_text": "Yes, that works well.  You both get to share the story with each other.",
+      "reference_normalized": "yes that works well you both get to share the story with each other",
+      "hypothesis_normalized": "yes that works well you both get to share the story with each other",
+      "reference_chars": 54,
+      "recognized_chars": 54,
+      "cer_full": 0.0,
+      "wer_full": 0.0,
+      "prefix_cer_length_matched": 0.0,
+      "recognized_char_ratio": 1.0
+    },
+    {
+      "transcript": " What were your favorite parts? What surprised you?",
+      "detected_language": null,
+      "forced_language": "en",
+      "seconds": 1.0322289200000228,
+      "segments": [
+        {
+          "timestamp": [
+            0.0,
+            7.22
+          ],
+          "text": " What were your favorite parts?"
+        },
+        {
+          "timestamp": [
+            7.7,
+            8.8
+          ],
+          "text": " What surprised you?"
+        }
+      ],
+      "backend": "official PyTorch Whisper large-v3 FP16 CUDA",
+      "turn": 22,
+      "native_text": "What were your favorite parts?  What surprised you?",
+      "reference_normalized": "what were your favorite parts what surprised you",
+      "hypothesis_normalized": "what were your favorite parts what surprised you",
+      "reference_chars": 41,
+      "recognized_chars": 41,
+      "cer_full": 0.0,
+      "wer_full": 0.0,
+      "prefix_cer_length_matched": 0.0,
+      "recognized_char_ratio": 1.0
+    },
+    {
+      "transcript": " Don't overthink it. Your memory is just as important as your notes.",
+      "detected_language": null,
+      "forced_language": "en",
+      "seconds": 1.2710836530000051,
+      "segments": [
+        {
+          "timestamp": [
+            0.0,
+            4.22
+          ],
+          "text": " Don't overthink it. Your memory is just as important as your notes."
+        }
+      ],
+      "backend": "official PyTorch Whisper large-v3 FP16 CUDA",
+      "turn": 23,
+      "native_text": "Don't overthink it.  Your memory is just as important as your notes.",
+      "reference_normalized": "don t overthink it your memory is just as important as your notes",
+      "hypothesis_normalized": "don t overthink it your memory is just as important as your notes",
+      "reference_chars": 53,
+      "recognized_chars": 53,
+      "cer_full": 0.0,
+      "wer_full": 0.0,
+      "prefix_cer_length_matched": 0.0,
+      "recognized_char_ratio": 1.0
+    },
+    {
+      "transcript": " Try a mix. A short story can give you a different style and tone. A longer novel can give you more depth.",
+      "detected_language": null,
+      "forced_language": "en",
+      "seconds": 1.7972762409999632,
+      "segments": [
+        {
+          "timestamp": [
+            0.0,
+            4.12
+          ],
+          "text": " Try a mix. A short story can give you a different style and tone."
+        },
+        {
+          "timestamp": [
+            4.6,
+            6.54
+          ],
+          "text": " A longer novel can give you more depth."
+        }
+      ],
+      "backend": "official PyTorch Whisper large-v3 FP16 CUDA",
+      "turn": 24,
+      "native_text": "Try a mix.  A short story can give you a different style and tone.  A longer novel can give you more depth.",
+      "reference_normalized": "try a mix a short story can give you a different style and tone a longer novel can give you more depth",
+      "hypothesis_normalized": "try a mix a short story can give you a different style and tone a longer novel can give you more depth",
+      "reference_chars": 81,
+      "recognized_chars": 81,
+      "cer_full": 0.0,
+      "wer_full": 0.0,
+      "prefix_cer_length_matched": 0.0,
+      "recognized_char_ratio": 1.0
+    },
+    {
+      "transcript": " Check the copyright and the publisher. You want to make sure you are supporting a legal and reliable title.",
+      "detected_language": null,
+      "forced_language": "en",
+      "seconds": 1.588978649000012,
+      "segments": [
+        {
+          "timestamp": [
+            0.0,
+            2.08
+          ],
+          "text": " Check the copyright and the publisher."
+        },
+        {
+          "timestamp": [
+            2.62,
+            5.72
+          ],
+          "text": " You want to make sure you are supporting a legal and reliable title."
+        }
+      ],
+      "backend": "official PyTorch Whisper large-v3 FP16 CUDA",
+      "turn": 25,
+      "native_text": "Check the copyright and the publisher.  You want to make sure you are supporting a legal and reliable title.",
+      "reference_normalized": "check the copyright and the publisher you want to make sure you are supporting a legal and reliable title",
+      "hypothesis_normalized": "check the copyright and the publisher you want to make sure you are supporting a legal and reliable title",
+      "reference_chars": 87,
+      "recognized_chars": 87,
+      "cer_full": 0.0,
+      "wer_full": 0.0,
+      "prefix_cer_length_matched": 0.0,
+      "recognized_char_ratio": 1.0
+    }
+  ],
+  "mean_turn_wer": 0.014820512820512818,
+  "metric_scope": "ASR agreement with model-emitted text, not human MOS or factual correctness"
+}

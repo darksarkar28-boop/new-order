@@ -1,0 +1,62 @@
+[
+  {
+    "id": "5c96c55a23",
+    "language": "English",
+    "lufs_i": -13.99,
+    "true_peak_dbtp": -1.6
+  },
+  {
+    "id": "0d1c3c74ce",
+    "language": "English",
+    "lufs_i": -13.99,
+    "true_peak_dbtp": -1.5
+  },
+  {
+    "id": "3ae981c8a3",
+    "language": "English",
+    "lufs_i": -13.97,
+    "true_peak_dbtp": -1.13
+  },
+  {
+    "id": "9c2813cd7c",
+    "language": "Hindi",
+    "lufs_i": -14.12,
+    "true_peak_dbtp": -1.0
+  },
+  {
+    "id": "8f3e5f189b",
+    "language": "Hindi",
+    "lufs_i": -14.0,
+    "true_peak_dbtp": -1.06
+  },
+  {
+    "id": "ef68e7b33a",
+    "language": "Hindi",
+    "lufs_i": -13.99,
+    "true_peak_dbtp": -2.54
+  },
+  {
+    "id": "7bd52482a9",
+    "language": "Bengali",
+    "lufs_i": -14.15,
+    "true_peak_dbtp": -1.0
+  },
+  {
+    "id": "ddd705b52d",
+    "language": "Bengali",
+    "lufs_i": -14.0,
+    "true_peak_dbtp": -1.84
+  },
+  {
+    "id": "2488601d69",
+    "language": "Tamil",
+    "lufs_i": -14.09,
+    "true_peak_dbtp": -1.14
+  },
+  {
+    "id": "6b23d0f612",
+    "language": "Tamil",
+    "lufs_i": -14.0,
+    "true_peak_dbtp": -3.49
+  }
+]

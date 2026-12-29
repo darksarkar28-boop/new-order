@@ -30,3 +30,8 @@ Repository audio files are compressed MP3 listening copies of the real generated
 All music was generated from newly written lyrics and original prompts. No existing songs, artist imitation or recordings were used. Native speech tests use synthetic spoken inputs/references; listening mixes may contain both the synthetic caller and genuine native answers. The latest Haru sample is native model output only. No claim of perfect naturalness, pronunciation or production readiness is made.
 
 Model outputs and benchmarking code are provided for evaluation. Review the upstream checkpoint licenses before any third-party commercial use or redistribution. No model weights, credentials, account secrets or personal recordings are included.
+
+
+## Updated independent quality audit (29 Dec 2026)
+
+[Full quality report and data](reports/quality-audit/README.md): 16/16 original recordings scored with both AudioBox and SongEval, 16/16 full-mix and stem Whisper ASR, 7/7 Indic MMS, and 25/25 Haru native turn independent ASR. **ACE-Step XL wins the matched Hindi/Bengali/Tamil automated enjoyment and musicality comparison**; Turbo remains the speed winner. Haru full-recording ASR disagreement was 2.24% WER against its own emitted text. No human blind listening responses yet; automated scores are not MOS. The earlier unscored-quality caveat is superseded in part by this dated audit.

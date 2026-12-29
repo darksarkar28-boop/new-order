@@ -1,0 +1,19 @@
+{
+  "file": "Haru_4B_native_speech_2min.wav",
+  "sha256": "c03a7738c0dc01e82a8a42e25d942f69d18209f980bb9d6c88b8bba300bc7f35",
+  "duration_s": 120.00604166666666,
+  "sample_rate": 24000,
+  "channels": 1,
+  "samples": 2880145,
+  "sample_peak": 0.949951171875,
+  "sample_peak_dbfs": -0.4459743432806365,
+  "true_peak_dbtp": -0.18,
+  "lufs_i": -21.01,
+  "loudness_range_lu": 2.7,
+  "near_fullscale_samples": 0,
+  "exact_clip_samples": 0,
+  "near_fullscale_pct": 0.0,
+  "generation_model": "Haru-4B",
+  "language": "English",
+  "generation_seconds": null
+}

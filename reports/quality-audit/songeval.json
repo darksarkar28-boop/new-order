@@ -1,0 +1,185 @@
+{
+  "model": "ASLP-lab/SongEval",
+  "source_commit": "848fb2ff3a2a9d64dcb20d46f07238c28abd7add",
+  "muq_revision": "0562a57814f6f8bbd9fdea0a25921a2fce1a841a",
+  "compatibility": "isolated Transformers 4.48.3, original unmodified MuQ, strict states on both models, FP32 CUDA T4",
+  "interpretation": "five machine-predicted aesthetics ratings on full native-duration originals; not human MOS",
+  "results": [
+    {
+      "file": "ace_step_ar.wav",
+      "scores": {
+        "Coherence": 3.5286383628845215,
+        "Musicality": 3.378314971923828,
+        "Memorability": 3.4131128787994385,
+        "Clarity": 3.2144370079040527,
+        "Naturalness": 3.1138951778411865
+      },
+      "seconds": 0.916802338999787
+    },
+    {
+      "file": "ace_step_bn.wav",
+      "scores": {
+        "Coherence": 3.583707809448242,
+        "Musicality": 3.6615235805511475,
+        "Memorability": 3.6563353538513184,
+        "Clarity": 3.423825740814209,
+        "Naturalness": 3.4794750213623047
+      },
+      "seconds": 0.4852047459999085
+    },
+    {
+      "file": "ace_step_en.wav",
+      "scores": {
+        "Coherence": 3.9980411529541016,
+        "Musicality": 3.931647300720215,
+        "Memorability": 4.039910316467285,
+        "Clarity": 3.7529003620147705,
+        "Naturalness": 3.6975324153900146
+      },
+      "seconds": 0.4873225010001079
+    },
+    {
+      "file": "ace_step_fr.wav",
+      "scores": {
+        "Coherence": 3.534928321838379,
+        "Musicality": 3.6435954570770264,
+        "Memorability": 3.6257455348968506,
+        "Clarity": 3.3329923152923584,
+        "Naturalness": 3.2887556552886963
+      },
+      "seconds": 0.4854336029998194
+    },
+    {
+      "file": "ace_step_hi.wav",
+      "scores": {
+        "Coherence": 3.760505199432373,
+        "Musicality": 3.529982805252075,
+        "Memorability": 3.634737730026245,
+        "Clarity": 3.4089598655700684,
+        "Naturalness": 3.3254590034484863
+      },
+      "seconds": 0.48538274900010947
+    },
+    {
+      "file": "ace_step_ko.wav",
+      "scores": {
+        "Coherence": 3.629560947418213,
+        "Musicality": 3.6849067211151123,
+        "Memorability": 3.7161614894866943,
+        "Clarity": 3.4866514205932617,
+        "Naturalness": 3.378267288208008
+      },
+      "seconds": 0.48967870200021935
+    },
+    {
+      "file": "ace_step_ta.wav",
+      "scores": {
+        "Coherence": 3.587336540222168,
+        "Musicality": 3.637099504470825,
+        "Memorability": 3.6101696491241455,
+        "Clarity": 3.3488645553588867,
+        "Naturalness": 3.441812515258789
+      },
+      "seconds": 0.4911581369997293
+    },
+    {
+      "file": "ace_xl_bn.wav",
+      "scores": {
+        "Coherence": 4.106831073760986,
+        "Musicality": 3.97031307220459,
+        "Memorability": 3.9966723918914795,
+        "Clarity": 3.8661465644836426,
+        "Naturalness": 3.8992505073547363
+      },
+      "seconds": 0.49318959099991844
+    },
+    {
+      "file": "ace_xl_hi.wav",
+      "scores": {
+        "Coherence": 3.765145778656006,
+        "Musicality": 3.800079584121704,
+        "Memorability": 3.863377094268799,
+        "Clarity": 3.6084089279174805,
+        "Naturalness": 3.4711997509002686
+      },
+      "seconds": 0.49175263500001165
+    },
+    {
+      "file": "ace_xl_ta.wav",
+      "scores": {
+        "Coherence": 4.265537261962891,
+        "Musicality": 4.295797348022461,
+        "Memorability": 4.214539527893066,
+        "Clarity": 4.168894290924072,
+        "Naturalness": 4.079337120056152
+      },
+      "seconds": 0.49636396500000046
+    },
+    {
+      "file": "flash_en.wav",
+      "scores": {
+        "Coherence": 4.121533393859863,
+        "Musicality": 3.887559413909912,
+        "Memorability": 4.04992151260376,
+        "Clarity": 3.847352981567383,
+        "Naturalness": 3.662646770477295
+      },
+      "seconds": 0.49585209599990776
+    },
+    {
+      "file": "flash_es.wav",
+      "scores": {
+        "Coherence": 3.870965003967285,
+        "Musicality": 3.6639065742492676,
+        "Memorability": 3.6705944538116455,
+        "Clarity": 3.67795991897583,
+        "Naturalness": 3.4717578887939453
+      },
+      "seconds": 0.4991634799998792
+    },
+    {
+      "file": "flash_hi.wav",
+      "scores": {
+        "Coherence": 3.755913734436035,
+        "Musicality": 3.444690227508545,
+        "Memorability": 3.6210317611694336,
+        "Clarity": 3.495319128036499,
+        "Naturalness": 3.3331894874572754
+      },
+      "seconds": 0.5036084909997953
+    },
+    {
+      "file": "flash_ja.wav",
+      "scores": {
+        "Coherence": 4.130847930908203,
+        "Musicality": 3.9761624336242676,
+        "Memorability": 3.9828710556030273,
+        "Clarity": 3.746046543121338,
+        "Naturalness": 3.769716501235962
+      },
+      "seconds": 0.5026136450001104
+    },
+    {
+      "file": "yue2_en.wav",
+      "scores": {
+        "Coherence": 4.347263336181641,
+        "Musicality": 4.1380815505981445,
+        "Memorability": 4.221505165100098,
+        "Clarity": 4.029056072235107,
+        "Naturalness": 3.892192840576172
+      },
+      "seconds": 2.5482725399997435
+    },
+    {
+      "file": "yue2_zh.wav",
+      "scores": {
+        "Coherence": 4.299376964569092,
+        "Musicality": 4.131939888000488,
+        "Memorability": 4.24062442779541,
+        "Clarity": 4.151099681854248,
+        "Naturalness": 3.962106466293335
+      },
+      "seconds": 1.093495178000012
+    }
+  ]
+}

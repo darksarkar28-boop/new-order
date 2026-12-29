@@ -1,0 +1,596 @@
+[
+  {
+    "model": "ACE-Step 1.5 Turbo Q8_0 GGUF",
+    "language": "Arabic",
+    "language_code": "ar",
+    "prompt": "Arabic lyrics, Original gentle acoustic pop, warm adult female lead vocal, fingerpicked guitar, mellow piano, soft brushed percussion, uplifting restrained chorus, clear words, natural expressive human singing, clean stereo mix, no other-language ad-libs.",
+    "lyrics": "[Verse]\nقطرات المطر تطرق نافذتي\nضوء أصفر يسكن زقاقي\nأطوي زورقاً من الورق\nوأترك همومي تمضي مع الماء\n[Chorus]\nغداً يشرق صباح جديد\nويزهر الأمل في قلبي",
+    "native_seconds": 30.0,
+    "sample_rate": 48000,
+    "channels": 2,
+    "peak": 0.999969482421875,
+    "rms": 0.14721734821796417,
+    "clipped_samples": 12,
+    "sha256": "ba1e91ed46e2eb10ebb3230a9a1e0137d51f049ee9dade47363b5f673d4615f6",
+    "wall_seconds": 8.376788906999991,
+    "server_timing": {
+      "wall_ms": 8232.94,
+      "audio_duration_ms": 30000,
+      "rtf": 0.274431
+    },
+    "status": "native_audio_validated",
+    "backend": "audio.cpp v0.9.9 CUDA server",
+    "checkpoint": {
+      "repo": "audio-cpp/audio.cpp-gguf",
+      "revision": "b0cc520b36ebcf0434a97184224a670677379895",
+      "files": [
+        {
+          "path": "ACE-Step1.5-GGUF/turbo/ace-step-1.5-turbo-q8_0.gguf",
+          "bytes": 6185468096,
+          "sha256": "1f0015f81c10a1182531e6207c7aeaa060b8cad3470a2f88daa3cb74ed636e63"
+        }
+      ]
+    },
+    "quality": "native waveform verified; sung language and lyrics need listening/ASR"
+  },
+  {
+    "model": "ACE-Step 1.5 Turbo Q8_0 GGUF",
+    "language": "Bengali",
+    "language_code": "bn",
+    "prompt": "Bengali lyrics, Original gentle acoustic pop, warm adult female lead vocal, fingerpicked guitar, mellow piano, soft brushed percussion, uplifting restrained chorus, clear words, natural expressive human singing, clean stereo mix, no other-language ad-libs.",
+    "lyrics": "[Verse]\nজানালাতে বৃষ্টির ফোঁটা\nগলির আলো নরম হলুদ\nকাগজ ভাঁজে ছোট্ট নৌকা\nভাসাই মনের চিন্তা দূর\n[Chorus]\nকালকে আসবে নতুন সকাল\nআশা জাগে মনের ভিতর",
+    "native_seconds": 30.0,
+    "sample_rate": 48000,
+    "channels": 2,
+    "peak": 0.999969482421875,
+    "rms": 0.16408199071884155,
+    "clipped_samples": 73,
+    "sha256": "fef5648d846d915be2dd918943c2e632e255e0b6a7b60500c1ba8fea60a82192",
+    "wall_seconds": 7.754929796000056,
+    "server_timing": {
+      "wall_ms": 7609.78,
+      "audio_duration_ms": 30000,
+      "rtf": 0.253659
+    },
+    "status": "native_audio_validated",
+    "backend": "audio.cpp v0.9.9 CUDA server",
+    "checkpoint": {
+      "repo": "audio-cpp/audio.cpp-gguf",
+      "revision": "b0cc520b36ebcf0434a97184224a670677379895",
+      "files": [
+        {
+          "path": "ACE-Step1.5-GGUF/turbo/ace-step-1.5-turbo-q8_0.gguf",
+          "bytes": 6185468096,
+          "sha256": "1f0015f81c10a1182531e6207c7aeaa060b8cad3470a2f88daa3cb74ed636e63"
+        }
+      ]
+    },
+    "quality": "native waveform verified; sung language and lyrics need listening/ASR"
+  },
+  {
+    "model": "ACE-Step 1.5 Turbo Q8_0 GGUF",
+    "language": "English",
+    "language_code": "en",
+    "prompt": "English lyrics, Original gentle acoustic pop, warm adult female lead vocal, fingerpicked guitar, mellow piano, soft brushed percussion, uplifting restrained chorus, clear words, natural expressive human singing, clean stereo mix, no other-language ad-libs.",
+    "lyrics": "[Verse]\nRain taps softly on my window\nAmber lights bloom down the lane\nI fold the day into a paper boat\nAnd send my little worries with the rain\n[Chorus]\nTomorrow brings a new blue morning\nI will start with gentle hope",
+    "native_seconds": 30.0,
+    "sample_rate": 48000,
+    "channels": 2,
+    "peak": 0.999969482421875,
+    "rms": 0.18160471320152283,
+    "clipped_samples": 4,
+    "sha256": "4a6f5d4fab03817d94d4b7412a8b54b5a718e435bf7566d640efc2e22c2ce018",
+    "wall_seconds": 15.591699837000021,
+    "server_timing": {
+      "wall_ms": 15422.2,
+      "audio_duration_ms": 30000,
+      "rtf": 0.514073
+    },
+    "status": "native_audio_validated",
+    "backend": "audio.cpp v0.9.9 CUDA server",
+    "checkpoint": {
+      "repo": "audio-cpp/audio.cpp-gguf",
+      "revision": "b0cc520b36ebcf0434a97184224a670677379895",
+      "files": [
+        {
+          "path": "ACE-Step1.5-GGUF/turbo/ace-step-1.5-turbo-q8_0.gguf",
+          "bytes": 6185468096,
+          "sha256": "1f0015f81c10a1182531e6207c7aeaa060b8cad3470a2f88daa3cb74ed636e63"
+        }
+      ]
+    },
+    "quality": "native waveform verified; sung language and lyrics need listening/ASR"
+  },
+  {
+    "model": "ACE-Step 1.5 Turbo Q8_0 GGUF",
+    "language": "French",
+    "language_code": "fr",
+    "prompt": "French lyrics, Original gentle acoustic pop, warm adult female lead vocal, fingerpicked guitar, mellow piano, soft brushed percussion, uplifting restrained chorus, clear words, natural expressive human singing, clean stereo mix, no other-language ad-libs.",
+    "lyrics": "[Verse]\nLa pluie caresse ma fenêtre\nDans la ruelle un reflet doré\nJe plie un bateau de papier\nPour laisser mes soucis s’éloigner\n[Chorus]\nDemain naîtra un matin nouveau\nJe garderai l’espoir au chaud",
+    "native_seconds": 30.0,
+    "sample_rate": 48000,
+    "channels": 2,
+    "peak": 0.999969482421875,
+    "rms": 0.18124845623970032,
+    "clipped_samples": 13,
+    "sha256": "77fd1314d3ca437d730f75960eda16da7c9a71a3454ea86430e9ce525f882ef7",
+    "wall_seconds": 8.33203485499996,
+    "server_timing": {
+      "wall_ms": 8186.7,
+      "audio_duration_ms": 30000,
+      "rtf": 0.27289
+    },
+    "status": "native_audio_validated",
+    "backend": "audio.cpp v0.9.9 CUDA server",
+    "checkpoint": {
+      "repo": "audio-cpp/audio.cpp-gguf",
+      "revision": "b0cc520b36ebcf0434a97184224a670677379895",
+      "files": [
+        {
+          "path": "ACE-Step1.5-GGUF/turbo/ace-step-1.5-turbo-q8_0.gguf",
+          "bytes": 6185468096,
+          "sha256": "1f0015f81c10a1182531e6207c7aeaa060b8cad3470a2f88daa3cb74ed636e63"
+        }
+      ]
+    },
+    "quality": "native waveform verified; sung language and lyrics need listening/ASR"
+  },
+  {
+    "model": "ACE-Step 1.5 Turbo Q8_0 GGUF",
+    "language": "Hindi",
+    "language_code": "hi",
+    "prompt": "Hindi lyrics, Original gentle acoustic pop, warm adult female lead vocal, fingerpicked guitar, mellow piano, soft brushed percussion, uplifting restrained chorus, clear words, natural expressive human singing, clean stereo mix, no other-language ad-libs.",
+    "lyrics": "[Verse]\nखिड़की पर बारिश की बूंदें\nगली में जलते पीले दीप\nकागज़ की नाव बनाकर मैंने\nचिंता भेजी पानी के बीच\n[Chorus]\nकल फिर नई सुबह आएगी\nमन में उम्मीद जगाएगी",
+    "native_seconds": 30.0,
+    "sample_rate": 48000,
+    "channels": 2,
+    "peak": 0.960418701171875,
+    "rms": 0.15661537647247314,
+    "clipped_samples": 0,
+    "sha256": "3c2b3765b4839662fababc4e578ec3215e9ca3f99bc19153261471d09d1f8416",
+    "wall_seconds": 8.06710329699996,
+    "server_timing": {
+      "wall_ms": 7924.68,
+      "audio_duration_ms": 30000,
+      "rtf": 0.264156
+    },
+    "status": "native_audio_validated",
+    "backend": "audio.cpp v0.9.9 CUDA server",
+    "checkpoint": {
+      "repo": "audio-cpp/audio.cpp-gguf",
+      "revision": "b0cc520b36ebcf0434a97184224a670677379895",
+      "files": [
+        {
+          "path": "ACE-Step1.5-GGUF/turbo/ace-step-1.5-turbo-q8_0.gguf",
+          "bytes": 6185468096,
+          "sha256": "1f0015f81c10a1182531e6207c7aeaa060b8cad3470a2f88daa3cb74ed636e63"
+        }
+      ]
+    },
+    "quality": "native waveform verified; sung language and lyrics need listening/ASR"
+  },
+  {
+    "model": "ACE-Step 1.5 Turbo Q8_0 GGUF",
+    "language": "Korean",
+    "language_code": "ko",
+    "prompt": "Korean lyrics, Original gentle acoustic pop, warm adult female lead vocal, fingerpicked guitar, mellow piano, soft brushed percussion, uplifting restrained chorus, clear words, natural expressive human singing, clean stereo mix, no other-language ad-libs.",
+    "lyrics": "[Verse]\n창가에 내리는 작은 빗방울\n골목에 피어나는 노란 불빛\n종이배 하나를 접어 띄우고\n오늘의 걱정을 물에 보내네\n[Chorus]\n내일은 새로운 아침이 와\n작은 희망이 마음에 피어나",
+    "native_seconds": 30.0,
+    "sample_rate": 48000,
+    "channels": 2,
+    "peak": 0.999969482421875,
+    "rms": 0.18404847383499146,
+    "clipped_samples": 77,
+    "sha256": "4e91a65141c729949fd97e5192d0ed71979ec9c1abc60f49a283dff1349cdd08",
+    "wall_seconds": 8.022077572000057,
+    "server_timing": {
+      "wall_ms": 7878.61,
+      "audio_duration_ms": 30000,
+      "rtf": 0.26262
+    },
+    "status": "native_audio_validated",
+    "backend": "audio.cpp v0.9.9 CUDA server",
+    "checkpoint": {
+      "repo": "audio-cpp/audio.cpp-gguf",
+      "revision": "b0cc520b36ebcf0434a97184224a670677379895",
+      "files": [
+        {
+          "path": "ACE-Step1.5-GGUF/turbo/ace-step-1.5-turbo-q8_0.gguf",
+          "bytes": 6185468096,
+          "sha256": "1f0015f81c10a1182531e6207c7aeaa060b8cad3470a2f88daa3cb74ed636e63"
+        }
+      ]
+    },
+    "quality": "native waveform verified; sung language and lyrics need listening/ASR"
+  },
+  {
+    "model": "ACE-Step 1.5 Turbo Q8_0 GGUF",
+    "language": "Tamil",
+    "language_code": "ta",
+    "prompt": "Tamil lyrics, Original gentle acoustic pop, warm adult female lead vocal, fingerpicked guitar, mellow piano, soft brushed percussion, uplifting restrained chorus, clear words, natural expressive human singing, clean stereo mix, no other-language ad-libs.",
+    "lyrics": "[Verse]\nசாளரத்தில் மழைத்துளிகள்\nவீதியெங்கும் மஞ்சள் ஒளி\nகாகிதத்தில் படகு செய்தேன்\nகவலைகளை நீரில் விட்டேன்\n[Chorus]\nநாளை புதிய காலை வரும்\nநம்பிக்கையுடன் என் மனம் மலரும்",
+    "native_seconds": 30.0,
+    "sample_rate": 48000,
+    "channels": 2,
+    "peak": 0.999969482421875,
+    "rms": 0.18101130425930023,
+    "clipped_samples": 528,
+    "sha256": "f84aa59e60533282ab158b08f454438cc115d9c4533f7dd9356af966f8e5513c",
+    "wall_seconds": 8.395626211999911,
+    "server_timing": {
+      "wall_ms": 8248.5,
+      "audio_duration_ms": 30000,
+      "rtf": 0.27495
+    },
+    "status": "native_audio_validated",
+    "backend": "audio.cpp v0.9.9 CUDA server",
+    "checkpoint": {
+      "repo": "audio-cpp/audio.cpp-gguf",
+      "revision": "b0cc520b36ebcf0434a97184224a670677379895",
+      "files": [
+        {
+          "path": "ACE-Step1.5-GGUF/turbo/ace-step-1.5-turbo-q8_0.gguf",
+          "bytes": 6185468096,
+          "sha256": "1f0015f81c10a1182531e6207c7aeaa060b8cad3470a2f88daa3cb74ed636e63"
+        }
+      ]
+    },
+    "quality": "native waveform verified; sung language and lyrics need listening/ASR"
+  },
+  {
+    "model": "ACE-Step 1.5 XL Turbo Q8 DiT GGUF",
+    "language": "Bengali",
+    "language_code": "bn",
+    "prompt": "Bengali lyrics, Original gentle acoustic pop, warm adult female lead vocal, fingerpicked guitar, mellow piano, soft brushed percussion, uplifting restrained chorus, clear words, natural expressive human singing, clean stereo mix, no other-language ad-libs.",
+    "lyrics": "[Verse]\nজানালাতে বৃষ্টির ফোঁটা\nগলির আলো নরম হলুদ\nকাগজ ভাঁজে ছোট্ট নৌকা\nভাসাই মনের চিন্তা দূর\n[Chorus]\nকালকে আসবে নতুন সকাল\nআশা জাগে মনের ভিতর",
+    "native_seconds": 30.0,
+    "sample_rate": 48000,
+    "channels": 2,
+    "peak": 0.999969482421875,
+    "rms": 0.19691920280456543,
+    "clipped_samples": 3,
+    "sha256": "aad03df535ab854c6f3221a6c637eb3dbfa71f45b0e72a6c2824dee2d71f8aca",
+    "wall_seconds": 12.168628070999944,
+    "server_timing": {
+      "wall_ms": 12019.3,
+      "audio_duration_ms": 30000,
+      "rtf": 0.400642
+    },
+    "status": "native_audio_validated",
+    "backend": "audio.cpp v0.9.9 CUDA server",
+    "checkpoint": {
+      "repo": "CaptainArni/audio.cpp-gguf",
+      "revision": "ac4d11eda6855ddedb16e42632e1a9376bfcfa81",
+      "files": [
+        {
+          "path": "ACE-Step1.5-GGUF/xl-turbo-q8dit/ace-step-1.5-xl-turbo-q8dit.gguf",
+          "bytes": 10710565056,
+          "sha256": "60ddf6d4ebec685c89fb451af8a7983aca65c58baa6aa6e5e25d168b4b7613f8"
+        }
+      ]
+    },
+    "quality": "native waveform verified; sung language and lyrics need listening/ASR"
+  },
+  {
+    "model": "ACE-Step 1.5 XL Turbo Q8 DiT GGUF",
+    "language": "Hindi",
+    "language_code": "hi",
+    "prompt": "Hindi lyrics, Original gentle acoustic pop, warm adult female lead vocal, fingerpicked guitar, mellow piano, soft brushed percussion, uplifting restrained chorus, clear words, natural expressive human singing, clean stereo mix, no other-language ad-libs.",
+    "lyrics": "[Verse]\nखिड़की पर बारिश की बूंदें\nगली में जलते पीले दीप\nकागज़ की नाव बनाकर मैंने\nचिंता भेजी पानी के बीच\n[Chorus]\nकल फिर नई सुबह आएगी\nमन में उम्मीद जगाएगी",
+    "native_seconds": 30.0,
+    "sample_rate": 48000,
+    "channels": 2,
+    "peak": 0.999969482421875,
+    "rms": 0.20778924226760864,
+    "clipped_samples": 11,
+    "sha256": "e5f46c190c071a32d36febf147bd73651a2c27b156815899d22e1f4af6e027ff",
+    "wall_seconds": 21.546049230999984,
+    "server_timing": {
+      "wall_ms": 21405.9,
+      "audio_duration_ms": 30000,
+      "rtf": 0.713531
+    },
+    "status": "native_audio_validated",
+    "backend": "audio.cpp v0.9.9 CUDA server",
+    "checkpoint": {
+      "repo": "CaptainArni/audio.cpp-gguf",
+      "revision": "ac4d11eda6855ddedb16e42632e1a9376bfcfa81",
+      "files": [
+        {
+          "path": "ACE-Step1.5-GGUF/xl-turbo-q8dit/ace-step-1.5-xl-turbo-q8dit.gguf",
+          "bytes": 10710565056,
+          "sha256": "60ddf6d4ebec685c89fb451af8a7983aca65c58baa6aa6e5e25d168b4b7613f8"
+        }
+      ]
+    },
+    "quality": "native waveform verified; sung language and lyrics need listening/ASR"
+  },
+  {
+    "model": "ACE-Step 1.5 XL Turbo Q8 DiT GGUF",
+    "language": "Tamil",
+    "language_code": "ta",
+    "prompt": "Tamil lyrics, Original gentle acoustic pop, warm adult female lead vocal, fingerpicked guitar, mellow piano, soft brushed percussion, uplifting restrained chorus, clear words, natural expressive human singing, clean stereo mix, no other-language ad-libs.",
+    "lyrics": "[Verse]\nசாளரத்தில் மழைத்துளிகள்\nவீதியெங்கும் மஞ்சள் ஒளி\nகாகிதத்தில் படகு செய்தேன்\nகவலைகளை நீரில் விட்டேன்\n[Chorus]\nநாளை புதிய காலை வரும்\nநம்பிக்கையுடன் என் மனம் மலரும்",
+    "native_seconds": 30.0,
+    "sample_rate": 48000,
+    "channels": 2,
+    "peak": 0.999969482421875,
+    "rms": 0.2496771514415741,
+    "clipped_samples": 64,
+    "sha256": "fc1e004665375c0f7000f3e6055752b9efc05feabff708a4710f13bd315f3016",
+    "wall_seconds": 13.310600874999977,
+    "server_timing": {
+      "wall_ms": 13164.4,
+      "audio_duration_ms": 30000,
+      "rtf": 0.438813
+    },
+    "status": "native_audio_validated",
+    "backend": "audio.cpp v0.9.9 CUDA server",
+    "checkpoint": {
+      "repo": "CaptainArni/audio.cpp-gguf",
+      "revision": "ac4d11eda6855ddedb16e42632e1a9376bfcfa81",
+      "files": [
+        {
+          "path": "ACE-Step1.5-GGUF/xl-turbo-q8dit/ace-step-1.5-xl-turbo-q8dit.gguf",
+          "bytes": 10710565056,
+          "sha256": "60ddf6d4ebec685c89fb451af8a7983aca65c58baa6aa6e5e25d168b4b7613f8"
+        }
+      ]
+    },
+    "quality": "native waveform verified; sung language and lyrics need listening/ASR"
+  },
+  {
+    "model": "ACE Music V1 Flash Q4_0 GGUF",
+    "language": "English",
+    "language_code": "en",
+    "prompt": "English lyrics, Original gentle acoustic pop, warm adult female lead vocal, fingerpicked guitar, mellow piano, soft brushed percussion, uplifting restrained chorus, clear words, natural expressive human singing, clean stereo mix, no other-language ad-libs.",
+    "lyrics": "[Verse]\nRain taps softly on my window\nAmber lights bloom down the lane\nI fold the day into a paper boat\nAnd send my little worries with the rain\n[Chorus]\nTomorrow brings a new blue morning\nI will start with gentle hope",
+    "native_seconds": 30.0,
+    "sample_rate": 48000,
+    "channels": 2,
+    "peak": 0.999969482421875,
+    "rms": 0.17488807439804077,
+    "clipped_samples": 92,
+    "sha256": "8b861f419bff159c32264532530b47000b405a1773568b880cfe88ee4e89a4a6",
+    "wall_seconds": 34.09849793600006,
+    "server_timing": {
+      "wall_ms": 33930.7,
+      "audio_duration_ms": 30000,
+      "rtf": 1.13102
+    },
+    "status": "native_audio_validated",
+    "backend": "audio.cpp v0.9.9 CUDA server",
+    "checkpoint": {
+      "repo": "audio-cpp/ACE-Music-V1-Flash-GGUF",
+      "revision": "61ee69f3f79198fad2618a53cb94059f6c5697f7",
+      "files": [
+        {
+          "path": "ace-music-v1-flash-q4_0.gguf",
+          "bytes": 4889680864,
+          "sha256": "f29daa96bcb624b4961ce24b92797cf33638bbb04cc28f921211d90a0b63a942"
+        }
+      ]
+    },
+    "quality": "native waveform verified; sung language and lyrics need listening/ASR"
+  },
+  {
+    "model": "ACE Music V1 Flash Q4_0 GGUF",
+    "language": "Spanish",
+    "language_code": "es",
+    "prompt": "Spanish lyrics, Original gentle acoustic pop, warm adult female lead vocal, fingerpicked guitar, mellow piano, soft brushed percussion, uplifting restrained chorus, clear words, natural expressive human singing, clean stereo mix, no other-language ad-libs.",
+    "lyrics": "[Verse]\nLa lluvia golpea mi ventana\nLa calle brilla de color miel\nDoblo un barco con papel\nY dejo mis dudas correr\n[Chorus]\nMañana habrá un cielo nuevo\nCon esperanza volveré",
+    "native_seconds": 30.0,
+    "sample_rate": 48000,
+    "channels": 2,
+    "peak": 0.999969482421875,
+    "rms": 0.1740223616361618,
+    "clipped_samples": 30,
+    "sha256": "b6c4a6edee938a232f16cb5c0e6ad630e0d44820bb49693fc5cb8573fa121529",
+    "wall_seconds": 32.85749019599996,
+    "server_timing": {
+      "wall_ms": 32704.7,
+      "audio_duration_ms": 30000,
+      "rtf": 1.09016
+    },
+    "status": "native_audio_validated",
+    "backend": "audio.cpp v0.9.9 CUDA server",
+    "checkpoint": {
+      "repo": "audio-cpp/ACE-Music-V1-Flash-GGUF",
+      "revision": "61ee69f3f79198fad2618a53cb94059f6c5697f7",
+      "files": [
+        {
+          "path": "ace-music-v1-flash-q4_0.gguf",
+          "bytes": 4889680864,
+          "sha256": "f29daa96bcb624b4961ce24b92797cf33638bbb04cc28f921211d90a0b63a942"
+        }
+      ]
+    },
+    "quality": "native waveform verified; sung language and lyrics need listening/ASR"
+  },
+  {
+    "model": "ACE Music V1 Flash Q4_0 GGUF",
+    "language": "Hindi",
+    "language_code": "hi",
+    "prompt": "Hindi lyrics, Original gentle acoustic pop, warm adult female lead vocal, fingerpicked guitar, mellow piano, soft brushed percussion, uplifting restrained chorus, clear words, natural expressive human singing, clean stereo mix, no other-language ad-libs.",
+    "lyrics": "[Verse]\nखिड़की पर बारिश की बूंदें\nगली में जलते पीले दीप\nकागज़ की नाव बनाकर मैंने\nचिंता भेजी पानी के बीच\n[Chorus]\nकल फिर नई सुबह आएगी\nमन में उम्मीद जगाएगी",
+    "native_seconds": 30.0,
+    "sample_rate": 48000,
+    "channels": 2,
+    "peak": 0.999969482421875,
+    "rms": 0.17509768903255463,
+    "clipped_samples": 162,
+    "sha256": "479f7d8a62d0a6a45ecb730b77c5d42641b569eb3106d8290a7ea9cff09d1a81",
+    "wall_seconds": 31.276115332000018,
+    "server_timing": {
+      "wall_ms": 31092.5,
+      "audio_duration_ms": 30000,
+      "rtf": 1.03642
+    },
+    "status": "native_audio_validated",
+    "backend": "audio.cpp v0.9.9 CUDA server",
+    "checkpoint": {
+      "repo": "audio-cpp/ACE-Music-V1-Flash-GGUF",
+      "revision": "61ee69f3f79198fad2618a53cb94059f6c5697f7",
+      "files": [
+        {
+          "path": "ace-music-v1-flash-q4_0.gguf",
+          "bytes": 4889680864,
+          "sha256": "f29daa96bcb624b4961ce24b92797cf33638bbb04cc28f921211d90a0b63a942"
+        }
+      ]
+    },
+    "quality": "native waveform verified; sung language and lyrics need listening/ASR"
+  },
+  {
+    "model": "ACE Music V1 Flash Q4_0 GGUF",
+    "language": "Japanese",
+    "language_code": "ja",
+    "prompt": "Japanese lyrics, Original gentle acoustic pop, warm adult female lead vocal, fingerpicked guitar, mellow piano, soft brushed percussion, uplifting restrained chorus, clear words, natural expressive human singing, clean stereo mix, no other-language ad-libs.",
+    "lyrics": "[Verse]\n窓をたたく雨の音\n路地にともる琥珀色\n紙の舟に願いをのせ\n小さな悩みを流して\n[Chorus]\n明日は新しい朝が来る\n心に希望を咲かせよう",
+    "native_seconds": 30.0,
+    "sample_rate": 48000,
+    "channels": 2,
+    "peak": 0.999969482421875,
+    "rms": 0.16664376854896545,
+    "clipped_samples": 5,
+    "sha256": "a597704140eadb22841b509c49b0a7cc17fa3f3a4215dfdf42ce3703d8fb017a",
+    "wall_seconds": 31.708656303999987,
+    "server_timing": {
+      "wall_ms": 31540,
+      "audio_duration_ms": 30000,
+      "rtf": 1.05133
+    },
+    "status": "native_audio_validated",
+    "backend": "audio.cpp v0.9.9 CUDA server",
+    "checkpoint": {
+      "repo": "audio-cpp/ACE-Music-V1-Flash-GGUF",
+      "revision": "61ee69f3f79198fad2618a53cb94059f6c5697f7",
+      "files": [
+        {
+          "path": "ace-music-v1-flash-q4_0.gguf",
+          "bytes": 4889680864,
+          "sha256": "f29daa96bcb624b4961ce24b92797cf33638bbb04cc28f921211d90a0b63a942"
+        }
+      ]
+    },
+    "quality": "native waveform verified; sung language and lyrics need listening/ASR"
+  },
+  {
+    "model": "YuE2-3B Q4_0 main + F16 VAE GGUF",
+    "language": "English",
+    "language_code": "en",
+    "prompt": "English lyrics, Original gentle acoustic pop, warm adult female lead vocal, fingerpicked guitar, mellow piano, soft brushed percussion, uplifting restrained chorus, clear words, natural expressive human singing, clean stereo mix, no other-language ad-libs.",
+    "lyrics": "[Verse]\nRain taps softly on my window\nAmber lights bloom down the lane\nI fold the day into a paper boat\nAnd send my little worries with the rain\n[Chorus]\nTomorrow brings a new blue morning\nI will start with gentle hope",
+    "native_seconds": 118.59866666666667,
+    "sample_rate": 48000,
+    "channels": 2,
+    "peak": 0.998016357421875,
+    "rms": 0.13468001782894135,
+    "clipped_samples": 0,
+    "sha256": "20e1e0c60ce316e242e915dd2183e981bc2a8770e574fb441c8662652054fa1a",
+    "wall_seconds": 148.893484758,
+    "server_timing": {
+      "wall_ms": 148075,
+      "audio_duration_ms": 118599,
+      "rtf": 1.24854
+    },
+    "status": "native_audio_validated",
+    "backend": "audio.cpp v0.9.9 CUDA server",
+    "checkpoint": {
+      "repo": "audio-cpp/Yue2-3B-GGUF",
+      "revision": "d4cc8d8747278ddc5fc702d54ceb577c6a36e0cb",
+      "files": [
+        {
+          "path": "yue2-3b-q4_0.gguf",
+          "bytes": 2665641504,
+          "sha256": "b80215b59a7fe41a4c76b6163c0ae1031672f892b5951d66fefaa2053a815029"
+        },
+        {
+          "path": "yue2-vae-f16.gguf",
+          "bytes": 265218656,
+          "sha256": "d4f4a05d8f291ae820cd1e43609da3fa91b56465810091a2b08c3350b751719d"
+        },
+        {
+          "path": "sidecars/yue2-model-config.json",
+          "bytes": 959,
+          "sha256": null
+        },
+        {
+          "path": "sidecars/yue2-generation-config.json",
+          "bytes": 466,
+          "sha256": null
+        },
+        {
+          "path": "sidecars/yue2-qwen.tiktoken",
+          "bytes": 2561218,
+          "sha256": null
+        },
+        {
+          "path": "sidecars/yue2-vae-config.json",
+          "bytes": 1378,
+          "sha256": null
+        }
+      ]
+    },
+    "quality": "native waveform verified; sung language and lyrics need listening/ASR"
+  },
+  {
+    "model": "YuE2-3B Q4_0 main + F16 VAE GGUF",
+    "language": "Mandarin Chinese",
+    "language_code": "zh",
+    "prompt": "Mandarin Chinese lyrics, Original gentle acoustic pop, warm adult female lead vocal, fingerpicked guitar, mellow piano, soft brushed percussion, uplifting restrained chorus, clear words, natural expressive human singing, clean stereo mix, no other-language ad-libs.",
+    "lyrics": "[Verse]\n雨滴轻轻敲着窗\n小巷灯火泛金黄\n折只纸船放水上\n让烦恼随流水远航\n[Chorus]\n明天又是新的晨光\n把微笑种在心房",
+    "native_seconds": 58.47866666666667,
+    "sample_rate": 48000,
+    "channels": 2,
+    "peak": 0.999969482421875,
+    "rms": 0.11708862334489822,
+    "clipped_samples": 2,
+    "sha256": "b79e1afb037ab6d428d5550ba2c15144721f2210a015bb9d54a42ee470fd1e35",
+    "wall_seconds": 65.1810648610001,
+    "server_timing": {
+      "wall_ms": 64896.8,
+      "audio_duration_ms": 58478.7,
+      "rtf": 1.10975
+    },
+    "status": "native_audio_validated",
+    "backend": "audio.cpp v0.9.9 CUDA server",
+    "checkpoint": {
+      "repo": "audio-cpp/Yue2-3B-GGUF",
+      "revision": "d4cc8d8747278ddc5fc702d54ceb577c6a36e0cb",
+      "files": [
+        {
+          "path": "yue2-3b-q4_0.gguf",
+          "bytes": 2665641504,
+          "sha256": "b80215b59a7fe41a4c76b6163c0ae1031672f892b5951d66fefaa2053a815029"
+        },
+        {
+          "path": "yue2-vae-f16.gguf",
+          "bytes": 265218656,
+          "sha256": "d4f4a05d8f291ae820cd1e43609da3fa91b56465810091a2b08c3350b751719d"
+        },
+        {
+          "path": "sidecars/yue2-model-config.json",
+          "bytes": 959,
+          "sha256": null
+        },
+        {
+          "path": "sidecars/yue2-generation-config.json",
+          "bytes": 466,
+          "sha256": null
+        },
+        {
+          "path": "sidecars/yue2-qwen.tiktoken",
+          "bytes": 2561218,
+          "sha256": null
+        },
+        {
+          "path": "sidecars/yue2-vae-config.json",
+          "bytes": 1378,
+          "sha256": null
+        }
+      ]
+    },
+    "quality": "native waveform verified; sung language and lyrics need listening/ASR"
+  }
+]
