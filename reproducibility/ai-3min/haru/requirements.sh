@@ -25,12 +25,11 @@ from importlib.metadata import version
 assert sys.version_info[:2] == (3,13), sys.version
 assert torch.__version__ == '2.11.0+cu130'
 assert not torch.__file__.startswith(sys.prefix+'/'), 'Torch is shadowed locally'
-expected={'transformers':'5.20.2','tokenizers':'0.25.3','safetensors':'0.8.0',
-          'huggingface-hub':'1.33.0','numpy':'2.1.3','scipy':'1.17.1','soundfile':'0.14.0'}
-for name,v in expected.items():
-    actual=version(name)
-    assert actual==v, f'{name}: {actual} != {v}; refusing dependency upgrades'
-    print(name,actual)
+assert version('transformers')=='5.20.2', 'Expected verified Transformers 5.20.2'
+# Report inherited versions rather than guessing or reinstalling them.
+# The official package's declared requirements are checked after no-deps install.
+for name in ('transformers','tokenizers','safetensors','huggingface-hub','numpy','scipy','soundfile'):
+    print(name,version(name),flush=True)
 PY
 "$PY" -m pip --version
 if "$PY" -c 'from importlib.metadata import version; assert version("sphn") == "0.2.2"' 2>/dev/null; then
@@ -54,6 +53,7 @@ from haru.audio import prepare_reference
 from haru.models.loaders import resolve_checkpoint, weight_files
 assert torch.__version__ == '2.11.0+cu130'
 assert not torch.__file__.startswith(sys.prefix+'/'), 'Torch shadowed locally'
+assert transformers.__version__ == '5.20.2'
 assert version('haru-speech') == '0.2.1'
 assert version('sphn') == '0.2.2'
 for raw in requires('haru-speech') or []:
