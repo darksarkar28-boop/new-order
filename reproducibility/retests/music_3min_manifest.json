@@ -1,0 +1,272 @@
+{
+  "assets": {
+    "audio-v0.9.9-bin-ubuntu-x64-cuda12.8-colab.tar.gz": {
+      "url": "https://github.com/0xShug0/audio.cpp/releases/download/v0.9.9/audio-v0.9.9-bin-ubuntu-x64-cuda12.8-colab.tar.gz",
+      "bytes": 238870287,
+      "sha256": "75d16b23bbfa6deca87ce5c9ca3933cf97831f0bbd7b6ea8738feb8b5e078312"
+    },
+    "audio-v0.9.9-cudart-ubuntu-x64-cuda12.8.tar.gz": {
+      "url": "https://github.com/0xShug0/audio.cpp/releases/download/v0.9.9/audio-v0.9.9-cudart-ubuntu-x64-cuda12.8.tar.gz",
+      "bytes": 787024834,
+      "sha256": "b46bc4a875e74e773a216946a80b57f81c669a7181ec65975aae1d5671cbef41"
+    }
+  },
+  "manifest": {
+    "flash": {
+      "repo": "audio-cpp/ACE-Music-V1-Flash-GGUF",
+      "revision": "61ee69f3f79198fad2618a53cb94059f6c5697f7",
+      "family": "ace_music",
+      "precision": "Q8_0",
+      "files": [
+        {
+          "path": "ace-music-v1-flash-q8_0.gguf",
+          "bytes": 6772988896,
+          "sha256": "3b4269826d5229b4a7dfa0dabc31fed0a88217a99372372e7e0062f343fba2c6",
+          "git_blob": "6854c65e2b201e5c0aea4056bde6c7ff3212d64f"
+        }
+      ],
+      "session_options": {
+        "ace_music.mem_saver_level": 2
+      }
+    },
+    "yue2": {
+      "repo": "audio-cpp/Yue2-3B-GGUF",
+      "revision": "d4cc8d8747278ddc5fc702d54ceb577c6a36e0cb",
+      "family": "yue2",
+      "precision": "Q8_0 main + F16 VAE",
+      "files": [
+        {
+          "path": "yue2-3b-q8_0.gguf",
+          "bytes": 4264195616,
+          "sha256": "52be345b5155bf9ef0b2411e7df8d1d2b8e13b6d977a2f70c35612ec69b1f591",
+          "git_blob": "5478a97fed2ce17b1b3e95613ab18581c931187e"
+        },
+        {
+          "path": "yue2-vae-f16.gguf",
+          "bytes": 265218656,
+          "sha256": "d4f4a05d8f291ae820cd1e43609da3fa91b56465810091a2b08c3350b751719d",
+          "git_blob": "f249489ddcff7b3885218713ccbe7246a9b66d23"
+        },
+        {
+          "path": "sidecars/yue2-generation-config.json",
+          "bytes": 466,
+          "sha256": "203830cebde6e3644eb291925362990d198e66c3b6006cd11f1aaa21904bcc61",
+          "git_blob": "f8214009f5bb5425319e4519b12e4853ad72acf3"
+        },
+        {
+          "path": "sidecars/yue2-model-config.json",
+          "bytes": 959,
+          "sha256": "ad3477bbef890bf98ae196c1e4b44779494a6231c4ab66f32708eabadf265329",
+          "git_blob": "9584e50ba9d6e487690544e14dd7555edbe27973"
+        },
+        {
+          "path": "sidecars/yue2-qwen.tiktoken",
+          "bytes": 2561218,
+          "sha256": "b2b1b8dfb5cc5f024bafc373121c6aba3f66f9a5a0269e243470a1de16a33186",
+          "git_blob": "9b9b0e0416d84d7c88333eb261c77e5fe2d7f7be"
+        },
+        {
+          "path": "sidecars/yue2-vae-config.json",
+          "bytes": 1378,
+          "sha256": "f0191bb9694009956de44e0c361a6f1334760be4c8f848e599bde242a54a0970",
+          "git_blob": "f68832bef1b99f53dd70460f6b0d336971a664b8"
+        }
+      ],
+      "session_options": {
+        "yue2.model_gguf": "yue2-3b-q8_0.gguf",
+        "yue2.vae_gguf": "yue2-vae-f16.gguf",
+        "yue2.mem_saver": true,
+        "yue2.attention": "auto"
+      }
+    },
+    "ace_xl": {
+      "repo": "CaptainArni/audio.cpp-gguf",
+      "revision": "ac4d11eda6855ddedb16e42632e1a9376bfcfa81",
+      "family": "ace_step",
+      "precision": "XL Turbo Q8 DiT mixed GGUF",
+      "files": [
+        {
+          "path": "ACE-Step1.5-GGUF/xl-turbo-q8dit/ace-step-1.5-xl-turbo-q8dit.gguf",
+          "bytes": 10710565056,
+          "sha256": "60ddf6d4ebec685c89fb451af8a7983aca65c58baa6aa6e5e25d168b4b7613f8",
+          "git_blob": "09abc22c7c9b1bf2aced798f841d86145db921cb"
+        }
+      ],
+      "session_options": {
+        "ace_step.mem_saver": true
+      },
+      "load_options": {
+        "ace_step.dit_model_path": "acestep-v15-xl-turbo"
+      }
+    }
+  },
+  "cases": [
+    {
+      "family_key": "ace_xl",
+      "language": "English",
+      "language_code": "en",
+      "title": "Lantern in the Courtyard",
+      "caption": "English lyrics, Original three-minute warm acoustic indie pop with a natural expressive adult female lead vocal, clear native-language diction, gentle fingerpicked acoustic guitar, mellow piano, light drums and bass, 88 BPM, 4/4 feel, airy intro, two storytelling verses, building pre-choruses, a memorable warm chorus, a quiet bridge, short instrumental interlude, fuller final chorus and a gentle resolving outro. No other-language ad-libs, no imitation of an existing artist or song.",
+      "lyrics": "[Intro]\nMorning starts beneath a pale green sky\nA lantern waits beside the doorway\n\n[Verse 1]\nRain has rinsed the dust from every stone\nA small blue cup collects the silver drops\nI take the narrow street that leads me home\nWhile shutters open and the chimneys stop\nA sparrow lands beside the broken gate\nThe air is cool, the pavement smells of clay\n\n[Pre-Chorus]\nHear the quiet hurry of the town\nLet the little worries settle down\nWe can build a place for hope to grow\nWith the patient kindness that we sow\n\n[Chorus]\nLight a lantern in the courtyard tonight\nLet its amber glow make room for light\nPlant a seed beneath the morning rain\nGive the tired earth a breath again\nEvery gentle step can change the day\nWe can leave a kinder world along the way\n\n[Verse 2]\nOur neighbors bring a basket full of seeds\nWe clear the weeds and wash the empty pots\nA child is counting all the growing leaves\nAn older friend recalls the summer plots\nWe share the work and pass the water round\nNew little roots are finding warmer ground\n\n[Pre-Chorus]\nHear the quiet hurry of the town\nLet the little worries settle down\nWe can build a place for hope to grow\nWith the patient kindness that we sow\n\n[Chorus]\nLight a lantern in the courtyard tonight\nLet its amber glow make room for light\nPlant a seed beneath the morning rain\nGive the tired earth a breath again\nEvery gentle step can change the day\nWe can leave a kinder world along the way\n\n[Bridge]\nWhen the clouds return and shadows climb\nWe will tend the garden one leaf at a time\nHands may tire but still the rivers flow\nThe things we nurture teach us how to grow\n\n[Instrumental Break]\n\n[Final Chorus]\nLight a lantern in the courtyard tonight\nLet its amber glow make room for light\nPlant a seed beneath the morning rain\nGive the tired earth a breath again\nEvery gentle step can change the day\nWe can leave a kinder world along the way\n\n[Outro]\nWhen the morning finds our open door\nLeave a little more than what was here before",
+      "seed": 28301,
+      "target_duration_sec": 180,
+      "source": "Freshly written original benchmark lyric, not an existing song; semantically close versions across EN/HI/BN.",
+      "native_duration_policy": "Requested 180s, preserve actual native length even if shorter",
+      "request_default": {
+        "seed": 28301,
+        "text": "English lyrics, Original three-minute warm acoustic indie pop with a natural expressive adult female lead vocal, clear native-language diction, gentle fingerpicked acoustic guitar, mellow piano, light drums and bass, 88 BPM, 4/4 feel, airy intro, two storytelling verses, building pre-choruses, a memorable warm chorus, a quiet bridge, short instrumental interlude, fuller final chorus and a gentle resolving outro. No other-language ad-libs, no imitation of an existing artist or song.",
+        "lyrics": "[Intro]\nMorning starts beneath a pale green sky\nA lantern waits beside the doorway\n\n[Verse 1]\nRain has rinsed the dust from every stone\nA small blue cup collects the silver drops\nI take the narrow street that leads me home\nWhile shutters open and the chimneys stop\nA sparrow lands beside the broken gate\nThe air is cool, the pavement smells of clay\n\n[Pre-Chorus]\nHear the quiet hurry of the town\nLet the little worries settle down\nWe can build a place for hope to grow\nWith the patient kindness that we sow\n\n[Chorus]\nLight a lantern in the courtyard tonight\nLet its amber glow make room for light\nPlant a seed beneath the morning rain\nGive the tired earth a breath again\nEvery gentle step can change the day\nWe can leave a kinder world along the way\n\n[Verse 2]\nOur neighbors bring a basket full of seeds\nWe clear the weeds and wash the empty pots\nA child is counting all the growing leaves\nAn older friend recalls the summer plots\nWe share the work and pass the water round\nNew little roots are finding warmer ground\n\n[Pre-Chorus]\nHear the quiet hurry of the town\nLet the little worries settle down\nWe can build a place for hope to grow\nWith the patient kindness that we sow\n\n[Chorus]\nLight a lantern in the courtyard tonight\nLet its amber glow make room for light\nPlant a seed beneath the morning rain\nGive the tired earth a breath again\nEvery gentle step can change the day\nWe can leave a kinder world along the way\n\n[Bridge]\nWhen the clouds return and shadows climb\nWe will tend the garden one leaf at a time\nHands may tire but still the rivers flow\nThe things we nurture teach us how to grow\n\n[Instrumental Break]\n\n[Final Chorus]\nLight a lantern in the courtyard tonight\nLet its amber glow make room for light\nPlant a seed beneath the morning rain\nGive the tired earth a breath again\nEvery gentle step can change the day\nWe can leave a kinder world along the way\n\n[Outro]\nWhen the morning finds our open door\nLeave a little more than what was here before",
+        "language": "en",
+        "task_route": "text2music",
+        "duration_sec": 180,
+        "num_inference_steps": 8,
+        "options": {
+          "use_cot_caption": false
+        }
+      }
+    },
+    {
+      "family_key": "ace_xl",
+      "language": "Hindi",
+      "language_code": "hi",
+      "title": "Lantern in the Courtyard",
+      "caption": "Hindi lyrics, Original three-minute warm acoustic indie pop with a natural expressive adult female lead vocal, clear native-language diction, gentle fingerpicked acoustic guitar, mellow piano, light drums and bass, 88 BPM, 4/4 feel, airy intro, two storytelling verses, building pre-choruses, a memorable warm chorus, a quiet bridge, short instrumental interlude, fuller final chorus and a gentle resolving outro. No other-language ad-libs, no imitation of an existing artist or song.",
+      "lyrics": "[Intro]\nहल्के हरे गगन में सुबह जागी\nदरवाज़े के पास रखी है एक लालटेन\n\n[Verse 1]\nबारिश ने हर पत्थर की धूल धो डाली\nनीले प्याले में चाँदी सी बूँदें भरी\nसंकरी गली से मैं घर की ओर चला\nखिड़कियाँ खुलीं और धुआँ भी थम गया\nटूटे फाटक पर गौरैया आ बैठी\nठंडी हवा में मिट्टी की खुशबू फैली\n\n[Pre-Chorus]\nशहर की धीमी हलचल को सुन लो\nछोटी छोटी चिंताओं को थोड़ा रुकने दो\nउम्मीद के लिए एक जगह बनाएँ\nधीरज और दया के बीज लगाएँ\n\n[Chorus]\nआज रात आँगन में लालटेन जलाएँ\nउसकी सुनहरी लौ से उजियारा फैलाएँ\nसुबह की बारिश में एक बीज लगाएँ\nथकी हुई धरती को साँस दिलाएँ\nहर छोटा कदम बदल सकता है दिन\nराह में छोड़ें एक बेहतर दुनिया\n\n[Verse 2]\nपड़ोसी बीजों की टोकरी ले आए\nखरपतवार हटाकर खाली गमले धुलवाए\nएक बच्चा गिनता है उगते पत्ते\nबुज़ुर्ग सुनाते हैं गर्मियों के किस्से\nमिलकर काम करें और बाँटें पानी\nनई जड़ों को मिली मिट्टी सुहानी\n\n[Pre-Chorus]\nशहर की धीमी हलचल को सुन लो\nछोटी छोटी चिंताओं को थोड़ा रुकने दो\nउम्मीद के लिए एक जगह बनाएँ\nधीरज और दया के बीज लगाएँ\n\n[Chorus]\nआज रात आँगन में लालटेन जलाएँ\nउसकी सुनहरी लौ से उजियारा फैलाएँ\nसुबह की बारिश में एक बीज लगाएँ\nथकी हुई धरती को साँस दिलाएँ\nहर छोटा कदम बदल सकता है दिन\nराह में छोड़ें एक बेहतर दुनिया\n\n[Bridge]\nबादल लौटें और परछाइयाँ बढ़ जाएँ\nएक एक पत्ते को हम सँभालते जाएँ\nहाथ थकें फिर भी नदियाँ बहती जाएँ\nजो चीज़ें पालें वो हमें बढ़ना सिखाएँ\n\n[Instrumental Break]\n\n[Final Chorus]\nआज रात आँगन में लालटेन जलाएँ\nउसकी सुनहरी लौ से उजियारा फैलाएँ\nसुबह की बारिश में एक बीज लगाएँ\nथकी हुई धरती को साँस दिलाएँ\nहर छोटा कदम बदल सकता है दिन\nराह में छोड़ें एक बेहतर दुनिया\n\n[Outro]\nसुबह हमारे खुले दर पर जब आए\nजितना यहाँ था उससे ज़्यादा सौंप जाएँ",
+      "seed": 28301,
+      "target_duration_sec": 180,
+      "source": "Freshly written original benchmark lyric, not an existing song; semantically close versions across EN/HI/BN.",
+      "native_duration_policy": "Requested 180s, preserve actual native length even if shorter",
+      "request_default": {
+        "seed": 28301,
+        "text": "Hindi lyrics, Original three-minute warm acoustic indie pop with a natural expressive adult female lead vocal, clear native-language diction, gentle fingerpicked acoustic guitar, mellow piano, light drums and bass, 88 BPM, 4/4 feel, airy intro, two storytelling verses, building pre-choruses, a memorable warm chorus, a quiet bridge, short instrumental interlude, fuller final chorus and a gentle resolving outro. No other-language ad-libs, no imitation of an existing artist or song.",
+        "lyrics": "[Intro]\nहल्के हरे गगन में सुबह जागी\nदरवाज़े के पास रखी है एक लालटेन\n\n[Verse 1]\nबारिश ने हर पत्थर की धूल धो डाली\nनीले प्याले में चाँदी सी बूँदें भरी\nसंकरी गली से मैं घर की ओर चला\nखिड़कियाँ खुलीं और धुआँ भी थम गया\nटूटे फाटक पर गौरैया आ बैठी\nठंडी हवा में मिट्टी की खुशबू फैली\n\n[Pre-Chorus]\nशहर की धीमी हलचल को सुन लो\nछोटी छोटी चिंताओं को थोड़ा रुकने दो\nउम्मीद के लिए एक जगह बनाएँ\nधीरज और दया के बीज लगाएँ\n\n[Chorus]\nआज रात आँगन में लालटेन जलाएँ\nउसकी सुनहरी लौ से उजियारा फैलाएँ\nसुबह की बारिश में एक बीज लगाएँ\nथकी हुई धरती को साँस दिलाएँ\nहर छोटा कदम बदल सकता है दिन\nराह में छोड़ें एक बेहतर दुनिया\n\n[Verse 2]\nपड़ोसी बीजों की टोकरी ले आए\nखरपतवार हटाकर खाली गमले धुलवाए\nएक बच्चा गिनता है उगते पत्ते\nबुज़ुर्ग सुनाते हैं गर्मियों के किस्से\nमिलकर काम करें और बाँटें पानी\nनई जड़ों को मिली मिट्टी सुहानी\n\n[Pre-Chorus]\nशहर की धीमी हलचल को सुन लो\nछोटी छोटी चिंताओं को थोड़ा रुकने दो\nउम्मीद के लिए एक जगह बनाएँ\nधीरज और दया के बीज लगाएँ\n\n[Chorus]\nआज रात आँगन में लालटेन जलाएँ\nउसकी सुनहरी लौ से उजियारा फैलाएँ\nसुबह की बारिश में एक बीज लगाएँ\nथकी हुई धरती को साँस दिलाएँ\nहर छोटा कदम बदल सकता है दिन\nराह में छोड़ें एक बेहतर दुनिया\n\n[Bridge]\nबादल लौटें और परछाइयाँ बढ़ जाएँ\nएक एक पत्ते को हम सँभालते जाएँ\nहाथ थकें फिर भी नदियाँ बहती जाएँ\nजो चीज़ें पालें वो हमें बढ़ना सिखाएँ\n\n[Instrumental Break]\n\n[Final Chorus]\nआज रात आँगन में लालटेन जलाएँ\nउसकी सुनहरी लौ से उजियारा फैलाएँ\nसुबह की बारिश में एक बीज लगाएँ\nथकी हुई धरती को साँस दिलाएँ\nहर छोटा कदम बदल सकता है दिन\nराह में छोड़ें एक बेहतर दुनिया\n\n[Outro]\nसुबह हमारे खुले दर पर जब आए\nजितना यहाँ था उससे ज़्यादा सौंप जाएँ",
+        "language": "hi",
+        "task_route": "text2music",
+        "duration_sec": 180,
+        "num_inference_steps": 8,
+        "options": {
+          "use_cot_caption": false
+        }
+      }
+    },
+    {
+      "family_key": "ace_xl",
+      "language": "Bengali",
+      "language_code": "bn",
+      "title": "Lantern in the Courtyard",
+      "caption": "Bengali lyrics, Original three-minute warm acoustic indie pop with a natural expressive adult female lead vocal, clear native-language diction, gentle fingerpicked acoustic guitar, mellow piano, light drums and bass, 88 BPM, 4/4 feel, airy intro, two storytelling verses, building pre-choruses, a memorable warm chorus, a quiet bridge, short instrumental interlude, fuller final chorus and a gentle resolving outro. No other-language ad-libs, no imitation of an existing artist or song.",
+      "lyrics": "[Intro]\nহালকা সবুজ আকাশে জেগে ওঠে ভোর\nদুয়ারের পাশে অপেক্ষায় একটি লণ্ঠন\n\n[Verse 1]\nবৃষ্টি ধুয়ে দিল পাথরের সব ধুলো\nনীল পেয়ালায় জমল রুপালি ফোঁটা\nসরু গলি ধরে ফিরি আমার ঘরে\nজানালা খুলে যায় থেমে যায় ধোঁয়া\nভাঙা ফটকের পাশে বসে এক চড়ুই\nঠান্ডা হাওয়ায় ছড়ায় ভেজা মাটির গন্ধ\n\n[Pre-Chorus]\nশহরের মৃদু ব্যস্ততা শুনে নাও\nছোট ছোট চিন্তাগুলো থামতে দাও\nআশার জন্য একটু জায়গা গড়ি\nধৈর্য আর মমতার বীজটি বুনি\n\n[Chorus]\nআজ রাতে উঠোনে এক লণ্ঠন জ্বালি\nসোনালি আলোয় অন্ধকারটা সরাই\nভোরের বৃষ্টিতে একটি বীজ বুনি\nক্লান্ত এই মাটিকে আবার শ্বাস দিই\nপ্রতিটি কোমল পদক্ষেপ বদলায় দিন\nপথে রেখে যাই মমতার এক পৃথিবী\n\n[Verse 2]\nপ্রতিবেশী আনে বীজের ভরা ঝুড়ি\nআগাছা সরিয়ে ধুয়ে নিই সব টব\nএকটি শিশু গুনছে নতুন পাতাগুলি\nবয়স্ক বন্ধু বলে গ্রীষ্মদিনের গল্প\nকাজটি ভাগ করি আর জল ঘুরিয়ে দিই\nনতুন শিকড় পায় উষ্ণ মাটির ঘর\n\n[Pre-Chorus]\nশহরের মৃদু ব্যস্ততা শুনে নাও\nছোট ছোট চিন্তাগুলো থামতে দাও\nআশার জন্য একটু জায়গা গড়ি\nধৈর্য আর মমতার বীজটি বুনি\n\n[Chorus]\nআজ রাতে উঠোনে এক লণ্ঠন জ্বালি\nসোনালি আলোয় অন্ধকারটা সরাই\nভোরের বৃষ্টিতে একটি বীজ বুনি\nক্লান্ত এই মাটিকে আবার শ্বাস দিই\nপ্রতিটি কোমল পদক্ষেপ বদলায় দিন\nপথে রেখে যাই মমতার এক পৃথিবী\n\n[Bridge]\nমেঘেরা ফিরলে ছায়াগুলো লম্বা হলে\nএকটি করে পাতার যত্ন নেব আমরা\nহাত ক্লান্ত হলেও নদী বয়ে চলে\nযা কিছু বড় করি শেখায় বড় হতে\n\n[Instrumental Break]\n\n[Final Chorus]\nআজ রাতে উঠোনে এক লণ্ঠন জ্বালি\nসোনালি আলোয় অন্ধকারটা সরাই\nভোরের বৃষ্টিতে একটি বীজ বুনি\nক্লান্ত এই মাটিকে আবার শ্বাস দিই\nপ্রতিটি কোমল পদক্ষেপ বদলায় দিন\nপথে রেখে যাই মমতার এক পৃথিবী\n\n[Outro]\nভোর এসে পৌঁছলে আমাদের খোলা দ্বারে\nযা ছিল তার চেয়ে কিছু বেশি রেখে যাই",
+      "seed": 28301,
+      "target_duration_sec": 180,
+      "source": "Freshly written original benchmark lyric, not an existing song; semantically close versions across EN/HI/BN.",
+      "native_duration_policy": "Requested 180s, preserve actual native length even if shorter",
+      "request_default": {
+        "seed": 28301,
+        "text": "Bengali lyrics, Original three-minute warm acoustic indie pop with a natural expressive adult female lead vocal, clear native-language diction, gentle fingerpicked acoustic guitar, mellow piano, light drums and bass, 88 BPM, 4/4 feel, airy intro, two storytelling verses, building pre-choruses, a memorable warm chorus, a quiet bridge, short instrumental interlude, fuller final chorus and a gentle resolving outro. No other-language ad-libs, no imitation of an existing artist or song.",
+        "lyrics": "[Intro]\nহালকা সবুজ আকাশে জেগে ওঠে ভোর\nদুয়ারের পাশে অপেক্ষায় একটি লণ্ঠন\n\n[Verse 1]\nবৃষ্টি ধুয়ে দিল পাথরের সব ধুলো\nনীল পেয়ালায় জমল রুপালি ফোঁটা\nসরু গলি ধরে ফিরি আমার ঘরে\nজানালা খুলে যায় থেমে যায় ধোঁয়া\nভাঙা ফটকের পাশে বসে এক চড়ুই\nঠান্ডা হাওয়ায় ছড়ায় ভেজা মাটির গন্ধ\n\n[Pre-Chorus]\nশহরের মৃদু ব্যস্ততা শুনে নাও\nছোট ছোট চিন্তাগুলো থামতে দাও\nআশার জন্য একটু জায়গা গড়ি\nধৈর্য আর মমতার বীজটি বুনি\n\n[Chorus]\nআজ রাতে উঠোনে এক লণ্ঠন জ্বালি\nসোনালি আলোয় অন্ধকারটা সরাই\nভোরের বৃষ্টিতে একটি বীজ বুনি\nক্লান্ত এই মাটিকে আবার শ্বাস দিই\nপ্রতিটি কোমল পদক্ষেপ বদলায় দিন\nপথে রেখে যাই মমতার এক পৃথিবী\n\n[Verse 2]\nপ্রতিবেশী আনে বীজের ভরা ঝুড়ি\nআগাছা সরিয়ে ধুয়ে নিই সব টব\nএকটি শিশু গুনছে নতুন পাতাগুলি\nবয়স্ক বন্ধু বলে গ্রীষ্মদিনের গল্প\nকাজটি ভাগ করি আর জল ঘুরিয়ে দিই\nনতুন শিকড় পায় উষ্ণ মাটির ঘর\n\n[Pre-Chorus]\nশহরের মৃদু ব্যস্ততা শুনে নাও\nছোট ছোট চিন্তাগুলো থামতে দাও\nআশার জন্য একটু জায়গা গড়ি\nধৈর্য আর মমতার বীজটি বুনি\n\n[Chorus]\nআজ রাতে উঠোনে এক লণ্ঠন জ্বালি\nসোনালি আলোয় অন্ধকারটা সরাই\nভোরের বৃষ্টিতে একটি বীজ বুনি\nক্লান্ত এই মাটিকে আবার শ্বাস দিই\nপ্রতিটি কোমল পদক্ষেপ বদলায় দিন\nপথে রেখে যাই মমতার এক পৃথিবী\n\n[Bridge]\nমেঘেরা ফিরলে ছায়াগুলো লম্বা হলে\nএকটি করে পাতার যত্ন নেব আমরা\nহাত ক্লান্ত হলেও নদী বয়ে চলে\nযা কিছু বড় করি শেখায় বড় হতে\n\n[Instrumental Break]\n\n[Final Chorus]\nআজ রাতে উঠোনে এক লণ্ঠন জ্বালি\nসোনালি আলোয় অন্ধকারটা সরাই\nভোরের বৃষ্টিতে একটি বীজ বুনি\nক্লান্ত এই মাটিকে আবার শ্বাস দিই\nপ্রতিটি কোমল পদক্ষেপ বদলায় দিন\nপথে রেখে যাই মমতার এক পৃথিবী\n\n[Outro]\nভোর এসে পৌঁছলে আমাদের খোলা দ্বারে\nযা ছিল তার চেয়ে কিছু বেশি রেখে যাই",
+        "language": "bn",
+        "task_route": "text2music",
+        "duration_sec": 180,
+        "num_inference_steps": 8,
+        "options": {
+          "use_cot_caption": false
+        }
+      }
+    },
+    {
+      "family_key": "flash",
+      "language": "English",
+      "language_code": "en",
+      "title": "Lantern in the Courtyard",
+      "caption": "English lyrics, Original three-minute warm acoustic indie pop with a natural expressive adult female lead vocal, clear native-language diction, gentle fingerpicked acoustic guitar, mellow piano, light drums and bass, 88 BPM, 4/4 feel, airy intro, two storytelling verses, building pre-choruses, a memorable warm chorus, a quiet bridge, short instrumental interlude, fuller final chorus and a gentle resolving outro. No other-language ad-libs, no imitation of an existing artist or song.",
+      "lyrics": "[Intro]\nMorning starts beneath a pale green sky\nA lantern waits beside the doorway\n\n[Verse 1]\nRain has rinsed the dust from every stone\nA small blue cup collects the silver drops\nI take the narrow street that leads me home\nWhile shutters open and the chimneys stop\nA sparrow lands beside the broken gate\nThe air is cool, the pavement smells of clay\n\n[Pre-Chorus]\nHear the quiet hurry of the town\nLet the little worries settle down\nWe can build a place for hope to grow\nWith the patient kindness that we sow\n\n[Chorus]\nLight a lantern in the courtyard tonight\nLet its amber glow make room for light\nPlant a seed beneath the morning rain\nGive the tired earth a breath again\nEvery gentle step can change the day\nWe can leave a kinder world along the way\n\n[Verse 2]\nOur neighbors bring a basket full of seeds\nWe clear the weeds and wash the empty pots\nA child is counting all the growing leaves\nAn older friend recalls the summer plots\nWe share the work and pass the water round\nNew little roots are finding warmer ground\n\n[Pre-Chorus]\nHear the quiet hurry of the town\nLet the little worries settle down\nWe can build a place for hope to grow\nWith the patient kindness that we sow\n\n[Chorus]\nLight a lantern in the courtyard tonight\nLet its amber glow make room for light\nPlant a seed beneath the morning rain\nGive the tired earth a breath again\nEvery gentle step can change the day\nWe can leave a kinder world along the way\n\n[Bridge]\nWhen the clouds return and shadows climb\nWe will tend the garden one leaf at a time\nHands may tire but still the rivers flow\nThe things we nurture teach us how to grow\n\n[Instrumental Break]\n\n[Final Chorus]\nLight a lantern in the courtyard tonight\nLet its amber glow make room for light\nPlant a seed beneath the morning rain\nGive the tired earth a breath again\nEvery gentle step can change the day\nWe can leave a kinder world along the way\n\n[Outro]\nWhen the morning finds our open door\nLeave a little more than what was here before",
+      "seed": 28301,
+      "target_duration_sec": 180,
+      "source": "Freshly written original benchmark lyric, not an existing song; semantically close versions across EN/HI/BN.",
+      "native_duration_policy": "Requested 180s, preserve actual native length even if shorter",
+      "request_default": {
+        "seed": 28301,
+        "text": "English lyrics, Original three-minute warm acoustic indie pop with a natural expressive adult female lead vocal, clear native-language diction, gentle fingerpicked acoustic guitar, mellow piano, light drums and bass, 88 BPM, 4/4 feel, airy intro, two storytelling verses, building pre-choruses, a memorable warm chorus, a quiet bridge, short instrumental interlude, fuller final chorus and a gentle resolving outro. No other-language ad-libs, no imitation of an existing artist or song.",
+        "lyrics": "[Intro]\nMorning starts beneath a pale green sky\nA lantern waits beside the doorway\n\n[Verse 1]\nRain has rinsed the dust from every stone\nA small blue cup collects the silver drops\nI take the narrow street that leads me home\nWhile shutters open and the chimneys stop\nA sparrow lands beside the broken gate\nThe air is cool, the pavement smells of clay\n\n[Pre-Chorus]\nHear the quiet hurry of the town\nLet the little worries settle down\nWe can build a place for hope to grow\nWith the patient kindness that we sow\n\n[Chorus]\nLight a lantern in the courtyard tonight\nLet its amber glow make room for light\nPlant a seed beneath the morning rain\nGive the tired earth a breath again\nEvery gentle step can change the day\nWe can leave a kinder world along the way\n\n[Verse 2]\nOur neighbors bring a basket full of seeds\nWe clear the weeds and wash the empty pots\nA child is counting all the growing leaves\nAn older friend recalls the summer plots\nWe share the work and pass the water round\nNew little roots are finding warmer ground\n\n[Pre-Chorus]\nHear the quiet hurry of the town\nLet the little worries settle down\nWe can build a place for hope to grow\nWith the patient kindness that we sow\n\n[Chorus]\nLight a lantern in the courtyard tonight\nLet its amber glow make room for light\nPlant a seed beneath the morning rain\nGive the tired earth a breath again\nEvery gentle step can change the day\nWe can leave a kinder world along the way\n\n[Bridge]\nWhen the clouds return and shadows climb\nWe will tend the garden one leaf at a time\nHands may tire but still the rivers flow\nThe things we nurture teach us how to grow\n\n[Instrumental Break]\n\n[Final Chorus]\nLight a lantern in the courtyard tonight\nLet its amber glow make room for light\nPlant a seed beneath the morning rain\nGive the tired earth a breath again\nEvery gentle step can change the day\nWe can leave a kinder world along the way\n\n[Outro]\nWhen the morning finds our open door\nLeave a little more than what was here before",
+        "options": {
+          "duration_sec": 180,
+          "num_inference_steps": 15,
+          "language": "en"
+        }
+      }
+    },
+    {
+      "family_key": "flash",
+      "language": "Hindi",
+      "language_code": "hi",
+      "title": "Lantern in the Courtyard",
+      "caption": "Hindi lyrics, Original three-minute warm acoustic indie pop with a natural expressive adult female lead vocal, clear native-language diction, gentle fingerpicked acoustic guitar, mellow piano, light drums and bass, 88 BPM, 4/4 feel, airy intro, two storytelling verses, building pre-choruses, a memorable warm chorus, a quiet bridge, short instrumental interlude, fuller final chorus and a gentle resolving outro. No other-language ad-libs, no imitation of an existing artist or song.",
+      "lyrics": "[Intro]\nहल्के हरे गगन में सुबह जागी\nदरवाज़े के पास रखी है एक लालटेन\n\n[Verse 1]\nबारिश ने हर पत्थर की धूल धो डाली\nनीले प्याले में चाँदी सी बूँदें भरी\nसंकरी गली से मैं घर की ओर चला\nखिड़कियाँ खुलीं और धुआँ भी थम गया\nटूटे फाटक पर गौरैया आ बैठी\nठंडी हवा में मिट्टी की खुशबू फैली\n\n[Pre-Chorus]\nशहर की धीमी हलचल को सुन लो\nछोटी छोटी चिंताओं को थोड़ा रुकने दो\nउम्मीद के लिए एक जगह बनाएँ\nधीरज और दया के बीज लगाएँ\n\n[Chorus]\nआज रात आँगन में लालटेन जलाएँ\nउसकी सुनहरी लौ से उजियारा फैलाएँ\nसुबह की बारिश में एक बीज लगाएँ\nथकी हुई धरती को साँस दिलाएँ\nहर छोटा कदम बदल सकता है दिन\nराह में छोड़ें एक बेहतर दुनिया\n\n[Verse 2]\nपड़ोसी बीजों की टोकरी ले आए\nखरपतवार हटाकर खाली गमले धुलवाए\nएक बच्चा गिनता है उगते पत्ते\nबुज़ुर्ग सुनाते हैं गर्मियों के किस्से\nमिलकर काम करें और बाँटें पानी\nनई जड़ों को मिली मिट्टी सुहानी\n\n[Pre-Chorus]\nशहर की धीमी हलचल को सुन लो\nछोटी छोटी चिंताओं को थोड़ा रुकने दो\nउम्मीद के लिए एक जगह बनाएँ\nधीरज और दया के बीज लगाएँ\n\n[Chorus]\nआज रात आँगन में लालटेन जलाएँ\nउसकी सुनहरी लौ से उजियारा फैलाएँ\nसुबह की बारिश में एक बीज लगाएँ\nथकी हुई धरती को साँस दिलाएँ\nहर छोटा कदम बदल सकता है दिन\nराह में छोड़ें एक बेहतर दुनिया\n\n[Bridge]\nबादल लौटें और परछाइयाँ बढ़ जाएँ\nएक एक पत्ते को हम सँभालते जाएँ\nहाथ थकें फिर भी नदियाँ बहती जाएँ\nजो चीज़ें पालें वो हमें बढ़ना सिखाएँ\n\n[Instrumental Break]\n\n[Final Chorus]\nआज रात आँगन में लालटेन जलाएँ\nउसकी सुनहरी लौ से उजियारा फैलाएँ\nसुबह की बारिश में एक बीज लगाएँ\nथकी हुई धरती को साँस दिलाएँ\nहर छोटा कदम बदल सकता है दिन\nराह में छोड़ें एक बेहतर दुनिया\n\n[Outro]\nसुबह हमारे खुले दर पर जब आए\nजितना यहाँ था उससे ज़्यादा सौंप जाएँ",
+      "seed": 28301,
+      "target_duration_sec": 180,
+      "source": "Freshly written original benchmark lyric, not an existing song; semantically close versions across EN/HI/BN.",
+      "native_duration_policy": "Requested 180s, preserve actual native length even if shorter",
+      "request_default": {
+        "seed": 28301,
+        "text": "Hindi lyrics, Original three-minute warm acoustic indie pop with a natural expressive adult female lead vocal, clear native-language diction, gentle fingerpicked acoustic guitar, mellow piano, light drums and bass, 88 BPM, 4/4 feel, airy intro, two storytelling verses, building pre-choruses, a memorable warm chorus, a quiet bridge, short instrumental interlude, fuller final chorus and a gentle resolving outro. No other-language ad-libs, no imitation of an existing artist or song.",
+        "lyrics": "[Intro]\nहल्के हरे गगन में सुबह जागी\nदरवाज़े के पास रखी है एक लालटेन\n\n[Verse 1]\nबारिश ने हर पत्थर की धूल धो डाली\nनीले प्याले में चाँदी सी बूँदें भरी\nसंकरी गली से मैं घर की ओर चला\nखिड़कियाँ खुलीं और धुआँ भी थम गया\nटूटे फाटक पर गौरैया आ बैठी\nठंडी हवा में मिट्टी की खुशबू फैली\n\n[Pre-Chorus]\nशहर की धीमी हलचल को सुन लो\nछोटी छोटी चिंताओं को थोड़ा रुकने दो\nउम्मीद के लिए एक जगह बनाएँ\nधीरज और दया के बीज लगाएँ\n\n[Chorus]\nआज रात आँगन में लालटेन जलाएँ\nउसकी सुनहरी लौ से उजियारा फैलाएँ\nसुबह की बारिश में एक बीज लगाएँ\nथकी हुई धरती को साँस दिलाएँ\nहर छोटा कदम बदल सकता है दिन\nराह में छोड़ें एक बेहतर दुनिया\n\n[Verse 2]\nपड़ोसी बीजों की टोकरी ले आए\nखरपतवार हटाकर खाली गमले धुलवाए\nएक बच्चा गिनता है उगते पत्ते\nबुज़ुर्ग सुनाते हैं गर्मियों के किस्से\nमिलकर काम करें और बाँटें पानी\nनई जड़ों को मिली मिट्टी सुहानी\n\n[Pre-Chorus]\nशहर की धीमी हलचल को सुन लो\nछोटी छोटी चिंताओं को थोड़ा रुकने दो\nउम्मीद के लिए एक जगह बनाएँ\nधीरज और दया के बीज लगाएँ\n\n[Chorus]\nआज रात आँगन में लालटेन जलाएँ\nउसकी सुनहरी लौ से उजियारा फैलाएँ\nसुबह की बारिश में एक बीज लगाएँ\nथकी हुई धरती को साँस दिलाएँ\nहर छोटा कदम बदल सकता है दिन\nराह में छोड़ें एक बेहतर दुनिया\n\n[Bridge]\nबादल लौटें और परछाइयाँ बढ़ जाएँ\nएक एक पत्ते को हम सँभालते जाएँ\nहाथ थकें फिर भी नदियाँ बहती जाएँ\nजो चीज़ें पालें वो हमें बढ़ना सिखाएँ\n\n[Instrumental Break]\n\n[Final Chorus]\nआज रात आँगन में लालटेन जलाएँ\nउसकी सुनहरी लौ से उजियारा फैलाएँ\nसुबह की बारिश में एक बीज लगाएँ\nथकी हुई धरती को साँस दिलाएँ\nहर छोटा कदम बदल सकता है दिन\nराह में छोड़ें एक बेहतर दुनिया\n\n[Outro]\nसुबह हमारे खुले दर पर जब आए\nजितना यहाँ था उससे ज़्यादा सौंप जाएँ",
+        "options": {
+          "duration_sec": 180,
+          "num_inference_steps": 15,
+          "language": "hi"
+        }
+      }
+    },
+    {
+      "family_key": "yue2",
+      "language": "English",
+      "language_code": "en",
+      "title": "Lantern in the Courtyard",
+      "caption": "English lyrics, Original three-minute warm acoustic indie pop with a natural expressive adult female lead vocal, clear native-language diction, gentle fingerpicked acoustic guitar, mellow piano, light drums and bass, 88 BPM, 4/4 feel, airy intro, two storytelling verses, building pre-choruses, a memorable warm chorus, a quiet bridge, short instrumental interlude, fuller final chorus and a gentle resolving outro. No other-language ad-libs, no imitation of an existing artist or song.",
+      "lyrics": "[Intro]\nMorning starts beneath a pale green sky\nA lantern waits beside the doorway\n\n[Verse 1]\nRain has rinsed the dust from every stone\nA small blue cup collects the silver drops\nI take the narrow street that leads me home\nWhile shutters open and the chimneys stop\nA sparrow lands beside the broken gate\nThe air is cool, the pavement smells of clay\n\n[Pre-Chorus]\nHear the quiet hurry of the town\nLet the little worries settle down\nWe can build a place for hope to grow\nWith the patient kindness that we sow\n\n[Chorus]\nLight a lantern in the courtyard tonight\nLet its amber glow make room for light\nPlant a seed beneath the morning rain\nGive the tired earth a breath again\nEvery gentle step can change the day\nWe can leave a kinder world along the way\n\n[Verse 2]\nOur neighbors bring a basket full of seeds\nWe clear the weeds and wash the empty pots\nA child is counting all the growing leaves\nAn older friend recalls the summer plots\nWe share the work and pass the water round\nNew little roots are finding warmer ground\n\n[Pre-Chorus]\nHear the quiet hurry of the town\nLet the little worries settle down\nWe can build a place for hope to grow\nWith the patient kindness that we sow\n\n[Chorus]\nLight a lantern in the courtyard tonight\nLet its amber glow make room for light\nPlant a seed beneath the morning rain\nGive the tired earth a breath again\nEvery gentle step can change the day\nWe can leave a kinder world along the way\n\n[Bridge]\nWhen the clouds return and shadows climb\nWe will tend the garden one leaf at a time\nHands may tire but still the rivers flow\nThe things we nurture teach us how to grow\n\n[Instrumental Break]\n\n[Final Chorus]\nLight a lantern in the courtyard tonight\nLet its amber glow make room for light\nPlant a seed beneath the morning rain\nGive the tired earth a breath again\nEvery gentle step can change the day\nWe can leave a kinder world along the way\n\n[Outro]\nWhen the morning finds our open door\nLeave a little more than what was here before",
+      "seed": 28301,
+      "target_duration_sec": 180,
+      "source": "Freshly written original benchmark lyric, not an existing song; semantically close versions across EN/HI/BN.",
+      "native_duration_policy": "Model-native semantic target 176–184s, no padding or forced time stretch",
+      "request_default": {
+        "seed": 28301,
+        "text": "[Intro]\nMorning starts beneath a pale green sky\nA lantern waits beside the doorway\n\n[Verse 1]\nRain has rinsed the dust from every stone\nA small blue cup collects the silver drops\nI take the narrow street that leads me home\nWhile shutters open and the chimneys stop\nA sparrow lands beside the broken gate\nThe air is cool, the pavement smells of clay\n\n[Pre-Chorus]\nHear the quiet hurry of the town\nLet the little worries settle down\nWe can build a place for hope to grow\nWith the patient kindness that we sow\n\n[Chorus]\nLight a lantern in the courtyard tonight\nLet its amber glow make room for light\nPlant a seed beneath the morning rain\nGive the tired earth a breath again\nEvery gentle step can change the day\nWe can leave a kinder world along the way\n\n[Verse 2]\nOur neighbors bring a basket full of seeds\nWe clear the weeds and wash the empty pots\nA child is counting all the growing leaves\nAn older friend recalls the summer plots\nWe share the work and pass the water round\nNew little roots are finding warmer ground\n\n[Pre-Chorus]\nHear the quiet hurry of the town\nLet the little worries settle down\nWe can build a place for hope to grow\nWith the patient kindness that we sow\n\n[Chorus]\nLight a lantern in the courtyard tonight\nLet its amber glow make room for light\nPlant a seed beneath the morning rain\nGive the tired earth a breath again\nEvery gentle step can change the day\nWe can leave a kinder world along the way\n\n[Bridge]\nWhen the clouds return and shadows climb\nWe will tend the garden one leaf at a time\nHands may tire but still the rivers flow\nThe things we nurture teach us how to grow\n\n[Instrumental Break]\n\n[Final Chorus]\nLight a lantern in the courtyard tonight\nLet its amber glow make room for light\nPlant a seed beneath the morning rain\nGive the tired earth a breath again\nEvery gentle step can change the day\nWe can leave a kinder world along the way\n\n[Outro]\nWhen the morning finds our open door\nLeave a little more than what was here before",
+        "lyrics": "[Intro]\nMorning starts beneath a pale green sky\nA lantern waits beside the doorway\n\n[Verse 1]\nRain has rinsed the dust from every stone\nA small blue cup collects the silver drops\nI take the narrow street that leads me home\nWhile shutters open and the chimneys stop\nA sparrow lands beside the broken gate\nThe air is cool, the pavement smells of clay\n\n[Pre-Chorus]\nHear the quiet hurry of the town\nLet the little worries settle down\nWe can build a place for hope to grow\nWith the patient kindness that we sow\n\n[Chorus]\nLight a lantern in the courtyard tonight\nLet its amber glow make room for light\nPlant a seed beneath the morning rain\nGive the tired earth a breath again\nEvery gentle step can change the day\nWe can leave a kinder world along the way\n\n[Verse 2]\nOur neighbors bring a basket full of seeds\nWe clear the weeds and wash the empty pots\nA child is counting all the growing leaves\nAn older friend recalls the summer plots\nWe share the work and pass the water round\nNew little roots are finding warmer ground\n\n[Pre-Chorus]\nHear the quiet hurry of the town\nLet the little worries settle down\nWe can build a place for hope to grow\nWith the patient kindness that we sow\n\n[Chorus]\nLight a lantern in the courtyard tonight\nLet its amber glow make room for light\nPlant a seed beneath the morning rain\nGive the tired earth a breath again\nEvery gentle step can change the day\nWe can leave a kinder world along the way\n\n[Bridge]\nWhen the clouds return and shadows climb\nWe will tend the garden one leaf at a time\nHands may tire but still the rivers flow\nThe things we nurture teach us how to grow\n\n[Instrumental Break]\n\n[Final Chorus]\nLight a lantern in the courtyard tonight\nLet its amber glow make room for light\nPlant a seed beneath the morning rain\nGive the tired earth a breath again\nEvery gentle step can change the day\nWe can leave a kinder world along the way\n\n[Outro]\nWhen the morning finds our open door\nLeave a little more than what was here before",
+        "options": {
+          "style": "English lyrics, Original three-minute warm acoustic indie pop with a natural expressive adult female lead vocal, clear native-language diction, gentle fingerpicked acoustic guitar, mellow piano, light drums and bass, 88 BPM, 4/4 feel, airy intro, two storytelling verses, building pre-choruses, a memorable warm chorus, a quiet bridge, short instrumental interlude, fuller final chorus and a gentle resolving outro. No other-language ad-libs, no imitation of an existing artist or song.",
+          "cot": "full",
+          "num_inference_steps": 8,
+          "semantic_min_tokens": 4400,
+          "semantic_max_tokens": 4600,
+          "export_semantic": true
+        }
+      }
+    }
+  ],
+  "language_policy": {
+    "ace_xl": [
+      "en",
+      "hi",
+      "bn"
+    ],
+    "flash": [
+      "en",
+      "hi"
+    ],
+    "yue2": [
+      "en"
+    ],
+    "unsupported_requested": "Flash Bengali absent from documented language list; YuE2 Hindi/Bengali not supported. Do not manufacture outputs for these."
+  },
+  "gpu_preflight_min_free_mib": {
+    "ace_xl": 13000,
+    "flash": 10000,
+    "yue2": 11000
+  },
+  "cache_policy": {
+    "new_work": "/kaggle/temp/music_3min",
+    "output": "/kaggle/working/music_3min",
+    "reuse_read_only_previous": "/kaggle/temp/music_q8_retest",
+    "clean": "Remove only new runner's family weights after server stops; preserve previous cache and all outputs."
+  }
+}

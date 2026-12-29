@@ -1,0 +1,1 @@
+Static validation PASS: six matched fresh-original 180s song targets, three supported families, exact language matrix, pinned Q8 manifests, per-family request options and 48k stereo PCM/silence gates. NO GPU INFERENCE PERFORMED.
