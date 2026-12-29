@@ -1,0 +1,7 @@
+# Other work discussed in this conversation (historical handoff)
+
+This repository is the audio benchmark archive. Older unrelated projects are summarized here so they are not accidentally restarted.
+
+- **GitHub pull requests (Dec 21–23):** Across tera-rj, gods-eye, documenso and tera-rrj, 322 PRs were opened/reported (2 foundation, 320 features); foundation bases and duplicate checks were handled separately. Tera-rrj milestone work was stopped on user instruction December 23. Last verified feature PR #69; #70–80 not completed, foundation technical tests passed while policy/production acceptance remained outstanding. No merges or deletions were performed under that workflow. These counts are historical, not a fresh live audit. All old PR schedules remain stopped.
+- **WebUniverse UniversalSlot automation (Dec 25):** Original Codex chart was not independently writable from Dot; separate environment preflight lacked required checkout/model assets and HF access. Earlier reported 23/24 restored cases and 38 saved responses, but remaining calibration case and specialist/browser evaluations were unverified. User took back manual control; hourly monitoring was stopped. No new runs were launched.
+- **Audio workflow (Dec 26–29):** Local resource-constrained models, Colab T4 tests and Kaggle interactive GPU comparison. Colab was paused when instructed. Kaggle music and speech task completed, outputs copied to Library and GPU runtime stopped; benchmark automation paused. See master report for precise completion and outstanding model blockers.

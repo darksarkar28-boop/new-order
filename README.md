@@ -21,9 +21,11 @@ Consolidated reproducible results from the December 26–29 speech, translation 
 - [Music per-sample metrics (CSV)](reports/music-results.csv) and [JSON](reports/music-per-sample.json)
 - [Native audio samples](audio/): music, speech, translation, pipeline baselines.
 - [Matched translation transcripts](reports/Translation_3_Model_Transcript_Comparison.csv).
-- [Final Haru 25-turn metrics](reports/Haru-4B-25turn.json) and [2-minute speech](audio/speech/Haru-4B-native-120s.wav).
+- [Final Haru 25-turn metrics](reports/Haru-4B-25turn.json) and [2-minute speech](audio/speech/Haru-4B-native-120s.mp3).
 - [Reproducibility code](reproducibility/) and [historical task status](reports/PROJECT_HISTORY.md).
 - [Audio integrity and duration inventory](reports/audio-inventory.csv).
+
+Repository audio files are compressed MP3 listening copies of the real generated WAVs, not regenerated content. Source WAV checksums and durations are preserved in the original inventory and native per-sample metrics; the original lossless WAVs were saved in the owner’s chat Library.
 
 All music was generated from newly written lyrics and original prompts. No existing songs, artist imitation or recordings were used. Native speech tests use synthetic spoken inputs/references; listening mixes may contain both the synthetic caller and genuine native answers. The latest Haru sample is native model output only. No claim of perfect naturalness, pronunciation or production readiness is made.
 

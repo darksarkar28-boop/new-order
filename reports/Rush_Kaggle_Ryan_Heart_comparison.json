@@ -1,0 +1,206 @@
+{
+  "model": "Rush M1 v0.3.0 Ryan",
+  "expected_turns": 6,
+  "native_files": 6,
+  "native_metrics": [
+    {
+      "turn": 1,
+      "audio": "Ryan_reply_01.wav",
+      "seconds": 15.44,
+      "peak": 0.610504150390625,
+      "near_fullscale": 0,
+      "rms": 0.06619296222925186
+    },
+    {
+      "turn": 2,
+      "audio": "Ryan_reply_02.wav",
+      "seconds": 15.44,
+      "peak": 0.724884033203125,
+      "near_fullscale": 0,
+      "rms": 0.07591228932142258
+    },
+    {
+      "turn": 3,
+      "audio": "Ryan_reply_03.wav",
+      "seconds": 15.36,
+      "peak": 0.381500244140625,
+      "near_fullscale": 0,
+      "rms": 0.04809972643852234
+    },
+    {
+      "turn": 4,
+      "audio": "Ryan_reply_04.wav",
+      "seconds": 16.88,
+      "peak": 0.6929931640625,
+      "near_fullscale": 0,
+      "rms": 0.06784402579069138
+    },
+    {
+      "turn": 5,
+      "audio": "Ryan_reply_05.wav",
+      "seconds": 12.64,
+      "peak": 0.438079833984375,
+      "near_fullscale": 0,
+      "rms": 0.05222249776124954
+    },
+    {
+      "turn": 6,
+      "audio": "Ryan_reply_06.wav",
+      "seconds": 19.76,
+      "peak": 0.743255615234375,
+      "near_fullscale": 0,
+      "rms": 0.07272599637508392
+    }
+  ],
+  "quality": "pending human listening and independent ASR",
+  "listening_version": "listening_120s.wav",
+  "seconds": 120.0,
+  "pitch_preserving_tempo": 1.188311111111111,
+  "raw_seconds": 142.59733333333332,
+  "independent_asr": [
+    {
+      "file": "Ryan_reply_01.wav",
+      "seconds": 15.44,
+      "peak": 0.610504150390625,
+      "near_fullscale": 0,
+      "rms": 0.06619296222925186,
+      "asr_text": "The natural environment provides essential resources like clean air, water, and food for all living things. Without it, human survival and ecosystem balance would be impossible to maintain.",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 9.0,
+          "text": "The natural environment provides essential resources like clean air, water, and food for all living things.",
+          "confidence_proxy": -0.21625815488790212
+        },
+        {
+          "start": 9.0,
+          "end": 15.0,
+          "text": "Without it, human survival and ecosystem balance would be impossible to maintain.",
+          "confidence_proxy": -0.21625815488790212
+        }
+      ]
+    },
+    {
+      "file": "Ryan_reply_02.wav",
+      "seconds": 15.44,
+      "peak": 0.724884033203125,
+      "near_fullscale": 0,
+      "rms": 0.07591228932142258,
+      "asr_text": "Human activities like burning fossil fuels release greenhouse gases that trap heat in our atmosphere. One visible effect is the rising global average temperature, which melts ice caps and raises sea levels.",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 7.0,
+          "text": "Human activities like burning fossil fuels release greenhouse gases that trap heat in our atmosphere.",
+          "confidence_proxy": -0.17488743625581266
+        },
+        {
+          "start": 7.0,
+          "end": 15.0,
+          "text": "One visible effect is the rising global average temperature, which melts ice caps and raises sea levels.",
+          "confidence_proxy": -0.17488743625581266
+        }
+      ]
+    },
+    {
+      "file": "Ryan_reply_03.wav",
+      "seconds": 15.36,
+      "peak": 0.381500244140625,
+      "near_fullscale": 0,
+      "rms": 0.04809972643852234,
+      "asr_text": "Plastic waste breaks down into microplastics that harm marine life by clogging their digestive systems. We can reduce this pollution by using reusable bags and recycling containers to minimize new plastic production.",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 7.0,
+          "text": "Plastic waste breaks down into microplastics that harm marine life by clogging their digestive systems.",
+          "confidence_proxy": -0.1569237552938007
+        },
+        {
+          "start": 7.0,
+          "end": 15.0,
+          "text": "We can reduce this pollution by using reusable bags and recycling containers to minimize new plastic production.",
+          "confidence_proxy": -0.1569237552938007
+        }
+      ]
+    },
+    {
+      "file": "Ryan_reply_04.wav",
+      "seconds": 16.88,
+      "peak": 0.6929931640625,
+      "near_fullscale": 0,
+      "rms": 0.06784402579069138,
+      "asr_text": "Biodiversity ensures ecosystem stability by providing essential services like pollination and water purification. We can protect it by creating protected areas and reducing habitat destruction through sustainable land use practices.",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 5.5,
+          "text": "Biodiversity ensures ecosystem stability by providing essential services like",
+          "confidence_proxy": -0.2756991913152296
+        },
+        {
+          "start": 5.5,
+          "end": 10.92,
+          "text": "pollination and water purification. We can protect it by creating protected areas",
+          "confidence_proxy": -0.2756991913152296
+        },
+        {
+          "start": 10.92,
+          "end": 18.240000000000002,
+          "text": "and reducing habitat destruction through sustainable land use practices.",
+          "confidence_proxy": -0.2756991913152296
+        }
+      ]
+    },
+    {
+      "file": "Ryan_reply_05.wav",
+      "seconds": 12.64,
+      "peak": 0.438079833984375,
+      "near_fullscale": 0,
+      "rms": 0.05222249776124954,
+      "asr_text": "Synodnoff lights and unplugging electronics when not in use save significant energy. Using a shower head cover reduces water waste during daily household chores.",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 7.76,
+          "text": "Synodnoff lights and unplugging electronics when not in use save significant energy.",
+          "confidence_proxy": -0.4387404728266928
+        },
+        {
+          "start": 7.76,
+          "end": 12.16,
+          "text": "Using a shower head cover reduces water waste during daily household chores.",
+          "confidence_proxy": -0.4387404728266928
+        }
+      ]
+    },
+    {
+      "file": "Ryan_reply_06.wav",
+      "seconds": 19.76,
+      "peak": 0.743255615234375,
+      "near_fullscale": 0,
+      "rms": 0.07272599637508392,
+      "asr_text": "I will start by reducing plastic use by bringing my own reusable containers. Next, I will turn off unnecessary lights and air conditioning to lower energy consumption. Finally, I will recycle all paper and cardboard waste immediately after using it.",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 6.44,
+          "text": "I will start by reducing plastic use by bringing my own reusable containers.",
+          "confidence_proxy": -0.22235472930165437
+        },
+        {
+          "start": 6.44,
+          "end": 13.52,
+          "text": "Next, I will turn off unnecessary lights and air conditioning to lower energy consumption.",
+          "confidence_proxy": -0.22235472930165437
+        },
+        {
+          "start": 13.52,
+          "end": 19.32,
+          "text": "Finally, I will recycle all paper and cardboard waste immediately after using it.",
+          "confidence_proxy": -0.22235472930165437
+        }
+      ]
+    }
+  ]
+}

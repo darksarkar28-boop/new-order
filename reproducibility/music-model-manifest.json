@@ -1,0 +1,71 @@
+{
+  "ace_step": {
+    "repo": "audio-cpp/audio.cpp-gguf",
+    "revision": "b0cc520b36ebcf0434a97184224a670677379895",
+    "files": [
+      {
+        "path": "ACE-Step1.5-GGUF/turbo/ace-step-1.5-turbo-q8_0.gguf",
+        "bytes": 6185468096,
+        "sha256": "1f0015f81c10a1182531e6207c7aeaa060b8cad3470a2f88daa3cb74ed636e63"
+      }
+    ]
+  },
+  "ace_xl": {
+    "repo": "CaptainArni/audio.cpp-gguf",
+    "revision": "ac4d11eda6855ddedb16e42632e1a9376bfcfa81",
+    "files": [
+      {
+        "path": "ACE-Step1.5-GGUF/xl-turbo-q8dit/ace-step-1.5-xl-turbo-q8dit.gguf",
+        "bytes": 10710565056,
+        "sha256": "60ddf6d4ebec685c89fb451af8a7983aca65c58baa6aa6e5e25d168b4b7613f8"
+      }
+    ]
+  },
+  "flash": {
+    "repo": "audio-cpp/ACE-Music-V1-Flash-GGUF",
+    "revision": "61ee69f3f79198fad2618a53cb94059f6c5697f7",
+    "files": [
+      {
+        "path": "ace-music-v1-flash-q4_0.gguf",
+        "bytes": 4889680864,
+        "sha256": "f29daa96bcb624b4961ce24b92797cf33638bbb04cc28f921211d90a0b63a942"
+      }
+    ]
+  },
+  "yue2": {
+    "repo": "audio-cpp/Yue2-3B-GGUF",
+    "revision": "d4cc8d8747278ddc5fc702d54ceb577c6a36e0cb",
+    "files": [
+      {
+        "path": "yue2-3b-q4_0.gguf",
+        "bytes": 2665641504,
+        "sha256": "b80215b59a7fe41a4c76b6163c0ae1031672f892b5951d66fefaa2053a815029"
+      },
+      {
+        "path": "yue2-vae-f16.gguf",
+        "bytes": 265218656,
+        "sha256": "d4f4a05d8f291ae820cd1e43609da3fa91b56465810091a2b08c3350b751719d"
+      },
+      {
+        "path": "sidecars/yue2-model-config.json",
+        "bytes": 959,
+        "sha256": null
+      },
+      {
+        "path": "sidecars/yue2-generation-config.json",
+        "bytes": 466,
+        "sha256": null
+      },
+      {
+        "path": "sidecars/yue2-qwen.tiktoken",
+        "bytes": 2561218,
+        "sha256": null
+      },
+      {
+        "path": "sidecars/yue2-vae-config.json",
+        "bytes": 1378,
+        "sha256": null
+      }
+    ]
+  }
+}
