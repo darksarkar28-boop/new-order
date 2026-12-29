@@ -252,6 +252,31 @@ def lightweight(e):
     return result
 
 
+def import_pinned_runtime(source):
+    """Check the pinned PEP 420 namespace and both concrete runtime modules."""
+    import importlib
+    source = P(source).resolve()
+    sys.path.insert(0, str(source))
+    package = importlib.import_module("edgeinstant")
+    expected = source / "edgeinstant"
+    if expected.resolve() != expected:
+        raise RuntimeError("Pinned EdgeIn package directory resolves outside its expected source path")
+    paths = tuple(P(x).resolve() for x in getattr(package, "__path__", ()))
+    if getattr(package, "__file__", None) is not None or set(paths) != {expected}:
+        raise RuntimeError(f"Unexpected EdgeIn namespace origin: {paths!r}")
+    runtime = importlib.import_module("edgeinstant.runtime")
+    loader = importlib.import_module("edgeinstant.runtime.loader")
+    for module, wanted in ((runtime, expected / "runtime" / "__init__.py"),
+                           (loader, expected / "runtime" / "loader.py")):
+        origin = getattr(module, "__file__", None)
+        if not origin or P(origin).resolve() != wanted or wanted.resolve() != wanted:
+            raise RuntimeError(f"Imported {module.__name__} outside its exact pinned source file")
+    load = runtime.load
+    if load is not loader.load or getattr(load, "__module__", None) != loader.__name__:
+        raise RuntimeError("EdgeIn runtime.load does not refer to the pinned loader function")
+    return load
+
+
 def main():
     a = argparse.ArgumentParser(description=__doc__)
     a.add_argument("--input-dir", type=P, help="Directory of exact prompt_01..12.wav files")
@@ -296,13 +321,7 @@ def main():
     torch.cuda.manual_seed_all(20261229)
     source=ensure_source(args.source_dir)
     weights, weight_meta=verify_bundle(args.weights_dir,args.model_manifest,args.no_download)
-    sys.path.insert(0, str(source.resolve()))
-    import edgeinstant
-    from edgeinstant.runtime import load
-    # edgeinstant.runtime is imported from the verified source directory, not an
-    # unrelated globally-installed package.
-    if not P(edgeinstant.__file__).resolve().is_relative_to(source.resolve()):
-        raise RuntimeError("Imported EdgeIn runtime outside pinned source directory")
+    load=import_pinned_runtime(source)
     import transformers
     if transformers.__version__ != "5.12.1":
         raise RuntimeError(f"Expected official pinned transformers==5.12.1; got {transformers.__version__}")
