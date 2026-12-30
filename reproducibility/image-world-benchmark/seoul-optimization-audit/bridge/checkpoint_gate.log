@@ -1,0 +1,28 @@
+{
+  "sha256": "35eba105d762868fa13c3709cf8aea3d4458dafb16203ce976b52082d134ed1f",
+  "total_checkpoint_entries": 705,
+  "group_counts": {
+    "requires_buffer_or_learned_verification": {
+      "tensors": 7,
+      "elements": 175
+    },
+    "seoul_camera_extension": {
+      "tensors": 13,
+      "elements": 227697
+    },
+    "seoul_extension": {
+      "tensors": 4,
+      "elements": 565248
+    },
+    "stock_mapper_candidate": {
+      "tensors": 568,
+      "elements": 2059027456
+    },
+    "verified_empty_te_metadata": {
+      "tensors": 113,
+      "elements": 565
+    }
+  },
+  "stock_vidax_drop_in_compatible": false,
+  "caveat": "Stock-key candidates still need actual Flax leaf shape/value matching. No tensor copied or inference done."
+}

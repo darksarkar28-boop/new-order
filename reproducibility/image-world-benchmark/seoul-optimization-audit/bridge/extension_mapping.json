@@ -1,0 +1,138 @@
+[
+  {
+    "checkpoint_key": "net.camera_net.camera_proj.bias",
+    "checkpoint_shape": [
+      2048
+    ],
+    "flax_path": "camera_net/camera_proj/bias"
+  },
+  {
+    "checkpoint_key": "net.camera_net.camera_proj.weight",
+    "checkpoint_shape": [
+      2048,
+      16,
+      1,
+      2,
+      2
+    ],
+    "flax_path": "camera_net/camera_proj/kernel"
+  },
+  {
+    "checkpoint_key": "net.camera_net.encode_first.0.bias",
+    "checkpoint_shape": [
+      192
+    ],
+    "flax_path": "camera_net/encode_first/0/bias"
+  },
+  {
+    "checkpoint_key": "net.camera_net.encode_first.0.weight",
+    "checkpoint_shape": [
+      192,
+      384,
+      1,
+      1
+    ],
+    "flax_path": "camera_net/encode_first/0/kernel"
+  },
+  {
+    "checkpoint_key": "net.camera_net.encode_first.1.bias",
+    "checkpoint_shape": [
+      192
+    ],
+    "flax_path": "camera_net/encode_first/1/bias"
+  },
+  {
+    "checkpoint_key": "net.camera_net.encode_first.1.weight",
+    "checkpoint_shape": [
+      192
+    ],
+    "flax_path": "camera_net/encode_first/1/scale"
+  },
+  {
+    "checkpoint_key": "net.camera_net.encode_second.0.bias",
+    "checkpoint_shape": [
+      96
+    ],
+    "flax_path": "camera_net/encode_second/0/bias"
+  },
+  {
+    "checkpoint_key": "net.camera_net.encode_second.0.weight",
+    "checkpoint_shape": [
+      96,
+      192,
+      1,
+      1
+    ],
+    "flax_path": "camera_net/encode_second/0/kernel"
+  },
+  {
+    "checkpoint_key": "net.camera_net.encode_second.1.bias",
+    "checkpoint_shape": [
+      96
+    ],
+    "flax_path": "camera_net/encode_second/1/bias"
+  },
+  {
+    "checkpoint_key": "net.camera_net.encode_second.1.weight",
+    "checkpoint_shape": [
+      96
+    ],
+    "flax_path": "camera_net/encode_second/1/scale"
+  },
+  {
+    "checkpoint_key": "net.camera_net.final_proj.bias",
+    "checkpoint_shape": [
+      16
+    ],
+    "flax_path": "camera_net/final_proj/bias"
+  },
+  {
+    "checkpoint_key": "net.camera_net.final_proj.weight",
+    "checkpoint_shape": [
+      16,
+      96,
+      1,
+      1
+    ],
+    "flax_path": "camera_net/final_proj/kernel"
+  },
+  {
+    "checkpoint_key": "net.camera_net.scale",
+    "checkpoint_shape": [
+      1
+    ],
+    "flax_path": "camera_net/scale"
+  },
+  {
+    "checkpoint_key": "net.la_embedder.proj.1.weight",
+    "checkpoint_shape": [
+      2048,
+      68
+    ],
+    "flax_path": "la_embedder_proj_1/kernel"
+  },
+  {
+    "checkpoint_key": "net.mask_embedder.proj.1.weight",
+    "checkpoint_shape": [
+      2048,
+      4
+    ],
+    "flax_path": "mask_embedder_proj_1/kernel"
+  },
+  {
+    "checkpoint_key": "net.ref_embedder.proj.1.weight",
+    "checkpoint_shape": [
+      2048,
+      68
+    ],
+    "flax_path": "ref_embedder_proj_1/kernel"
+  },
+  {
+    "checkpoint_key": "net.x_embedder.proj.1.weight",
+    "checkpoint_shape": [
+      2048,
+      136
+    ],
+    "flax_path": "x_embedder_proj_1/kernel"
+  }
+]
