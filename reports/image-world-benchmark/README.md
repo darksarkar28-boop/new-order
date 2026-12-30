@@ -1,6 +1,6 @@
 # Consolidated Kaggle image/world benchmark — 91/101 verified
 
-**30 December 2026 update:** 91 of 101 requested cases have independently verified native outputs. The original 58 MOSS images are unchanged; 23 SeFi images and 10 FlashWorld scenes were subsequently recovered from interactive dual-T4 compatibility tests. Only Seoul's 10 cases are blocked. Results below distinguish original compute from experimental compatibility, not model substitutions.
+**30 December 2026 update:** 91 of 101 requested cases have independently verified native outputs. The original 58 MOSS images are unchanged; 23 SeFi images and 10 FlashWorld scenes were subsequently recovered from interactive dual-T4 compatibility tests. Only Seoul's 10 cases are blocked: the sixth compatibility run completed a full scheduler step in 527.82 seconds, projecting roughly 10 h 16 min per case on dual T4 before remaining stages, beyond the available quota. [Measured Seoul evidence](../../reproducibility/image-world-benchmark/seoul-t4-candidate/ATTEMPT6_RUNTIME.md). Results below distinguish original compute from experimental compatibility, not model substitutions.
 
 | Model | Requested | Verified | Remaining | Exact input/output evidence |
 |---|---:|---:|---:|---|
@@ -9,7 +9,7 @@
 | SeFi-Image 1B Turbo | 11 | 11 | 0 | [Native 1024×1024, experimental FP16/FP32](compatibility/sefi/README.md) |
 | SeFi-Image 1B Base | 12 | 12 | 0 | [Native 1024×1024, experimental FP16/FP32](compatibility/sefi/README.md) |
 | FlashWorld | 10 | 10 | 0 | [10 native videos, 50 views, scene manifests](compatibility/flashworld/README.md) |
-| Seoul World Model v1 | 10 | 0 | 10 | [Unresolved hardware and dependency feasibility](compatibility/seoul/FEASIBILITY.md) |
+| Seoul World Model v1 | 10 | 0 | 10 | [Measured T4 runtime and final blocker](../../reproducibility/image-world-benchmark/seoul-t4-candidate/ATTEMPT6_RUNTIME.md); [initial feasibility](compatibility/seoul/FEASIBILITY.md) |
 | **Total** | **101** | **91** | **10** | **90.1% verified** |
 
 The 10 FlashWorld native compressed SPZ scenes are separately backed up, with SHA-256 in the per-case manifests; GitHub contains the exact rendered views and videos, not the large raw PLY/SPZ binaries. Seoul is not a quality or model failure: the verified available Kaggle interactive accelerators are T4×2 and TPU v5e-8, not the tested native BF16 H100 hardware. No mandatory guardrail bypass was used. No absolute quality winner across different model categories is justified.
