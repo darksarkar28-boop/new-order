@@ -1,0 +1,97 @@
+[
+  {
+    "torch": "2.11.0+cu130",
+    "gpus": [
+      "Tesla T4",
+      "Tesla T4"
+    ],
+    "tokens": 91520,
+    "heads": 16,
+    "head_dim": 128,
+    "scope": "synthetic kernel diagnostic, no trained DiT or video"
+  },
+  {
+    "stage": "serial",
+    "gpu": 0,
+    "seconds": 6.111549084999979,
+    "peak_gib": 6.108616828918457,
+    "dtype": "torch.float16",
+    "q_shape": [
+      1,
+      16,
+      91520,
+      128
+    ],
+    "q_stride": [
+      187432960,
+      128,
+      2048,
+      1
+    ]
+  },
+  {
+    "stage": "serial",
+    "gpu": 1,
+    "seconds": 5.806524256999978,
+    "peak_gib": 6.108616828918457,
+    "dtype": "torch.float16",
+    "q_shape": [
+      1,
+      16,
+      91520,
+      128
+    ],
+    "q_stride": [
+      187432960,
+      128,
+      2048,
+      1
+    ]
+  },
+  {
+    "stage": "parallel",
+    "sample_max_abs": 0,
+    "gpu": 0,
+    "seconds": 5.515738226999986,
+    "peak_gib": 6.108616828918457,
+    "dtype": "torch.float16",
+    "q_shape": [
+      1,
+      16,
+      91520,
+      128
+    ],
+    "q_stride": [
+      187432960,
+      128,
+      2048,
+      1
+    ]
+  },
+  {
+    "stage": "parallel",
+    "sample_max_abs": 0,
+    "gpu": 1,
+    "seconds": 5.610157025999968,
+    "peak_gib": 6.108616828918457,
+    "dtype": "torch.float16",
+    "q_shape": [
+      1,
+      16,
+      91520,
+      128
+    ],
+    "q_stride": [
+      187432960,
+      128,
+      2048,
+      1
+    ]
+  },
+  {
+    "stage": "parallel_wall",
+    "seconds": 5.622427536999965,
+    "serial_sum": 11.918073341999957,
+    "sample_parity_pass": true
+  }
+]
