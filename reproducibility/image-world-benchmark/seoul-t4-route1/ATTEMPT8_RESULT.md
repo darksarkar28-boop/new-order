@@ -33,5 +33,5 @@ At 470.2995 s × 70 paired steps, conditional projection is **9h08m41s per origi
 ## Evidence and cleanup
 - [24 exact safe milestone lines](attempt8_milestones.txt), 1174 bytes, SHA-256 `45c1a61f6a75e2c6d9128416018c69e2dc7082c031d5bc67d94d335c718719f5`.
 - Raw actual log downloaded directly from Kaggle Output: 56,139 bytes, 673 split lines, SHA-256 `102af126c15ca47a2a8ab253be7e81625379bd9923506de162b0f0acaad80d95`. Heartbeat file downloaded separately: 753 bytes, 76 rows, SHA-256 `d7e4de3dcd6a7692964f91be0cfbe6ae5f4962a2b03db73723cfb41b6f977d6a`. Last recorded heartbeat 1127 s / 52,679 log bytes, followed by the final paired step and intentional stop. Raw private logs not published.
-- After downloading both files, GPU Stop Session was accepted; editor indicated off and Active Event initially Cancelling. No additional run started. No CPU recovery necessary because the directly downloaded log contains actual terminal result.
+- After downloading both files, GPU Stop Session was accepted; editor indicated off and Active Event initially Cancelling. At the final 31 Dec IST check, Kaggle showed **Cancelled and 0 Active Events**. No additional run started. No CPU recovery necessary because the directly downloaded log contains actual terminal result.
 - See [prior attempt 7](ATTEMPT7_RESULT.md) and [initial synthetic probe](README.md).
