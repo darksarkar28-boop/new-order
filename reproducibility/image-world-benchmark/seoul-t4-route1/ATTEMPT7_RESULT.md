@@ -28,7 +28,7 @@ The last two log lines were exact Reason1 cache hits. Therefore the run progress
 
 ## Session and log recovery
 
-Interactive editor disconnected (stale visible heartbeat at 45s; Active Events showed Running while both editors showed Starting). Reconnect/reload did not restore live output. GPU stop requested around 21:29 IST to protect quota, and the event subsequently cleared (0 Active Events verified before starting CPU recovery). Accelerator switched to None; recovery used CPU only, recovered and downloaded exact log, then CPU stop requested. No subsequent GPU attempt launched. Draft CPU session Off observed; final event cancellation may remain transient.
+Interactive editor disconnected (stale visible heartbeat at 45s; Active Events showed Running while both editors showed Starting). Reconnect/reload did not restore live output. GPU stop requested around 21:29 IST to protect quota, and the event subsequently cleared (0 Active Events verified before starting CPU recovery). Accelerator switched to None; recovery used CPU only, recovered and downloaded exact log, then CPU stop requested. No subsequent GPU attempt launched. Final cleanup confirmed CPU event Cancelled, Draft Session Off, Accelerator None, and 0 Active Events. Both GPU and CPU sessions are stopped.
 
 - Recovered source log: 39,728 bytes, 430 splitlines (365 newline characters), SHA-256 `3b13a20304b582f7e2464c9ca6e798d94f1260cc7017a3e83aafcf959f281771`. Independently downloaded bytes match CPU's reported SHA exactly.
 - [Filtered relevant milestones (23 original lines)](attempt7_milestones.txt), SHA-256 `63371d0ef18d2a24dc30f19e01993ca11bfd593f6ac3439caa81af38fe430899`. No unrelated raw setup output or secret values published.
