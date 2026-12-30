@@ -1,0 +1,16 @@
+{
+  "full_attention_calls": 56,
+  "cross_attention_calls": 56,
+  "observed_dtype": "torch.float16",
+  "self_attention_min_s": 6.0783,
+  "self_attention_median_s": 12.0551,
+  "self_attention_max_s": 22.7843,
+  "cross_attention_median_s": 0.047,
+  "paired_CFG_seconds": 470.299531022,
+  "attention_flops_per_branch": 1921232823910400,
+  "rough_total_flops_per_branch": 2298295223910400.0,
+  "rough_effective_TFLOPS": 4.886875432165567,
+  "original_70_step_projection_hours": 9.144713103205554,
+  "tensor_core_hardware_instruction_count": "unmeasured",
+  "conclusion": "Measured FP16 tensors; low effective throughput alone does not prove FP32 execution or fallback."
+}
