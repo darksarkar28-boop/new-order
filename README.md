@@ -1,4 +1,6 @@
-# Audio model benchmark archive — December 2026
+# Model benchmark archive — December 2026
+
+**Final consolidated report (30 December): [All models, exact input prompts, actual outputs, correct usage, quality/speed winners and remaining tests](reports/final/README.md).** Includes every recoverable historical speech turn, 28 original music results, translation and TTS, plus all 101 image/world cases (91 verified, 10 Seoul blocked).
 
 **Newest evidence-first audit:** [Every recovered input and actual output, direct audio, and corrective Kaggle test results](reports/paired-audit/README.md). Start with this page for paired tests instead of the earlier summary. Includes exact original music prompts/lyrics, full conversation/translation transcripts, independently recognized output, missing or failed cases, and the current retest ledger.
 
