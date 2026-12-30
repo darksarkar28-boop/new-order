@@ -1,0 +1,104 @@
+{
+  "F11": {
+    "size_bytes": 71990169,
+    "sha256": "a620d3f8c357aab11db1afaecacf1aaa4c2bccef2fd2f03be0c979f6672571cf",
+    "parts": [
+      {
+        "file": "gaussians.spz.part00",
+        "bytes": 8000000,
+        "sha256": "3df271c013632ad986b5efde37ac277b2452c1196ad17f8de29755a627f5f57e"
+      },
+      {
+        "file": "gaussians.spz.part01",
+        "bytes": 8000000,
+        "sha256": "53439fe62c27879d2f520542dafc2cd6f64d02fa29fd387f195fa260709be6e6"
+      },
+      {
+        "file": "gaussians.spz.part02",
+        "bytes": 8000000,
+        "sha256": "8bf138910d591037318efa9baf3bf5d2215f742232bf2f3f30c6d1639c94505b"
+      },
+      {
+        "file": "gaussians.spz.part03",
+        "bytes": 8000000,
+        "sha256": "c39b5936107cbd5a8141448fe2fe70d2b80df8782a9fd1257ebb7ef73dd3a2c6"
+      },
+      {
+        "file": "gaussians.spz.part04",
+        "bytes": 8000000,
+        "sha256": "914264eb72d0f80a2082feee997bd5c0b94d94db077d90fbc6cdb2d8fdda1779"
+      },
+      {
+        "file": "gaussians.spz.part05",
+        "bytes": 8000000,
+        "sha256": "efa3fe7773dd5d590968d9ad62a974add493a6b2c14226261c4dd531e835dffc"
+      },
+      {
+        "file": "gaussians.spz.part06",
+        "bytes": 8000000,
+        "sha256": "8e21ddbcc3eada19a8b99642a56dcc54b8faed7a0fa90050f741458e3d000265"
+      },
+      {
+        "file": "gaussians.spz.part07",
+        "bytes": 8000000,
+        "sha256": "128b811f66b8c43cd4232d3ef30515a4de1b6403277e4e138c199d3c0639e3f4"
+      },
+      {
+        "file": "gaussians.spz.part08",
+        "bytes": 7990169,
+        "sha256": "aec57625476fd52cfc55d6978a2d2fbe6147831cf8567c969358805f03a0c903"
+      }
+    ]
+  },
+  "F12": {
+    "size_bytes": 70504263,
+    "sha256": "cc74dc2f534ebc53e2c65aed1197461e11909bd2ca0c913207b48b04b299d728",
+    "parts": [
+      {
+        "file": "gaussians.spz.part00",
+        "bytes": 8000000,
+        "sha256": "d3fd5d2a33190e78f7d7ebc801701799e6ef9adc5ac7df151e6689db86e479f3"
+      },
+      {
+        "file": "gaussians.spz.part01",
+        "bytes": 8000000,
+        "sha256": "32f9f7dd3a7478f0c7eaae185560e48b1edb4b517911f908ffc21cb54c1dbfad"
+      },
+      {
+        "file": "gaussians.spz.part02",
+        "bytes": 8000000,
+        "sha256": "c35882c6fbb9ff63d4b907aa7af1644636c661a361979f24649203c04aad907b"
+      },
+      {
+        "file": "gaussians.spz.part03",
+        "bytes": 8000000,
+        "sha256": "cb49d179ef891cd38f7a129aa6552c75cd96ac2216e08e602b1e5cb81088bcb8"
+      },
+      {
+        "file": "gaussians.spz.part04",
+        "bytes": 8000000,
+        "sha256": "d977c1aeeab3b14a1ec018bca8ced9c6a2966c1b1889051d7c36369d9e2a94f3"
+      },
+      {
+        "file": "gaussians.spz.part05",
+        "bytes": 8000000,
+        "sha256": "b732426340092e2bd564e91b0632912a8d0d0ff5835aabc9aa6e90e12a899235"
+      },
+      {
+        "file": "gaussians.spz.part06",
+        "bytes": 8000000,
+        "sha256": "34bc01ac8345d0ec2dfa977d7d4d74556410ab5415c262c4e96b603f6b0f6cfa"
+      },
+      {
+        "file": "gaussians.spz.part07",
+        "bytes": 8000000,
+        "sha256": "27882b5647d262033cc712a1287ae20cf64ee0f046fc4d0f179f36fe787e492d"
+      },
+      {
+        "file": "gaussians.spz.part08",
+        "bytes": 6504263,
+        "sha256": "8b6b3c16893b0de18d7895d87e25530e728ebb2fd79cca021de7fb9faa2fe4d8"
+      }
+    ]
+  }
+}

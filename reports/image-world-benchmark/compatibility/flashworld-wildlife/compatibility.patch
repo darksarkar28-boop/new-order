@@ -1,0 +1,265 @@
+diff --git a/app.py b/app.py
+index 1c95642..e9aa9b9 100644
+--- a/app.py
++++ b/app.py
+@@ -1,11 +1,6 @@
+-try:
+-    import spaces
+-    GPU = spaces.GPU
+-    mode = "Spaces"
+-except ImportError:
+-    def GPU(func):
+-        return func
+-    mode = "Local"
++def GPU(func):
++    return func
++mode = "Local"
+ 
+ import os
+ import subprocess
+@@ -93,7 +88,9 @@ from transformers import T5TokenizerFast, UMT5EncoderModel
+ from diffusers import FlowMatchEulerDiscreteScheduler
+ 
+ os.environ["TOKENIZERS_PARALLELISM"] = "false"
+-torch.backends.cuda.enable_flash_sdp(True)
++torch.backends.cuda.enable_flash_sdp(False)
++torch.backends.cuda.enable_mem_efficient_sdp(True)
++torch.backends.cuda.enable_math_sdp(True)
+ 
+ @contextmanager
+ def onload_model(model, device, onload=False):
+@@ -147,7 +144,7 @@ class GenerationSystem(nn.Module):
+ 
+         self.denoising_steps = [0, 250, 500, 750]
+ 
+-        model_id = "Wan-AI/Wan2.2-TI2V-5B-Diffusers"
++        model_id = '/kaggle/temp/compatibility_43/flashworld/weights/wan_base'
+ 
+         self.vae = AutoencoderKLWan.from_pretrained(model_id, subfolder="vae", torch_dtype=torch.float).eval()
+ 
+@@ -167,9 +164,19 @@ class GenerationSystem(nn.Module):
+ 
+         self.tokenizer = T5TokenizerFast.from_pretrained(model_id, subfolder="tokenizer")
+ 
+-        self.text_encoder = UMT5EncoderModel.from_pretrained(model_id, subfolder="text_encoder", torch_dtype=torch.float32).eval().requires_grad_(False).to(self.device if not self.offload_t5 else "cpu")
+-
+-        self.transformer = WanTransformer3DModel.from_pretrained(model_id, subfolder="transformer", torch_dtype=torch.float32).train().requires_grad_(False)
++        self.text_encoder = UMT5EncoderModel.from_pretrained(model_id, subfolder="text_encoder", torch_dtype=torch.float16, device_map={"":"cuda:1"}).eval().requires_grad_(False)
++        self.vae_device=torch.device("cuda:1")
++        texts=json.loads(os.environ["FLASHWORLD_EXACT_PROMPTS"])
++        with torch.inference_mode():
++            self._cached_text_embeds={t:self.encode_text([t]).cpu() for t in texts}
++        del self.text_encoder
++        import gc
++        gc.collect();torch.cuda.empty_cache()
++        self.encode_text=lambda ts:torch.cat([self._cached_text_embeds[t] for t in ts],dim=0).to(self.device)
++
++        from accelerate import init_empty_weights
++        with init_empty_weights(include_buffers=False):
++            self.transformer = WanTransformer3DModel.from_config(WanTransformer3DModel.load_config(model_id,subfolder="transformer")).train().requires_grad_(False)
+         
+         self.transformer.patch_embedding.weight = nn.Parameter(F.pad(self.transformer.patch_embedding.weight, (0, 0, 0, 0, 0, 0, 0, 6 + self.latent_dim)))
+         # self.transformer.rope.freqs_f[:] = self.transformer.rope.freqs_f[:1]
+@@ -177,8 +184,8 @@ class GenerationSystem(nn.Module):
+         weight = self.transformer.proj_out.weight.reshape(self.latent_patch_size ** 2, self.latent_dim, self.transformer.proj_out.weight.shape[1])
+         bias = self.transformer.proj_out.bias.reshape(self.latent_patch_size ** 2, self.latent_dim)
+ 
+-        extra_weight = torch.randn(self.latent_patch_size ** 2, self.feat_dim, self.transformer.proj_out.weight.shape[1]) * 0.02
+-        extra_bias = torch.zeros(self.latent_patch_size ** 2, self.feat_dim)
++        extra_weight = torch.randn(self.latent_patch_size ** 2, self.feat_dim, self.transformer.proj_out.weight.shape[1],device=weight.device) * 0.02
++        extra_bias = torch.zeros(self.latent_patch_size ** 2, self.feat_dim,device=bias.device)
+  
+         self.transformer.proj_out.weight = nn.Parameter(torch.cat([weight, extra_weight], dim=1).flatten(0, 1).detach().clone())
+         self.transformer.proj_out.bias = nn.Parameter(torch.cat([bias, extra_bias], dim=1).flatten(0, 1).detach().clone())
+@@ -195,9 +202,12 @@ class GenerationSystem(nn.Module):
+         self.add_feedback_for_transformer()
+ 
+         if ckpt_path is not None:
+-            state_dict = torch.load(ckpt_path, map_location="cpu", weights_only=False)
+-            self.transformer.load_state_dict(state_dict["transformer"])
+-            self.recon_decoder.load_state_dict(state_dict["recon_decoder"])
++            state_dict = torch.load(ckpt_path, map_location="cpu", weights_only=True, mmap=True)
++            self.transformer.load_state_dict(state_dict["transformer"],strict=True,assign=True)
++            self.transformer.requires_grad_(False)
++            self.recon_decoder.load_state_dict(state_dict["recon_decoder"],strict=True)
++            del state_dict
++            assert not any(p.is_meta for p in self.transformer.parameters()),"incomplete FlashWorld weights"
+             print(f"Loaded {ckpt_path}.")
+ 
+         from quant import FluxFp8GeMMProcessor
+@@ -205,8 +215,21 @@ class GenerationSystem(nn.Module):
+         FluxFp8GeMMProcessor(self.transformer)
+ 
+         del self.vae.post_quant_conv, self.vae.decoder
+-        self.vae.to(self.device if not self.offload_vae else "cpu").to(torch.bfloat16)
+-        self.recon_decoder.to(self.device if not self.offload_vae else "cpu").to(torch.bfloat16)
++        self.vae.to(self.vae_device).to(torch.float16)
++        self.vae.enable_slicing()
++        self.recon_decoder.to(self.vae_device).to(torch.float16)
++        original_reconstruct=self.recon_decoder.forward
++        def chunk_reconstruct(feats,z,cameras):
++            batch=cameras.shape[0]
++            f=feats.reshape(batch,-1,*feats.shape[1:])
++            zz=z.reshape(batch,-1,*z.shape[1:])
++            assert batch==1 and f.shape[1]==cameras.shape[1]
++            # original forward accepts B*T tensors and B,T cameras; one frame at a time, same weights
++            pieces=[original_reconstruct(f[0,i:i+1],zz[0,i:i+1],cameras[:,i:i+1]) for i in range(cameras.shape[1])]
++            result=torch.cat(pieces,dim=1)
++            assert torch.isfinite(result).all()
++            return result
++        self.recon_decoder.forward=chunk_reconstruct
+ 
+         self.transformer.to(self.device if not self.offload_transformer_during_vae else "cpu")
+ 
+@@ -236,8 +259,8 @@ class GenerationSystem(nn.Module):
+             text_input_ids = text_inputs.input_ids.to("cpu")
+             mask = text_inputs.attention_mask.to("cpu")
+         else:
+-            text_input_ids = text_inputs.input_ids.to(self.device)
+-            mask = text_inputs.attention_mask.to(self.device)
++            text_input_ids = text_inputs.input_ids.to("cuda:1")
++            mask = text_inputs.attention_mask.to("cuda:1")
+         seq_lens = mask.gt(0).sum(dim=1).long()
+ 
+         if getattr(self, "offload_t5", False):
+@@ -268,15 +291,15 @@ class GenerationSystem(nn.Module):
+ 
+         if need_3d_mode:
+             scene_params = self.recon_decoder(
+-                                einops.rearrange(feats, 'B C T H W -> (B T) C H W').unsqueeze(2).to(self.device if not self.offload_vae else "cpu").to(torch.bfloat16), 
+-                                einops.rearrange(self.latent_unscale_fn(latents_pred_2d.detach()), 'B C T H W -> (B T) C H W').unsqueeze(2).to(self.device if not self.offload_vae else "cpu").to(torch.bfloat16), 
+-                                cameras.to(self.device if not self.offload_vae else "cpu").float()
++                                einops.rearrange(feats, 'B C T H W -> (B T) C H W').unsqueeze(2).to(self.vae_device).to(torch.float16), 
++                                einops.rearrange(self.latent_unscale_fn(latents_pred_2d.detach()), 'B C T H W -> (B T) C H W').unsqueeze(2).to(self.vae_device).to(torch.float16), 
++                                cameras.to(self.vae_device).float()
+                             ).flatten(1, -2).to(self.device).float()
+ 
+             images_pred, _ = self.recon_decoder.render(scene_params.unbind(0), render_cameras, image_height, image_width, bg_mode="white")
+ 
+             latents_pred_3d = einops.rearrange(self.latent_scale_fn(self.vae.encode(
+-                            einops.rearrange(images_pred, 'B T C H W -> (B T) C H W', T=images_pred.shape[1]).unsqueeze(2).to(self.device if not self.offload_vae else "cpu").to(torch.bfloat16), 
++                            einops.rearrange(images_pred, 'B T C H W -> (B T) C H W', T=images_pred.shape[1]).unsqueeze(2).to(self.vae_device).to(torch.float16), 
+                         ).latent_dist.sample().to(self.device)).squeeze(2), '(B T) C H W -> B C T H W', T=images_pred.shape[1]).to(noisy_latents.dtype)
+ 
+         return {
+@@ -300,7 +323,7 @@ class GenerationSystem(nn.Module):
+             self.latents_mean = self.latents_mean.to(self.device)
+             self.latents_std = self.latents_std.to(self.device)
+ 
+-        with torch.amp.autocast(dtype=torch.bfloat16, device_type="cuda"):
++        with torch.amp.autocast(dtype=torch.float16, device_type="cuda"):
+             batch_size = 1
+             
+             cameras = cameras.to(self.device).unsqueeze(0)
+@@ -330,7 +353,7 @@ class GenerationSystem(nn.Module):
+                 image = image.to(self.device)
+ 
+                 latent = self.latent_scale_fn(self.vae.encode(
+-                        image.unsqueeze(0).unsqueeze(2).to(self.device if not self.offload_vae else "cpu").to(torch.bfloat16)
++                        image.unsqueeze(0).unsqueeze(2).to(self.vae_device).to(torch.float16)
+                     ).latent_dist.sample().to(self.device)).squeeze(2)
+ 
+                 masks[:, image_index] = 1
+@@ -384,9 +407,9 @@ class GenerationSystem(nn.Module):
+                     latents_pred = noisy_latents - sigma * v_pred
+ 
+                     scene_params = self.recon_decoder(
+-                                        einops.rearrange(feats, 'B C T H W -> (B T) C H W').unsqueeze(2).to(self.device if not self.offload_vae else "cpu").to(torch.bfloat16), 
+-                                        einops.rearrange(self.latent_unscale_fn(latents_pred.detach()), 'B C T H W -> (B T) C H W').unsqueeze(2).to(self.device if not self.offload_vae else "cpu").to(torch.bfloat16), 
+-                                        cameras.to(self.device if not self.offload_vae else "cpu").float()
++                                        einops.rearrange(feats, 'B C T H W -> (B T) C H W').unsqueeze(2).to(self.vae_device).to(torch.float16), 
++                                        einops.rearrange(self.latent_unscale_fn(latents_pred.detach()), 'B C T H W -> (B T) C H W').unsqueeze(2).to(self.vae_device).to(torch.float16), 
++                                        cameras.to(self.vae_device).float()
+                                     ).flatten(1, -2).to(self.device).float()
+ 
+             if video_path is not None:
+diff --git a/cli.py b/cli.py
+index 2e9f91e..3f192df 100644
+--- a/cli.py
++++ b/cli.py
+@@ -1,11 +1,6 @@
+-try:
+-    import spaces
+-    GPU = spaces.GPU
+-    mode = "Spaces"
+-except ImportError:
+-    def GPU(func):
+-        return func
+-    mode = "Local"
++def GPU(func):
++    return func
++mode = "Local"
+ 
+ import os
+ import subprocess
+@@ -94,7 +89,7 @@ from transformers import T5TokenizerFast, UMT5EncoderModel
+ from diffusers import FlowMatchEulerDiscreteScheduler
+ 
+ os.environ["TOKENIZERS_PARALLELISM"] = "false"
+-torch.backends.cuda.enable_flash_sdp(True)
++torch.backends.cuda.enable_flash_sdp(False)
+ 
+ from app import GenerationSystem
+ 
+diff --git a/models/transformer_wan.py b/models/transformer_wan.py
+index f698030..943f1a2 100644
+--- a/models/transformer_wan.py
++++ b/models/transformer_wan.py
+@@ -117,8 +117,8 @@ class WanAttnProcessor2_0:
+ 
+             if sageattn is not None:
+                 # Ensure kernels receive fp16/bf16 tensors under autocast
+-                if torch.is_autocast_enabled() and query.dtype not in (torch.float16, torch.bfloat16):
+-                    target_dtype = torch.bfloat16
++                if torch.is_autocast_enabled() and query.dtype not in (torch.float16, torch.float16):
++                    target_dtype = torch.float16
+                     query = query.to(target_dtype)
+                     key_img = key_img.to(target_dtype)
+                     value_img = value_img.to(target_dtype)
+@@ -136,8 +136,8 @@ class WanAttnProcessor2_0:
+         if sageattn is not None:
+             # print(query.dtype)
+             # Ensure kernels receive fp16/bf16 tensors under autocast
+-            if torch.is_autocast_enabled() and query.dtype not in (torch.float16, torch.bfloat16):
+-                target_dtype = torch.bfloat16
++            if torch.is_autocast_enabled() and query.dtype not in (torch.float16, torch.float16):
++                target_dtype = torch.float16
+                 query = query.to(target_dtype)
+                 key = key.to(target_dtype)
+                 value = value.to(target_dtype)
+@@ -554,10 +554,10 @@ class WanTransformer3DModel(ModelMixin, ConfigMixin, PeftAdapterMixin, FromOrigi
+             encoder_hidden_states = torch.concat([encoder_hidden_states_image, encoder_hidden_states], dim=1)
+ 
+         if True:
+-            encoder_hidden_states = encoder_hidden_states.to(torch.bfloat16)
+-            timestep_proj = timestep_proj.to(torch.bfloat16)
+-            rotary_emb = [rotary_emb[0].to(torch.bfloat16), rotary_emb[1].to(torch.bfloat16)]
+-            hidden_states = hidden_states.to(torch.bfloat16)
++            encoder_hidden_states = encoder_hidden_states.to(torch.float16)
++            timestep_proj = timestep_proj.to(torch.float16)
++            rotary_emb = [rotary_emb[0].to(torch.float16), rotary_emb[1].to(torch.float16)]
++            hidden_states = hidden_states.to(torch.float16)
+ 
+         # 4. Transformer blocks
+         for block in self.blocks:
+diff --git a/quant.py b/quant.py
+index db35f65..a998f2f 100644
+--- a/quant.py
++++ b/quant.py
+@@ -15,6 +15,7 @@ def per_tensor_quantize(tensor: torch.Tensor) -> Tuple[torch.Tensor, float]:
+     Args:
+         tensor: The input tensor.
+     """
++    tensor=tensor.float()
+     finfo = torch.finfo(torch.float8_e4m3fn)
+     # Calculate the scale as dtype max divided by absmax.
+     # Since .abs() creates a new tensor, we use aminmax to get
+@@ -133,7 +134,7 @@ class FP8DynamicLinear(torch.nn.Module):
+             weight_scale: torch.Tensor,
+             bias: torch.nn.Parameter,
+             native_fp8_support: bool = False,
+-            dtype: torch.dtype = torch.bfloat16,
++            dtype: torch.dtype = torch.float16,
+     ):
+         super().__init__()
+         self.weight = torch.nn.Parameter(weight, requires_grad=False)

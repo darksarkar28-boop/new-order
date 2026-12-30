@@ -1,0 +1,18 @@
+[
+  {
+    "case": "F11",
+    "verified_hashes": 7,
+    "spz_version": 3,
+    "gaussians": 4055040,
+    "archive_sha256": "94e66ca250df497063cf6588f500fcb7e4a7fe8506a895ff3f9838d88af70a52",
+    "raw_ply_hash_recorded_not_recovered": "e946be08788ca6fbca427a334801b64d5c56633b1c388fe9f521826a0acd3036"
+  },
+  {
+    "case": "F12",
+    "verified_hashes": 7,
+    "spz_version": 3,
+    "gaussians": 4055040,
+    "archive_sha256": "985df3a6da872a186e48a3b4511656ba03c8213df324960f0886c05261cd4efa",
+    "raw_ply_hash_recorded_not_recovered": "7788a2546e3f64eb40936ff27e8d74a44bd260352f7357b34721e901ecf5afcf"
+  }
+]
