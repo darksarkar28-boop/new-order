@@ -1,0 +1,141 @@
+{
+  "precision": "float16",
+  "strict_backend": "EFFICIENT_ATTENTION",
+  "scope": "synthetic only",
+  "parallel_wall_seconds": 5.985325571999965,
+  "gpu_metrics": [
+    "0, Tesla T4, 1575, 5000, 36.32, 59, 89, 6395",
+    "1, Tesla T4, 1350, 5000, 35.53, 60, 78, 6395"
+  ],
+  "records": [
+    {
+      "mode": "serial",
+      "gpu": 0,
+      "seconds": 5.289179044000036,
+      "q_shape": [
+        1,
+        16,
+        91520,
+        128
+      ],
+      "q_stride": [
+        187432960,
+        128,
+        2048,
+        1
+      ],
+      "dtype": "torch.float16"
+    },
+    {
+      "mode": "serial",
+      "gpu": 1,
+      "seconds": 5.479864050999936,
+      "q_shape": [
+        1,
+        16,
+        91520,
+        128
+      ],
+      "q_stride": [
+        187432960,
+        128,
+        2048,
+        1
+      ],
+      "dtype": "torch.float16"
+    },
+    {
+      "mode": "profile",
+      "gpu": 0,
+      "seconds": 6.249980893000043,
+      "q_shape": [
+        1,
+        16,
+        91520,
+        128
+      ],
+      "q_stride": [
+        187432960,
+        128,
+        2048,
+        1
+      ],
+      "dtype": "torch.float16",
+      "kernel_names": [
+        "Memcpy DtoH (Device -> Pinned)",
+        "Memset (Device)",
+        "fmha_cutlassF_f16_aligned_32x128_rf_sm75(PyTorchMemEffAttention::AttentionKernel<cutlass::half_t, cutlass::arch::Sm75, true, 32, 128, 128, true, true>::Params)",
+        "void at::native::reduce_kernel<512, 1, at::native::ReduceOp<bool, at::native::func_wrapper_t<bool, at::native::and_kernel_cuda(at::TensorIterator&)::{lambda()#1}::operator()() const::{lambda()#12}::operator()() const::{lambda(bool, bool)#1}>, unsigned int, bool, 4, 4> >(at::native::ReduceOp<bool, at::native::func_wrapper_t<bool, at::native::and_kernel_cuda(at::TensorIterator&)::{lambda()#1}::operator()() const::{lambda()#12}::operator()() const::{lambda(bool, bool)#1}>, unsigned int, bool, 4, 4>)",
+        "void at::native::vectorized_elementwise_kernel<4, at::native::AUnaryFunctor<c10::Half, c10::Half, bool, at::native::(anonymous namespace)::CompareEqFunctor<c10::Half> >, std::array<char*, 2ul> >(int, at::native::AUnaryFunctor<c10::Half, c10::Half, bool, at::native::(anonymous namespace)::CompareEqFunctor<c10::Half> >, std::array<char*, 2ul>)",
+        "void at::native::vectorized_elementwise_kernel<4, at::native::AbsFunctor<c10::Half>, std::array<char*, 2ul> >(int, at::native::AbsFunctor<c10::Half>, std::array<char*, 2ul>)",
+        "void at::native::vectorized_elementwise_kernel<4, at::native::BinaryFunctor<bool, bool, bool, at::native::binary_internal::MulFunctor<bool> >, std::array<char*, 3ul> >(int, at::native::BinaryFunctor<bool, bool, bool, at::native::binary_internal::MulFunctor<bool> >, std::array<char*, 3ul>)",
+        "void at::native::vectorized_elementwise_kernel<4, at::native::BinaryFunctor<c10::Half, c10::Half, bool, at::native::(anonymous namespace)::CompareEqFunctor<c10::Half> >, std::array<char*, 3ul> >(int, at::native::BinaryFunctor<c10::Half, c10::Half, bool, at::native::(anonymous namespace)::CompareEqFunctor<c10::Half> >, std::array<char*, 3ul>)"
+      ]
+    },
+    {
+      "mode": "profile",
+      "gpu": 1,
+      "seconds": 8.89459918099999,
+      "q_shape": [
+        1,
+        16,
+        91520,
+        128
+      ],
+      "q_stride": [
+        187432960,
+        128,
+        2048,
+        1
+      ],
+      "dtype": "torch.float16",
+      "kernel_names": [
+        "Memcpy DtoH (Device -> Pinned)",
+        "Memset (Device)",
+        "fmha_cutlassF_f16_aligned_32x128_rf_sm75(PyTorchMemEffAttention::AttentionKernel<cutlass::half_t, cutlass::arch::Sm75, true, 32, 128, 128, true, true>::Params)",
+        "void at::native::reduce_kernel<512, 1, at::native::ReduceOp<bool, at::native::func_wrapper_t<bool, at::native::and_kernel_cuda(at::TensorIterator&)::{lambda()#1}::operator()() const::{lambda()#12}::operator()() const::{lambda(bool, bool)#1}>, unsigned int, bool, 4, 4> >(at::native::ReduceOp<bool, at::native::func_wrapper_t<bool, at::native::and_kernel_cuda(at::TensorIterator&)::{lambda()#1}::operator()() const::{lambda()#12}::operator()() const::{lambda(bool, bool)#1}>, unsigned int, bool, 4, 4>)",
+        "void at::native::vectorized_elementwise_kernel<4, at::native::AUnaryFunctor<c10::Half, c10::Half, bool, at::native::(anonymous namespace)::CompareEqFunctor<c10::Half> >, std::array<char*, 2ul> >(int, at::native::AUnaryFunctor<c10::Half, c10::Half, bool, at::native::(anonymous namespace)::CompareEqFunctor<c10::Half> >, std::array<char*, 2ul>)",
+        "void at::native::vectorized_elementwise_kernel<4, at::native::AbsFunctor<c10::Half>, std::array<char*, 2ul> >(int, at::native::AbsFunctor<c10::Half>, std::array<char*, 2ul>)",
+        "void at::native::vectorized_elementwise_kernel<4, at::native::BinaryFunctor<bool, bool, bool, at::native::binary_internal::MulFunctor<bool> >, std::array<char*, 3ul> >(int, at::native::BinaryFunctor<bool, bool, bool, at::native::binary_internal::MulFunctor<bool> >, std::array<char*, 3ul>)",
+        "void at::native::vectorized_elementwise_kernel<4, at::native::BinaryFunctor<c10::Half, c10::Half, bool, at::native::(anonymous namespace)::CompareEqFunctor<c10::Half> >, std::array<char*, 3ul> >(int, at::native::BinaryFunctor<c10::Half, c10::Half, bool, at::native::(anonymous namespace)::CompareEqFunctor<c10::Half> >, std::array<char*, 3ul>)"
+      ]
+    },
+    {
+      "mode": "parallel",
+      "gpu": 0,
+      "seconds": 5.867873732000021,
+      "q_shape": [
+        1,
+        16,
+        91520,
+        128
+      ],
+      "q_stride": [
+        187432960,
+        128,
+        2048,
+        1
+      ],
+      "dtype": "torch.float16"
+    },
+    {
+      "mode": "parallel",
+      "gpu": 1,
+      "seconds": 5.973348794000003,
+      "q_shape": [
+        1,
+        16,
+        91520,
+        128
+      ],
+      "q_stride": [
+        187432960,
+        128,
+        2048,
+        1
+      ],
+      "dtype": "torch.float16"
+    }
+  ],
+  "caveat": "Kernel names identify dispatch, not exact hardware tensor instruction counters. No model or full-step speed claim."
+}

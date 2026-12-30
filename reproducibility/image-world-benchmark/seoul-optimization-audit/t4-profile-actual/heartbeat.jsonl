@@ -1,0 +1,4 @@
+{"elapsed_seconds": 0.0, "gpu": ["0, Tesla T4, 0 %, 0 MiB, 300 MHz, 10.72 W", "1, Tesla T4, 0 %, 0 MiB, 300 MHz, 10.04 W"], "log_bytes": 0}
+{"elapsed_seconds": 15.07, "gpu": ["0, Tesla T4, 100 %, 6383 MiB, 1050 MHz, 68.43 W", "1, Tesla T4, 0 %, 5111 MiB, 585 MHz, 27.41 W"], "log_bytes": 0}
+{"elapsed_seconds": 30.12, "gpu": ["0, Tesla T4, 0 %, 6383 MiB, 585 MHz, 28.02 W", "1, Tesla T4, 100 %, 6383 MiB, 1080 MHz, 68.28 W"], "log_bytes": 0}
+{"elapsed_seconds": 45.17, "gpu": ["0, Tesla T4, 0 %, 6395 MiB, 585 MHz, 28.51 W", "1, Tesla T4, 100 %, 6395 MiB, 615 MHz, 68.53 W"], "log_bytes": 259}
