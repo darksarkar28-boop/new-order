@@ -1,0 +1,185 @@
+"""Interactive Kaggle dual-T4 single-case validation candidate.
+Run in a live GPU notebook only after CPU config and real Wan VAE window-4 parity audits pass.
+No other benchmark cases rerun. No raw street panels exported.
+"""
+import argparse, ast, hashlib, json, os, pathlib, shutil, subprocess, sys, time
+from pathlib import Path
+PIN="a31efb591470e5803ef6d6d79fb5f21b2264fea5"
+CANDIDATE="8cd611a5806791be13c8e2e658a014e2ff4b8581"
+SEOUL_REV="d15271324c5e1890d03584bbaa4a372250706955"
+REASON_REV="3210bec0495fdc7a8d3dbb8d58da5711eab4b423"
+GUARD_REV="d6d4bfa899a71454a700907664f3e88f503950cf"
+PROMPT="A natural daytime street-view camera trajectory along a peaceful urban street. Preserve the existing buildings, road markings, trees and spatial structure as the camera follows the supplied trajectory."
+
+def sha(path):
+    h=hashlib.sha256()
+    with open(path,"rb") as f:
+        for block in iter(lambda:f.read(8<<20),b""): h.update(block)
+    return h.hexdigest()
+
+def run(args,**kw):
+    return subprocess.run([str(a) for a in args],check=True,**kw)
+
+def install(target,packages,dependencies=False):
+    target.mkdir(exist_ok=True,parents=True)
+    run([sys.executable,"-m","pip","install","--disable-pip-version-check","--target",target]+([] if dependencies else ["--no-deps"])+packages)
+
+def check_token():
+    from huggingface_hub import hf_hub_url,get_hf_file_metadata
+    token=os.environ.get("HF_TOKEN")
+    if not token:
+        from kaggle_secrets import UserSecretsClient
+        for name in ("HF_Token","HF_TOKEN"):
+            try: token=UserSecretsClient().get_secret(name)
+            except Exception: pass
+            if token: break
+    if not token: raise RuntimeError("Attach authorized HF_Token securely in Kaggle Secrets")
+    try:
+        meta=get_hf_file_metadata(hf_hub_url("nvidia/Cosmos-Guardrail1","face_blur_filter/Resnet50_Final.pth",revision=GUARD_REV),token=token,timeout=20)
+        assert meta.size
+    except Exception: raise RuntimeError("Licensed guardrail checkpoint authorization did not pass") from None
+    os.environ["HF_TOKEN"]=token
+    print("GUARDRAIL_ACCESS_OK",meta.size,flush=True)
+
+def gpu_preflight():
+    # Isolate CUDA kernel test in a short subprocess to avoid retaining CUDA context in orchestrator.
+    code="""import torch
+from torch.nn.attention import sdpa_kernel,SDPBackend
+assert torch.cuda.device_count()==2
+for i in range(2):
+ p=torch.cuda.get_device_properties(i)
+ assert torch.cuda.get_device_capability(i)==(7,5) and p.total_memory>=14*2**30
+ with torch.cuda.device(i):
+  q=torch.randn(1,16,256,128,device=f'cuda:{i}',dtype=torch.float16)
+  k=torch.randn_like(q);v=torch.randn_like(q)
+  with sdpa_kernel(SDPBackend.EFFICIENT_ATTENTION):
+   y=torch.nn.functional.scaled_dot_product_attention(q,k,v)
+  with sdpa_kernel(SDPBackend.MATH):
+   ref=torch.nn.functional.scaled_dot_product_attention(q.float(),k.float(),v.float()).half()
+  torch.testing.assert_close(y,ref,atol=0.004,rtol=0.004)
+  assert y.isfinite().all()
+  print('T4_EFFICIENT_SDPA_OK',i,p.name,p.total_memory,float((y-ref).abs().max()),flush=True)
+"""
+    run([sys.executable,"-c",code])
+
+def setup(root):
+    from urllib.request import urlretrieve
+    root.mkdir(exist_ok=True,parents=True)
+    src=root/"source"
+    if not src.exists():
+        run(["git","clone","--filter=blob:none","--no-checkout","https://github.com/naver-ai/seoul-world-model.git",src])
+        run(["git","-C",src,"fetch","origin",PIN]);run(["git","-C",src,"checkout","--detach",PIN])
+    assert subprocess.check_output(["git","-C",src,"rev-parse","HEAD"],text=True).strip()==PIN
+    base=f"https://raw.githubusercontent.com/darksarkar28-boop/new-order/{CANDIDATE}/reproducibility/image-world-benchmark/seoul-t4-candidate/"
+    for f in ("torch_primitives.py","patch_candidate.py","patch_staged_generation.py","cached_reason1.py","staged_reason1.py"):
+        urlretrieve(base+f,root/f)
+    if not (root/"patch_complete").exists():
+        run([sys.executable,root/"patch_candidate.py",src]);run([sys.executable,root/"patch_staged_generation.py",src]);(root/"patch_complete").touch()
+    deps=root/"deps";msc=root/"msc"
+    if not (root/"deps_complete").exists():
+        install(deps,["transformers==4.51.3","tokenizers==0.21.4","huggingface-hub==0.36.0","hydra-core==1.3.2",
+            "antlr4-python3-runtime==4.9.3","loguru","fvcore","iopath","yacs","termcolor","megatron-core==0.14.0",
+            "better-profanity","retinaface-py","multi-storage-client==0.38.1","qwen-vl-utils","numpydantic","mediapy","ipdb",
+            "pyinstrument","ftfy","decord","nvidia-ml-py","portalocker","webdataset","braceexpand",
+            "diffusers==0.35.2","accelerate==1.11.0","peft==0.17.1","omegaconf==2.3.0","tyro==0.9.35","shtab==1.7.2","docstring-parser==0.17.0","typeguard==4.4.4"])
+        install(msc,["multi-storage-client[boto3,google-cloud-storage,fsspec,observability-otel,msal]==0.38.1"],dependencies=True)
+        (root/"deps_complete").touch()
+    env=dict(os.environ,PYTHONPATH=":".join(map(str,[deps,msc,src,src/"packages/cosmos-oss",src/"packages/cosmos-cuda"])),
+        USE_TF="0",USE_FLAX="0",HF_HOME=str(root/"hf"),HF_HUB_OFFLINE="0",TRANSFORMERS_OFFLINE="0",
+        CUDA_VISIBLE_DEVICES="0,1",SEOUL_DUAL_T4="1",PYTHONUNBUFFERED="1")
+    return src,env
+
+def main():
+    ap=argparse.ArgumentParser()
+    ap.add_argument("--root",type=Path,required=True)
+    ap.add_argument("--phase",choices=("stage","smoke"),default="stage")
+    args=ap.parse_args(); root=args.root
+    check_token()
+    gpu_preflight()
+    root.mkdir(parents=True,exist_ok=True)
+    if shutil.disk_usage(root).free<35*2**30 and not (root/"reason_cache.pt").is_file():
+        raise RuntimeError("Insufficient free scratch for original weights; no inference")
+    src,env=setup(root)
+    # This changes only the internal causal temporal microbatch. The source
+    # VAE already implements the 4-frame window and preserves the feature cache.
+    # No changed input, latent shape, frame count, diffusion schedule, or guard.
+    vae=src/"cosmos_predict2/_src/predict2/tokenizers/wan2pt1.py"
+    marker=root/"vae4_observed"
+    if not marker.exists():
+        source=vae.read_text()
+        old="        self.keep_encoder_cache = kwargs.get(\"keep_encoder_cache\", False)"
+        assert source.count(old)==1
+        source=source.replace(old,old+"\n        if os.environ.get(\"SEOUL_DUAL_T4\")==\"1\":\n            assert kwargs.get(\"temporal_window\")==4, kwargs.get(\"temporal_window\")\n            print(\"SEOUL_VAE_CAUSAL_WINDOW_4\", flush=True)")
+        ast.parse(source); vae.write_text(source); marker.touch()
+    # Determine the exact negative prompt from pinned source, never replace a prompt.
+    tree=ast.parse((src/"scripts/inference_ar.py").read_text())
+    negative=next(ast.literal_eval(n.value) for n in tree.body if isinstance(n,ast.Assign) and any(isinstance(t,ast.Name) and t.id=="_DEFAULT_NEGATIVE_PROMPT" for t in n.targets))
+    prompt_file=root/"prompts.json";prompt_file.write_text(json.dumps([PROMPT,negative]))
+    # Real text guardrail on original user benchmark prompt. Final generation repeats every official guardrail.
+    gate="""import sys,json
+from cosmos_predict2._src.imaginaire.auxiliary.guardrail.common import presets
+prompts=json.load(open(sys.argv[1]))
+g=presets.create_text_guardrail_runner(offload_model_to_cpu=True)
+assert [type(x).__name__ for x in g.safety_models]==['Blocklist','Qwen3Guard']
+assert presets.run_text_guardrail(prompts[0],g), 'original prompt rejected or safety failed'
+print("SEOUL_REAL_TEXT_GUARD_PASSED",flush=True)
+"""
+    saved=Path("/kaggle/working/seoul_t4_guarded/native_reason1_cache.pt")
+    ledger=saved.with_suffix(".sha256")
+    cache=root/"reason_cache.pt"
+    if not cache.is_file() and saved.is_file() and ledger.is_file():
+        assert sha(saved)==ledger.read_text().strip(), "staged native cache SHA mismatch"
+        shutil.copy2(saved,cache)
+    if not cache.is_file():
+        run([sys.executable,"-c",gate,prompt_file],env=env,cwd=src)
+        run([sys.executable,root/"staged_reason1.py","--prompts",prompt_file,"--output",root/"reason_cache.pt"],env=env,cwd=src)
+        saved.parent.mkdir(parents=True,exist_ok=True)
+        tmp=saved.with_suffix(".tmp")
+        shutil.copy2(cache,tmp)
+        os.replace(tmp,saved)
+        ledger.write_text(sha(saved))
+        print("SEOUL_STAGE1_EMBEDDINGS_SAVED",ledger.read_text(),flush=True)
+    validate="""import sys,json,torch
+p=torch.load(sys.argv[1],weights_only=True,map_location='cpu')
+prompts=json.load(open(sys.argv[2]))
+assert p['repo']=='nvidia/Cosmos-Reason1-7B' and p['revision']=='3210bec0495fdc7a8d3dbb8d58da5711eab4b423' and p['precision']=='fp16'
+assert set(p['embeddings'])==set(prompts)
+for x in p['embeddings'].values(): assert x.shape==(1,512,100352) and x.dtype==torch.float16 and x.isfinite().all()
+print('SEOUL_REAL_NATIVE_CACHE_VALIDATED',flush=True)
+"""
+    run([sys.executable,"-c",validate,cache,prompt_file],env=env,cwd=src)
+    if args.phase=="stage": return
+    # Guarded end-to-end original SWM01. No unconstrained outputs are delivered.
+    fetch="""import sys
+from huggingface_hub import snapshot_download
+p=snapshot_download('naver-ai/seoul-world-model',revision=sys.argv[1],allow_patterns=['model.pt','swm_sample/**'],token=False)
+print(p)
+"""
+    snap=Path(subprocess.check_output([sys.executable,"-c",fetch,SEOUL_REV],env=env,cwd=src,text=True).strip().splitlines()[-1])
+    ckpt=snap/"model.pt";assert sha(ckpt)=="35eba105d762868fa13c3709cf8aea3d4458dafb16203ce976b52082d134ed1f"
+    data=snap/"swm_sample"; assert data.is_dir()
+    out=root/"SWM01_upstream_private";out.mkdir(exist_ok=True)
+    env.update(DATA_DIR=str(data),CKPT=str(ckpt),TRAJECTORY="straight",START_FRAME="route_00",PROMPT=PROMPT,
+        SPEED="0.12",TURN_DEG="20",TURN_RATE="2.0",GROUP_TOL="2.0",SEOUL_REASON1_CACHE=str(root/"reason_cache.pt"))
+    cmd=[sys.executable,"-m","torch.distributed.run","--nproc_per_node=1","--master_port=13337","-m","scripts.inference_ar",
+        "--config=cosmos_predict2/_src/predict2/configs/video2world/config.py","--guidance=7.0","--num-steps=35","--n-samples=1","--num-chunks=2",
+        "--fps=10","--seed=42",f"--output-dir={out}","--la-mode=normal","--","experiment=predict2_generate",
+        f"checkpoint.load_path={ckpt}","checkpoint.strict_resume=True","model.config.precision=float16","model.config.ema.enabled=False","model.config.tokenizer.temporal_window=4","job.wandb_mode=disabled"]
+    print("SEOUL_REQUESTED_VAE_CAUSAL_WINDOW",4,flush=True)
+    started=time.monotonic()
+    # The upstream guardrail checks must execute before any video is saved.
+    run(cmd,env=env,cwd=src)
+    video=out/"output.mp4";assert video.is_file() and video.stat().st_size>0
+    probe=json.loads(subprocess.check_output(["ffprobe","-v","error","-count_frames","-show_streams","-of","json",str(video)],text=True))
+    streams=probe["streams"];v=next(s for s in streams if s["codec_type"]=="video")
+    assert (v["width"],v["height"])==(1280,704) and int(v["nb_read_frames"])==149
+    assert v["avg_frame_rate"]=="10/1" and not any(s["codec_type"]=="audio" for s in streams)
+    evidence=Path("/kaggle/working/seoul_t4_guarded/SWM01");evidence.mkdir(exist_ok=True,parents=True)
+    shutil.copy2(video,evidence/"output.mp4")
+    row={"case_id":"SWM01","prompt":PROMPT,"source_pin":PIN,"model_revision":SEOUL_REV,"reason_revision":REASON_REV,"compatibility_patch":CANDIDATE,
+        "vae_temporal_window":4,"seed":42,"guidance":7,"steps":35,"resolution":[1280,704],"frames":149,"fps":10,"trajectory":"straight","start_frame":"route_00",
+        "speed":0.12,"turn_deg":20,"turn_rate":2.0,"sha256":sha(evidence/"output.mp4"),"seconds":time.monotonic()-started,
+        "status":"native_guarded_pending_review"}
+    (evidence/"result.json").write_text(json.dumps(row,indent=2))
+    print("SEOUL_SW01_CANDIDATE_REVIEW_REQUIRED",row["sha256"],row["seconds"],flush=True)
+if __name__=="__main__": main()

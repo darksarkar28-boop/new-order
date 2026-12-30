@@ -1,0 +1,8 @@
+# Actual SWM01 attempt 1: Wan VAE memory limit
+
+30 Dec 2026, 13:19 IST observation. The first real dual-T4 interactive attempt completed official text guard, native Reason1 and strict DiT load (592/592 actual tensors). Exact positive/negative cache hits are recorded in GPU_STAGE1.md. The video encoder then failed BEFORE denoising in the upstream Wan VAE ResidualBlock/RMS_norm F.normalize. CUDA GPU1 total 14.56 GiB, 2.11 GiB free, 11.74 GiB allocated, 137.80 MiB reserved but unallocated. The attempted allocation was 5.16 GiB. This is a memory pressure failure, not missing weights or an access error. No generated video. The interactive GPU session was stopped and verified off. The native embeddings were written with SHA-256 1127adee4b05572fd16f672492e05b0c18d21cda370a5b10eef5858165576f46.
+
+## Corrective candidate (not yet validated)
+The official Wan VAE supports internal temporal windows of 4; the inherited configuration uses 16. At native 704x1280, a 96-channel FP32 activation for 16 frames is approximately 5.16 GiB (four frames approximately 1.29 GiB). `run_smoke_vae4.py` changes only the encoder's internal processing window via the existing configuration, preserving causal feature caches, full original inputs, frames, resolution, FP32 VAE, exact weights, 35-step schedule, seed, guidance, and real guardrails. It asserts the requested window was applied. This candidate is pending an independent real-checkpoint CPU comparison of temporal windows 16 and 4 (same 33-frame input and weights); it will not be GPU-launched without parity evidence. No FP16 casting of VAE or resolution reduction is used. The decoder's original frame-by-frame behavior is unchanged.
+
+Current benchmark remains **91/101**, Seoul 0/10.
