@@ -1,5 +1,7 @@
 # Seoul: user-proposed resident FP16 dual-T4 route — measured kernel probe
 
+**Latest attempt 8 (31 Dec IST):** [Actual dual-resident checkpoint result](ATTEMPT8_RESULT.md). Both real copies and one original paired CFG step passed in **470.30 s**; 70-step projection ≈9h09m plus overhead, no full video. The historical synthetic-only results below precede that real test.
+
 30 Dec 2026, Kaggle interactive T4 x2, initial quota reported 4 hours remaining (25h19m/30h displayed). Original benchmark still 91/101; Seoul 0/10. The actual prior attempt used strict EFFICIENT_ATTENTION already, not MATH fallback (see [patch](../seoul-t4-candidate/patch_staged_generation.py)). It staged all 28 learned blocks through CPU per forward (see [source](../seoul-t4-candidate/dit_memory_observed.py)). Both GPUs passed FP16 kernel parity earlier; real full warp and one paired CFG scheduler step in 527.82s were verified. The new test isolates the proposed kernel/parallelism improvement before spending remaining quota on model inference.
 
 ## Actual measured result
