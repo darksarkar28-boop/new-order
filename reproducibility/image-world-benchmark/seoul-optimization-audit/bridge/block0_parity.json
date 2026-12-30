@@ -1,0 +1,87 @@
+{
+  "checkpoint_sha256": "35eba105d762868fa13c3709cf8aea3d4458dafb16203ce976b52082d134ed1f",
+  "scope": "actual block0 trained weights, CPU FP32; synthetic 2 batches x 26 frames x1x2 grid, synthetic per-frame AdaLN/context; not actual input, full shape, BF16, TPU or scheduler",
+  "actual_buffers": {
+    "seq": true,
+    "spatial_range_bf16": true,
+    "temporal_range_bf16": true
+  },
+  "block0_keys": 20,
+  "rows": [
+    {
+      "name": "actual_buffer_auxiliary_rope",
+      "shape": [
+        2,
+        52,
+        1,
+        128
+      ],
+      "max_abs": 0.0,
+      "rmse": 0.0,
+      "atol": 2e-05,
+      "rtol": 2e-06,
+      "pass_gate": true
+    },
+    {
+      "name": "self_attn_weighted_output",
+      "shape": [
+        2,
+        26,
+        1,
+        2,
+        2048
+      ],
+      "max_abs": 6.556510925292969e-07,
+      "rmse": 4.179824841799018e-08,
+      "atol": 0.0005,
+      "rtol": 0.0003,
+      "pass_gate": true
+    },
+    {
+      "name": "cross_attn_weighted_output",
+      "shape": [
+        2,
+        26,
+        1,
+        2,
+        2048
+      ],
+      "max_abs": 1.564621925354004e-07,
+      "rmse": 1.2513227787280812e-08,
+      "atol": 0.0005,
+      "rtol": 0.0003,
+      "pass_gate": true
+    },
+    {
+      "name": "mlp_weighted_output",
+      "shape": [
+        2,
+        26,
+        1,
+        2,
+        2048
+      ],
+      "max_abs": 1.6689300537109375e-06,
+      "rmse": 9.933754085977853e-08,
+      "atol": 0.0005,
+      "rtol": 0.0003,
+      "pass_gate": true
+    },
+    {
+      "name": "block0_final",
+      "shape": [
+        2,
+        26,
+        1,
+        2,
+        2048
+      ],
+      "max_abs": 5.245208740234375e-06,
+      "rmse": 5.307537165322174e-08,
+      "atol": 0.0007,
+      "rtol": 0.0004,
+      "pass_gate": true
+    }
+  ],
+  "all_pass": true
+}
