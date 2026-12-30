@@ -22,7 +22,7 @@ python restore_spz.py F11
 python restore_spz.py F12
 ```
 
-[Restore script](restore_spz.py) · [Part manifest, size and SHA-256](scene_parts.json) · [F11 parts](outputs/F11/parts) · [F12 parts](outputs/F12/parts). The script verifies every part and the full matching native SPZ before writing `outputs/Fxx/gaussians.spz`. Original checkpoint ZIPs with intact .spz files were also backed up and attached to the private chat. Raw PLY is too large for a normal GitHub blob and is not published here.
+[Restore script](restore_spz.py) · [Part manifest, size and SHA-256](scene_parts.json) · [F11 parts](outputs/F11/parts) · [F12 parts](outputs/F12/parts). The script verifies every part and the full matching native SPZ before writing `outputs/Fxx/gaussians.spz`. Original checkpoint ZIPs with intact .spz files were also backed up in the owner's Library, with the intact archive links delivered in the private chat. Raw PLY is too large for a normal GitHub blob and is not published here.
 
 ## Measured loaded parameters
 
@@ -41,4 +41,4 @@ The text encoder was not resident in the measured system at this point. F11 peak
 
 [Native generation log](native_generation.log) · [Heartbeat](native_generation.heartbeat.tsv) · [Validation](validation.json) · [Environment](preflight.log) · [Run metadata](run_metadata.json) · [Compatibility patch](compatibility.patch).
 
-Original 91/101 benchmark remains unchanged; these are 2 additional completed cases (93 verified outputs cumulatively, 103 requested across both scopes; 10 original Seoul cases remain pending). No audio or artificial animal motion was added.
+Original 91/101 benchmark remains unchanged; these are 2 additional completed cases (93 verified outputs cumulatively, 103 requested across both scopes; 10 original Seoul cases remain pending). No audio or artificial animal motion was added. Kaggle GPU was stopped and the editor showed Draft Session off with no active-event counter at 04:26 IST on 31 December 2026.
