@@ -20,6 +20,19 @@ def patch(root):
                 self.text_encoder = CachedReason1(os.environ["SEOUL_REASON1_CACHE"], self.config.text_encoder_config)
             else:
                 self.text_encoder = TextEncoder(self.config.text_encoder_config)''')
+    dit=base+"predict2/networks/minimal_v4_dit.py"
+    change(dit, """    result_B_H_S_D = torch.nn.functional.scaled_dot_product_attention(
+        q_B_H_S_D, k_B_H_S_D, v_B_H_S_D, attn_mask=attn_mask
+    )""", """    if q_B_H_S_D.is_cuda:
+        from torch.nn.attention import sdpa_kernel, SDPBackend
+        with sdpa_kernel(SDPBackend.EFFICIENT_ATTENTION):
+            result_B_H_S_D = torch.nn.functional.scaled_dot_product_attention(
+                q_B_H_S_D, k_B_H_S_D, v_B_H_S_D, attn_mask=attn_mask
+            )
+    else:
+        result_B_H_S_D = torch.nn.functional.scaled_dot_product_attention(
+            q_B_H_S_D, k_B_H_S_D, v_B_H_S_D, attn_mask=attn_mask
+        )""")
     # Explicitly retain FP16 net compute; other caller precision not changed.
     inf="scripts/inference_ar.py"
     change(inf,"with torch.cuda.amp.autocast(dtype=torch.bfloat16):","with torch.cuda.amp.autocast(dtype=model.precision):")
@@ -50,9 +63,21 @@ def patch(root):
     loader=base+"predict2/utils/model_loader.py"
     change(loader,"            model.load_state_dict(local_state_dict, strict=False)","""            if os.environ.get("SEOUL_DUAL_T4") == "1":
                 actual = model.state_dict()
-                assert set(actual) == set(local_state_dict), (len(actual), len(local_state_dict))
-                assert all(actual[k].shape == local_state_dict[k].shape for k in actual)
-                result = model.load_state_dict(local_state_dict, strict=True)
+                expected_extra = {f"net.blocks.{i}.{attn}.{norm}._extra_state" for i in range(28) for attn in ("self_attn","cross_attn") for norm in ("q_norm","k_norm")} | {"net.t_embedding_norm._extra_state"}
+                extra = set(local_state_dict) - set(actual)
+                assert extra == expected_extra and set(actual) <= set(local_state_dict), (len(actual), len(local_state_dict))
+                assert len(actual) == 592
+                for k in extra:
+                    item = local_state_dict[k]
+                    assert item.dtype == torch.uint8 and item.numel() == 5
+                    assert bytes(item.detach().cpu().flatten().tolist()).hex() == "80047d942e"
+                # Exactly 113 five-byte serialized empty dictionaries from original
+                # TE normalization modules are non-weight metadata. The native
+                # checkpoint is not modified. All real tensors load strictly.
+                filtered = {k: local_state_dict[k] for k in actual}
+                assert all(actual[k].shape == filtered[k].shape for k in actual)
+                print("SEOUL_TE_EMPTY_METADATA_VERIFIED",len(extra), flush=True)
+                result = model.load_state_dict(filtered, strict=True)
                 assert not result.missing_keys and not result.unexpected_keys
                 print("SEOUL_STRICT_DIT_LOAD_OK", len(actual), flush=True)
             else:
