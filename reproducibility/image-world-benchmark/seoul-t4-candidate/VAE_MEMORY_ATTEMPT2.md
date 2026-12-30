@@ -1,0 +1,8 @@
+# SWM01 attempt 2 – actual GPU VAE padding memory pressure
+
+At 14:08 IST on Dec 30 2026, corrected interactive T4 x2 run restored actual cached Reason1 embeddings, fetched 225/225 original model/data files, verified exact applied `SEOUL_VAE_CAUSAL_WINDOW_4`, strict native DiT 592/592 and exact prompt cache hits. The earlier FP32 RMS normalization allocation failure (5.16GiB) did not recur at that call. Actual second CUDA OOM arose in Wan2.1 encoder `CausalConv3d.forward` `F.pad(x,padding)`: 1.94 GiB allocation requested, 1.64 GiB free; 14.56 GiB total GPU1, 12.92 GiB process usage, 10.84 GiB PyTorch allocated, 1.50 GiB reserved/unallocated. No denoising or video completed. Session stopped, UI verified OFF, within one minute of failure.
+
+## Corrective candidate (pending actual GPU test)
+Move the eight native causal cache copy sites to host memory using a blocking exact dtype-preserving tensor copy. Restore the original device at the existing consumption calls (added an explicit transfer to the sole downsample concat); leave timing, caching policy, dtype, model, activations, no image resizing, all guardrails, 35 steps and prompt unchanged. Enable expandable CUDA allocator segments to mitigate fragmentation. The candidate embeds the source patch, checks exact source-match counts/AST syntax, and requires real pinned Wan2.1 weights, 194/194 matching tensors and actual T4 FP32 encode/decode parity (same synthetic small input; strict comparison plus bitwise device roundtrip) before launching original full-size SWM01. Fails closed on mismatch. Candidate is not a successful native run until actual guarded video and independent review.
+
+Current **91/101**, Seoul 0/10. No reduced-resolution sample is counted.
