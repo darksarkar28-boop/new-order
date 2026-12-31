@@ -1,0 +1,17 @@
+{
+  "base_monkeypatch": true,
+  "base_forward_has_extra_kwargs": true,
+  "base_preprocessing_warps": false,
+  "base_uses_lookahead": false,
+  "base_uses_camera": false,
+  "seoul_main_warp_mask": true,
+  "seoul_lookahead": true,
+  "seoul_reference": true,
+  "seoul_main_only": true,
+  "base_pingpong": true,
+  "base_windows_three": true,
+  "tensor_bytes": 374865920,
+  "tensor_mib": 357.5,
+  "estimated_nine_live_buffers_gib": 3.14208984375,
+  "estimated_eighteen_buffers_gib": 6.2841796875
+}

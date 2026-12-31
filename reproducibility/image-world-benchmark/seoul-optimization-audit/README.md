@@ -37,3 +37,5 @@ Verified [WorldCache paper](https://arxiv.org/abs/2603.22286), [official project
 Reduced token/step runs are useful as separately labeled previews, not the 10 official benchmark cases. Keep the user's interactive-only requirement, checkpoint logs and recover exact evidence before shutdown; do not silently switch to Save & Run All/batch. Present GPU quota and TPU availability as live observations, not promises.
 
 **Priority:** after the completed checkpoint and CPU numerical gates, unlock TPU via Kaggle's normal identity verification/support; integrate the source-compatible Flax bridge and test actual BF16 sharding and a real scheduler step. T4 synthetic kernel profiling is complete; the actual original video remains blocked. No duplicate Kaggle session and no paid compute.
+
+**Final follow-up:** [WorldCache direct-patch compatibility audit and verified Kaggle shutdown](WORLDCACHE_SOURCE_GATE.md). 0 Active Events, no original Seoul video; exact route awaits legitimate TPU access.
