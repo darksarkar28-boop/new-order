@@ -1,0 +1,97 @@
+{
+  "file": "Minotaur_textured.blend",
+  "bytes": 89364539,
+  "sha256": "2dab8b48a84737e126772deab474f46afdc43ca5ed41a5ed8d778bb64a30e01a",
+  "parts": [
+    {
+      "file": "Minotaur_textured.blend.part00",
+      "bytes": 6291456,
+      "sha256": "626ff053f75c0589b4a19f9e03aa10895a7506989f9f83e1347b90d722eac23f",
+      "git_blob_sha1": "f1a91af306578e24c2f9d6a2e2043488e9cfd4dd"
+    },
+    {
+      "file": "Minotaur_textured.blend.part01",
+      "bytes": 6291456,
+      "sha256": "6f77578c5d25468421eacec3f9809dc13cc88f16f812fa38cb6990619b6bc457",
+      "git_blob_sha1": "69594a28e5488c5f9fcb6d4635e9e18905bdbe56"
+    },
+    {
+      "file": "Minotaur_textured.blend.part02",
+      "bytes": 6291456,
+      "sha256": "fb19e3cdd57d7d3cf0b84dca6a36ad3bc29efe717ff410bff1625aa563b2312c",
+      "git_blob_sha1": "5a2363fe1c982f4e15acf4f2994540fa628ba83a"
+    },
+    {
+      "file": "Minotaur_textured.blend.part03",
+      "bytes": 6291456,
+      "sha256": "fe458475e49c345b1157ce4d83d033e120eb448eb7d9db3c119cabeef2fc7fe4",
+      "git_blob_sha1": "48a1bffacbc574962c60e209424b7ff7f303cceb"
+    },
+    {
+      "file": "Minotaur_textured.blend.part04",
+      "bytes": 6291456,
+      "sha256": "566e6df317681d873825c48d7c08ea3db5b4c7c004005a5a997dea432054e3f4",
+      "git_blob_sha1": "40e201a636cb7dcdff35a8453f004be7bbd80d9d"
+    },
+    {
+      "file": "Minotaur_textured.blend.part05",
+      "bytes": 6291456,
+      "sha256": "dc91bbd2b5e592741c775706848a36ec437315a9a765953fcdd5d703313d0156",
+      "git_blob_sha1": "8c394b9dfc88edf819a8b70c066daa235a05e02b"
+    },
+    {
+      "file": "Minotaur_textured.blend.part06",
+      "bytes": 6291456,
+      "sha256": "027f23c944be0cde324db485cd515923cdc1e689009333ccb817402f5c29e54f",
+      "git_blob_sha1": "add92611c4d757c3389d809fab78cee3cdd31886"
+    },
+    {
+      "file": "Minotaur_textured.blend.part07",
+      "bytes": 6291456,
+      "sha256": "e0fd1f9c13f95f177b26beecfe060ea6fd88f73f52477180d5dede3f7cd2db11",
+      "git_blob_sha1": "e7bcab4bab771b9ac8e457714559d030c76cbbdc"
+    },
+    {
+      "file": "Minotaur_textured.blend.part08",
+      "bytes": 6291456,
+      "sha256": "18524f66e0ca027c2890e642be246493a665d9298552751b47ebb6063b7e52af",
+      "git_blob_sha1": "79777d7b67a016c59b954cf822f32e11efeeb1b6"
+    },
+    {
+      "file": "Minotaur_textured.blend.part09",
+      "bytes": 6291456,
+      "sha256": "1cd7672627df1c1fe1215d2c3b3c26a03861a2246cccbf5d9678a3c2126d3ca6",
+      "git_blob_sha1": "f33a8347a8cb1cee72c1797d3ff6b7977b78990f"
+    },
+    {
+      "file": "Minotaur_textured.blend.part10",
+      "bytes": 6291456,
+      "sha256": "0c10749f7d23915616ecc32337f3a31b449088e734ed567041323732c018c43b",
+      "git_blob_sha1": "f52a25be89638d3863851ac1b6234ecfb96f824b"
+    },
+    {
+      "file": "Minotaur_textured.blend.part11",
+      "bytes": 6291456,
+      "sha256": "fdf8396e879bcd739e4fdaf33af0609751e8ad3635bfc4db91d9744382808d68",
+      "git_blob_sha1": "19f9b1febf1cb4b31591ea1af8552ee5bd709b1a"
+    },
+    {
+      "file": "Minotaur_textured.blend.part12",
+      "bytes": 6291456,
+      "sha256": "45cdc29523ae8b2140967177efc838f11ebbe19ce5cc8619dbfe72d774d02704",
+      "git_blob_sha1": "d420687d229613d2c5f585ddb4d8d4b3eeb003b7"
+    },
+    {
+      "file": "Minotaur_textured.blend.part13",
+      "bytes": 6291456,
+      "sha256": "255b3a6802a0d0337052d28626431cfbd73abc203277701e80c73cc59877fad5",
+      "git_blob_sha1": "bf041e96782d27e4709b3022ec79f0b3d84f16c8"
+    },
+    {
+      "file": "Minotaur_textured.blend.part14",
+      "bytes": 1284155,
+      "sha256": "6089d494567c2b90187b07f2222eb7d6c1468fe9e3d0f1c02c346ac7cc23dcdb",
+      "git_blob_sha1": "da0d1927a55697f57cb2649371ef380cb716c045"
+    }
+  ]
+}

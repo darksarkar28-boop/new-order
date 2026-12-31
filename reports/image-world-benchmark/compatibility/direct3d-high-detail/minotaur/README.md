@@ -1,4 +1,4 @@
-# Minotaur high-detail — final geometry complete; final texture running
+# Minotaur high-detail — completed native geometry and 4K texture
 
 Source: [PixelArtistry video](https://www.youtube.com/watch?v=TndjQQES_qA), [workflows at commit d53bd347](https://github.com/pixelartistry/PixelArtistry-Direct3D-V3-1.1/tree/d53bd347ad3c31133c56c1501567bb80951c5468). Creator compared detailed fantasy, hard-surface, and portrait examples, used an AI-generated coarse mesh before a 512/1024/1536 cascade, and reviewed raw surface detail. Creator's own README states his low VRAM figures were measured on a 16GB RTX 5080 rather than an actual 8GB card. This new test is an independent adaptation using Vaibhav's exact screenshot crop, generated white-clay conditioning, VecShape 4096 latents/50 steps then full 1536 cascade with official exact checkpoints and FP16 backbone/FP32 decoder on two T4s (experimental, not equivalent to BF16). [Exact inputs](INPUTS.md). [Interactive Kaggle notebook](https://www.kaggle.com/code/mojamsardar/minotaur-direct3d-v3-1-1-high-detail/edit). [Source-only reproduction notebook](Minotaur_Direct3D_V3_1_1_High_Detail.ipynb).
 
@@ -53,9 +53,16 @@ All 15 native sampling steps completed using exact per-step checkpoints across i
 
 Front/detail show horn ridges, hair strands and engraved armor; back shows engraving on the axe, smoother body regions and inferred clothing. Actual 720×720 Blender 4.3.2 Cycles CPU render; import removed 273 degenerate faces, leaving 1,999,727 polygons. No replacement geometry. [Front](stage1536_renders/front.png) · [Back](stage1536_renders/back.png) · [Three-quarter](stage1536_renders/threequarter.png) · [Upper detail](stage1536_renders/upper_detail.png). Reconstruct practical GLB: `python restore_glb.py stage1536_parts/parts_manifest.json Minotaur_1536.glb` ([manifest](stage1536_parts/parts_manifest.json)).
 
-The intermediate [native 1024³ 4K texture and packed Blender project](native-texture-1024/README.md) is complete. The final 1536³ practical mesh native 4K albedo is running in the same interactive Kaggle session; no texture result is claimed yet.
+The intermediate [native 1024³ 4K texture and packed Blender project](native-texture-1024/README.md) is complete. The final 1536³ practical mesh native 4K texture is also complete; see the final report below.
 
 
 ### Final raw mesh and exact state downloads
 
 [Raw 13.06M-triangle GLB parts manifest](stage1536_raw_parts/parts_manifest.json) · [Exact 1536 native arrays/RNG NPZ parts manifest](stage1536_resume_parts/parts_manifest.json). Run `python restore_glb.py stage1536_raw_parts/parts_manifest.json Minotaur_1536_raw.glb` and `python restore_glb.py stage1536_resume_parts/parts_manifest.json stage_1536_state.npz`. Exact state SHA256 `3752531e44fded2336168aad15fa39de0b38a308beec9dba04612a2c6e591fdb`; verified NPZ CRC and all 30 Git blob part SHA1s. No changes to earlier meshes.
+
+
+## Final native 4K albedo on 1536³ geometry — complete
+
+![Final textured Minotaur actual Blender views](native-texture-1536/texture_contact.jpg)
+
+[Complete final texture report, exact input/output, native GLB, PNG, packed Blender .blend and downloadable assets](native-texture-1536/README.md). Geometry and native texture both complete at original settings; no substitution. GPU session stopped and zero active events verified.
