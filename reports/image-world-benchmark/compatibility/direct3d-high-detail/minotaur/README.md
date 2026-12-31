@@ -25,3 +25,13 @@ Native 15/15 sampling, 104.45 seconds, 10,317 tokens, 30 actual CFG forward pass
 [Front](stage512_renders/front.png) · [Back](stage512_renders/back.png) · [Three-quarter](stage512_renders/threequarter.png) · [Detail](stage512_renders/upper_detail.png) · [Exact output parts](stage512_parts/parts_manifest.json) · [Native timings and mesh stats](stage_512_result.json) · [Weight provenance](stage_512_weights.json) · [Step trace](stage_512_progress.json).
 
 To reconstruct either GLB, clone this repo and run `python restore_glb.py stage512_parts/parts_manifest.json Minotaur_512.glb` from this folder. For the VecShape base use `coarse_parts/parts_manifest.json`. The script validates each part, compressed aggregate, and native GLB SHA256. The 1024 stage is running (first step 90.65 s); 1536 is still pending.
+
+## Direct3D 1024³ — complete, recovered after session interruption
+
+The original interactive session was cancelled **after** writing the completed 1024 outputs, which survived Kaggle Files-only persistence. All 15 denoising steps and 30 native CFG forwards verified. 45,380 tokens; **1,358.38s (22m38s)**. Raw output: 2,935,640 vertices / **5,871,868 triangles**; 105,690,880-byte GLB SHA256 `1b383e91ec26f684a73fa7c5a3c12981b8600d0153bc03845629aaa831ac3013`. Native raw array + CUDA RNG NPZ SHA256 `1fec519a3243bb33302a93b6a2e28ceb2e0a2a61c5f7c33989f9cc4768dc67d4`. Both raw GLB and state verified after download. Practical export 999,630 vertices / 2,000,000 triangles, not watertight after decimation, SHA256 `97a5e1ca5f44dce16d08ca22429cb49462e337d5d28b2d23b59506191a7b4508`. The actual mesh has visibly stronger horn ridges, fur and armor ornamentation. 720×720 Cycles clay renders use practical GLB, no artificial mesh or texture. [Native results](stage_1024_result.json) · [Step trace](stage_1024_progress.json) · [Exact model weights](stage_1024_weights.json) · [Practical GLB parts](stage1024_parts/parts_manifest.json).
+
+![Actual 1024³ Blender renders](stage1024_contact.jpg)
+
+[Front](stage1024_renders/front.png) · [Back](stage1024_renders/back.png) · [Three-quarter](stage1024_renders/threequarter.png) · [Upper detail](stage1024_renders/upper_detail.png).
+
+Restore: `python restore_glb.py stage1024_parts/parts_manifest.json Minotaur_1024.glb`. The cancelled session only completed **one of fifteen 1536 denoising steps**, not a 1536 mesh. Fresh dual-T4 interactive session now verifies prior stage GLB and RNG hashes, rebuilds exact Direct3D setup, skips completed stages, and restarts 1536 with [atomic per-denoising-step checkpointing](cascade_step_resume.py). No alteration to the original equations, weights or settings; a tiny deterministic exact output/RNG smoke test will be required before the native final stage.
