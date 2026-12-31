@@ -1,0 +1,100 @@
+Extensions: writing cache failed ([Errno 30] Read-only file system: '/home/agent/.config/blender').
+22:49:32 | INFO: Data are loaded, start creating Blender stuff
+22:49:32 | INFO: Blender create Mesh node geometry_0
+22:49:38 | INFO: glTF import finished in 6.27s
+Blender 4.3.2
+Fra:1 Mem:400.61M (Peak 400.61M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | geometry_0
+Fra:1 Mem:639.64M (Peak 685.42M) | Time:00:02.73 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Initializing
+Fra:1 Mem:639.63M (Peak 685.42M) | Time:00:02.73 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Updating Images | Loading minotaur_native_albedo_4096.png
+Fra:1 Mem:703.44M (Peak 767.63M) | Time:00:03.52 | Mem:64.00M, Peak:64.00M | Scene, ViewLayer | Waiting for render to start
+Fra:1 Mem:703.44M (Peak 767.63M) | Time:00:03.53 | Mem:64.00M, Peak:64.00M | Scene, ViewLayer | Loading render kernels (may take a few minutes the first time)
+Fra:1 Mem:703.44M (Peak 767.63M) | Time:00:03.53 | Mem:64.00M, Peak:64.00M | Scene, ViewLayer | Updating Scene
+Fra:1 Mem:703.44M (Peak 767.63M) | Time:00:03.53 | Mem:64.00M, Peak:64.00M | Scene, ViewLayer | Updating Shaders
+Fra:1 Mem:703.52M (Peak 767.63M) | Time:00:03.54 | Mem:64.00M, Peak:64.00M | Scene, ViewLayer | Updating Procedurals
+Fra:1 Mem:703.52M (Peak 767.63M) | Time:00:03.54 | Mem:64.00M, Peak:64.00M | Scene, ViewLayer | Updating Background
+Fra:1 Mem:703.52M (Peak 767.63M) | Time:00:03.54 | Mem:64.00M, Peak:64.00M | Scene, ViewLayer | Updating Camera
+Fra:1 Mem:703.52M (Peak 767.63M) | Time:00:03.54 | Mem:64.00M, Peak:64.00M | Scene, ViewLayer | Updating Meshes Flags
+Fra:1 Mem:703.52M (Peak 767.63M) | Time:00:03.54 | Mem:64.00M, Peak:64.00M | Scene, ViewLayer | Updating Objects
+Fra:1 Mem:703.52M (Peak 767.63M) | Time:00:03.54 | Mem:64.00M, Peak:64.00M | Scene, ViewLayer | Updating Objects | Copying Transformations to device
+Fra:1 Mem:703.52M (Peak 767.63M) | Time:00:03.54 | Mem:64.00M, Peak:64.00M | Scene, ViewLayer | Updating Objects | Applying Static Transformations
+Fra:1 Mem:703.52M (Peak 767.63M) | Time:00:03.54 | Mem:64.00M, Peak:64.00M | Scene, ViewLayer | Updating Particle Systems
+Fra:1 Mem:703.52M (Peak 767.63M) | Time:00:03.54 | Mem:64.00M, Peak:64.00M | Scene, ViewLayer | Updating Particle Systems | Copying Particles to device
+Fra:1 Mem:703.52M (Peak 767.63M) | Time:00:03.54 | Mem:64.00M, Peak:64.00M | Scene, ViewLayer | Updating Meshes
+Fra:1 Mem:734.04M (Peak 767.63M) | Time:00:03.82 | Mem:64.00M, Peak:64.00M | Scene, ViewLayer | Updating Mesh | Computing attributes
+Fra:1 Mem:779.82M (Peak 779.82M) | Time:00:04.13 | Mem:64.00M, Peak:64.00M | Scene, ViewLayer | Updating Mesh | Copying Attributes to device
+Fra:1 Mem:779.82M (Peak 779.82M) | Time:00:04.14 | Mem:109.78M, Peak:109.78M | Scene, ViewLayer | Updating Scene BVH | Building
+Fra:1 Mem:779.82M (Peak 779.82M) | Time:00:04.14 | Mem:109.78M, Peak:109.78M | Scene, ViewLayer | Updating Scene BVH | Building BVH
+Fra:1 Mem:779.82M (Peak 779.82M) | Time:00:04.14 | Mem:170.81M, Peak:170.81M | Scene, ViewLayer | Updating Scene BVH | Building BVH 0%
+Fra:1 Mem:779.82M (Peak 779.82M) | Time:00:04.39 | Mem:176.81M, Peak:176.81M | Scene, ViewLayer | Updating Scene BVH | Building BVH 3%
+Fra:1 Mem:779.82M (Peak 779.82M) | Time:00:04.64 | Mem:240.81M, Peak:240.81M | Scene, ViewLayer | Updating Scene BVH | Building BVH 53%
+Fra:1 Mem:779.82M (Peak 779.82M) | Time:00:04.85 | Mem:243.78M, Peak:304.81M | Scene, ViewLayer | Updating Scene BVH | Copying BVH to device
+Fra:1 Mem:779.82M (Peak 779.82M) | Time:00:04.85 | Mem:243.78M, Peak:304.81M | Scene, ViewLayer | Updating Mesh | Computing normals
+Fra:1 Mem:854.72M (Peak 854.72M) | Time:00:04.98 | Mem:243.78M, Peak:304.81M | Scene, ViewLayer | Updating Mesh | Copying Mesh to device
+Fra:1 Mem:854.72M (Peak 854.72M) | Time:00:04.98 | Mem:318.68M, Peak:318.68M | Scene, ViewLayer | Updating Objects Flags
+Fra:1 Mem:854.72M (Peak 854.72M) | Time:00:04.98 | Mem:318.68M, Peak:318.68M | Scene, ViewLayer | Updating Primitive Offsets
+Fra:1 Mem:854.72M (Peak 854.72M) | Time:00:04.98 | Mem:318.68M, Peak:318.68M | Scene, ViewLayer | Updating Images
+Fra:1 Mem:854.72M (Peak 854.72M) | Time:00:04.98 | Mem:318.68M, Peak:318.68M | Scene, ViewLayer | Updating Camera Volume
+Fra:1 Mem:854.72M (Peak 854.72M) | Time:00:04.98 | Mem:318.68M, Peak:318.68M | Scene, ViewLayer | Updating Lookup Tables
+Fra:1 Mem:854.72M (Peak 854.72M) | Time:00:04.98 | Mem:318.76M, Peak:318.76M | Scene, ViewLayer | Updating Lights
+Fra:1 Mem:854.72M (Peak 854.72M) | Time:00:04.98 | Mem:318.76M, Peak:318.76M | Scene, ViewLayer | Updating Lights | Computing tree
+Fra:1 Mem:1228.06M (Peak 1472.20M) | Time:00:13.25 | Mem:692.10M, Peak:692.10M | Scene, ViewLayer | Updating Integrator
+Fra:1 Mem:1228.06M (Peak 1472.20M) | Time:00:13.25 | Mem:692.10M, Peak:692.10M | Scene, ViewLayer | Updating Film
+Fra:1 Mem:1228.06M (Peak 1472.20M) | Time:00:13.25 | Mem:692.02M, Peak:692.10M | Scene, ViewLayer | Updating Lookup Tables
+Fra:1 Mem:1228.06M (Peak 1472.20M) | Time:00:13.25 | Mem:692.11M, Peak:692.11M | Scene, ViewLayer | Updating Baking
+Fra:1 Mem:1228.06M (Peak 1472.20M) | Time:00:13.25 | Mem:692.11M, Peak:692.11M | Scene, ViewLayer | Updating Device | Writing constant memory
+Fra:1 Mem:1228.06M (Peak 1472.20M) | Time:00:13.25 | Mem:692.11M, Peak:692.11M | Scene, ViewLayer | Sample 0/24
+Fra:1 Mem:1245.88M (Peak 1472.20M) | Time:00:13.48 | Remaining:00:05.29 | Mem:709.92M, Peak:709.92M | Scene, ViewLayer | Sample 1/24
+Fra:1 Mem:1253.79M (Peak 1472.20M) | Time:00:15.23 | Mem:709.92M, Peak:709.92M | Scene, ViewLayer | Sample 24/24
+Fra:1 Mem:1253.79M (Peak 1472.20M) | Time:00:15.23 | Mem:709.92M, Peak:709.92M | Scene, ViewLayer | Finished
+Saved: '/workspace/scratch/d21a6819a756/minotaur-texture/render/front_albedo.png'
+Time: 00:15.33 (Saving: 00:00.07)
+
+Fra:1 Mem:524.69M (Peak 524.69M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | geometry_0
+Fra:1 Mem:639.64M (Peak 685.42M) | Time:00:00.20 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Initializing
+Fra:1 Mem:639.63M (Peak 685.42M) | Time:00:00.20 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Updating Images | Loading minotaur_native_albedo_4096.png
+Fra:1 Mem:703.44M (Peak 767.63M) | Time:00:00.51 | Mem:64.00M, Peak:64.00M | Scene, ViewLayer | Waiting for render to start
+Fra:1 Mem:703.44M (Peak 767.63M) | Time:00:00.51 | Mem:64.00M, Peak:64.00M | Scene, ViewLayer | Loading render kernels (may take a few minutes the first time)
+Fra:1 Mem:703.44M (Peak 767.63M) | Time:00:00.51 | Mem:64.00M, Peak:64.00M | Scene, ViewLayer | Updating Scene
+Fra:1 Mem:703.44M (Peak 767.63M) | Time:00:00.51 | Mem:64.00M, Peak:64.00M | Scene, ViewLayer | Updating Shaders
+Fra:1 Mem:703.52M (Peak 767.63M) | Time:00:00.51 | Mem:64.00M, Peak:64.00M | Scene, ViewLayer | Updating Procedurals
+Fra:1 Mem:703.52M (Peak 767.63M) | Time:00:00.51 | Mem:64.00M, Peak:64.00M | Scene, ViewLayer | Updating Background
+Fra:1 Mem:703.52M (Peak 767.63M) | Time:00:00.51 | Mem:64.00M, Peak:64.00M | Scene, ViewLayer | Updating Camera
+Fra:1 Mem:703.52M (Peak 767.63M) | Time:00:00.51 | Mem:64.00M, Peak:64.00M | Scene, ViewLayer | Updating Meshes Flags
+Fra:1 Mem:703.52M (Peak 767.63M) | Time:00:00.51 | Mem:64.00M, Peak:64.00M | Scene, ViewLayer | Updating Objects
+Fra:1 Mem:703.52M (Peak 767.63M) | Time:00:00.51 | Mem:64.00M, Peak:64.00M | Scene, ViewLayer | Updating Objects | Copying Transformations to device
+Fra:1 Mem:703.52M (Peak 767.63M) | Time:00:00.51 | Mem:64.00M, Peak:64.00M | Scene, ViewLayer | Updating Objects | Applying Static Transformations
+Fra:1 Mem:703.52M (Peak 767.63M) | Time:00:00.51 | Mem:64.00M, Peak:64.00M | Scene, ViewLayer | Updating Particle Systems
+Fra:1 Mem:703.52M (Peak 767.63M) | Time:00:00.51 | Mem:64.00M, Peak:64.00M | Scene, ViewLayer | Updating Particle Systems | Copying Particles to device
+Fra:1 Mem:703.52M (Peak 767.63M) | Time:00:00.51 | Mem:64.00M, Peak:64.00M | Scene, ViewLayer | Updating Meshes
+Fra:1 Mem:734.04M (Peak 767.63M) | Time:00:00.60 | Mem:64.00M, Peak:64.00M | Scene, ViewLayer | Updating Mesh | Computing attributes
+Fra:1 Mem:779.82M (Peak 779.82M) | Time:00:00.65 | Mem:64.00M, Peak:64.00M | Scene, ViewLayer | Updating Mesh | Copying Attributes to device
+Fra:1 Mem:779.82M (Peak 779.82M) | Time:00:00.65 | Mem:109.78M, Peak:109.78M | Scene, ViewLayer | Updating Scene BVH | Building
+Fra:1 Mem:779.82M (Peak 779.82M) | Time:00:00.65 | Mem:109.78M, Peak:109.78M | Scene, ViewLayer | Updating Scene BVH | Building BVH
+Fra:1 Mem:779.82M (Peak 779.82M) | Time:00:00.66 | Mem:170.81M, Peak:170.81M | Scene, ViewLayer | Updating Scene BVH | Building BVH 0%
+Fra:1 Mem:779.82M (Peak 779.82M) | Time:00:00.91 | Mem:256.81M, Peak:256.81M | Scene, ViewLayer | Updating Scene BVH | Building BVH 65%
+Fra:1 Mem:779.82M (Peak 779.82M) | Time:00:01.00 | Mem:243.78M, Peak:304.81M | Scene, ViewLayer | Updating Scene BVH | Copying BVH to device
+Fra:1 Mem:779.82M (Peak 779.82M) | Time:00:01.00 | Mem:243.78M, Peak:304.81M | Scene, ViewLayer | Updating Mesh | Computing normals
+Fra:1 Mem:854.72M (Peak 854.72M) | Time:00:01.32 | Mem:243.78M, Peak:304.81M | Scene, ViewLayer | Updating Mesh | Copying Mesh to device
+Fra:1 Mem:854.72M (Peak 854.72M) | Time:00:01.32 | Mem:318.68M, Peak:318.68M | Scene, ViewLayer | Updating Objects Flags
+Fra:1 Mem:854.72M (Peak 854.72M) | Time:00:01.32 | Mem:318.68M, Peak:318.68M | Scene, ViewLayer | Updating Primitive Offsets
+Fra:1 Mem:854.72M (Peak 854.72M) | Time:00:01.32 | Mem:318.68M, Peak:318.68M | Scene, ViewLayer | Updating Images
+Fra:1 Mem:854.72M (Peak 854.72M) | Time:00:01.32 | Mem:318.68M, Peak:318.68M | Scene, ViewLayer | Updating Camera Volume
+Fra:1 Mem:854.72M (Peak 854.72M) | Time:00:01.32 | Mem:318.68M, Peak:318.68M | Scene, ViewLayer | Updating Lookup Tables
+Fra:1 Mem:854.72M (Peak 854.72M) | Time:00:01.32 | Mem:318.76M, Peak:318.76M | Scene, ViewLayer | Updating Lights
+Fra:1 Mem:854.72M (Peak 854.72M) | Time:00:01.32 | Mem:318.76M, Peak:318.76M | Scene, ViewLayer | Updating Lights | Computing tree
+Fra:1 Mem:1228.06M (Peak 1472.20M) | Time:00:08.11 | Mem:692.10M, Peak:692.10M | Scene, ViewLayer | Updating Integrator
+Fra:1 Mem:1228.06M (Peak 1472.20M) | Time:00:08.11 | Mem:692.10M, Peak:692.10M | Scene, ViewLayer | Updating Film
+Fra:1 Mem:1228.06M (Peak 1472.20M) | Time:00:08.11 | Mem:692.02M, Peak:692.10M | Scene, ViewLayer | Updating Lookup Tables
+Fra:1 Mem:1228.06M (Peak 1472.20M) | Time:00:08.11 | Mem:692.11M, Peak:692.11M | Scene, ViewLayer | Updating Baking
+Fra:1 Mem:1228.06M (Peak 1472.20M) | Time:00:08.11 | Mem:692.11M, Peak:692.11M | Scene, ViewLayer | Updating Device | Writing constant memory
+Fra:1 Mem:1228.06M (Peak 1472.20M) | Time:00:08.11 | Mem:692.11M, Peak:692.11M | Scene, ViewLayer | Sample 0/24
+Fra:1 Mem:1245.88M (Peak 1472.20M) | Time:00:08.26 | Remaining:00:03.38 | Mem:709.92M, Peak:709.92M | Scene, ViewLayer | Sample 1/24
+Fra:1 Mem:1253.79M (Peak 1472.20M) | Time:00:09.96 | Mem:709.92M, Peak:709.92M | Scene, ViewLayer | Sample 24/24
+Fra:1 Mem:1253.79M (Peak 1472.20M) | Time:00:09.96 | Mem:709.92M, Peak:709.92M | Scene, ViewLayer | Finished
+Saved: '/workspace/scratch/d21a6819a756/minotaur-texture/render/back_albedo.png'
+Time: 00:10.11 (Saving: 00:00.10)
+
+Info: Saved "Minotaur_textured.blend"
+BLENDER_NATIVE /workspace/scratch/d21a6819a756/minotaur-texture/minotaur_1024_native_4k_albedo.glb meshes 1 bounds (-0.3520216941833496, -0.24963824450969696, -0.4753406047821045) (0.35328418016433716, 0.24717478454113007, 0.47406503558158875) vertices 1204345 triangles 2000000
+
+Blender quit
