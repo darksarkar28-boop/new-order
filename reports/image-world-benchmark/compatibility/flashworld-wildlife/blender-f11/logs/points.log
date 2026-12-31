@@ -1,0 +1,11 @@
+Failed to create secure directory (~/.local/run/pulse): Read-only file system
+socket(): Operation not permitted
+00:01.606  blend            | Read blend: "./F11_native_Blender53.blend"
+./render_variations.py:41: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  mat=bpy.data.materials.new('Diagnostic points emission');mat.use_nodes=True
+START F11_blender_point_geometry
+00:10.792  render           | Saved: './F11_blender_point_geometry.png'
+DONE F11_blender_point_geometry 7.298703076000038
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:31:18)
+
+Blender quit

@@ -1,0 +1,15 @@
+Failed to create secure directory (~/.local/run/pulse): Read-only file system
+socket(): Operation not permitted
+00:01.509  blend            | Read blend: "./F11_native_Blender53.blend"
+START F11_blender_native_color_front
+01:31.420  render           | Saved: './F11_blender_native_color_front.png'
+DONE F11_blender_native_color_front 84.72857196299992
+START F11_blender_native_color_shifted
+03:19.145  render           | Saved: './F11_blender_native_color_shifted.png'
+DONE F11_blender_native_color_shifted 107.72316664500022
+START F11_blender_native_color_new_angle
+04:01.200  render           | Saved: './F11_blender_native_color_new_angle.png'
+DONE F11_blender_native_color_new_angle 42.043229970000084
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:31:18)
+
+Blender quit

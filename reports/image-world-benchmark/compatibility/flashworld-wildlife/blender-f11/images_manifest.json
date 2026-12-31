@@ -1,0 +1,58 @@
+{
+  "F11_blender_native_color_front.png": {
+    "width": 704,
+    "height": 480,
+    "sha256": "71285348f0a5f4c02ba343f627f5596f408dd8c32bce4021956166ca94f191b6",
+    "std_rgb": 63.7407,
+    "bytes": 558847
+  },
+  "F11_blender_native_color_new_angle.png": {
+    "width": 704,
+    "height": 480,
+    "sha256": "ebf92cafbb18a46f0bcfce74b4ca34af6fdd1400e36d713650cf52f653944377",
+    "std_rgb": 42.3162,
+    "bytes": 434985
+  },
+  "F11_blender_native_color_shifted.png": {
+    "width": 704,
+    "height": 480,
+    "sha256": "fa0f52072513cbd24de13628c024ef76d7dda535cbcc2c116634ab4de7ed4ddb",
+    "std_rgb": 64.9962,
+    "bytes": 528502
+  },
+  "F11_blender_neutral_radiance.png": {
+    "width": 704,
+    "height": 480,
+    "sha256": "5f366da5b1663ce8cade457fa346210de6529f3222dc611c35870c1b7bc28110",
+    "std_rgb": 3.4689,
+    "bytes": 280413
+  },
+  "F11_blender_opacity_filtered_depth_points.png": {
+    "width": 704,
+    "height": 480,
+    "sha256": "0903a833996f1c724c76c7114961e0a8bc303641dcee8d3423436509b533b901",
+    "std_rgb": 60.2412,
+    "bytes": 552646
+  },
+  "F11_blender_point_geometry.png": {
+    "width": 704,
+    "height": 480,
+    "sha256": "411455f84e0cbfb8c342f35e3c6f6a6c4c6c6feb567dbe8e3bc4cbb006e66b39",
+    "std_rgb": 31.3054,
+    "bytes": 415773
+  },
+  "cycles_native.png": {
+    "width": 704,
+    "height": 480,
+    "sha256": "ea3cb11b3603f773da44cc808de44445ea8e81c40cda6ce648f463d384a1b3fc",
+    "std_rgb": 67.8627,
+    "bytes": 839539
+  },
+  "workbench_native.png": {
+    "width": 704,
+    "height": 480,
+    "sha256": "655e3b74e799d93869806eda558d3c4248b45b332f38ce5c71a8ec59f03cd245",
+    "std_rgb": 31.0592,
+    "bytes": 719758
+  }
+}

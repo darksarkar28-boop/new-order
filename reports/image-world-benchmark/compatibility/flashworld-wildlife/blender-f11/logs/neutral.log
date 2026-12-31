@@ -1,0 +1,15 @@
+Failed to create secure directory (~/.local/run/pulse): Read-only file system
+socket(): Operation not permitted
+00:01.237  blend            | Read blend: "./F11_native_Blender53.blend"
+POINTCLOUD_TYPE_OPTIONS [('POINTS', 'Points'), ('GAUSSIAN_SPLAT', '3D Gaussian Splat')]
+BASE_PROPS ['rna_type', 'vector']
+BASE_EXAMPLE <bpy_struct, Float4AttributeValue at 0x7fb118828e98>
+BASE_RANGE [[-2.60130715 -2.44444442 -2.83660126  0.        ]
+ [ 0.11764725 -0.03921568 -0.53594768  0.00392157]
+ [ 3.20261431  2.62745094  2.91503263  0.89803922]]
+START F11_blender_neutral_radiance
+00:51.431  render           | Saved: './F11_blender_neutral_radiance.png'
+DONE F11_blender_neutral_radiance 43.235835947000396
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:31:18)
+
+Blender quit
