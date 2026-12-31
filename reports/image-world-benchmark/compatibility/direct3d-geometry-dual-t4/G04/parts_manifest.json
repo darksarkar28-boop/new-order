@@ -1,0 +1,24 @@
+{
+  "glb_sha256": "17698bfb5e37f12f39385432643a730644e443382f0eaa7bb3b46aa0f4a97a28",
+  "gzip_sha256": "b939fa63c5ebd2d57386fb38a5b3c6207d4d96c2e837814a73fefc43c35b5150",
+  "parts": [
+    {
+      "file": "model_geometry.glb.gz.part00",
+      "bytes": 6291456,
+      "sha256": "227818e924087a48492fc9542c6c0a83625b47645d6858140cebf97122a27e91",
+      "git_blob_sha1": "6d5e7eb147e882b4374b77becdec97fa3739fe76"
+    },
+    {
+      "file": "model_geometry.glb.gz.part01",
+      "bytes": 6291456,
+      "sha256": "939834bc29925fc8a4b83c952533bf94aa2442da2ad5e75506367ec9acb874db",
+      "git_blob_sha1": "a8e1d900e41636a9ce99582cafe89e7c86dee12b"
+    },
+    {
+      "file": "model_geometry.glb.gz.part02",
+      "bytes": 1904661,
+      "sha256": "5d0e30c01584d25534f9c27d07a1812b8c4d63d87d88e64047c6f1e899dd1563",
+      "git_blob_sha1": "2c524f7e24e1faa6ff8fdfc435b09f365cb4702e"
+    }
+  ]
+}

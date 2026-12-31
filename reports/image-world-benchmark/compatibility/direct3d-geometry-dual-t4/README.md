@@ -1,5 +1,5 @@
 # Direct3D-V3 1.1 geometry refinement — interactive dual T4 benchmark
-**Interim measured checkpoint, December 31, 2026:** G01, G02, G03 complete and independently verified. Remaining cases are in the same interactive Kaggle session. This is the native 512³ geometry-only stage, not texturing/albedo or full cascade. 
+**Interim measured checkpoint, December 31, 2026:** G01–G05 complete and independently verified. Remaining cases are in the same interactive Kaggle session. This is the native 512³ geometry-only stage, not texturing/albedo or full cascade. 
 
 ## Exact input and checkpoint
 Original fixture archive SHA256 6c27261958eddfeb0c83b156fb5dcc14da42ce5d7519db9ce51437cbd9c7ae0d. Kaggle auto-extracted it; [all 30 individual fixture hashes and manifest](fixture_extraction_audit.json) matched. No substituted data. [Manifest](fixture_manifest.json) identifies every category and input. Original geometry repo revision f0054d67677fdc33b627d7420092ea44764421fa; upstream source 9e5dbb7604f8e641735939c6b53a68f8d451c610; exact public 512 geometry weights and gated official DINOv3 weights verified in [weights provenance](weights_verified.json). Input image and coarse mesh; source reference full geometry is evaluation reference, not model input.
@@ -41,3 +41,11 @@ This validates all compressed part SHA256s, gzip SHA256, and the recovered origi
 | G02 Sneaker | [image](G02/input_reference.png), [coarse OBJ](G02/input_coarse.obj), [evaluation mesh](G02/input_full_reference_geometry.obj) | [front](G02/model_front_points.png), [back](G02/model_back_points.png) | [parts](G02/parts_manifest.json), [result](G02/result.json) | 141.85s | 969,978 | 1,942,514 | Yes |
 
 All five exact output SHA-256 values for each case matched the downloaded checkpoint `1128e098a381c089fb21e5981960a604c052900a3764f64b2ac5389cf7293bd4`. Independent GLB 2.0 header, vertices, triangle indices, and finite-coordinate checks passed for [G01](G01/independent_glb_audit.json), [G02](G02/independent_glb_audit.json), and [G03](G03/independent_glb_audit.json). G01 GLB reloading preserved counts and valid geometry but raw float64 digest differs from pre-export mesh (minimum x coordinate differed by approximately 1.5e-9 after glTF float32 export); not watertight, not claimed repaired. G02 and G03 reload array hashes match exactly. All models have 15/15 and 30 actual forwards. Run `python restore_glb.py G01` or G02 to recreate exact original generated GLB from parts. 
+
+## G04 and G05 — five-case checkpoint
+| Case | Exact input | Generated front/back | Native GLB | Time | Vertices | Triangles | Watertight |
+| --- | --- | --- | --- | ---: | ---: | ---: | --- |
+| G04 Potted plant | [image](G04/input_reference.png), [coarse OBJ](G04/input_coarse.obj), [evaluation mesh](G04/input_full_reference_geometry.obj) | [front](G04/model_front_points.png), [back](G04/model_back_points.png) | [parts](G04/parts_manifest.json), [result](G04/result.json) | 202.22s | 1,001,463 | 1,999,999 | No |
+| G05 Toy robot | [image](G05/input_reference.png), [coarse OBJ](G05/input_coarse.obj), [evaluation mesh](G05/input_full_reference_geometry.obj) | [front](G05/model_front_points.png), [back](G05/model_back_points.png) | [parts](G05/parts_manifest.json), [result](G05/result.json) | 86.88s | 570,698 | 1,141,418 | Yes |
+
+Cumulative exact checkpoint SHA256 `6fb1164195babe8d94bf73d3ad25f038480d7ee7d7fc36f9aff831032ceafb02` verified; native output hashes matched and [G04](G04/independent_glb_audit.json) and [G05](G05/independent_glb_audit.json) independently passed GLB finite-coordinate, index, and count checks. Both 15/15 and 30/30 forwards. Restore exact GLBs with `python restore_glb.py G04` or G05.
