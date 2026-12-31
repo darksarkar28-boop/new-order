@@ -35,3 +35,7 @@ The original interactive session was cancelled **after** writing the completed 1
 [Front](stage1024_renders/front.png) · [Back](stage1024_renders/back.png) · [Three-quarter](stage1024_renders/threequarter.png) · [Upper detail](stage1024_renders/upper_detail.png).
 
 Restore: `python restore_glb.py stage1024_parts/parts_manifest.json Minotaur_1024.glb`. The cancelled session only completed **one of fifteen 1536 denoising steps**, not a 1536 mesh. Fresh dual-T4 interactive session now verifies prior stage GLB and RNG hashes, rebuilds exact Direct3D setup, skips completed stages, and restarts 1536 with [atomic per-denoising-step checkpointing](cascade_step_resume.py). No alteration to the original equations, weights or settings; a tiny deterministic exact output/RNG smoke test will be required before the native final stage.
+
+### Complete raw output and exact resume files
+
+[Raw 5.87M-triangle GLB parts](stage1024_raw_parts/parts_manifest.json) · [Exact 1024 native arrays and RNG parts](stage1024_resume_parts/parts_manifest.json) · [Exact 512 native arrays and RNG](stage512_resume_parts/parts_manifest.json). Use the same hash-verifying `restore_glb.py` (it reconstructs bytes regardless of extension) with `python restore_glb.py stage1024_raw_parts/parts_manifest.json Minotaur_1024_raw.glb` and `python restore_glb.py stage1024_resume_parts/parts_manifest.json stage_1024_state.npz`. No need to regenerate earlier stages.
