@@ -1,0 +1,120 @@
+{
+  "id": "G02",
+  "status": "generated_unreviewed",
+  "category": "sneaker",
+  "settings": {
+    "resolution": 512,
+    "seed": 42,
+    "steps": 15,
+    "cfg": 4.0,
+    "time_shift": 1.0,
+    "max_tokens": 180000,
+    "target_faces": 2000000,
+    "shape_only": true,
+    "mode": "experimental_dual_t4_fp16_backbone_fp32_decoder_single_stage",
+    "precision": "original verified decoder checkpoint promoted directly to FP32; FP16 backbone and DINO; original solver dtypes preserved by post-clamp cast; native FP32 SDF MC",
+    "attention": "FP16 efficient SDPA backbone; explicit SDPBackend.EFFICIENT_ATTENTION only in FP32 decoder",
+    "routing": "original midpoint device split, native SDF geometry"
+  },
+  "model_revision": "f0054d67677fdc33b627d7420092ea44764421fa",
+  "source_revision": "9e5dbb7604f8e641735939c6b53a68f8d451c610",
+  "fixture_manifest_sha256": "6f583cd6dbcf25700be1373f967ead15a954d81b38ae09cbb2cba39067c2afa6",
+  "seconds": 141.8495433590001,
+  "peak_cuda_allocated_gib_both": [
+    2.686370849609375,
+    3.21604585647583
+  ],
+  "dual_telemetry": {
+    "first_forward_complete": true,
+    "forward_count": 30,
+    "block_calls": [
+      360,
+      300
+    ],
+    "decoder_calls": 30,
+    "encoder_device": "cuda:1",
+    "encoder_ms": 180.97206115722656,
+    "encoder_shape": [
+      1,
+      1029,
+      5120
+    ],
+    "encoder_dtype": "torch.float32",
+    "cuda0_stage_ms": 1575.576904296875,
+    "cuda1_stage_ms": 3023.703369140625,
+    "first_peak_allocated_bytes": [
+      2800388096,
+      3453202944
+    ],
+    "peak_allocated_bytes": [
+      2884468736,
+      3453202944
+    ],
+    "peak_reserved_bytes": [
+      3087007744,
+      3466592256
+    ]
+  },
+  "input_coarse": {
+    "vertices": 339,
+    "triangles": 731,
+    "bounds": [
+      [
+        -0.491481319,
+        0.0600000024,
+        -1.07245265
+      ],
+      [
+        0.491481408,
+        1.11114073,
+        1.11330354
+      ]
+    ],
+    "watertight": false,
+    "mesh_array_sha256": "88895bbebf5f191ba10b3dcb166abdff9882db8e466cde5dabf27e87540ec96a"
+  },
+  "model_geometry": {
+    "vertices": 969978,
+    "triangles": 1942514,
+    "bounds": [
+      [
+        -0.21329718828201294,
+        -0.2211628258228302,
+        -0.47411105036735535
+      ],
+      [
+        0.21418029069900513,
+        0.23085957765579224,
+        0.4754416346549988
+      ]
+    ],
+    "watertight": true,
+    "mesh_array_sha256": "86d800726d06d7dea55424858ae11469efc84363b720b444d1302cb1f31434db"
+  },
+  "reloaded_glb": {
+    "vertices": 969978,
+    "triangles": 1942514,
+    "bounds": [
+      [
+        -0.21329718828201294,
+        -0.2211628258228302,
+        -0.47411105036735535
+      ],
+      [
+        0.21418029069900513,
+        0.23085957765579224,
+        0.4754416346549988
+      ]
+    ],
+    "watertight": true,
+    "mesh_array_sha256": "86d800726d06d7dea55424858ae11469efc84363b720b444d1302cb1f31434db"
+  },
+  "output_sha256": {
+    "model_geometry.glb": "44f7896e2c86a5c977de301bc10a3f187278d799853991333fbf4b9aa6f17971",
+    "model_geometry.obj": "7a9afda979385cd3b24eed98c879e4a163991cc7667ffd707acde6f95db79971",
+    "model_front_points.png": "9d6d176d235ee1f63522f7f563a25145cba70191053159163e27b7f333968566",
+    "model_back_points.png": "97863c9878438af206282911c843708b5f95f041742e71460f3831fafaad3a75",
+    "sampling_progress.json": "efa7e8cb9b3eaeb39f24a880526122f495f2d4a72d0b2a3796abcfa811cb79c9"
+  },
+  "scope": "Original model geometry; preview point raster derives only from generated vertices, not a textured image; no universal quality score"
+}
