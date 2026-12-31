@@ -1,0 +1,19 @@
+{
+  "geometry": {
+    "repo": "wushuang98/Direct3D-V3-1.1",
+    "revision": "f0054d67677fdc33b627d7420092ea44764421fa",
+    "path": "shape_transformers_512/model.safetensors",
+    "bytes": 6083724604,
+    "sha256": "338598e2c0ea429e708f0747c3a9f00cf7055d17384a953da9578b1d96c4c63a",
+    "config_git_blob": "53abfd193874491564b946d153c0f4cab37656d2"
+  },
+  "encoder": {
+    "repo": "facebook/dinov3-vith16plus-pretrain-lvd1689m",
+    "revision": "c807c9eeea853df70aec4069e6f56b28ddc82acc",
+    "bytes": 3362432800,
+    "sha256": "3e1d4d18b9bfa9f28fad8e9de6a783f1313532d3460efa4cd0b12521d81d1a4d"
+  },
+  "original_index_sha256": "d2ce24989e8d0fc65222423b7e311bd2b8f8b440a10ae2de61e20f7b5a3e843d",
+  "filtered_index_sha256": "975dd6093a854b269ba3e74edb4040a864a9aceb92b94a4e8d66c3d71967bfe1",
+  "scope": "Separate local config directory excludes unused albedo only; exact metadata/weights; experimental T4 runtime adapter and two-device routing."
+}

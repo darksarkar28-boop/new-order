@@ -1,0 +1,16 @@
+{
+  "previous_failure": "G03 step 10: nonfinite raw FP16 decoder",
+  "exact_checkpoint_sha256": "338598e2c0ea429e708f0747c3a9f00cf7055d17384a953da9578b1d96c4c63a",
+  "decoder_elements": 69241557,
+  "decoder_tensor_count": 46,
+  "decoder_dtype": "float32",
+  "backbone_dtype": "float16",
+  "decoder_attention": "SDPBackend.EFFICIENT_ATTENTION",
+  "fp32_probe": {
+    "packed_qkv": 5.364418029785156e-07,
+    "varlen_qkv": 1.0728836059570312e-06,
+    "varlen_kv": 9.5367431640625e-07
+  },
+  "original_solver_dtype_preserved": true,
+  "previous_evidence_sha256": "77599b9b217b694bee100aa50061f95053589831d1fc32e80500006587f4e139"
+}

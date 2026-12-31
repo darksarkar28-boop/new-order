@@ -1,0 +1,7 @@
+{
+  "source_revision": "9e5dbb7604f8e641735939c6b53a68f8d451c610",
+  "attention_backend": "Turing efficient SDPA, exact prior adapter; no standard FA2 installed",
+  "torch": "2.11.0+cu130",
+  "cuda": "13.0",
+  "official_documented_demo": "Python3.12 Torch2.14.1 CUDA13.0; inherited runtime experimental compatibility"
+}

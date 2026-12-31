@@ -1,0 +1,12 @@
+[
+  {
+    "device": 0,
+    "expandable": true,
+    "bytes": 50331648
+  },
+  {
+    "device": 1,
+    "expandable": true,
+    "bytes": 50331648
+  }
+]

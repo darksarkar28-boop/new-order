@@ -1,0 +1,19 @@
+{
+  "spaces": {
+    "/kaggle/working/direct3d_geometry_dual_t4_work": {
+      "free_gib": 18.637374877929688,
+      "total_gib": 19.518142700195312
+    },
+    "/kaggle/temp/direct3d_geometry_dual_t4_work": {
+      "free_gib": 2499.3256759643555,
+      "total_gib": 8156.881748199463
+    },
+    "/kaggle/working/direct3d_geometry_dual_t4_evidence": {
+      "free_gib": 18.637374877929688,
+      "total_gib": 19.518142700195312
+    }
+  },
+  "work_preserved": true,
+  "minimum_free_gib": 22,
+  "change": "temporary checkpoint and compile scratch only"
+}

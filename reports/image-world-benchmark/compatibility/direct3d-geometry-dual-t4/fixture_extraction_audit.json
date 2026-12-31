@@ -1,0 +1,187 @@
+{
+  "method": "Kaggle auto-extracted original uploaded ZIP; exact manifest and all 30 file hashes verified; ZIP container absent in runtime",
+  "expected_original_zip_sha256": "6c27261958eddfeb0c83b156fb5dcc14da42ce5d7519db9ce51437cbd9c7ae0d",
+  "manifest_sha256": "6f583cd6dbcf25700be1373f967ead15a954d81b38ae09cbb2cba39067c2afa6",
+  "files": [
+    {
+      "case": "G01",
+      "name": "input_reference.png",
+      "bytes": 310771,
+      "sha256": "7caa159d33b1fe0b0da53a4c2ae7bfb4b2389de7b6b532060b2f2571ca9bd43c"
+    },
+    {
+      "case": "G01",
+      "name": "input_full_reference_geometry.obj",
+      "bytes": 104563,
+      "sha256": "e85bfdc6d973a86591ad4f77a7a3b1d30eb000b241a1cec3d70d9b5ef4afbe18"
+    },
+    {
+      "case": "G01",
+      "name": "input_coarse.obj",
+      "bytes": 22151,
+      "sha256": "9dd23fcea1432a4d69c95b290c0a0c81b26a63594f6392848e9651ddd3aadc60"
+    },
+    {
+      "case": "G02",
+      "name": "input_reference.png",
+      "bytes": 234072,
+      "sha256": "862251ab6851f4d454690b47e7bc967a0e027e784015337fed66708244858b9c"
+    },
+    {
+      "case": "G02",
+      "name": "input_full_reference_geometry.obj",
+      "bytes": 66390,
+      "sha256": "8383bd618cd5370f8c023131d8655ea97d682fa9ee168427099260e89af90c18"
+    },
+    {
+      "case": "G02",
+      "name": "input_coarse.obj",
+      "bytes": 22676,
+      "sha256": "1bdde2a0e38418496ca42d91a544d3539ffd365992ef7170cf90b70fbc5c8be6"
+    },
+    {
+      "case": "G03",
+      "name": "input_reference.png",
+      "bytes": 297311,
+      "sha256": "acced37a863fe5867cc74b7c6d170900f3367e90b85f425890df171145778f2e"
+    },
+    {
+      "case": "G03",
+      "name": "input_full_reference_geometry.obj",
+      "bytes": 42072,
+      "sha256": "a4c92580bb0aae4d775218239bb0f4ea7dec9dbbe53305d4b4041ff3d83969b9"
+    },
+    {
+      "case": "G03",
+      "name": "input_coarse.obj",
+      "bytes": 4153,
+      "sha256": "3ddd7a783c90b37988e53895fdb2a96f000851c3aec2bf920bb4678808838d38"
+    },
+    {
+      "case": "G04",
+      "name": "input_reference.png",
+      "bytes": 352666,
+      "sha256": "743eb1cfc39e79879bb733e2d7293c27f3c16a31dcefed40d3707c5a13ca0e72"
+    },
+    {
+      "case": "G04",
+      "name": "input_full_reference_geometry.obj",
+      "bytes": 201435,
+      "sha256": "8d0f54b0ad208bf02346772887b881e19c2359c1ead3ece3b8bf217b775d9abc"
+    },
+    {
+      "case": "G04",
+      "name": "input_coarse.obj",
+      "bytes": 39654,
+      "sha256": "e2da7ea1227be4a20f203884a35880683fb65e6b32a5abb012676d6ee4d4e7f9"
+    },
+    {
+      "case": "G05",
+      "name": "input_reference.png",
+      "bytes": 289198,
+      "sha256": "44f6df6820b839a3c88c1c67805ef173a3053df48c0a6ca2506fea89ad47ffd2"
+    },
+    {
+      "case": "G05",
+      "name": "input_full_reference_geometry.obj",
+      "bytes": 129965,
+      "sha256": "c0661e322970fd4b0b7db5df44c92128de4ab4de9edb9ace938953bd99003268"
+    },
+    {
+      "case": "G05",
+      "name": "input_coarse.obj",
+      "bytes": 11782,
+      "sha256": "0c8098be32d385f6f0087fea92c6c7f122c9d37ea269ee67ee541bba69efaa40"
+    },
+    {
+      "case": "G06",
+      "name": "input_reference.png",
+      "bytes": 261621,
+      "sha256": "54944ace781f60f9a14fc85426c9aecca22f428974540921ae43e8d3bb1b74da"
+    },
+    {
+      "case": "G06",
+      "name": "input_full_reference_geometry.obj",
+      "bytes": 97309,
+      "sha256": "fc5571faf924dd4dfb8a3f3937c6f478990a25ed90154cf0c878ae582572678c"
+    },
+    {
+      "case": "G06",
+      "name": "input_coarse.obj",
+      "bytes": 16940,
+      "sha256": "016659539ee5b4072b4fce312f5f69f9bbd8b3797232b338e15c86d5f8743b51"
+    },
+    {
+      "case": "G07",
+      "name": "input_reference.png",
+      "bytes": 312358,
+      "sha256": "2e3badd2aad7951fcb63ecb4dd3ef45dcf37d0b033306c577e0a48e8b2c445a0"
+    },
+    {
+      "case": "G07",
+      "name": "input_full_reference_geometry.obj",
+      "bytes": 76242,
+      "sha256": "4200e5f0a6ca837dd750a615cd6f766be6c90306b14bc5d3bb43713fdffc44f0"
+    },
+    {
+      "case": "G07",
+      "name": "input_coarse.obj",
+      "bytes": 42583,
+      "sha256": "3103fd70c537e547802a3609841891087948e1b0229faf976657f0af1d197e76"
+    },
+    {
+      "case": "G08",
+      "name": "input_reference.png",
+      "bytes": 200180,
+      "sha256": "82827e2543c0279825087b99c5881c2ac61cf2ac2a7c513068c0550a158e63e6"
+    },
+    {
+      "case": "G08",
+      "name": "input_full_reference_geometry.obj",
+      "bytes": 153142,
+      "sha256": "c431edeef5d16667652e8a481d4013d27bc8db28c6e5b7a4ff921e98e041be01"
+    },
+    {
+      "case": "G08",
+      "name": "input_coarse.obj",
+      "bytes": 22024,
+      "sha256": "15f16c209eb556a1c4cc69afc2adb5702c7357c9c6fdb8c6aa1157d49943ec56"
+    },
+    {
+      "case": "G09",
+      "name": "input_reference.png",
+      "bytes": 330125,
+      "sha256": "baf093d399c8d6c138343967961783604a2e0d43996698d5e5e2668a1a250cc2"
+    },
+    {
+      "case": "G09",
+      "name": "input_full_reference_geometry.obj",
+      "bytes": 69748,
+      "sha256": "8adc06c6ece535515742de40a2dc87d21633616c2b3d95be25b517c1503e0015"
+    },
+    {
+      "case": "G09",
+      "name": "input_coarse.obj",
+      "bytes": 14852,
+      "sha256": "edda97a191f33e9fd75d07a485e7b6a6766659896346a2ff2938f4867c0da7ee"
+    },
+    {
+      "case": "G10",
+      "name": "input_reference.png",
+      "bytes": 314210,
+      "sha256": "bb6b05175e8b6c3744028bf00ec6b0d0feadcc02ddd7e45b2f7371c477c3c185"
+    },
+    {
+      "case": "G10",
+      "name": "input_full_reference_geometry.obj",
+      "bytes": 79226,
+      "sha256": "4913b9e83d92355de23470950f4d3fff54de5efe509f4e43b6848b05a142fe30"
+    },
+    {
+      "case": "G10",
+      "name": "input_coarse.obj",
+      "bytes": 36316,
+      "sha256": "fd3eba7f82f541ea7c7a904c5bf2dbd4fd901c0e99b3c60bd71dd6ef6f417d05"
+    }
+  ]
+}
