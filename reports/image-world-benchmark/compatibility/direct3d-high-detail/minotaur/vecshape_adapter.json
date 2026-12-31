@@ -1,0 +1,8 @@
+{
+  "source_revision": "d92b1cb522ff1b5979ffd671cdbc343807f21bc4",
+  "strict_efficient_sdpa_max_error": {
+    "64": 0.00034987926483154297,
+    "128": 0.0004438161849975586
+  },
+  "source": "import torch\nfrom torch.nn import functional as F\nfrom torch.nn.attention import sdpa_kernel, SDPBackend\ndef flash_attn_func(q,k,v,*args,**kw):\n    assert not args and not kw and q.ndim==4 and k.ndim==4 and v.ndim==4 and k.shape==v.shape and q.dtype==k.dtype==v.dtype and q.device==k.device==v.device\n    with sdpa_kernel(SDPBackend.EFFICIENT_ATTENTION):\n        y=F.scaled_dot_product_attention(q.transpose(1,2),k.transpose(1,2),v.transpose(1,2),dropout_p=0.,is_causal=False)\n    assert y.dtype==q.dtype and bool(torch.isfinite(y).all())\n    return y.transpose(1,2).contiguous()\n"
+}

@@ -1,0 +1,29 @@
+{
+  "repo": "wushuang98/VecShape",
+  "revision": "91ce3b055dd3564e5db9f519e5a63195ce640050",
+  "weights": {
+    "dit/model.safetensors": [
+      15055389024,
+      "771b2267d7612ab94a4ef5add30ba6108c649334312f2f563e5735a000bcc7f6"
+    ],
+    "vae_decoder/model.safetensors": [
+      2380264316,
+      "4d80fd3c9aeaa65641b2de51aaea55e986a85ed584a43d9f03527cb649df17dd"
+    ]
+  },
+  "model_index": {
+    "_class_name": "VecShapePipeline",
+    "dit": "dit",
+    "vae_decoder": "vae_decoder",
+    "conditioning": {
+      "model": "facebook/dinov2-large",
+      "image_size": 518
+    },
+    "sampling": {
+      "num_latents": 4096,
+      "steps": 50,
+      "guidance_scale": 5.0,
+      "training_timesteps": 1000
+    }
+  }
+}
