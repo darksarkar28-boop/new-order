@@ -39,3 +39,7 @@ Restore: `python restore_glb.py stage1024_parts/parts_manifest.json Minotaur_102
 ### Complete raw output and exact resume files
 
 [Raw 5.87M-triangle GLB parts](stage1024_raw_parts/parts_manifest.json) · [Exact 1024 native arrays and RNG parts](stage1024_resume_parts/parts_manifest.json) · [Exact 512 native arrays and RNG](stage512_resume_parts/parts_manifest.json). Use the same hash-verifying `restore_glb.py` (it reconstructs bytes regardless of extension) with `python restore_glb.py stage1024_raw_parts/parts_manifest.json Minotaur_1024_raw.glb` and `python restore_glb.py stage1024_resume_parts/parts_manifest.json stage_1024_state.npz`. No need to regenerate earlier stages.
+
+## Native texture and material view — requested, queued after final geometry
+
+An additional genuine Direct3D-V3 1.1 albedo pass is prepared: official 1024³ texture model weights `eda525e125fe5af79297b2767462d0e17fc9af3489f24558ea490741614e5493`, original RGB foreground (not white clay), 15 steps, CFG 2.0, time shift 2.0, seed 2026, native 4096×4096 UV base-color baking on the final practical geometry. Uses source-pinned texture voxelization, xatlas 0.0.11, and nvdiffrast v0.4.0. [Native texture runner](minotaur_native_texture.py) · [Blender actual material + unlit texture render script](render_native_texture.py). It will save the albedo PNG, textured GLB, and real Blender views; native texture results are not yet generated. No other model or photo projection is substituted.
