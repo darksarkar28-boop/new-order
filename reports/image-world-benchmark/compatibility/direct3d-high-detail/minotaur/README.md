@@ -1,4 +1,4 @@
-# Minotaur high-detail — in progress
+# Minotaur high-detail — final geometry complete; final texture running
 
 Source: [PixelArtistry video](https://www.youtube.com/watch?v=TndjQQES_qA), [workflows at commit d53bd347](https://github.com/pixelartistry/PixelArtistry-Direct3D-V3-1.1/tree/d53bd347ad3c31133c56c1501567bb80951c5468). Creator compared detailed fantasy, hard-surface, and portrait examples, used an AI-generated coarse mesh before a 512/1024/1536 cascade, and reviewed raw surface detail. Creator's own README states his low VRAM figures were measured on a 16GB RTX 5080 rather than an actual 8GB card. This new test is an independent adaptation using Vaibhav's exact screenshot crop, generated white-clay conditioning, VecShape 4096 latents/50 steps then full 1536 cascade with official exact checkpoints and FP16 backbone/FP32 decoder on two T4s (experimental, not equivalent to BF16). [Exact inputs](INPUTS.md). [Interactive Kaggle notebook](https://www.kaggle.com/code/mojamsardar/minotaur-direct3d-v3-1-1-high-detail/edit). [Source-only reproduction notebook](Minotaur_Direct3D_V3_1_1_High_Detail.ipynb).
 
@@ -43,3 +43,14 @@ Restore: `python restore_glb.py stage1024_parts/parts_manifest.json Minotaur_102
 ## Native texture and material view — requested, queued after final geometry
 
 An additional genuine Direct3D-V3 1.1 albedo pass is prepared: official 1024³ texture model weights `eda525e125fe5af79297b2767462d0e17fc9af3489f24558ea490741614e5493`, original RGB foreground (not white clay), 15 steps, CFG 2.0, time shift 2.0, seed 2026, native 4096×4096 UV base-color baking on the final practical geometry. Uses source-pinned texture voxelization, xatlas 0.0.11, and nvdiffrast v0.4.0. [Native texture runner](minotaur_native_texture.py) · [Blender actual material + unlit texture render script](render_native_texture.py). It will save the albedo PNG, textured GLB, and real Blender views; native texture results are not yet generated. No other model or photo projection is substituted.
+
+
+## Final Direct3D 1536³ — native geometry complete
+
+All 15 native sampling steps completed using exact per-step checkpoints across interrupted interactive dual-T4 sessions. The last two steps took 1665.18 s, **not** the full 15-step runtime. 106,101 tokens, same seed 2026 and CFG 4.0. Raw output 6,527,318 vertices and **13,055,840 triangles**, 234,998,680 bytes, SHA256 `faa0100578cbed632edcc58c753a6af9297cf8dd548611662b12bba1749c8b17`. Practical output 999,358 vertices, 2,000,000 triangles, SHA256 `5e50605976860835eefae167334994c50aa7a38ed61c90cad402034127d79f4c`; practical decimation is non-watertight. Native raw arrays/RNG, raw GLB and practical GLB separately downloaded and hash-verified; raw and exact state archives are being published separately. [Native result](stage_1536_result.json) · [Final two steps](stage_1536_progress.json) · [Completed cascade status](stage1536_status.json).
+
+![Actual final 1536³ Blender clay views](stage1536_contact.jpg)
+
+Front/detail show horn ridges, hair strands and engraved armor; back shows engraving on the axe, smoother body regions and inferred clothing. Actual 720×720 Blender 4.3.2 Cycles CPU render; import removed 273 degenerate faces, leaving 1,999,727 polygons. No replacement geometry. [Front](stage1536_renders/front.png) · [Back](stage1536_renders/back.png) · [Three-quarter](stage1536_renders/threequarter.png) · [Upper detail](stage1536_renders/upper_detail.png). Reconstruct practical GLB: `python restore_glb.py stage1536_parts/parts_manifest.json Minotaur_1536.glb` ([manifest](stage1536_parts/parts_manifest.json)).
+
+The intermediate [native 1024³ 4K texture and packed Blender project](native-texture-1024/README.md) is complete. The final 1536³ practical mesh native 4K albedo is running in the same interactive Kaggle session; no texture result is claimed yet.
