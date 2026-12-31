@@ -1,0 +1,97 @@
+{
+  "original_file": "minotaur_1536_raw.glb",
+  "glb_sha256": "faa0100578cbed632edcc58c753a6af9297cf8dd548611662b12bba1749c8b17",
+  "gzip_sha256": "15232879a3a658f9e20762ebb109c131dc7ec731a31d691cde8cecbe5cfbeeaa",
+  "parts": [
+    {
+      "file": "minotaur_1536_raw.glb.gz.part00",
+      "bytes": 6291456,
+      "sha256": "857d83f1857dce6cf04dcf0218b1d31459bad7d726357eee3b09413bc78342e9",
+      "git_blob_sha1": "abc056d7519322833f8e34d0513bc8f5b3b0a210"
+    },
+    {
+      "file": "minotaur_1536_raw.glb.gz.part01",
+      "bytes": 6291456,
+      "sha256": "7296e166614082eccea1b11a43be9f8a36acc22510852a6503407fa770b0ad6c",
+      "git_blob_sha1": "8662d19d41203e5cf4b0d9e00845ed83f892fa51"
+    },
+    {
+      "file": "minotaur_1536_raw.glb.gz.part02",
+      "bytes": 6291456,
+      "sha256": "4ac25019cc6543f0b5915298752917cd2197ded8740bb7183582b6c36e68b1b9",
+      "git_blob_sha1": "3b47058e1ac35dd34ab1116c63da413d8720e82a"
+    },
+    {
+      "file": "minotaur_1536_raw.glb.gz.part03",
+      "bytes": 6291456,
+      "sha256": "64e6a2505648f52f1c9c0f95d6829f8a05f6a8c1113465e96e5166cc596c5132",
+      "git_blob_sha1": "a4b8772203dc0a7d03e63611b3b296b84b2661e2"
+    },
+    {
+      "file": "minotaur_1536_raw.glb.gz.part04",
+      "bytes": 6291456,
+      "sha256": "4fd5235858dde2952f234f94ea58dd3592c9647a6871d1dbfc70e249fe42e153",
+      "git_blob_sha1": "e6ec5848b92a253964b807c1daaa0848ba4a0b2e"
+    },
+    {
+      "file": "minotaur_1536_raw.glb.gz.part05",
+      "bytes": 6291456,
+      "sha256": "6d6b0e929c00a8a8788ed4b59eef50454313fa63761f3df3d08854d7051e75c0",
+      "git_blob_sha1": "32e51d070d5ea711dd131a8c90ce57df84a7bd23"
+    },
+    {
+      "file": "minotaur_1536_raw.glb.gz.part06",
+      "bytes": 6291456,
+      "sha256": "4ae9c654c6a9751a15e6685de5548a71d37fc1dc4af3aa03979b8c38fa4f1083",
+      "git_blob_sha1": "eb814c89c25873831d580b9e67abc7497d2a4ff7"
+    },
+    {
+      "file": "minotaur_1536_raw.glb.gz.part07",
+      "bytes": 6291456,
+      "sha256": "517d4a5828a3b2b66c1c63f23db28eb769a387e7c10d57c7e8e0397292457cf8",
+      "git_blob_sha1": "10f7d7c1ce842ebbc3d54ed473e8046ecab8af81"
+    },
+    {
+      "file": "minotaur_1536_raw.glb.gz.part08",
+      "bytes": 6291456,
+      "sha256": "cdb6a0fc8c627f65fc0e43203345baeefa0e6564aed90676e740cbc5eef87018",
+      "git_blob_sha1": "1d8426316bf7704e90dde18b0c6fc724116b6435"
+    },
+    {
+      "file": "minotaur_1536_raw.glb.gz.part09",
+      "bytes": 6291456,
+      "sha256": "bdf3e16b50468482fee1a033a0b3b5d6b4497f70da4aa3fdbc4d7c4e52b5e198",
+      "git_blob_sha1": "664a21fcf0e7853911ebfeeaa59d0a169539f8a3"
+    },
+    {
+      "file": "minotaur_1536_raw.glb.gz.part10",
+      "bytes": 6291456,
+      "sha256": "ce8121be739701e2e0f34a690accb1b63401b3bc5511e6909e9748d70ceb537b",
+      "git_blob_sha1": "bca8a9f0383a0d40b7e6b87e0ee9fa337691b976"
+    },
+    {
+      "file": "minotaur_1536_raw.glb.gz.part11",
+      "bytes": 6291456,
+      "sha256": "faeceb8ba357a84f77c7c8eacad6807c48ac8bd7d39fa28c576d00a962e5f12c",
+      "git_blob_sha1": "b211c01789b2594e6f2963307698ff38681589e3"
+    },
+    {
+      "file": "minotaur_1536_raw.glb.gz.part12",
+      "bytes": 6291456,
+      "sha256": "9d99fb1c39e2211550fd641abcbd8839924e3af33c82d20eb6a3c6862b1f3875",
+      "git_blob_sha1": "7ac48d4ed0fb59da93c4c4682fe00dc755bccf0b"
+    },
+    {
+      "file": "minotaur_1536_raw.glb.gz.part13",
+      "bytes": 6291456,
+      "sha256": "de93d82db02ae7181a42d0746a5801c9bd120c98fccc68005c12f654ad5c24c1",
+      "git_blob_sha1": "0fb680e444d86472170070547d546c90c8515a75"
+    },
+    {
+      "file": "minotaur_1536_raw.glb.gz.part14",
+      "bytes": 333278,
+      "sha256": "58be3106f32cc263e55fa0a0058ccd1cd2f34554514acad3b217c8304d7e199f",
+      "git_blob_sha1": "7cb4a2bafe4dd94da27221d4442546b9fe27400c"
+    }
+  ]
+}

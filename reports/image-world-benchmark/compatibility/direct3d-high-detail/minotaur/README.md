@@ -47,10 +47,15 @@ An additional genuine Direct3D-V3 1.1 albedo pass is prepared: official 1024³ t
 
 ## Final Direct3D 1536³ — native geometry complete
 
-All 15 native sampling steps completed using exact per-step checkpoints across interrupted interactive dual-T4 sessions. The last two steps took 1665.18 s, **not** the full 15-step runtime. 106,101 tokens, same seed 2026 and CFG 4.0. Raw output 6,527,318 vertices and **13,055,840 triangles**, 234,998,680 bytes, SHA256 `faa0100578cbed632edcc58c753a6af9297cf8dd548611662b12bba1749c8b17`. Practical output 999,358 vertices, 2,000,000 triangles, SHA256 `5e50605976860835eefae167334994c50aa7a38ed61c90cad402034127d79f4c`; practical decimation is non-watertight. Native raw arrays/RNG, raw GLB and practical GLB separately downloaded and hash-verified; raw and exact state archives are being published separately. [Native result](stage_1536_result.json) · [Final two steps](stage_1536_progress.json) · [Completed cascade status](stage1536_status.json).
+All 15 native sampling steps completed using exact per-step checkpoints across interrupted interactive dual-T4 sessions. The last two steps took 1665.18 s, **not** the full 15-step runtime. 106,101 tokens, same seed 2026 and CFG 4.0. Raw output 6,527,318 vertices and **13,055,840 triangles**, 234,998,680 bytes, SHA256 `faa0100578cbed632edcc58c753a6af9297cf8dd548611662b12bba1749c8b17`. Practical output 999,358 vertices, 2,000,000 triangles, SHA256 `5e50605976860835eefae167334994c50aa7a38ed61c90cad402034127d79f4c`; practical decimation is non-watertight. Native raw arrays/RNG, raw GLB and practical GLB separately downloaded and hash-verified; raw GLB and exact state arrays are published below. [Native result](stage_1536_result.json) · [Final two steps](stage_1536_progress.json) · [Completed cascade status](stage1536_status.json).
 
 ![Actual final 1536³ Blender clay views](stage1536_contact.jpg)
 
 Front/detail show horn ridges, hair strands and engraved armor; back shows engraving on the axe, smoother body regions and inferred clothing. Actual 720×720 Blender 4.3.2 Cycles CPU render; import removed 273 degenerate faces, leaving 1,999,727 polygons. No replacement geometry. [Front](stage1536_renders/front.png) · [Back](stage1536_renders/back.png) · [Three-quarter](stage1536_renders/threequarter.png) · [Upper detail](stage1536_renders/upper_detail.png). Reconstruct practical GLB: `python restore_glb.py stage1536_parts/parts_manifest.json Minotaur_1536.glb` ([manifest](stage1536_parts/parts_manifest.json)).
 
 The intermediate [native 1024³ 4K texture and packed Blender project](native-texture-1024/README.md) is complete. The final 1536³ practical mesh native 4K albedo is running in the same interactive Kaggle session; no texture result is claimed yet.
+
+
+### Final raw mesh and exact state downloads
+
+[Raw 13.06M-triangle GLB parts manifest](stage1536_raw_parts/parts_manifest.json) · [Exact 1536 native arrays/RNG NPZ parts manifest](stage1536_resume_parts/parts_manifest.json). Run `python restore_glb.py stage1536_raw_parts/parts_manifest.json Minotaur_1536_raw.glb` and `python restore_glb.py stage1536_resume_parts/parts_manifest.json stage_1536_state.npz`. Exact state SHA256 `3752531e44fded2336168aad15fa39de0b38a308beec9dba04612a2c6e591fdb`; verified NPZ CRC and all 30 Git blob part SHA1s. No changes to earlier meshes.
