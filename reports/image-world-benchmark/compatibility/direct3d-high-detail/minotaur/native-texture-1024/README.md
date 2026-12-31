@@ -10,3 +10,6 @@
 
 ## Recover full assets
 The original GLB, exact PNG, and native colors NPZ have been gzip-compressed and split for reliable GitHub upload, not downsampled. Each part's SHA and exact original SHA are listed in [manifest.json](manifest.json). Download this folder and run `python restore.py` to verify and reconstruct the three original binary files. The GLB includes its texture and can be opened directly by Blender.
+
+### Packed Blender project
+The actual Blender material scene is available too: **Minotaur_textured.blend** (87,441,748 bytes, SHA256 `63e6ee89421301c3ac12017d0420b231aa10c4f51379c1791992465a871df78d`). The 4096² generated albedo is packed in the project and verified by reopening Blender. Run `python restore.py` in this folder to recover the `.blend` in addition to the original GLB, PNG and NPZ. See [blend_manifest.json](blend_manifest.json).
