@@ -1,0 +1,90 @@
+{
+  "resume_state_sha256": "bf29da1c712fb2c849e47f11b17f27628bc982d02d5dea2fe26c6d693b725ec3",
+  "stage": 512,
+  "sampling_seconds": 104.45104499400009,
+  "sampling": {
+    "clamp_range": [
+      -1.0,
+      1.0
+    ],
+    "steps": 15,
+    "guidance_scale": 4.0,
+    "cfg_interval": [
+      0.1,
+      0.9
+    ],
+    "time_shift": 1.0
+  },
+  "token_count": [
+    10317
+  ],
+  "raw": {
+    "vertices": 747917,
+    "triangles": 1496818,
+    "bounds": [
+      [
+        -0.3510979413986206,
+        -0.47551801800727844,
+        -0.2495107650756836
+      ],
+      [
+        0.35404354333877563,
+        0.47568249702453613,
+        0.2495107650756836
+      ]
+    ],
+    "sha256": "9a857ed38f87a075187b0439c61f921deea7d3da3871ed7d858b2bc1d72ad43d",
+    "bytes": 26937596
+  },
+  "practical": {
+    "vertices": 747917,
+    "triangles": 1496818,
+    "bounds": [
+      [
+        -0.3510979413986206,
+        -0.47551801800727844,
+        -0.2495107650756836
+      ],
+      [
+        0.35404354333877563,
+        0.47568249702453613,
+        0.2495107650756836
+      ]
+    ],
+    "watertight": true,
+    "sha256": "9a857ed38f87a075187b0439c61f921deea7d3da3871ed7d858b2bc1d72ad43d",
+    "bytes": 26937596
+  },
+  "telemetry": {
+    "first_forward_complete": true,
+    "forward_count": 30,
+    "block_calls": [
+      360,
+      300
+    ],
+    "decoder_calls": 30,
+    "encoder_device": "cuda:1",
+    "encoder_ms": 416.39251708984375,
+    "encoder_shape": [
+      1,
+      1029,
+      5120
+    ],
+    "encoder_dtype": "torch.float32",
+    "cuda0_stage_ms": 1142.65087890625,
+    "cuda1_stage_ms": 2058.644287109375,
+    "first_peak_allocated_bytes": [
+      2474636288,
+      3380885504
+    ],
+    "peak_allocated_bytes": [
+      2538023936,
+      3380885504
+    ],
+    "peak_reserved_bytes": [
+      2678063104,
+      3403677696
+    ]
+  },
+  "previous_stage_raw": true
+}

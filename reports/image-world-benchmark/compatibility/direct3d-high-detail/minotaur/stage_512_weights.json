@@ -1,0 +1,26 @@
+{
+  "repo": "wushuang98/Direct3D-V3-1.1",
+  "revision": "f0054d67677fdc33b627d7420092ea44764421fa",
+  "sha256": "338598e2c0ea429e708f0747c3a9f00cf7055d17384a953da9578b1d96c4c63a",
+  "decoder_fp32_elements": 69241557,
+  "routing": {
+    "depth": 22,
+    "split_index": 12,
+    "stage_blocks": [
+      12,
+      10
+    ],
+    "parameter_buffer_elements": [
+      774999552,
+      745914837
+    ],
+    "parameter_buffer_bytes": [
+      1549999104,
+      1491829674
+    ],
+    "camera_head_present": false,
+    "encoder_device": "cuda:1",
+    "sampler_and_native_mc_device": "cuda:0",
+    "model_parallel": "contiguous sequential stages, not data parallel"
+  }
+}

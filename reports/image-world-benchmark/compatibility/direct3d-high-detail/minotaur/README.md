@@ -15,3 +15,13 @@ Rendered in Blender 4.3.2 Cycles CPU, 24 samples at 720×720, using neutral clay
 ![Actual multi-angle render](coarse_contact.jpg)
 
 [Front](coarse_renders/front.png) · [Back](coarse_renders/back.png) · [Three-quarter](coarse_renders/threequarter.png) · [Upper detail](coarse_renders/upper_detail.png) · [Render script](render_clay_cycles.py)
+
+## Direct3D stage 512 — complete
+
+Native 15/15 sampling, 104.45 seconds, 10,317 tokens, 30 actual CFG forward passes on dual T4. Output 747,917 vertices / 1,496,818 triangles, watertight; raw and practical GLB identical byte-for-byte (26,937,596 bytes, SHA256 `9a857ed38f87a075187b0439c61f921deea7d3da3871ed7d858b2bc1d72ad43d`). Raw native arrays and exact generator state also backed up locally (SHA256 `bf29da1c712fb2c849e47f11b17f27628bc982d02d5dea2fe26c6d693b725ec3`). The 1024 stage uses the original native arrays, not a reimported or decimated GLB. Fine fur, engraved armor, and axe texture are visible as geometric relief in the genuine 512 render.
+
+![512 native mesh in Blender](stage512_contact.jpg)
+
+[Front](stage512_renders/front.png) · [Back](stage512_renders/back.png) · [Three-quarter](stage512_renders/threequarter.png) · [Detail](stage512_renders/upper_detail.png) · [Exact output parts](stage512_parts/parts_manifest.json) · [Native timings and mesh stats](stage_512_result.json) · [Weight provenance](stage_512_weights.json) · [Step trace](stage_512_progress.json).
+
+To reconstruct either GLB, clone this repo and run `python restore_glb.py stage512_parts/parts_manifest.json Minotaur_512.glb` from this folder. For the VecShape base use `coarse_parts/parts_manifest.json`. The script validates each part, compressed aggregate, and native GLB SHA256. The 1024 stage is running (first step 90.65 s); 1536 is still pending.

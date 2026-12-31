@@ -1,0 +1,18 @@
+{
+  "glb_sha256": "9a857ed38f87a075187b0439c61f921deea7d3da3871ed7d858b2bc1d72ad43d",
+  "gzip_sha256": "be4db46b11d8066fa58eb2d35fe3dbb5239b3200a0c51c3e02cc307ce2b2708b",
+  "parts": [
+    {
+      "file": "minotaur_512_2m.glb.gz.part00",
+      "bytes": 6291456,
+      "sha256": "66d9c341bd28bf8aa40dc924253bf5894d993656238114889daf6d83671a4f3b",
+      "git_blob_sha1": "9df033df26ce3a6fc3b3b7290f60deec2370f857"
+    },
+    {
+      "file": "minotaur_512_2m.glb.gz.part01",
+      "bytes": 3982078,
+      "sha256": "690abb75b857c47b42c808b7122eb2664d27961f7387450edc5a14346839822a",
+      "git_blob_sha1": "e61de7b3609c02a23658addd6666353f347ab5c8"
+    }
+  ]
+}

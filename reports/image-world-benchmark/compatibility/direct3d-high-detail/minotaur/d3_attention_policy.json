@@ -1,0 +1,6 @@
+{
+  "efficient": true,
+  "flash": false,
+  "math": false,
+  "cudnn": false
+}
