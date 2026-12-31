@@ -1,0 +1,19 @@
+{
+  "original_file": "stage_512_state.npz",
+  "glb_sha256": "bf29da1c712fb2c849e47f11b17f27628bc982d02d5dea2fe26c6d693b725ec3",
+  "gzip_sha256": "18e2d4ab40b94125ff92adeea92d2efb1cb63815c9b5013f57caf97e9de92e45",
+  "parts": [
+    {
+      "file": "stage_512_state.npz.gz.part00",
+      "bytes": 6291456,
+      "sha256": "f7b76032417bf95f9957a196b4de10d2583c4462ede088bdb96228dff68a2ce4",
+      "git_blob_sha1": "77186cd5ff0875e8e42ebd8826ac51e086239953"
+    },
+    {
+      "file": "stage_512_state.npz.gz.part01",
+      "bytes": 4889842,
+      "sha256": "600f89b48f720301c34b84e9ff1d46ea40c0669bea10967faef942fc27c52b67",
+      "git_blob_sha1": "d163c55ecb5ccf0eff524d50221ddbc1389ba20d"
+    }
+  ]
+}
