@@ -12,9 +12,9 @@ Order: tiger, full-body adult male, house, modern office building, beautiful ful
 | Asset | Status |
 |---|---|
 | Tiger | [Completed native 1024³ mesh + 4K albedo and packed Blender](tiger/README.md) · [actual views](tiger/texture_contact.jpg) |
-| Full-body man | Pending |
+| Full-body man | [Completed native 1024³ mesh + 4K albedo and packed Blender](human/README.md) · [actual views](human/texture_contact.jpg) |
 | House | Pending |
 | Modern building | Pending |
 | Full-body woman | Pending |
 
-Tiger was recovered after editor reconnection; no geometry or texture was regenerated. Other cases will be added after verification.
+Tiger and full-body man were recovered after editor reconnection; verified native outputs were preserved and not regenerated. Three remaining cases will be added after verification.
