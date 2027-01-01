@@ -1,0 +1,37 @@
+{
+  "tiger": {
+    "file": "tiger.png",
+    "sha256": "b0715d7f205965403649da7d2ba62bc187162387c8c6c596cce719e0c3178565",
+    "width": 1536,
+    "height": 1024,
+    "bytes": 2052522
+  },
+  "human": {
+    "file": "human.png",
+    "sha256": "791e4be74e4e31d1ea8b41af5870eb84f27cc2c0dbdb5b6151232e907488d404",
+    "width": 1024,
+    "height": 1536,
+    "bytes": 917311
+  },
+  "house": {
+    "file": "house.png",
+    "sha256": "475a41015e05ee54a1fc1e9ab19569f513242f2906c10c88c2e72fc722fcd3ee",
+    "width": 1536,
+    "height": 1024,
+    "bytes": 2150943
+  },
+  "building": {
+    "file": "building.png",
+    "sha256": "e5978f9d48eadc2ac23ccd2ce949b1038ea7a5c3b5e610175fa824f02756b66c",
+    "width": 1536,
+    "height": 1024,
+    "bytes": 2101410
+  },
+  "beautiful-human": {
+    "file": "beautiful-human.png",
+    "sha256": "bf9096e298be67517e7a774dcb39442a6e840c0c36edf0407c1fd92fff8c8bc7",
+    "width": 1024,
+    "height": 1536,
+    "bytes": 877033
+  }
+}
