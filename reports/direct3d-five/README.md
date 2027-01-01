@@ -6,4 +6,15 @@
 
 Order: tiger, full-body adult male, house, modern office building, beautiful full-body adult female. Each uses original full color reference as the model input (VecShape coarse, native Direct3D 512→1024 cascade, native 1024³ albedo prediction, 4096² UV bake). Each exact input SHA and size is in [inputs/manifest.json](inputs/manifest.json). No external texture substitution. Architecture is a generated exterior surface only, not BIM/certified measurements, interior layout or editable CAD; humans/tiger are not rigged automatically.
 
-[Interactive notebook source](Direct3D_Five_Asset_Benchmark.ipynb). Official model revision, source revision, precision, step settings and checkpoint recovery are documented in the notebook. Hardware: Kaggle T4×2 interactive only. All actual outputs and timings are pending.
+[Interactive notebook source](Direct3D_Five_Asset_Benchmark.ipynb). Official model revision, source revision, precision, step settings and checkpoint recovery are documented in the notebook. Hardware: Kaggle T4×2 interactive only. 
+## Verified results
+
+| Asset | Status |
+|---|---|
+| Tiger | [Completed native 1024³ mesh + 4K albedo and packed Blender](tiger/README.md) · [actual views](tiger/texture_contact.jpg) |
+| Full-body man | Pending |
+| House | Pending |
+| Modern building | Pending |
+| Full-body woman | Pending |
+
+Tiger was recovered after editor reconnection; no geometry or texture was regenerated. Other cases will be added after verification.

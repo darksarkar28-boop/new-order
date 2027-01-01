@@ -1,0 +1,16 @@
+{
+  "geometry_stage": 1024,
+  "texture_resolution": 1024,
+  "texture_size": 4096,
+  "vertex_count": 829403,
+  "triangle_count": 1542494,
+  "glb_sha256": "caa1bd735b99f3acc201584aaa93cf8a0841538c49e0fb61d704cca947fa37dd",
+  "glb_bytes": 55988464,
+  "albedo_sha256": "a9274a7b56c0375b9e2228a1d79533c55816effeabb9a823bdacb728311e513a",
+  "albedo_bytes": 10936044,
+  "rgb_input_sha256": "1c5ed779645b1f9de7ded5b818ccfaeffd50749b3db223ab6c0e535ab33ee516",
+  "mesh_input_sha256": "99bc2fc6724f0f40a2f8c724bcf7f6515fc112d098b27850cf20111c4bf135b7",
+  "weight_sha256": "eda525e125fe5af79297b2767462d0e17fc9af3489f24558ea490741614e5493",
+  "bake_seconds": 159.12630892199968,
+  "color_std": 51.656319984023675
+}
