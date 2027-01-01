@@ -1,0 +1,27 @@
+{
+  "status": "complete_native_textured_glb",
+  "settings": {
+    "texture_resolution": 1024,
+    "texture_size": 4096,
+    "num_inference_steps": 15,
+    "guidance_scale": 2.0,
+    "time_shift": 2.0,
+    "seed": 2026
+  },
+  "source_revision": "9e5dbb7604f8e641735939c6b53a68f8d451c610",
+  "model_revision": "f0054d67677fdc33b627d7420092ea44764421fa",
+  "geometry_stage": 1024,
+  "texture_resolution": 1024,
+  "texture_size": 4096,
+  "vertex_count": 1338526,
+  "triangle_count": 2000000,
+  "glb_sha256": "e5f0e5ac137956fa1794c088df54d3b87d179173a9bbb102b04a7da6d58ebdda",
+  "glb_bytes": 82533344,
+  "albedo_sha256": "ca006ed987a4b24ce84dd3cbf21d5e838f222444d8171439b7e7c328b1eb3c3b",
+  "albedo_bytes": 15699004,
+  "rgb_input_sha256": "db3e4137b4fe50dbfdad532fc0a77ba3f72f87eef9ce7d1d5244dc9740c83829",
+  "mesh_input_sha256": "911bd12d089aa12b64db3d547722337f7383def5e13b6a647ff4613dfe22c74d",
+  "weight_sha256": "eda525e125fe5af79297b2767462d0e17fc9af3489f24558ea490741614e5493",
+  "bake_seconds": 125.15250488999982,
+  "color_std": 28.15494986719663
+}

@@ -1,0 +1,118 @@
+{
+  "status": "cascade_stage_complete",
+  "settings": {
+    "seed": 2026,
+    "steps": 15,
+    "cfg": 4.0,
+    "max_tokens": 150000,
+    "resolutions": [
+      512,
+      1024
+    ],
+    "vec_latents": 4096,
+    "vec_steps": 50,
+    "vec_cfg": 5.0,
+    "shape_only": false,
+    "precision": "experimental FP16 backbone, exact FP32 decoder on dual T4; official 1.1 weights"
+  },
+  "model_revision": "f0054d67677fdc33b627d7420092ea44764421fa",
+  "source_revision": "9e5dbb7604f8e641735939c6b53a68f8d451c610",
+  "vecshape_revision": "91ce3b055dd3564e5db9f519e5a63195ce640050",
+  "completed": [
+    512
+  ],
+  "results": [
+    {
+      "resume_state_sha256": "5680f8f5a13a3612c2f37350cc89660b61424d264812c8e072220cef674f7434",
+      "stage": 512,
+      "sampling_seconds": 32.0537083750005,
+      "sampling": {
+        "clamp_range": [
+          -1.0,
+          1.0
+        ],
+        "steps": 15,
+        "guidance_scale": 4.0,
+        "cfg_interval": [
+          0.1,
+          0.9
+        ],
+        "time_shift": 1.0
+      },
+      "token_count": [
+        3692
+      ],
+      "raw": {
+        "vertices": 227142,
+        "triangles": 454310,
+        "bounds": [
+          [
+            -0.22381597757339478,
+            -0.4757094085216522,
+            -0.08230116963386536
+          ],
+          [
+            0.2252943515777588,
+            0.47524845600128174,
+            0.08501321077346802
+          ]
+        ],
+        "sha256": "40a8b0bcacab63a288ca74b4c6ffe51f90220468fd271602e2c3bc7285d741e2",
+        "bytes": 8178200
+      },
+      "practical": {
+        "vertices": 227142,
+        "triangles": 454310,
+        "bounds": [
+          [
+            -0.22381597757339478,
+            -0.4757094085216522,
+            -0.08230116963386536
+          ],
+          [
+            0.2252943515777588,
+            0.47524845600128174,
+            0.08501321077346802
+          ]
+        ],
+        "watertight": true,
+        "sha256": "40a8b0bcacab63a288ca74b4c6ffe51f90220468fd271602e2c3bc7285d741e2",
+        "bytes": 8178200
+      },
+      "telemetry": {
+        "first_forward_complete": true,
+        "forward_count": 30,
+        "block_calls": [
+          360,
+          300
+        ],
+        "decoder_calls": 30,
+        "encoder_device": "cuda:1",
+        "encoder_ms": 193.538330078125,
+        "encoder_shape": [
+          1,
+          1029,
+          5120
+        ],
+        "encoder_dtype": "torch.float32",
+        "cuda0_stage_ms": 388.2178039550781,
+        "cuda1_stage_ms": 655.417724609375,
+        "first_peak_allocated_bytes": [
+          1913182720,
+          3380918272
+        ],
+        "peak_allocated_bytes": [
+          1935866368,
+          3380918272
+        ],
+        "peak_reserved_bytes": [
+          1990197248,
+          3403677696
+        ],
+        "previously_completed_steps": 0,
+        "new_steps": 15
+      },
+      "previous_stage_raw": true
+    }
+  ]
+}

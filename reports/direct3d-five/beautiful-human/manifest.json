@@ -1,0 +1,110 @@
+{
+  "minotaur_512_raw.glb": {
+    "bytes": 8178200,
+    "sha256": "40a8b0bcacab63a288ca74b4c6ffe51f90220468fd271602e2c3bc7285d741e2",
+    "compression": "gzip",
+    "gzip_sha256": "0a45e89701fe67e4b6236e8158e2553d8f08c92247a84e168c6ef396c6268cbb",
+    "parts": [
+      {
+        "file": "minotaur_512_raw.glb.gz.part000",
+        "bytes": 3072162,
+        "sha256": "0a45e89701fe67e4b6236e8158e2553d8f08c92247a84e168c6ef396c6268cbb",
+        "git_blob_sha1": "54d1a617cd6f771658b5af8645a0afe8961720e9"
+      }
+    ]
+  },
+  "minotaur_512_2m.glb": {
+    "bytes": 8178200,
+    "sha256": "40a8b0bcacab63a288ca74b4c6ffe51f90220468fd271602e2c3bc7285d741e2",
+    "compression": "gzip",
+    "gzip_sha256": "0a45e89701fe67e4b6236e8158e2553d8f08c92247a84e168c6ef396c6268cbb",
+    "parts": [
+      {
+        "file": "minotaur_512_2m.glb.gz.part000",
+        "bytes": 3072162,
+        "sha256": "0a45e89701fe67e4b6236e8158e2553d8f08c92247a84e168c6ef396c6268cbb",
+        "git_blob_sha1": "54d1a617cd6f771658b5af8645a0afe8961720e9"
+      }
+    ]
+  },
+  "minotaur_vecshape_coarse.glb": {
+    "bytes": 8678212,
+    "sha256": "151e75eae55d4068ad0de8e4c7fac596a0a4a532f2c3f4fb2affa06e0f98e738",
+    "compression": "gzip",
+    "gzip_sha256": "2aab79c08734f13c6bd28d88fc77277ce3edd1a17fcfe86769476f0c97085c92",
+    "parts": [
+      {
+        "file": "minotaur_vecshape_coarse.glb.gz.part000",
+        "bytes": 3176660,
+        "sha256": "2aab79c08734f13c6bd28d88fc77277ce3edd1a17fcfe86769476f0c97085c92",
+        "git_blob_sha1": "1d1bce1e7d5db962e3a48ab71f418b1af5260393"
+      }
+    ]
+  },
+  "resume_state/stage_512_state.npz": {
+    "bytes": 13629888,
+    "sha256": "5680f8f5a13a3612c2f37350cc89660b61424d264812c8e072220cef674f7434",
+    "compression": "gzip",
+    "gzip_sha256": "018b05a8aa9244469a0014b9b668e4b987d9f09e88febe6fcc88deaba968f890",
+    "parts": [
+      {
+        "file": "resume_state__stage_512_state.npz.gz.part000",
+        "bytes": 3350080,
+        "sha256": "018b05a8aa9244469a0014b9b668e4b987d9f09e88febe6fcc88deaba968f890",
+        "git_blob_sha1": "600becd0346f8c834d7909492d16faa4738798ee"
+      }
+    ]
+  },
+  "step_resume/stage_1024_latest.pt": {
+    "bytes": 31353701,
+    "sha256": "0b790cfe0cce6fff74f5563af2f80480f004d0fc71c40c6c26c9ed84a9662939",
+    "compression": "gzip",
+    "gzip_sha256": "8e5a7736437fc637fafdf8b9849fc341f2ce03e160a397526b5456c60605690a",
+    "parts": [
+      {
+        "file": "step_resume__stage_1024_latest.pt.gz.part000",
+        "bytes": 6291456,
+        "sha256": "948af8ed2e3470b8e22c8ea27e17e046540e22c8f6622f39e10417afc316e60f",
+        "git_blob_sha1": "57ce574d0ef1c5a0af1db3b8ad00d124484efdb3"
+      },
+      {
+        "file": "step_resume__stage_1024_latest.pt.gz.part001",
+        "bytes": 6291456,
+        "sha256": "801e3236336862f0cc9603e1ec877ef8a27c1a2803667e32bf7187868a1a8aaf",
+        "git_blob_sha1": "c469b2a0c71988aab03e74c0c8a5edce32700130"
+      },
+      {
+        "file": "step_resume__stage_1024_latest.pt.gz.part002",
+        "bytes": 6291456,
+        "sha256": "4f220e816b44845127c8bf532f5de35d82817afb67f642f085a01ca2ec09dba9",
+        "git_blob_sha1": "1e4ef597b5c2a39597f5718cb34d724732aa0f1a"
+      },
+      {
+        "file": "step_resume__stage_1024_latest.pt.gz.part003",
+        "bytes": 6291456,
+        "sha256": "cbe64c1f621c6938de7d2a4db06234ec5d7f708410d5d1d5f6a9c853c19ed956",
+        "git_blob_sha1": "073087a6fcee146817a9a7dba92dbfb5eec61448"
+      },
+      {
+        "file": "step_resume__stage_1024_latest.pt.gz.part004",
+        "bytes": 2982358,
+        "sha256": "da2e95dcfaeaf120655e1c514843620b38ff7a959aa12e2f5c8ff11faa594736",
+        "git_blob_sha1": "7caddfd1dc6a03100fa0d968aef909144f213b78"
+      }
+    ]
+  },
+  "step_resume/stage_512_latest.pt": {
+    "bytes": 7564133,
+    "sha256": "537bf38c3f216de1345135cea44e1a777e3f1984a57a72a7979e413f05567a6a",
+    "compression": "gzip",
+    "gzip_sha256": "dbf02d39cf0c0f85e22a97a39394c39d6f32111bfa8f4df696affc80a923b870",
+    "parts": [
+      {
+        "file": "step_resume__stage_512_latest.pt.gz.part000",
+        "bytes": 2710098,
+        "sha256": "dbf02d39cf0c0f85e22a97a39394c39d6f32111bfa8f4df696affc80a923b870",
+        "git_blob_sha1": "f45fd8e4b83966d46d5bb250ac0cf233b1388a2a"
+      }
+    ]
+  }
+}
