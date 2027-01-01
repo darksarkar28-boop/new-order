@@ -1,0 +1,163 @@
+{
+  "asset": "modern office building",
+  "status": "geometry verified; native texture pending",
+  "raw": {
+    "file": "minotaur_1024_raw.glb",
+    "sha256": "b7e597165e2bd0074bd4d91f1d511eb5b9b598230a7f50984c9932b5cc1afbec",
+    "bytes": 439060820,
+    "parts": [
+      {
+        "path": "geometry-parts/minotaur_1024_raw.glb.gz.part-0000",
+        "size": 6291456,
+        "git_blob_sha": "91b716f76b9d7b3f8a4efd635e16903dc05253ff"
+      },
+      {
+        "path": "geometry-parts/minotaur_1024_raw.glb.gz.part-0001",
+        "size": 6291456,
+        "git_blob_sha": "b4a0b73f2bf7c9f9b1c9b6180a9c7084868d3103"
+      },
+      {
+        "path": "geometry-parts/minotaur_1024_raw.glb.gz.part-0002",
+        "size": 6291456,
+        "git_blob_sha": "e94477b7fc429b92c2168a15ce7bdaf424f4e469"
+      },
+      {
+        "path": "geometry-parts/minotaur_1024_raw.glb.gz.part-0003",
+        "size": 6291456,
+        "git_blob_sha": "9a3784125abac7519fcd8b194af8640394ba643c"
+      },
+      {
+        "path": "geometry-parts/minotaur_1024_raw.glb.gz.part-0004",
+        "size": 6291456,
+        "git_blob_sha": "85496ab26d6ba04001dc9099768c2713a2bbaf6c"
+      },
+      {
+        "path": "geometry-parts/minotaur_1024_raw.glb.gz.part-0005",
+        "size": 6291456,
+        "git_blob_sha": "19df1a6684e584a02eee81a449dedc412ee0752c"
+      },
+      {
+        "path": "geometry-parts/minotaur_1024_raw.glb.gz.part-0006",
+        "size": 6291456,
+        "git_blob_sha": "2eb71163384afa56f4956467f2243a9a01ea37c6"
+      },
+      {
+        "path": "geometry-parts/minotaur_1024_raw.glb.gz.part-0007",
+        "size": 6291456,
+        "git_blob_sha": "53baf2fd1eb969128676a54e913c697a89da3b78"
+      },
+      {
+        "path": "geometry-parts/minotaur_1024_raw.glb.gz.part-0008",
+        "size": 6291456,
+        "git_blob_sha": "a8c085eedad94f53391c122b8defa00b9d2cb916"
+      },
+      {
+        "path": "geometry-parts/minotaur_1024_raw.glb.gz.part-0009",
+        "size": 6291456,
+        "git_blob_sha": "030f908837a9055064e23d9c3226202df4afb919"
+      },
+      {
+        "path": "geometry-parts/minotaur_1024_raw.glb.gz.part-0010",
+        "size": 6291456,
+        "git_blob_sha": "ed520832736b9d14699426bb7f5b4af80672f77e"
+      },
+      {
+        "path": "geometry-parts/minotaur_1024_raw.glb.gz.part-0011",
+        "size": 6291456,
+        "git_blob_sha": "f905296f81576debdf9a08798989f033f7d995c6"
+      },
+      {
+        "path": "geometry-parts/minotaur_1024_raw.glb.gz.part-0012",
+        "size": 6291456,
+        "git_blob_sha": "30bde88a752e224869f536907c30fd0208235ac5"
+      },
+      {
+        "path": "geometry-parts/minotaur_1024_raw.glb.gz.part-0013",
+        "size": 6291456,
+        "git_blob_sha": "fe71c3dca6dd8328faa2223af7236aebdf39dea1"
+      },
+      {
+        "path": "geometry-parts/minotaur_1024_raw.glb.gz.part-0014",
+        "size": 6291456,
+        "git_blob_sha": "6a2496888d9b66c913c3bdd5034151f83e86fa93"
+      },
+      {
+        "path": "geometry-parts/minotaur_1024_raw.glb.gz.part-0015",
+        "size": 6291456,
+        "git_blob_sha": "e5252d2622cdcb693894a5948241600e27574af8"
+      },
+      {
+        "path": "geometry-parts/minotaur_1024_raw.glb.gz.part-0016",
+        "size": 6291456,
+        "git_blob_sha": "28358e599ba9e6fb4bfa7b54dc3f3ef5f7d2e914"
+      },
+      {
+        "path": "geometry-parts/minotaur_1024_raw.glb.gz.part-0017",
+        "size": 6291456,
+        "git_blob_sha": "2e1bc6621d307626158aeec3320ab72928c079d6"
+      },
+      {
+        "path": "geometry-parts/minotaur_1024_raw.glb.gz.part-0018",
+        "size": 6291456,
+        "git_blob_sha": "943ba366965082fd886a2bb197fec8efc3bcc1e2"
+      },
+      {
+        "path": "geometry-parts/minotaur_1024_raw.glb.gz.part-0019",
+        "size": 6291456,
+        "git_blob_sha": "40150b91baf37fb2c973345bf0cf7370b41e0e2b"
+      },
+      {
+        "path": "geometry-parts/minotaur_1024_raw.glb.gz.part-0020",
+        "size": 6291456,
+        "git_blob_sha": "a5f06b0f7af7733a6570118bb4a51d6da9442d08"
+      },
+      {
+        "path": "geometry-parts/minotaur_1024_raw.glb.gz.part-0021",
+        "size": 6291456,
+        "git_blob_sha": "9fb233a4d29d770bb45109c4ba733537d5dd6e18"
+      },
+      {
+        "path": "geometry-parts/minotaur_1024_raw.glb.gz.part-0022",
+        "size": 6291456,
+        "git_blob_sha": "fe44a4ad86ab9f0065ae06c6bc1b5413b060eea5"
+      },
+      {
+        "path": "geometry-parts/minotaur_1024_raw.glb.gz.part-0023",
+        "size": 6291456,
+        "git_blob_sha": "db3cd82ca73693558e1844cb6a441266c782bf2c"
+      },
+      {
+        "path": "geometry-parts/minotaur_1024_raw.glb.gz.part-0024",
+        "size": 2586866,
+        "git_blob_sha": "078067fc7304dc697c73e27fe9f772de2b565725"
+      }
+    ]
+  },
+  "practical": {
+    "file": "minotaur_1024_2m.glb",
+    "sha256": "911bd12d089aa12b64db3d547722337f7383def5e13b6a647ff4613dfe22c74d",
+    "bytes": 35991644,
+    "parts": [
+      {
+        "path": "geometry-parts/minotaur_1024_2m.glb.gz.part-0000",
+        "size": 6291456,
+        "git_blob_sha": "6890af31673ecf88ba1df2432e75f53770c69819"
+      },
+      {
+        "path": "geometry-parts/minotaur_1024_2m.glb.gz.part-0001",
+        "size": 6291456,
+        "git_blob_sha": "0586ec3c2e6b885c2c98c779df465a2565ad58c4"
+      },
+      {
+        "path": "geometry-parts/minotaur_1024_2m.glb.gz.part-0002",
+        "size": 6291456,
+        "git_blob_sha": "422902c7e151976fe8f52fa512dc768a04ec07f1"
+      },
+      {
+        "path": "geometry-parts/minotaur_1024_2m.glb.gz.part-0003",
+        "size": 1511157,
+        "git_blob_sha": "f5b63fccdffd76a99636a139af925160be6cfd7c"
+      }
+    ]
+  }
+}

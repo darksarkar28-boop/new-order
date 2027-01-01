@@ -14,7 +14,7 @@ Order: tiger, full-body adult male, house, modern office building, beautiful ful
 | Tiger | [Completed native 1024³ mesh + 4K albedo and packed Blender](tiger/README.md) · [actual views](tiger/texture_contact.jpg) |
 | Full-body man | [Completed native 1024³ mesh + 4K albedo and packed Blender](human/README.md) · [actual views](human/texture_contact.jpg) |
 | House | [Completed native 18.19M-triangle raw mesh + 4K albedo and packed Blender](house/README.md) · [actual views](house/texture_contact.jpg) |
-| Modern building | Pending |
+| Modern building | [Verified native 1024³ geometry (24.39M raw triangles); 4K texture pending](building/README.md) |
 | Full-body woman | Pending |
 
-Tiger, full-body man and house were recovered after editor reconnection; verified native outputs were preserved and not regenerated. Two remaining cases will be added after verification.
+Tiger, full-body man and house were recovered after editor reconnection; verified native outputs were preserved and not regenerated. The modern building geometry is independently verified and backed up; its native texture and the woman remain in progress.
