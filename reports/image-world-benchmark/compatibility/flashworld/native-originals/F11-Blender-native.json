@@ -1,0 +1,139 @@
+{
+  "filename": "F11_native_Blender53.blend",
+  "bytes": 132922898,
+  "sha256": "c7bab280c1b94f7bf72fa984148e24e1aa678ebd046af87d552183a248b54d0d",
+  "parts": [
+    {
+      "name": "F11_native_Blender53.blend.part000",
+      "bytes": 6291456,
+      "sha256": "6e9cec97a03ef4b545df536ccc162a933b2901ef03306705281457b844a65349",
+      "git_sha": "6f1724e3587a75d20a7e18e018c18b6c64e55cde"
+    },
+    {
+      "name": "F11_native_Blender53.blend.part001",
+      "bytes": 6291456,
+      "sha256": "823359356c43938bf20768cb42d389dcd30580e2b8ef8fd65b75cfb768c6c99b",
+      "git_sha": "7ff3485738eddbeb1d8365736206b0c2cdf035da"
+    },
+    {
+      "name": "F11_native_Blender53.blend.part002",
+      "bytes": 6291456,
+      "sha256": "4dcda992bfff5dfe5a2dbb29e201ec5ffaff50f2abfd56ef7c70772f8eef8f82",
+      "git_sha": "6fee58c1c16cf4b97f2cf0e4c71a2f4e7f202d8f"
+    },
+    {
+      "name": "F11_native_Blender53.blend.part003",
+      "bytes": 6291456,
+      "sha256": "5fdc4c9b7f97febe1c06455b20dcae51d37a25d4c88e45a45ddbd01f5c6360b9",
+      "git_sha": "357b57c08d6d3fa6287e330e60328fad353ad1be"
+    },
+    {
+      "name": "F11_native_Blender53.blend.part004",
+      "bytes": 6291456,
+      "sha256": "69a416c7ef3cd716b7164291d53241a8249eea9f19c643e34a51a1e4610149d2",
+      "git_sha": "1e2399766da0100dab0384d5b13d2d5ed2edaca3"
+    },
+    {
+      "name": "F11_native_Blender53.blend.part005",
+      "bytes": 6291456,
+      "sha256": "3f37568713a50656ac204641ace0a4d0ccebe6a9eb354503ed03a4d8abd213d0",
+      "git_sha": "df3bf9dfcb169febe35104153f995a613881004d"
+    },
+    {
+      "name": "F11_native_Blender53.blend.part006",
+      "bytes": 6291456,
+      "sha256": "292c80cf61c2239cf6fe87b206b8a1792e72d781a1524b8a6200c7029b34f4fb",
+      "git_sha": "ee557bb2f3545bf78f5b0b6061cfbb889cfe390b"
+    },
+    {
+      "name": "F11_native_Blender53.blend.part007",
+      "bytes": 6291456,
+      "sha256": "fcb648e92931ac9b406ade8fbce24768706f8559d6c53b11c4e53384af743183",
+      "git_sha": "ad9788b279f50b94b8889b27eae707f88ad71634"
+    },
+    {
+      "name": "F11_native_Blender53.blend.part008",
+      "bytes": 6291456,
+      "sha256": "e964b97e0eb02d36d8730fe06470d1c6f3c46f3ec64bcd780585aefa87d3ce77",
+      "git_sha": "a178abd7b3e92446f0509f164e74ba1a0672bf61"
+    },
+    {
+      "name": "F11_native_Blender53.blend.part009",
+      "bytes": 6291456,
+      "sha256": "0b550124a533eb63a1ff9f6c678ef4154ef9e0392cc9a37562f1700f1b394f0d",
+      "git_sha": "f405db659c3284de21ca8591323bae9679d10116"
+    },
+    {
+      "name": "F11_native_Blender53.blend.part010",
+      "bytes": 6291456,
+      "sha256": "0ba0d5f27f2b5a62d562add489f372b35941f7cabca51bd065862c9dcbadb504",
+      "git_sha": "0618922ccdc418d7d6e164c3acad22d1757d9e4e"
+    },
+    {
+      "name": "F11_native_Blender53.blend.part011",
+      "bytes": 6291456,
+      "sha256": "d24d6dc12919930ca14db21b3b9fd81a125ca104ad1f51b409105878441abe9d",
+      "git_sha": "c049f239368c1d964f2ad3cfd9812febf04a443b"
+    },
+    {
+      "name": "F11_native_Blender53.blend.part012",
+      "bytes": 6291456,
+      "sha256": "264dd7a9384b59200664865d28c9268c5d27d42ee63332eb1a97281b8787bc1a",
+      "git_sha": "6e5a47b8a87c182fa55be508e4a81778296eede3"
+    },
+    {
+      "name": "F11_native_Blender53.blend.part013",
+      "bytes": 6291456,
+      "sha256": "6316a0f9fb638adc60ecbb4bdc9879b63a9e8385b29a5b293c484a504aa4a3b2",
+      "git_sha": "957a355ad627cd017523fabb80f467abac686733"
+    },
+    {
+      "name": "F11_native_Blender53.blend.part014",
+      "bytes": 6291456,
+      "sha256": "7022f06fd1c6766860b72e50618b7ee362938b249af4587f14a5d2bc340b8f18",
+      "git_sha": "ff9172b2f2ab4628c659072adf6ebe427947b0a7"
+    },
+    {
+      "name": "F11_native_Blender53.blend.part015",
+      "bytes": 6291456,
+      "sha256": "839e83dbc53da4a9da1891a168092a065f42411b15be9f25bddbedd057791010",
+      "git_sha": "bf29590336f143b5fa951402d024ed66131f70af"
+    },
+    {
+      "name": "F11_native_Blender53.blend.part016",
+      "bytes": 6291456,
+      "sha256": "1d425a8ba534da1147241c6a8af464f38ea5c668b6c3f178c5936e37f76dcb14",
+      "git_sha": "8e7636e2ee0b3e08c99a6f726ab93ca9340b91f2"
+    },
+    {
+      "name": "F11_native_Blender53.blend.part017",
+      "bytes": 6291456,
+      "sha256": "f9754a095104778e74a648a35dc24c127516edba775cd171d5ec8c85209e33e0",
+      "git_sha": "955509fd988af799e00036bf76922fb719bb712b"
+    },
+    {
+      "name": "F11_native_Blender53.blend.part018",
+      "bytes": 6291456,
+      "sha256": "34077cd01057daf902f484aa8f4da36f1a8dc89390105f62320fff4fa37f5627",
+      "git_sha": "6cf94f1b7d1a9fbecc0b8192b48f807670b33089"
+    },
+    {
+      "name": "F11_native_Blender53.blend.part019",
+      "bytes": 6291456,
+      "sha256": "2ca85412caf4888ccfcfaaff6adb7bf74bb44b1aa1ce2a9ffd38d929482941ce",
+      "git_sha": "3049207c34ee432e2f56962b066d5d4201bbfb54"
+    },
+    {
+      "name": "F11_native_Blender53.blend.part020",
+      "bytes": 6291456,
+      "sha256": "32c2a6468d16140448ee3900ccc343af973179c65c323c80b5d8427f2ed982fb",
+      "git_sha": "018129d1169a5dac302db2f959106b6796b80bf2"
+    },
+    {
+      "name": "F11_native_Blender53.blend.part021",
+      "bytes": 802322,
+      "sha256": "4e954fb6108c41343bc9594a120b4247000e6bcc2458878afb5ed65baf17cb6b",
+      "git_sha": "7559460d23ca01898edd218b9efb27d1d86a5263"
+    }
+  ]
+}
