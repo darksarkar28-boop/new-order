@@ -1,7 +1,7 @@
 {
   "run": "seoul-camera-watchdog-20270102-b",
-  "utc": "2027-01-02T02:47:06.539063+00:00",
-  "elapsed_s": 2231.3,
+  "utc": "2027-01-02T02:49:07.953280+00:00",
+  "elapsed_s": 2352.7,
   "state": "running",
   "stage": "denoising",
   "completed_steps": 3,
@@ -24,6 +24,6 @@
     }
   ],
   "last_pair_s": 459.1813097879997,
-  "log_bytes": 76052,
+  "log_bytes": 79146,
   "video_ready": false
 }
