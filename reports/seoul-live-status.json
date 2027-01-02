@@ -1,6 +1,7 @@
 {
-  "run": "seoul-camera-watchdog-20270102",
-  "state": "prepared",
+  "run": "seoul-cpu-credential-preflight-20270102",
+  "state": "cpu_preflight",
+  "utc": "2027-01-02T02:08:05.238905+00:00",
   "completed_steps": 0,
   "target_steps": 12,
   "video_ready": false
