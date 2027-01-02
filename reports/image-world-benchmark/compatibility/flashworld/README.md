@@ -1,5 +1,7 @@
 # FlashWorld — experimental dual-T4 benchmark (10/10 verified)
 
+**2 January update:** [All ten exact original native SPZ files and the original F11 Blender project are now backed up on GitHub](native-originals/README.md). Earlier references to native SPZs being backed up only outside GitHub describe the historical state, superseded by this verified native archive. Seoul remains unfinished and paused. No new inference was performed.
+
 **Actual native outputs recovered from an interactive GPU session.** Original source pinned at `424db4487de308a39e5137afbe85e7568a96193f`; original 10 test cases preserved. All ten cases finished; F09/F10 completed in a second interactive session. This is an explicit FP16 compatibility run (not native BF16/FP8 compute).
 
 Each validated output: native 704×480 video, 15 fps, 346 frames (~23.07 s), five extracted native frame PNGs; native SPZ v3 compressed scene and PLY both generated, 4,055,040 Gaussian splats per scene (SPZ header). Median generation/render/export **100.27s**, excluding model load (157.40s first run; 157.33s resume).
