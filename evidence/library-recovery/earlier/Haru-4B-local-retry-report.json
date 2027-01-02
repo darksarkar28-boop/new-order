@@ -1,0 +1,60 @@
+{
+  "model": "Haru-4B Q4_K GGUF (public quantization for speech.cpp, not BF16)",
+  "revision": "fc026182f7bbfaa0400b2d44358a5e9e327b957f",
+  "checkpoint_bytes": 4522673920,
+  "checkpoint_sha256": "e0e5fdd049b41c0510cac04f30468795565ec7f532aeb4552730d75406be19df",
+  "verified_load": true,
+  "runtime": "speech.cpp v0.20.1 CPU",
+  "load_seconds": [
+    10.24,
+    9.72
+  ],
+  "native_timelines_sec": [
+    9.4667,
+    18.2667
+  ],
+  "inference_seconds": [
+    31.608,
+    76.034
+  ],
+  "rtfx": [
+    0.3,
+    0.24
+  ],
+  "quality": "FAIL: native text was repetitive/garbled; independent ASR returned blank in the first and unrelated phrases in the second. Both male inputs independently transcribed correctly. Second raw reply had 2 near-full-scale samples. No valid quiz conversation or subjective voice quality claim.",
+  "asr": [
+    {
+      "file": "student-probe.wav",
+      "seconds": 9.45,
+      "peak": 0.563201904296875,
+      "rms": 0.050401769464694414,
+      "clipped": 0,
+      "asr": "Good morning, I'm Alex and I'm ready for our Environmental Science discussion."
+    },
+    {
+      "file": "student-probe-full.wav",
+      "seconds": 18.261333333333333,
+      "peak": 0.57269287109375,
+      "rms": 0.04747150224733217,
+      "clipped": 0,
+      "asr": "Good morning. I'm Alex and I'm ready for our Environmental Science discussion. Could you start with a question about how our daily choices affect the planet?"
+    },
+    {
+      "file": "haru-native-probe.wav",
+      "seconds": 9.466666666666667,
+      "peak": 0.894622802734375,
+      "rms": 0.08178091394365543,
+      "clipped": 0,
+      "asr": ""
+    },
+    {
+      "file": "haru-native-retest.wav",
+      "seconds": 18.266666666666666,
+      "peak": 0.999969482421875,
+      "rms": 0.0735802058269199,
+      "clipped": 2,
+      "asr": "I'm going to kill her! I'm sure I got out of here! I'm going to kill you! I'm going to kill you!"
+    }
+  ],
+  "next": "Higher precision or GPU benchmark would be needed to distinguish quantization/runtime error from model behavior. Colab paused; no new download scheduled."
+}

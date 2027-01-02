@@ -1,0 +1,45 @@
+{
+  "cpu": "AMD EPYC 9V74 80-Core Processor",
+  "visible_cpus": 9,
+  "source_commit": "ec9d1fdd9cc18643c5e161b65b8053f6f6f34a4b",
+  "native_cpu_cli_and_server_build": "236/236 successful",
+  "measurements": [
+    {
+      "model": "lfm2",
+      "runner": "llama-lfm2-audio",
+      "threads": 3,
+      "exit_code": 0,
+      "wall_seconds": 26.711,
+      "audio_seconds": 10.56,
+      "rtf_including_load": 2.529,
+      "sample_rate": 24000,
+      "channels": 1,
+      "peak": 7832,
+      "rms": 1191.94,
+      "clipped": 0,
+      "sha256": "30ebe263d545525c3d6bcaad80dcd55ff242fbd921a50f284968f836e0b16f5b",
+      "bytes": 506924,
+      "input_sha256": "c2237da13131dc1b8e25afb36a82e9cffb25d0638a7f924958b88a93a2938e96",
+      "generated_from_audio_input": true
+    },
+    {
+      "model": "lfm25",
+      "runner": "llama-liquid-audio-cli",
+      "threads": 3,
+      "exit_code": 0,
+      "wall_seconds": 25.119,
+      "audio_seconds": 18.46,
+      "rtf_including_load": 1.361,
+      "sample_rate": 24000,
+      "channels": 1,
+      "peak": 9347,
+      "rms": 1128.07,
+      "clipped": 0,
+      "sha256": "ed9656d3a74ffdd7e77f375df2a3f347f5c7b87233a760eb1ce02aade4b644ff",
+      "bytes": 886124,
+      "input_sha256": "c2237da13131dc1b8e25afb36a82e9cffb25d0638a7f924958b88a93a2938e96",
+      "generated_from_audio_input": true
+    }
+  ],
+  "notes": "Both native generated responses valid; no substitute model. LFM2 background build overlapped with its timing. Separate unavailable Mini-Omni2 and LIVoice-Simul-0.6B not run."
+}

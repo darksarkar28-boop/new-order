@@ -1,0 +1,636 @@
+{
+  "music-originals": {
+    "archive": "music-originals.zip",
+    "bytes": 296594581,
+    "sha256": "b4a46f33a95a60f43c2d045644f48d9c928a1a83d78dd29b38d6c81d59d5b4d4",
+    "parts": [
+      {
+        "name": "music-originals.zip.part000",
+        "bytes": 6291456,
+        "sha256": "89e7dd5ec0d62fa0641b746b5e0bc1607914c4748df2755dc667b5b228d5d4c8"
+      },
+      {
+        "name": "music-originals.zip.part001",
+        "bytes": 6291456,
+        "sha256": "422e3adc8cdacb4487b76b21d1ed0821661b68f9cb1e028a5f420616e312ab5e"
+      },
+      {
+        "name": "music-originals.zip.part002",
+        "bytes": 6291456,
+        "sha256": "41c7c73b358ed7a0dd2c16816ead30d4fa1597f174358b219e78a6ee6ffef71f"
+      },
+      {
+        "name": "music-originals.zip.part003",
+        "bytes": 6291456,
+        "sha256": "7236f59e26309b9c8fbf95b0bda00bc2bf9be3cd7bb5167fb9d76398cfee3364"
+      },
+      {
+        "name": "music-originals.zip.part004",
+        "bytes": 6291456,
+        "sha256": "2c430ce836173ef6e5be174e3f5716505ec156f9fd368bc09860bb19db9bfceb"
+      },
+      {
+        "name": "music-originals.zip.part005",
+        "bytes": 6291456,
+        "sha256": "343492a3fcd224093fce10f01a7213a1586fe298b2df094b2ff408ae4efb38d1"
+      },
+      {
+        "name": "music-originals.zip.part006",
+        "bytes": 6291456,
+        "sha256": "27245aa40c866b2b1839287345512f9a3ce2544cc945b7142d01d136352e75b0"
+      },
+      {
+        "name": "music-originals.zip.part007",
+        "bytes": 6291456,
+        "sha256": "282a275140ba29485161a8e130d1c9f50695d10d482f937daa5cb5a83cda6066"
+      },
+      {
+        "name": "music-originals.zip.part008",
+        "bytes": 6291456,
+        "sha256": "7c4019427a75f9d4d50788a6d24bdbb3c92a8959635429dea79f573a7383f464"
+      },
+      {
+        "name": "music-originals.zip.part009",
+        "bytes": 6291456,
+        "sha256": "234b48579b84c06dba93e313a4d03148965ae0129c8ec32a3a8a9b2ec121508b"
+      },
+      {
+        "name": "music-originals.zip.part010",
+        "bytes": 6291456,
+        "sha256": "30c517862c296eb0957643cf95207a00a1bf520c5a1daddece8aa154dbb28363"
+      },
+      {
+        "name": "music-originals.zip.part011",
+        "bytes": 6291456,
+        "sha256": "6ae95a0f9fc69ed275ce29994f00103cd0418f6acc968786811a8d8b27992c2f"
+      },
+      {
+        "name": "music-originals.zip.part012",
+        "bytes": 6291456,
+        "sha256": "ccac56378edb9ecd2b79f906c03e8f416a7b4153791251081f7414fa3657daed"
+      },
+      {
+        "name": "music-originals.zip.part013",
+        "bytes": 6291456,
+        "sha256": "6a80bac53f554f4b8e9574de1be1b7e7f70d8e5a7a14b6777e1fdfa50ebd2c12"
+      },
+      {
+        "name": "music-originals.zip.part014",
+        "bytes": 6291456,
+        "sha256": "ee3d14ca4516d1925ae94186f7cc5255ed9c74eb5a1a7d237618c007554ef546"
+      },
+      {
+        "name": "music-originals.zip.part015",
+        "bytes": 6291456,
+        "sha256": "3a77877166dadbbc33641950790f7fee25fa25fbbfa1d56888235235fef58ba7"
+      },
+      {
+        "name": "music-originals.zip.part016",
+        "bytes": 6291456,
+        "sha256": "11a91ae86dae86a14cefad8fb22b7647bbd1a891d2d7835f60b76fd3d00f4ce9"
+      },
+      {
+        "name": "music-originals.zip.part017",
+        "bytes": 6291456,
+        "sha256": "a0f139149ec74b3f4bcdf4863aef0f054861fc6afe90e1cdb5c35579e04fcb98"
+      },
+      {
+        "name": "music-originals.zip.part018",
+        "bytes": 6291456,
+        "sha256": "9ab2bce14f56a23833325257cf875a4b1a10cdbb6b82ba5539e5ba24a9d6087d"
+      },
+      {
+        "name": "music-originals.zip.part019",
+        "bytes": 6291456,
+        "sha256": "1379541b8c3867e8ad5b30482731ab89253532db657b842f9546b16d5f44d3f3"
+      },
+      {
+        "name": "music-originals.zip.part020",
+        "bytes": 6291456,
+        "sha256": "b11c691a81091ef71623e2f2811291e336b19413d3f0309fa724fc60e595b0d6"
+      },
+      {
+        "name": "music-originals.zip.part021",
+        "bytes": 6291456,
+        "sha256": "4dd1f3b03287aa687ce350d055b0d92c868cb063b025ee4a48d5d28baaf01d90"
+      },
+      {
+        "name": "music-originals.zip.part022",
+        "bytes": 6291456,
+        "sha256": "4b01a9066710712c65f6d30fbc1993282ef8c7b79263c5747cef8a910c7afba4"
+      },
+      {
+        "name": "music-originals.zip.part023",
+        "bytes": 6291456,
+        "sha256": "047d9c18c53043724063daef01bcd4fa7a302b71b0479ca790b64255cdb3d248"
+      },
+      {
+        "name": "music-originals.zip.part024",
+        "bytes": 6291456,
+        "sha256": "2970cb662dcf3b263827f57465ba22e0624361783ae699b62a8e9aef9bf3276a"
+      },
+      {
+        "name": "music-originals.zip.part025",
+        "bytes": 6291456,
+        "sha256": "543b99ba305527cc98877d3ce20c36ee7b2a8bb0cd7895099000bb876e481929"
+      },
+      {
+        "name": "music-originals.zip.part026",
+        "bytes": 6291456,
+        "sha256": "2008bbc31f13bcf6b1b152554e077c451520bf75e08a75d8bffbd476d4294422"
+      },
+      {
+        "name": "music-originals.zip.part027",
+        "bytes": 6291456,
+        "sha256": "e5c4be467beae5933a81cd52e0af5f9db2ac58675efc46c31f9171e6e0d7a0f8"
+      },
+      {
+        "name": "music-originals.zip.part028",
+        "bytes": 6291456,
+        "sha256": "a4fd06edde4c466d292ad17cdbb9b29b27e5ab4d826611d5a8cf840e708a0d0b"
+      },
+      {
+        "name": "music-originals.zip.part029",
+        "bytes": 6291456,
+        "sha256": "8ca0ad0b9d86164f7e75f1f4c25cd9481c430d4a506ae4064ffe372a20acc4c8"
+      },
+      {
+        "name": "music-originals.zip.part030",
+        "bytes": 6291456,
+        "sha256": "ecf320a972382d613ece33db3768ed1731c2c9c2df6ef7413502a3d951e9ac05"
+      },
+      {
+        "name": "music-originals.zip.part031",
+        "bytes": 6291456,
+        "sha256": "6efe137cf5082fa823c24ce89c70c1bb726fb7254788ba64f51079f6fc683af9"
+      },
+      {
+        "name": "music-originals.zip.part032",
+        "bytes": 6291456,
+        "sha256": "e1b4f1335cb670364b771bda7f280a7554a5fcf7039ec7f1a7181df1af7c6189"
+      },
+      {
+        "name": "music-originals.zip.part033",
+        "bytes": 6291456,
+        "sha256": "b82499d19955dccb69f6e5a77ea2474c8da5bff2a8384ecb42c8cd8afa7177a9"
+      },
+      {
+        "name": "music-originals.zip.part034",
+        "bytes": 6291456,
+        "sha256": "561587becfb1a5ce9e788a4302b68210bf957f19c3493b55a838c0d63a94f6b2"
+      },
+      {
+        "name": "music-originals.zip.part035",
+        "bytes": 6291456,
+        "sha256": "463e57612e855d15b7fe69e2ca8a61d75fc00ce3521c4c1fa08f841df0489fcf"
+      },
+      {
+        "name": "music-originals.zip.part036",
+        "bytes": 6291456,
+        "sha256": "7173194e6ee3242230f299f2edf298222cd75c57b61a339e9a5a5a10b1c908dd"
+      },
+      {
+        "name": "music-originals.zip.part037",
+        "bytes": 6291456,
+        "sha256": "386fc7bbb31186b0392b5d1b46169c8f52fadca33baa03ec76e899f60805d4bf"
+      },
+      {
+        "name": "music-originals.zip.part038",
+        "bytes": 6291456,
+        "sha256": "797afb49ae2090f6142e3be43454f22031f558b3cd7c278881c5064b63bc92fa"
+      },
+      {
+        "name": "music-originals.zip.part039",
+        "bytes": 6291456,
+        "sha256": "3d52466b68c0c8ac20a13ea2177826899973b4513983ef552858439c997eda14"
+      },
+      {
+        "name": "music-originals.zip.part040",
+        "bytes": 6291456,
+        "sha256": "08fdbacd57e08a863ab1ccd1dfe36e4a89bf7ffbf11754f7f6fce55650f8e5f0"
+      },
+      {
+        "name": "music-originals.zip.part041",
+        "bytes": 6291456,
+        "sha256": "a0ccb13e29a692664d44985454b4ad81939c26414706ce04cc54e4ed4f4aeb18"
+      },
+      {
+        "name": "music-originals.zip.part042",
+        "bytes": 6291456,
+        "sha256": "422c9fe8604547f5495b07eb975fdfff17cf797a2445694c01074ba9aa8b069d"
+      },
+      {
+        "name": "music-originals.zip.part043",
+        "bytes": 6291456,
+        "sha256": "3822e30708fa21df70802e435d84b69595289a8aec080c4303930e770ee255a5"
+      },
+      {
+        "name": "music-originals.zip.part044",
+        "bytes": 6291456,
+        "sha256": "96e831f6b23ec83976775d81d85541d296f23f819539135906543350cd0e7eab"
+      },
+      {
+        "name": "music-originals.zip.part045",
+        "bytes": 6291456,
+        "sha256": "86232524b6454283cdc18dee37bdfff5be620c3a9c2517ac88d62ed2ec938cc2"
+      },
+      {
+        "name": "music-originals.zip.part046",
+        "bytes": 6291456,
+        "sha256": "6822fdaa070975503b6bdbd96865782febb9dddfed3ed8eec6c9c57915757f06"
+      },
+      {
+        "name": "music-originals.zip.part047",
+        "bytes": 896149,
+        "sha256": "e6271eacfc0479e92a90eebd087ba76bfe9e12ddff35056e068cf12ba9c9a379"
+      }
+    ],
+    "files": [
+      "ace_step_hi.wav",
+      "Flash_English_179.8s_native.wav",
+      "ace_step_bn.wav",
+      "ACE_Step_XL_English_180s_native.wav",
+      "ACE_Step_XL_Hindi_180s_native.wav",
+      "ace_step_ko.wav",
+      "flash_es.wav",
+      "ace_step_ar.wav",
+      "ace_step_ta.wav",
+      "Flash_Hindi_179.36s_native.wav",
+      "yue2_en.wav",
+      "flash_hi.wav",
+      "ace_xl_bn.wav",
+      "yue2_zh.wav",
+      "ace_xl_hi.wav",
+      "ACE_Step_XL_Bengali_180s_native.wav",
+      "ace_step_fr.wav",
+      "flash_ja.wav",
+      "ace_xl_ta.wav",
+      "YuE2_English_184s_native.wav",
+      "ace_step_en.wav",
+      "flash_en.wav"
+    ]
+  },
+  "speech-newer": {
+    "archive": "speech-newer.zip",
+    "bytes": 127061801,
+    "sha256": "48fe70cac1875e82ba093cca8ca88a3665a07b460bcc81507117fb3ad99d6a2c",
+    "parts": [
+      {
+        "name": "speech-newer.zip.part000",
+        "bytes": 6291456,
+        "sha256": "8390dd5a35e96aa1310187517b056ee28aa77ea7bfd5e13fc20784bcb694a75c"
+      },
+      {
+        "name": "speech-newer.zip.part001",
+        "bytes": 6291456,
+        "sha256": "a46c6c9e546a000cbf12b87d5b22e0c817c147a8bd971f4161a6e5e41502bce5"
+      },
+      {
+        "name": "speech-newer.zip.part002",
+        "bytes": 6291456,
+        "sha256": "7520d9d1f85dad3cb741b3ee86c1aba2fd88baced0d8699dfee72a00d9e2f6c6"
+      },
+      {
+        "name": "speech-newer.zip.part003",
+        "bytes": 6291456,
+        "sha256": "c0b8fc40ae18f1b5cd458f746554cc72616eb716cfa47b214653b1ef997075e6"
+      },
+      {
+        "name": "speech-newer.zip.part004",
+        "bytes": 6291456,
+        "sha256": "1390e827f6a2c9cc560e2cde7d99248038b32dc5a15f17629e168a5d60c3383c"
+      },
+      {
+        "name": "speech-newer.zip.part005",
+        "bytes": 6291456,
+        "sha256": "ab458b8daf4e186217c72b79858f27efed8d9ce8eab076229ac180af1f8c998a"
+      },
+      {
+        "name": "speech-newer.zip.part006",
+        "bytes": 6291456,
+        "sha256": "1c3bca09773764c10824a023da043fe6b984e3f1a9b1fb489a4108d4b247bc53"
+      },
+      {
+        "name": "speech-newer.zip.part007",
+        "bytes": 6291456,
+        "sha256": "00abd421554cb68ba5b68cd3cac89009135766f251c48578e08050bfacd768a7"
+      },
+      {
+        "name": "speech-newer.zip.part008",
+        "bytes": 6291456,
+        "sha256": "cbaa56ba888ddd29e02f193e092f4ce08d685bf83fc66075494db52e7e0fa602"
+      },
+      {
+        "name": "speech-newer.zip.part009",
+        "bytes": 6291456,
+        "sha256": "529d441edf0da298f18eb16b37e3211fc7fe551aaf28c99fb8da00a100784757"
+      },
+      {
+        "name": "speech-newer.zip.part010",
+        "bytes": 6291456,
+        "sha256": "e4f6df49b07b81c2070a0838d3ea47cad5d01668f3e938a968eac197a5a0f0fe"
+      },
+      {
+        "name": "speech-newer.zip.part011",
+        "bytes": 6291456,
+        "sha256": "a66e61e128b26d9330313c1afd9555cf97ab228873dabe1c29488d1f74b7d95c"
+      },
+      {
+        "name": "speech-newer.zip.part012",
+        "bytes": 6291456,
+        "sha256": "7cc695cda36947ce463817e25eaed606f76937c7d48887ec49e220c542f40889"
+      },
+      {
+        "name": "speech-newer.zip.part013",
+        "bytes": 6291456,
+        "sha256": "cdcd5ab45c5911a006b5ff706f711a4b17deaffd4fe68191514b92e735e47ca8"
+      },
+      {
+        "name": "speech-newer.zip.part014",
+        "bytes": 6291456,
+        "sha256": "eea9c609c10957565012bc4bb110ae3669044d0ff13b7370cf3ea4ae6ea2f1f1"
+      },
+      {
+        "name": "speech-newer.zip.part015",
+        "bytes": 6291456,
+        "sha256": "a0ee32c3715ced0ea11ba4d56332d8086ceb00e16aa835c8e01c58b057cb58f7"
+      },
+      {
+        "name": "speech-newer.zip.part016",
+        "bytes": 6291456,
+        "sha256": "d594a604a97cf25a4825887009d79814b88be1b5d3f867a21c3ed67d8243156f"
+      },
+      {
+        "name": "speech-newer.zip.part017",
+        "bytes": 6291456,
+        "sha256": "02c611ff1c5b25b8cfd2d0291039e1cfde5a04d91787c054df9e181431fe2b1f"
+      },
+      {
+        "name": "speech-newer.zip.part018",
+        "bytes": 6291456,
+        "sha256": "491a6bb22a2a4af90e90cacea035bfd507da1f522848bae737992ed6a9e1120d"
+      },
+      {
+        "name": "speech-newer.zip.part019",
+        "bytes": 6291456,
+        "sha256": "f6db62bb14cbabdf79d671ce283fe9aace0e3315b8be9043cefb1f4f8bb96492"
+      },
+      {
+        "name": "speech-newer.zip.part020",
+        "bytes": 1232681,
+        "sha256": "1b209a451eabb7fc09ce7d9d9d91342d125bf64d0e6433ed176be12108920777"
+      }
+    ],
+    "files": [
+      "q6_full.wav",
+      "q6_pilot_default.wav",
+      "Haru_Kaggle_Heart_120s_partial.wav",
+      "Haru-Q6_K-120s-listening.wav",
+      "lfm25_first5_199.80s_native.wav",
+      "Haru_native_speech_100s.wav",
+      "LIVoice_Simul_4B_Mandarin_to_English_120s.wav",
+      "Haru-Q6_K-120s-native-stereo.wav",
+      "q6_pilot_reference.wav",
+      "Rush_M1_full_249.52s_native.wav",
+      "LIVoice_Simul_4B_Mandarin_to_English_raw.wav",
+      "Rush_Kaggle_Ryan_Heart_120s.wav",
+      "LFM25_Q4_English_AI_239.24s_native.wav",
+      "EdgeIn_Kaggle_Heart_120s.wav",
+      "Haru_4B_Serena_native_speech.wav",
+      "LFM25_Q4_AI_section04_stream_checkpoint.wav",
+      "SeamlessStreaming_Mandarin_to_English_120s.wav",
+      "SeamlessM4T_v2_Mandarin_to_English_89s.wav",
+      "EdgeIn_English_AI_178.88s_native.wav",
+      "Haru_4B_Heart_native_speech.wav",
+      "Haru_4B_native_speech_2min.wav",
+      "Haru_AI_English_native_speech_159.87s.wav"
+    ]
+  },
+  "speech-earlier": {
+    "archive": "speech-earlier.zip",
+    "bytes": 183941053,
+    "sha256": "daef5b30504b74bd3a837417ccf2e5f743002d840032b4bfd6e874cc4c373a27",
+    "parts": [
+      {
+        "name": "speech-earlier.zip.part000",
+        "bytes": 6291456,
+        "sha256": "7c52bc9d617cdb17f951ab0c6ad574accc91a958cb1d3f31406920d5358e86f5"
+      },
+      {
+        "name": "speech-earlier.zip.part001",
+        "bytes": 6291456,
+        "sha256": "6a6344cbbabfc7e187f149fd0960c9bffaea4b2763e01fdd489580095d6e5d60"
+      },
+      {
+        "name": "speech-earlier.zip.part002",
+        "bytes": 6291456,
+        "sha256": "7ac0ad79d87bf0689222580e11ea979a7fafdb9535027edbe20402d8e6170b5b"
+      },
+      {
+        "name": "speech-earlier.zip.part003",
+        "bytes": 6291456,
+        "sha256": "40530759d02343ce990c05f8320e2ba1ae354e541d035c7727c0bd8d054132fa"
+      },
+      {
+        "name": "speech-earlier.zip.part004",
+        "bytes": 6291456,
+        "sha256": "46228c20027567f81f1ca617f1bdb17b7684d4c8c49fba37d61b1fb444446f40"
+      },
+      {
+        "name": "speech-earlier.zip.part005",
+        "bytes": 6291456,
+        "sha256": "b94bfcfaf7628bc5742271117da66cd8420770befd4bbbfb27333e5301ac7fb9"
+      },
+      {
+        "name": "speech-earlier.zip.part006",
+        "bytes": 6291456,
+        "sha256": "6d3a358b7aa61e2b294336a6adb01101580cbdb207d8c7c19899275abcdf2cce"
+      },
+      {
+        "name": "speech-earlier.zip.part007",
+        "bytes": 6291456,
+        "sha256": "7f9d446c8cda7ac71d4174b63ad2212b45b4c26ab3c78ed5f9fda301d883ba91"
+      },
+      {
+        "name": "speech-earlier.zip.part008",
+        "bytes": 6291456,
+        "sha256": "85351c50c913fd78c371286a946217310ee7b87a961dedd635e22b729100379d"
+      },
+      {
+        "name": "speech-earlier.zip.part009",
+        "bytes": 6291456,
+        "sha256": "6484cde405c17eaf2399bd4046a1a60cbd66ed68c1ebed7b0e51fd9289823028"
+      },
+      {
+        "name": "speech-earlier.zip.part010",
+        "bytes": 6291456,
+        "sha256": "bd98f80b81c8af32b3698710aff37e74f666893d5aa54b371084f079a6a52444"
+      },
+      {
+        "name": "speech-earlier.zip.part011",
+        "bytes": 6291456,
+        "sha256": "66f659ee7555f709d46ad7d86e6a1e85d2723edb6edf6130c69d5fa3af5c7715"
+      },
+      {
+        "name": "speech-earlier.zip.part012",
+        "bytes": 6291456,
+        "sha256": "bc9711f039f6e8570f5af5026fe0cb445e16a51873be64990d78985aa0a08e9c"
+      },
+      {
+        "name": "speech-earlier.zip.part013",
+        "bytes": 6291456,
+        "sha256": "ea20016c2561fdc22af4f8e91b6ddff362128184660a4100e6773266effa8a2d"
+      },
+      {
+        "name": "speech-earlier.zip.part014",
+        "bytes": 6291456,
+        "sha256": "3fc89ff48af61e68dcefe07541011184ec40ccdcce4652c796c601c45dfcddf6"
+      },
+      {
+        "name": "speech-earlier.zip.part015",
+        "bytes": 6291456,
+        "sha256": "f782218c31927adf81243444626fadfda00fda47fc83493a70847684eee082b4"
+      },
+      {
+        "name": "speech-earlier.zip.part016",
+        "bytes": 6291456,
+        "sha256": "79660a4b3c85a32140c1bf7a27a0ba7231bbf748fcdd74aa0726ebba93c27e4d"
+      },
+      {
+        "name": "speech-earlier.zip.part017",
+        "bytes": 6291456,
+        "sha256": "afd6a4b226f3a3472a79a3615d2301b353d1c21c0b4ceb7a56ec0e434fdcacfa"
+      },
+      {
+        "name": "speech-earlier.zip.part018",
+        "bytes": 6291456,
+        "sha256": "171c100a2e2ae718f86381f269de7dcfe66192c03acac3e54f012a5bef1ad398"
+      },
+      {
+        "name": "speech-earlier.zip.part019",
+        "bytes": 6291456,
+        "sha256": "0f4b1593dfb4cea7ef3a1c04e541c830b28cf7b089b4e5a089d1a18dbd7ae933"
+      },
+      {
+        "name": "speech-earlier.zip.part020",
+        "bytes": 6291456,
+        "sha256": "df7d66fdbcbde3090cffc965ed0a32f3538786bb1370ccbbf87f3b0494fcdee1"
+      },
+      {
+        "name": "speech-earlier.zip.part021",
+        "bytes": 6291456,
+        "sha256": "a46334ae33e4f5544b819a4b133b86ec7d268d9c7c61dee120f390d5418ae2fa"
+      },
+      {
+        "name": "speech-earlier.zip.part022",
+        "bytes": 6291456,
+        "sha256": "06f1132bea50c8ab52a70c4038ec3794a0e2dcfd2a2b812ceaa67e8313a142cc"
+      },
+      {
+        "name": "speech-earlier.zip.part023",
+        "bytes": 6291456,
+        "sha256": "5ed86da71c04e5c74fa68a66b244438ab299a02c587991878768b00a18bd3980"
+      },
+      {
+        "name": "speech-earlier.zip.part024",
+        "bytes": 6291456,
+        "sha256": "c01f82ad92dcd733a69b53af1ea793dee4594d197b36c2c83b52e70557f503da"
+      },
+      {
+        "name": "speech-earlier.zip.part025",
+        "bytes": 6291456,
+        "sha256": "9354e2635639e43a4a334c765b09db3ec7254892d3888eeb41af3506c4ef1f8c"
+      },
+      {
+        "name": "speech-earlier.zip.part026",
+        "bytes": 6291456,
+        "sha256": "5fba77dcf97e960161d2e9f1831a4f7868f85f0cd7c4438a922e68ca51a8da98"
+      },
+      {
+        "name": "speech-earlier.zip.part027",
+        "bytes": 6291456,
+        "sha256": "069b85bd860cc98a730e404db7717d08767da22ae0b9b390f28793a8f10bbeaf"
+      },
+      {
+        "name": "speech-earlier.zip.part028",
+        "bytes": 6291456,
+        "sha256": "b95562275223fb82b3ea0c671d418555e48ae2e3a5b401c9372dfe628d2f3cee"
+      },
+      {
+        "name": "speech-earlier.zip.part029",
+        "bytes": 1488829,
+        "sha256": "bb5f1b1fab53c4b5e64ada0209bdfcee4d17384ce0c3d09900be995af3f7c4e5"
+      }
+    ],
+    "files": [
+      "earlier/EdgeIn-English-10-tests-assistant-only.wav",
+      "earlier/student_input_120s.wav",
+      "earlier/LIVoice-English-01-neutral-5-steps.wav",
+      "earlier/Rush-M1-environment-quiz-raw.wav",
+      "earlier/Haru-hosted-Ryan-reference-reply.wav",
+      "earlier/EdgeIn-Omni-2B-English-phone-conversation.wav",
+      "earlier/Experimental-automatic-Hindi-English-translation.wav",
+      "earlier/LFM2-environment-oral-quiz-raw.wav",
+      "earlier/lfm2-matched-native-call-120s.wav",
+      "earlier/EdgeIn-environment-quiz-120s.wav",
+      "earlier/Qwen-Chelsie-phone-120s.wav",
+      "earlier/out_t4_bargein.wav",
+      "earlier/Rush-Vivian-native-voice.wav",
+      "earlier/Haru-English-phone-test.wav",
+      "earlier/teacher_pilot.wav",
+      "earlier/Hindi-2-minute-reference-conversation.wav",
+      "earlier/LFM2.5-environment-oral-quiz-120s.wav",
+      "earlier/lfm25-matched-native-call-120s.wav",
+      "earlier/LFM2.5-Q4-CPU-phone-raw.wav",
+      "earlier/LFM3-phone-120s.wav",
+      "earlier/stereo_t2_single_turn.wav",
+      "earlier/LFM2-environment-oral-quiz-120s.wav",
+      "earlier/English-2-minute-reference-conversation.wav",
+      "earlier/out_t3_multiturn.wav",
+      "earlier/EdgeIn-4min-corrected-female-teacher-male-student.wav",
+      "earlier/Haru-Q4_K-partial-32s-stereo.wav",
+      "earlier/Qwen-Ethan-native.wav",
+      "earlier/Rush-Aiden-native-voice.wav",
+      "earlier/LFM2.5-phone-120s.wav",
+      "earlier/LIVoice-English-03-female-reference.wav",
+      "earlier/lfm25-matched-native-call-raw.wav",
+      "earlier/EdgeIn-native-assistant-only.wav",
+      "earlier/LFM2.5-environment-oral-quiz-raw.wav",
+      "earlier/lfm2-matched-native-call-raw.wav",
+      "earlier/EdgeIn-English-two-voice-phone-conversation.wav",
+      "earlier/EdgeIn-Mandarin-conversation.wav",
+      "earlier/EdgeIn-environment-discussion-4min.wav",
+      "earlier/EdgeIn-environment-quiz-all-raw.wav",
+      "earlier/stereo_t4_bargein.wav",
+      "earlier/EdgeIn-environment-discussion-4min-raw.wav",
+      "earlier/Hindi-English-2-minute-conversation-Kokoro.wav",
+      "earlier/Chatterbox-V3-Hindi-English-comparison.wav",
+      "earlier/LFM2-Q8-CPU-phone-smoke.wav",
+      "earlier/Rush-M1-native-bridge-assistant-only.wav",
+      "earlier/LIVoice-Japanese-to-English-05-neutral-5-steps.wav",
+      "earlier/out_t2_single_turn.wav",
+      "earlier/LFM2-phone-120s.wav",
+      "earlier/LIVoice-input-English.wav",
+      "earlier/LFM2.5-Q4-CPU-phone-smoke.wav",
+      "earlier/LIVoice-English-04-male-reference.wav",
+      "earlier/LIVoice-Korean-to-English-08-neutral-10-steps.wav",
+      "earlier/Rush-M1-environment-quiz-120s.wav",
+      "earlier/Rush-Serena-native-voice.wav",
+      "earlier/Rush-M1-English-phone-conversation.wav",
+      "earlier/EdgeIn-Mandarin-assistant-only.wav",
+      "earlier/Haru-2min-partial-checkpoint.wav",
+      "earlier/LFM2.5-Q4-CPU-phone-120s.wav",
+      "earlier/EdgeIn-English-native-caller-retests.wav",
+      "earlier/LIVoice-Korean-to-English-07-neutral-5-steps.wav",
+      "earlier/out_t1_silence_8s.wav",
+      "earlier/LIVoice-English-02-neutral-10-steps.wav",
+      "earlier/LFM3-environment-quiz-raw.wav",
+      "earlier/LFM3-environment-quiz-120s.wav",
+      "earlier/LIVoice-Japanese-to-English-06-neutral-10-steps.wav",
+      "earlier/stereo_t3_multiturn.wav",
+      "earlier/LIVoice-output-Chinese.wav",
+      "earlier/Haru-hosted-native-reply.wav",
+      "earlier/Rush-Ryan-native-voice.wav"
+    ]
+  }
+}

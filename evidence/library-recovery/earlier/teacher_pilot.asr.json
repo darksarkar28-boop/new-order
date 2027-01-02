@@ -1,0 +1,17 @@
+{
+  "file": "teacher_pilot.wav",
+  "seconds": 8.133333333333333,
+  "sample_rate": 24000,
+  "near_fullscale": 41,
+  "peak": 0.999969482421875,
+  "rms": 0.1097555160522461,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "I don't know. I just don't know.",
+      "avg_logprob": -1.5103064945765905,
+      "no_speech_prob": 0.44936177134513855
+    }
+  ]
+}

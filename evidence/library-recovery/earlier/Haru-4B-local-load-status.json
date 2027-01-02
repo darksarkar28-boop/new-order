@@ -1,0 +1,12 @@
+{
+  "model": "Haru-4B Q4_K GGUF",
+  "revision": "fc026182f7bbfaa0400b2d44358a5e9e327b957f",
+  "expected_bytes": 4522673920,
+  "downloaded_unique_bytes": 3380800253,
+  "percent": 74.75,
+  "runtime": "speech.cpp 0.20.1 Linux CPU release verified against publisher SHA256",
+  "model_loaded": false,
+  "blocker": "Remote transfer repeatedly returned HTTP 503, HTTP/2 INTERNAL_ERROR, and stalled/timed out. Official hub client also made no progress. No completed checkpoint or native reply verified in this run.",
+  "disposable_disk_reset": "19 GB free before download; prior recordings saved separately",
+  "reference": "synthetic female Serena voice; synthetic male student caller"
+}
