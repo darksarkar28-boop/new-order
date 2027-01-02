@@ -1,5 +1,7 @@
 # Consolidated Kaggle image/world benchmark — 91/101 verified
 
+**2 January update:** [All ten exact original native SPZ files and the original F11 Blender project are now backed up on GitHub](compatibility/flashworld/native-originals/README.md). Earlier references to native SPZs being backed up only outside GitHub describe the historical state, superseded by this verified native archive. Seoul remains unfinished and paused. No new inference was performed.
+
 **30 December 2026 update:** 91 of 101 requested cases have independently verified native outputs. The original 58 MOSS images are unchanged; 23 SeFi images and 10 FlashWorld scenes were subsequently recovered from interactive dual-T4 compatibility tests. Only Seoul's 10 cases are blocked: the sixth compatibility run completed a full scheduler step in 527.82 seconds, projecting roughly 10 h 16 min per case on dual T4 before remaining stages, beyond the available quota. [Measured Seoul evidence](../../reproducibility/image-world-benchmark/seoul-t4-candidate/ATTEMPT6_RUNTIME.md). Results below distinguish original compute from experimental compatibility, not model substitutions.
 
 | Model | Requested | Verified | Remaining | Exact input/output evidence |
