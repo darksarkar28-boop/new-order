@@ -1,8 +1,29 @@
 {
-  "run": "seoul-cpu-credential-preflight-20270102",
-  "state": "cpu_preflight",
-  "utc": "2027-01-02T02:08:05.238905+00:00",
+  "run": "seoul-camera-watchdog-20270102-b",
+  "utc": "2027-01-02T02:09:55.416516+00:00",
+  "elapsed_s": 0.2,
+  "state": "running",
+  "stage": "watchdog_started",
   "completed_steps": 0,
   "target_steps": 12,
+  "rc": null,
+  "error_kind": null,
+  "cgroup_oom_kills_delta": 0,
+  "host_available_mib": 30559,
+  "child_tree_rss_mib": null,
+  "gpu": [
+    {
+      "util_pct": 0,
+      "used_mib": 0,
+      "total_mib": 15360
+    },
+    {
+      "util_pct": 0,
+      "used_mib": 0,
+      "total_mib": 15360
+    }
+  ],
+  "last_pair_s": null,
+  "log_bytes": 0,
   "video_ready": false
 }
