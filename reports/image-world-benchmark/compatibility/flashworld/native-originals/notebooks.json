@@ -1,0 +1,70 @@
+{
+  "filename": "exact_notebooks.tar.xz",
+  "bytes": 6179100,
+  "sha256": "9d970663c03ade5dfe10f8748d1f15f62e07864ddc86122bc51e2cfdc1da669b",
+  "parts": [
+    {
+      "name": "exact_notebooks.tar.xz.part000",
+      "bytes": 6179100,
+      "sha256": "9d970663c03ade5dfe10f8748d1f15f62e07864ddc86122bc51e2cfdc1da669b",
+      "git_sha": "5effcb150483fa66b13cfd58b90569b88a211cf2"
+    }
+  ],
+  "files": [
+    {
+      "name": "Heart_Six_Model_Kaggle_3_repairs.ipynb",
+      "bytes": 8060387,
+      "sha256": "bd0172204a1b3e5beca52a52c48eaf6bc53192bb16d9f758c6454fe2a796ff11"
+    },
+    {
+      "name": "Heart_Six_Model_Kaggle_4_repairs.ipynb",
+      "bytes": 8060419,
+      "sha256": "7d9701e60a9b7b28f8fd4441df08bd74abb519e48b6e419d6b7dc4ea454e8fce"
+    },
+    {
+      "name": "Heart_Six_Model_Kaggle_LIVoice_incremental.ipynb",
+      "bytes": 8061240,
+      "sha256": "35f6f840e94aa1d83d2d38513d8a66d05a4df3b71ce1c91b91ee5c48b159af5c"
+    },
+    {
+      "name": "Heart_Six_Model_Kaggle_M4T_Rush_fp32_fix.ipynb",
+      "bytes": 8058912,
+      "sha256": "ddab760dbaa40e2cb506746abd8826e0576ead32cf4ef2a90cfc02c750142123"
+    },
+    {
+      "name": "Heart_Six_Model_Kaggle_M4T_compat_fix.ipynb",
+      "bytes": 8057876,
+      "sha256": "8ff50df06dfb78463662cd21b186baa689ce103d2639da9137fe482f87937219"
+    },
+    {
+      "name": "Heart_Six_Model_Kaggle_uv_fix.ipynb",
+      "bytes": 8057867,
+      "sha256": "989d30568067e6f22a156cd21c0aa7256e207dd8273da163c8647c4921442beb"
+    },
+    {
+      "name": "Heart_Six_Model_Speech_and_Translation_Kaggle.ipynb",
+      "bytes": 8057030,
+      "sha256": "c52708f31a37a75b693aca53bac3fe8431e12e692b2ca7e5d427e4cb8001d7ce"
+    },
+    {
+      "name": "Heart_Three_Model_Speech_Benchmark_Colab.ipynb",
+      "bytes": 2898617,
+      "sha256": "14285c85da2eb4b5b5120ebc350e69f666764c17e176a852027184cc8d1bc0f7"
+    },
+    {
+      "name": "Heart_Three_Model_Speech_Benchmark_Kaggle.ipynb",
+      "bytes": 2899667,
+      "sha256": "2bc5b2a53bebfa9950efada86eee5eeeb12a52c042694fb89e7e6877fd6af156"
+    },
+    {
+      "name": "Music_Haru_Complete_Kaggle.ipynb",
+      "bytes": 31138,
+      "sha256": "e27940c086362c91e09d308b1351c8abd1fd277af61d6dbbf4a12346714e6c84"
+    },
+    {
+      "name": "Original_Multilingual_Music_Kaggle.ipynb",
+      "bytes": 15900,
+      "sha256": "70a3c6f6eab761bc6ba7a9b2c41b08cb5204fb4a5b1b0a4dcf309bbff7f08b37"
+    }
+  ]
+}
