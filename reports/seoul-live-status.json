@@ -1,7 +1,7 @@
 {
   "run": "seoul-camera-watchdog-20270102-b",
-  "utc": "2027-01-02T02:21:48.824246+00:00",
-  "elapsed_s": 713.6,
+  "utc": "2027-01-02T02:23:50.178892+00:00",
+  "elapsed_s": 834.9,
   "state": "running",
   "stage": "denoising_blocks",
   "completed_steps": 0,
@@ -9,7 +9,7 @@
   "rc": null,
   "error_kind": null,
   "cgroup_oom_kills_delta": 0,
-  "host_available_mib": 12910,
+  "host_available_mib": 14219,
   "child_tree_rss_mib": 16818,
   "gpu": [
     {
@@ -24,6 +24,6 @@
     }
   ],
   "last_pair_s": null,
-  "log_bytes": 35720,
+  "log_bytes": 38764,
   "video_ready": false
 }
