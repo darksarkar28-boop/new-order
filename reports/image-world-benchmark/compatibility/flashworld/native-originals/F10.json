@@ -1,0 +1,75 @@
+{
+  "filename": "F10.spz",
+  "bytes": 64454346,
+  "sha256": "31037f2506cf4f50151fa01a07b2f7aa5affb43c83956ff14376c8b9969629f2",
+  "parts": [
+    {
+      "name": "F10.spz.part000",
+      "bytes": 6291456,
+      "sha256": "018685df54d530fb4e37af4bd7b7e51c58b68734bda6d462b8b43cc93a11b855",
+      "git_sha": "55eff73fd4efe859d0b042751901c2eadcebed43"
+    },
+    {
+      "name": "F10.spz.part001",
+      "bytes": 6291456,
+      "sha256": "ec3319bb2c7489cfed10b4a7fde2589cf2dbf2d8cae33d7592f1665b1108d4f2",
+      "git_sha": "bf9eaafabe21d2596d9d960dc6b8b69f8d3b6e4d"
+    },
+    {
+      "name": "F10.spz.part002",
+      "bytes": 6291456,
+      "sha256": "9a85aa2561254e82a4f4cd886066f88ceb8905b27e5dc9896f274424f2bed63c",
+      "git_sha": "9a85df9c09dd8286226c4c50cbea454604562129"
+    },
+    {
+      "name": "F10.spz.part003",
+      "bytes": 6291456,
+      "sha256": "c5c265af8d7fa814ce6bf9a09426f9e3beb013bacf3d12299469bed92f86e5f4",
+      "git_sha": "474de151af1f342fd19e4fad76c00556f702b10a"
+    },
+    {
+      "name": "F10.spz.part004",
+      "bytes": 6291456,
+      "sha256": "c8fa0046d29ed9808897d1ca4f9022e5665962170d6f5fff79f48a3f82bb1ef5",
+      "git_sha": "05b172260fad189a68aa255ef29dd01ae291bd74"
+    },
+    {
+      "name": "F10.spz.part005",
+      "bytes": 6291456,
+      "sha256": "d0e0a3e06cbfd505146bfdb367ddb4806b0dcf512b813c8312019084dc273039",
+      "git_sha": "a67be3fa96df43804a32cba65af56fb0555a7abc"
+    },
+    {
+      "name": "F10.spz.part006",
+      "bytes": 6291456,
+      "sha256": "7bfa0301d63dcb9d1cc0c5db0c3d59993bc29dfc4cdcab4026019ae73d40a857",
+      "git_sha": "2444b95125e88b24c6af64e0c06d8b8b9aaa052b"
+    },
+    {
+      "name": "F10.spz.part007",
+      "bytes": 6291456,
+      "sha256": "4bff92137ee60c36e0a2cafb22b531af7f11719613bac1d43d574daa869d60c4",
+      "git_sha": "532656c312f05379a26fd2ba83d6a23d3b42fb9c"
+    },
+    {
+      "name": "F10.spz.part008",
+      "bytes": 6291456,
+      "sha256": "99ab39854bfbfb4c6945cfe5f7bddade2b6eda59a8f4f9a6ec9f18f26ba8234a",
+      "git_sha": "15d416cae92262f28a9f6d3bf78b3a35fb1cea4b"
+    },
+    {
+      "name": "F10.spz.part009",
+      "bytes": 6291456,
+      "sha256": "810f06aacbb970ec4c60d27017ec6607deeaeed7400ff29115718db4213d0f5e",
+      "git_sha": "8b4ffc21ba31d8b86ebe3d7924d8a0cd4a792131"
+    },
+    {
+      "name": "F10.spz.part010",
+      "bytes": 1539786,
+      "sha256": "bc933e11b2ffbe95c333c8bd9a7048f5213efd31fc88c06e4d0abb10d625ab10",
+      "git_sha": "ee7b8c9f2f0f26d7f3005d372fbd509dd06095cb"
+    }
+  ],
+  "splats": 4055040,
+  "spz_version": 3
+}
