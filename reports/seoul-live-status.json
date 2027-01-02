@@ -1,0 +1,7 @@
+{
+  "run": "seoul-camera-watchdog-20270102",
+  "state": "prepared",
+  "completed_steps": 0,
+  "target_steps": 12,
+  "video_ready": false
+}
